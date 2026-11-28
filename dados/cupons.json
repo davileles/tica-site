@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T17:37:47.982Z",
+  "atualizadoEm": "2026-11-28T18:02:50.812Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -519,18 +519,6 @@
       "url": null
     },
     {
-      "codigo": "HOJETEMBF",
-      "loja": "iFood",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Desconto em pedidos do Mercado no iFood",
-      "validadeAte": "2026-11-28T18:00:42.000Z",
-      "url": null
-    },
-    {
       "codigo": "BLACKNAY",
       "loja": "iFood",
       "tipo": "reais",
@@ -564,6 +552,18 @@
       "limite": null,
       "observacao": "Necessário adicionar uma cerveja Amstel no pedido",
       "validadeAte": "2026-11-29T16:07:54.000Z",
+      "url": null
+    },
+    {
+      "codigo": "BFHOJETEM",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "R$ 20 OFF em pedidos de Mercado pelo iFood",
+      "validadeAte": "2026-11-29T18:00:11.000Z",
       "url": null
     },
     {
@@ -900,6 +900,18 @@
       "limite": 45,
       "observacao": null,
       "validadeAte": "2026-11-30T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "WLPMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-29T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2427,6 +2439,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "VPGMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 150,
+      "maximo": null,
+      "limite": 50,
+      "observacao": null,
+      "validadeAte": "2026-11-29T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -3159,18 +3183,6 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "C0RR3PR04PPBF",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": 120,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T17:59:45.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "N0VF31RG3",
       "loja": "Shopee",
       "tipo": "reais",
@@ -3228,18 +3240,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-28T20:00:19.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "D3SC0NT4SS015",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 15,
-      "minimo": 75,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T18:02:45.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
