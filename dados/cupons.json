@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T21:35:10.244Z",
+  "atualizadoEm": "2026-11-28T22:07:10.830Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -15,15 +15,15 @@
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
-      "codigo": "BLACK50",
+      "codigo": "SONHOSABADO",
       "loja": "Amazon",
       "tipo": "reais",
-      "valor": 50,
+      "valor": 40,
       "minimo": 199,
       "maximo": null,
       "limite": null,
-      "observacao": "Válido para produtos vendidos e entregues pela Amazon",
-      "validadeAte": "2026-11-28T22:00:04.000Z",
+      "observacao": "Válido no app Amazon",
+      "validadeAte": "2026-11-29T22:00:36.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -591,18 +591,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
-      "codigo": "MAGALU350",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 350,
-      "minimo": 4000,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T21:45:36.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
       "codigo": "MAGALU300",
       "loja": "Magazine Luiza",
       "tipo": "reais",
@@ -648,18 +636,6 @@
       "limite": 300,
       "observacao": "Indisponível para a conta TSP segundo o ML: INVALID_5: O cupom não está disponível.",
       "validadeAte": "2026-12-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "OFERTABLACK",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 250,
-      "minimo": 1499,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T22:00:05.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -720,18 +696,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-29T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ITENSPARANATAL",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-11-28T22:00:31.530Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2223,18 +2187,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELICE8",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": "Cupons em produtos selecionados",
-      "validadeAte": "2026-11-28T22:00:09.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "VPGMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2316,18 +2268,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIZA2",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Cupons em produtos selecionados",
-      "validadeAte": "2026-11-28T22:00:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
