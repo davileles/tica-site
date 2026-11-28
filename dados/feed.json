@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-11-28T19:50:15.592Z",
+  "atualizadoEm": "2026-11-28T20:07:46.163Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56802",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila Lenovo B210 Black 16 Polegadas - 4x40t84059",
+      "link": "https://meli.la/1vTf9E4",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993690-MLB113384994448_072026-O.webp",
+      "preco": 53.21,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "MODAPROMO",
+      "enviadoEm": "2026-11-28T20:07:29.668Z"
+    },
+    {
+      "id": "56794",
+      "loja": "Shopee",
+      "titulo": "Saco de Lixo Aroma Lavanda e Citronela 10, 15, 30, 50 e 100 Litros - Qualysack",
+      "link": "https://s.shopee.com.br/5fqgSuXies",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh1z7v5992x3ed_tn",
+      "preco": 12.22,
+      "precoDe": 17.71,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T19:59:28.205Z"
+    },
+    {
+      "id": "56791",
+      "loja": "Amazon",
+      "titulo": "Clear Men Shampoo Anticaspa Turbo Max Power 350ml",
+      "link": "https://www.amazon.com.br/dp/B0HFKXKPRJ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41e3AF6jiNL._SL400_.jpg",
+      "preco": 29.22,
+      "precoDe": 32.47,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T19:56:37.080Z"
+    },
+    {
+      "id": "56786",
+      "loja": "Amazon",
+      "titulo": "Cadeira de Escritório Redragon Office Hela Preto C214-B",
+      "link": "https://www.amazon.com.br/dp/B0DJCDRXJ4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31w-qS+msNL._SL400_.jpg",
+      "preco": 398.10999999999996,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "BF10",
+      "enviadoEm": "2026-11-28T19:52:30.596Z"
+    },
     {
       "id": "56773",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 46,
       "cupom": "TDS50BF26",
       "enviadoEm": "2026-11-26T21:46:39.707Z"
-    },
-    {
-      "id": "53887",
-      "loja": "Amazon",
-      "titulo": "Aperitivo Bitter Prosa Mineira Red 700ml",
-      "link": "https://www.amazon.com.br/dp/B0HDPFHZ5G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31RYtzZf3IL._SL400_.jpg",
-      "preco": 58.31,
-      "precoDe": 68.2,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-11-26T21:44:52.357Z"
-    },
-    {
-      "id": "53879",
-      "loja": "Mercado Livre",
-      "titulo": "Pistola de Pintura WAP EPP400 Pulverizadora de Tinta Portátil com Regulagem de Spray - R$ 251,10",
-      "link": "https://meli.la/2kmeajv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_605948-MLA99938083357_112025-P.webp",
-      "preco": 201.1,
-      "precoDe": 369,
-      "desconto": 32,
-      "cupom": "TDS50BF26",
-      "enviadoEm": "2026-11-26T21:42:47.064Z"
-    },
-    {
-      "id": "53877",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Angular Corte E Desbaste 115mm 850w Makita - R$ 275,40",
-      "link": "https://meli.la/1EeK9Uj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_639212-MLB121526523243_112026-P.webp",
-      "preco": 225.39999999999998,
-      "precoDe": 479.9,
-      "desconto": 43,
-      "cupom": "TDS50BF26",
-      "enviadoEm": "2026-11-26T21:42:10.529Z"
-    },
-    {
-      "id": "53871",
-      "loja": "Mercado Livre",
-      "titulo": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 652,41",
-      "link": "https://meli.la/1zWiFn3",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-      "preco": 574.12,
-      "precoDe": 987,
-      "desconto": 34,
-      "cupom": "TECHVIP",
-      "enviadoEm": "2026-11-26T21:41:06.125Z"
     }
   ]
 }
