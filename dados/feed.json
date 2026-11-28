@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-28T20:07:46.163Z",
+  "atualizadoEm": "2026-11-28T20:18:44.030Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56804",
+      "loja": "Mercado Livre",
+      "titulo": "Boné Tommy Hilfiger Uptown Cap Masculino Basico",
+      "link": "https://meli.la/2unTNwZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882959-MLB89151496229_082025-O-bone-tommy-hilfiger-uptown-cap-masculino-basico.webp",
+      "preco": 149,
+      "precoDe": 224.75,
+      "desconto": 34,
+      "cupom": "BLACKFRIDAY",
+      "enviadoEm": "2026-11-28T20:08:44.028Z"
+    },
     {
       "id": "56802",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": "AUTOVIP",
       "enviadoEm": "2026-11-26T21:47:53.115Z"
-    },
-    {
-      "id": "53888",
-      "loja": "Mercado Livre",
-      "titulo": "Tupia Manual Laminadora Elétrica A Bateria 4ah 21v 35000rpm 6 Velocidades Bivolt Fresa Madeira Twt21a The Black Tools - R$ 299,90",
-      "link": "https://meli.la/1WBu9xs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_774642-MLA110358437656_052026-P.webp",
-      "preco": 249.89999999999998,
-      "precoDe": 559.9,
-      "desconto": 46,
-      "cupom": "TDS50BF26",
-      "enviadoEm": "2026-11-26T21:46:39.707Z"
     }
   ]
 }
