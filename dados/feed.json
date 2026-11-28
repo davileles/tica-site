@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-28T19:37:46.164Z",
+  "atualizadoEm": "2026-11-28T19:50:15.592Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56773",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 10 Cueca Boxer Microfibra Sem Costura Adulto Usee Brasil",
+      "link": "https://meli.la/32TUCbu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_764265-MLB95975419796_102025-O-kit-10-cueca-boxer-microfibra-sem-costura-adulto-usee-brasil.webp",
+      "preco": 59.790000000000006,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "MODAPROMO",
+      "enviadoEm": "2026-11-28T19:40:15.589Z"
+    },
+    {
+      "id": "56770",
+      "loja": "Shopee",
+      "titulo": "Rejuvex Ultra - 120 Capsulas - Colágeno + Ácido Hialurônico | Pele Firme e Saudável",
+      "link": "https://s.shopee.com.br/5qA6div6p8",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-msn550g8pypw44_tn",
+      "preco": 44.9,
+      "precoDe": 95.53,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T19:38:37.242Z"
+    },
     {
       "id": "56769",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 34,
       "cupom": "TECHVIP",
       "enviadoEm": "2026-11-26T21:41:06.125Z"
-    },
-    {
-      "id": "53859",
-      "loja": "Amazon",
-      "titulo": "Pack de Cerveja Estrella Galicia 0,0% LT 330ml - 6 Unidades",
-      "link": "https://www.amazon.com.br/dp/B08DQS7J1G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41u93O7EYmL._SL400_.jpg",
-      "preco": 30.18,
-      "precoDe": 33.54,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-11-26T21:34:26.853Z"
-    },
-    {
-      "id": "53858",
-      "loja": "Amazon",
-      "titulo": "Bourbon Whiskey Jim Beam White 1L",
-      "link": "https://www.amazon.com.br/dp/B005HQNCLG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31xxJTKcmKL._SL400_.jpg",
-      "preco": 57.63,
-      "precoDe": 106.18,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-11-26T21:33:47.018Z"
     }
   ]
 }
