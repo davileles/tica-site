@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T19:37:48.044Z",
+  "atualizadoEm": "2026-11-28T19:50:17.303Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -3108,6 +3108,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-28T23:17:31.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "FINAL50",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 249,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-29T19:39:11.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
