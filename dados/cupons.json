@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T20:37:48.200Z",
+  "atualizadoEm": "2026-11-28T21:07:47.915Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -24,18 +24,6 @@
       "limite": null,
       "observacao": "Válido para produtos vendidos e entregues pela Amazon",
       "validadeAte": "2026-11-28T22:00:04.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "MOVEISBLACK",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 800,
-      "observacao": "Válido no app Amazon",
-      "validadeAte": "2026-11-28T21:01:23.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -711,18 +699,6 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "CUPOM100BLACK",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 200,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T20:41:22.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
       "codigo": "BLACKMAGALU100",
       "loja": "Magazine Luiza",
       "tipo": "reais",
@@ -780,18 +756,6 @@
       "limite": 150,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "80OFFSMFJKLM",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 80,
-      "minimo": null,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Indisponível para a conta TSP segundo o ML: INVALID_5: O cupom não está disponível.",
-      "validadeAte": "2026-11-28T20:55:23.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -863,7 +827,7 @@
       "maximo": null,
       "limite": 40,
       "observacao": null,
-      "validadeAte": "2026-11-28T22:00:32.387Z",
+      "validadeAte": "2026-11-28T22:00:31.530Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2415,18 +2379,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "BLACKVIP",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 18,
-      "minimo": 599,
-      "maximo": null,
-      "limite": 250,
-      "observacao": null,
-      "validadeAte": "2026-11-28T21:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "PROMOFLASH18",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2508,6 +2460,18 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-11-29T19:51:58.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELINAFINAL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-11-29T20:50:59.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
