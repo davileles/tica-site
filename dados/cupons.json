@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T20:07:48.101Z",
+  "atualizadoEm": "2026-11-28T20:37:48.200Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -828,18 +828,6 @@
       "limite": null,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-11-29T03:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "AUTOMELI45",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 45,
-      "minimo": 130,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido na lista específica fornecida",
-      "validadeAte": "2026-11-28T20:26:52.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2499,15 +2487,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "DESCONTOMELIDEZ",
+      "codigo": "MELIMODA",
       "loja": "Mercado Livre",
       "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
+      "valor": 15,
+      "minimo": 59,
       "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-11-29T02:59:00.000Z",
+      "limite": 15,
+      "observacao": "15% OFF em produtos selecionados com mínimo de R$59, limitado a R$15 de desconto",
+      "validadeAte": "2026-11-29T20:24:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
