@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-11-28T22:32:45.239Z",
+  "atualizadoEm": "2026-11-28T22:55:53.796Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56997",
+      "loja": "Amazon",
+      "titulo": "Licor Orange Peters Importado Argentina 700 ml",
+      "link": "https://www.amazon.com.br/dp/B08G7B6SYY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31idsUqpwKL._SL400_.jpg",
+      "preco": 72.32,
+      "precoDe": 104.9,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:45:53.794Z"
+    },
+    {
+      "id": "56994",
+      "loja": "Mercado Livre",
+      "titulo": "Gallo Azeitonas Verdes Fatiadas 24x160g - R$ 9,90",
+      "link": "https://meli.la/1NXQoMj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_961353-MLA112819258270_072026-P.webp",
+      "preco": 9.9,
+      "precoDe": 12.9,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:44:50.897Z"
+    },
+    {
+      "id": "56993",
+      "loja": "Amazon",
+      "titulo": "Veja Limpador para Limpeza Pesada Cloro Ativo 2 em 1 - 1L",
+      "link": "https://www.amazon.com.br/dp/B07DYYC9NR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31dUbIZgiSL._SL400_.jpg",
+      "preco": 8.98,
+      "precoDe": 25.24,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:43:36.878Z"
+    },
+    {
+      "id": "56991",
+      "loja": "Amazon",
+      "titulo": "Vodka Smirnoff 1750ml | Vodka nº 1 do mundo em garrafa econômica de 1,75L ideal para drinks",
+      "link": "https://www.amazon.com.br/dp/B005IZZDAY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31vrzk3W5NL._SL400_.jpg",
+      "preco": 39.99,
+      "precoDe": 63.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:42:11.754Z"
+    },
     {
       "id": "56986",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 41,
       "cupom": "L40EL300BF150",
       "enviadoEm": "2026-11-27T02:33:17.398Z"
-    },
-    {
-      "id": "54064",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular Brushless Bateria Ingco 20v 5.1/2 Pol - R$ 755,91",
-      "link": "https://meli.la/2zoCWoB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744472-MLB120870895271_112026-P.webp",
-      "preco": 604.73,
-      "precoDe": 839.9,
-      "desconto": 28,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:31:53.993Z"
-    },
-    {
-      "id": "54053",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira De Impacto Profissional Sem Fio 2 Baterias 21v Com Maleta Tb-21yx The Black Tools - R$ 199,90",
-      "link": "https://meli.la/33GsUPp",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_731403-MLA116116104443_082026-P.webp",
-      "preco": 159.92000000000002,
-      "precoDe": 319.9,
-      "desconto": 38,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:30:56.398Z"
-    },
-    {
-      "id": "54051",
-      "loja": "Mercado Livre",
-      "titulo": "Tanquinho Colormaq 15kg Prateado - R$ 474,69",
-      "link": "https://meli.la/1bDsPQh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_965197-MLA102374334780_122025-P.webp",
-      "preco": 326,
-      "precoDe": 676.96,
-      "desconto": 52,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:29:09.843Z"
-    },
-    {
-      "id": "54048",
-      "loja": "Mercado Livre",
-      "titulo": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 Preto - R$ 358,79",
-      "link": "https://meli.la/2SsN96c",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_884319-MLA120497266941_102026-P.webp",
-      "preco": 215.27,
-      "precoDe": 599.9,
-      "desconto": 40,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:27:51.764Z"
     }
   ]
 }
