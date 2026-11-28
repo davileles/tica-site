@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T19:50:17.303Z",
+  "atualizadoEm": "2026-11-28T20:07:48.101Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -864,6 +864,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-29T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "ITENSPARANATAL",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-11-28T22:00:32.387Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2499,6 +2511,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BLACKFRIDAY",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-11-29T19:51:58.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "BLACK100",
       "loja": "Mizuno",
       "tipo": "reais",
@@ -3156,18 +3180,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-29T01:00:28.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "20OFFN4BL4CK",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 99,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-28T20:00:19.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
