@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-28T16:05:32.157Z",
+  "atualizadoEm": "2026-11-28T16:24:21.305Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56458",
+      "loja": "Fut Fanatics",
+      "titulo": "Tênis Aramis Journey Generation 2.0 Preto",
+      "link": "https://tidd.ly/4r56G0O",
+      "imagem": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aimages.tcdn.com.br%2Fimg%2Fimg_prod%2F311840%2Ftenis_aramis_journey_generation_2_0_preto_149420_1_ffee4bc7acad2b2636a62542bc05b7b2.jpg&feedId=46605&k=afc4f1f1176ecc0f47db82139323a3d7f9634df2",
+      "preco": 199.9,
+      "precoDe": 599.9,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T16:14:21.302Z"
+    },
+    {
+      "id": "56455",
+      "loja": "Shopee",
+      "titulo": "Electro Nest Fone De Ouvido Com Fio 3.5mm Intra-Auricular Estéreo Baixo Microfone Fone EJ-30",
+      "link": "https://s.shopee.com.br/5VXG0gfXmS",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8u9p6k2oc1u3c_tn",
+      "preco": 12.99,
+      "precoDe": 27.64,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T16:07:48.893Z"
+    },
     {
       "id": "56441",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "BLACK300",
       "enviadoEm": "2026-11-26T20:13:06.818Z"
-    },
-    {
-      "id": "53776",
-      "loja": "Amazon",
-      "titulo": "Electrolux Ar-condicionado Electrolux MaxComfort Full Inverter Frio 18.000 BTUs (NI18F/NE18F) 220V",
-      "link": "https://www.amazon.com.br/dp/B0H5CV388H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21Q+rdYXj7L._SL400_.jpg",
-      "preco": 2064.55,
-      "precoDe": 3129,
-      "desconto": 24,
-      "cupom": "BLACK300",
-      "enviadoEm": "2026-11-26T20:12:12.489Z"
-    },
-    {
-      "id": "53773",
-      "loja": "Amazon",
-      "titulo": "Notebook Lenovo Ideapad Slim 3 Amd Ryzen 5 7535hs, 8gb, Amd Radeon Graphics, Ssd 512gb, 15.3\" Wuxga 1920x1200, Linux - 83mms00300",
-      "link": "https://www.amazon.com.br/dp/B0H7H2K9Q8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31wTg7BnGtL._SL400_.jpg",
-      "preco": 2746.47,
-      "precoDe": 5225.6,
-      "desconto": 42,
-      "cupom": "BLACK300",
-      "enviadoEm": "2026-11-26T20:10:30.223Z"
     }
   ]
 }
