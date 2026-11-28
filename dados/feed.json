@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-28T19:06:34.617Z",
+  "atualizadoEm": "2026-11-28T19:19:29.205Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56734",
+      "loja": "Mercado Livre",
+      "titulo": "Calça Legging Flare Cintura Alta Academia Zero Transparência - R$ 28,21",
+      "link": "https://meli.la/1cykqNY",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_667429-MLB93045395408_092025-P.webp",
+      "preco": 28.21,
+      "precoDe": 59.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T19:09:29.202Z"
+    },
     {
       "id": "56717",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 53,
       "cupom": null,
       "enviadoEm": "2026-11-26T21:33:12.912Z"
-    },
-    {
-      "id": "53851",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo De Ferramentas Cr-v Para Oficina Com 50 Peças - Sata",
-      "link": "https://meli.la/21cy32E",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_701573-MLB90826058110_082025-O.webp",
-      "preco": 1043.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PROMOAGORA",
-      "enviadoEm": "2026-11-26T21:26:28.908Z"
     }
   ]
 }
