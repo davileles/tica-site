@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T16:05:33.891Z",
+  "atualizadoEm": "2026-11-28T16:24:23.212Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -72,18 +72,6 @@
       "limite": null,
       "observacao": "Válido para produtos vendidos e entregues pela Amazon",
       "validadeAte": "2026-11-28T22:00:04.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "CASA20BLACK",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-11-28T16:08:17.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -576,6 +564,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-28T21:11:18.000Z",
+      "url": null
+    },
+    {
+      "codigo": "PUROJOGO",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Necessário adicionar uma cerveja Amstel no pedido",
+      "validadeAte": "2026-11-29T16:07:54.000Z",
       "url": null
     },
     {
