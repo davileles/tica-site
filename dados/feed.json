@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-11-28T22:07:09.170Z",
+  "atualizadoEm": "2026-11-28T22:32:45.239Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "56986",
+      "loja": "Mercado Livre",
+      "titulo": "Máquina De Gelo Amvox Amg 113 13kg/24hrs 2 Tipos Gelo - R$ 249,90",
+      "link": "https://meli.la/1Y2yhsc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_771482-MLA101575613047_122025-P.webp",
+      "preco": 224.91,
+      "precoDe": 1199,
+      "desconto": 79,
+      "cupom": "MELINAFINAL",
+      "enviadoEm": "2026-11-28T22:22:45.237Z"
+    },
+    {
+      "id": "56975",
+      "loja": "Amazon",
+      "titulo": "Perfume Feminino Lancôme Idôle Eau de Parfum 100 ml | Fragrância floral clean com notas de Rosa, Jasmim e Almíscar Branco",
+      "link": "https://www.amazon.com.br/dp/B08F9ZQ52X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31-NNMPdIiL._SL400_.jpg",
+      "preco": 549,
+      "precoDe": 1069,
+      "desconto": 45,
+      "cupom": "SONHOSABADO",
+      "enviadoEm": "2026-11-28T22:14:34.042Z"
+    },
+    {
+      "id": "56972",
+      "loja": "Mercado Livre",
+      "titulo": "Geladeira LG Inverter 476L Duplex com Door Cooling Bivolt Black Inox - R$ 3.299",
+      "link": "https://meli.la/1gJJYSU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785952-MLA115892722468_092026-P.webp",
+      "preco": 3299,
+      "precoDe": 4699,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:11:45.496Z"
+    },
+    {
+      "id": "56970",
+      "loja": "Amazon",
+      "titulo": "Energético Monster Mango Loco, 473ml, Pack com 6 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0BYTLPHBC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/61zJofTCTnL._SL400_.jpg",
+      "preco": 48.99,
+      "precoDe": 62.94,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-11-28T22:10:00.983Z"
+    },
     {
       "id": "56951",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 40,
       "cupom": "L40EL300BF150",
       "enviadoEm": "2026-11-27T02:27:51.764Z"
-    },
-    {
-      "id": "54047",
-      "loja": "Mercado Livre",
-      "titulo": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0. - R$ 389,90",
-      "link": "https://meli.la/1qZKMNy",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_789077-MLA118811585732_102026-P.webp",
-      "preco": 239.89999999999998,
-      "precoDe": 599.9,
-      "desconto": 35,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:26:27.071Z"
-    },
-    {
-      "id": "54043",
-      "loja": "Mercado Livre",
-      "titulo": "Headset Gamer Mchose V9 Turbo Sem Fio Cancelamento Ruído Steel Black - R$ 802,24",
-      "link": "https://meli.la/31AWD6e",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_878993-MLA114229002895_072026-P.webp",
-      "preco": 652.24,
-      "precoDe": 872,
-      "desconto": 8,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:25:01.518Z"
-    },
-    {
-      "id": "54038",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Nike Flex Experience 12 Masculino - R$ 210,52",
-      "link": "https://meli.la/2T6UzsA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_707495-MLB84757709369_052025-P.webp",
-      "preco": 168.42000000000002,
-      "precoDe": 349.99,
-      "desconto": 40,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:23:50.484Z"
-    },
-    {
-      "id": "54035",
-      "loja": "Mercado Livre",
-      "titulo": "Cafeteira Nespresso Essenza Mini Preta 127V - R$ 399",
-      "link": "https://meli.la/1VV7JTe",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_762385-MLA99889045659_112025-P.webp",
-      "preco": 249,
-      "precoDe": 719,
-      "desconto": 45,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:22:34.461Z"
     }
   ]
 }
