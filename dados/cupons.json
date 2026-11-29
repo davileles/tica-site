@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T03:07:46.490Z",
+  "atualizadoEm": "2026-11-29T11:11:30.977Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -507,6 +507,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MOVEIS150",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 1000,
+      "maximo": null,
+      "limite": 150,
+      "observacao": "Cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "CUPONOMOVEIS",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -516,6 +528,18 @@
       "limite": 150,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PRESENTAOML",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 80,
+      "minimo": 699,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -552,18 +576,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-29T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "5VZMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-30T03:00:06.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -787,7 +799,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 30,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
@@ -1039,7 +1051,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 30,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Ambos os cupons são para produtos selecionados",
@@ -1200,6 +1212,18 @@
       "limite": 45,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-11-29T11:38:25.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SUPERVANTAGEM",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1420,6 +1444,18 @@
     },
     {
       "codigo": "ECONOMIZAMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-06-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SEUCUPOM",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
@@ -1899,6 +1935,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TOCOUNOML",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2103,6 +2151,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "PAGUEMENOS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 18,
+      "minimo": 29,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "OFERTASAQUI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2148,18 +2208,6 @@
       "limite": 15,
       "observacao": "15% OFF em produtos selecionados com mínimo de R$59, limitado a R$15 de desconto",
       "validadeAte": "2026-11-29T20:24:16.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKFRIDAY",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-11-29T19:51:58.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
