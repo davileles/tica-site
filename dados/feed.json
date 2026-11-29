@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-28T22:55:53.796Z",
+  "atualizadoEm": "2026-11-29T02:31:09.141Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57083",
+      "loja": "Amazon",
+      "titulo": "Reebok Energen Run 4 Tênis de corrida masculino, leve, atlético, masculino, tamanho 36 a 48, Preto/branco, 43",
+      "link": "https://www.amazon.com.br/dp/B0D68VYPJV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41OJa3oquTL._SL400_.jpg",
+      "preco": 411,
+      "precoDe": 1053.5,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T02:21:09.137Z"
+    },
+    {
+      "id": "57082",
+      "loja": "Mercado Livre",
+      "titulo": "Aquecedor Mamadeira Elétrico Leite Duplo Esterilizador Multifuncional Bebê 8 Em1 Descongelar Leite Materno E Fórmula - R$ 139,80",
+      "link": "https://meli.la/1P3iPxg",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_780845-MLA120410230921_102026-P.webp",
+      "preco": 125.82000000000001,
+      "precoDe": 459,
+      "desconto": 70,
+      "cupom": "MELINAFINAL",
+      "enviadoEm": "2026-11-29T02:18:38.938Z"
+    },
     {
       "id": "56997",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 24,
       "cupom": "BAIXOU",
       "enviadoEm": "2026-11-27T02:35:49.066Z"
-    },
-    {
-      "id": "54068",
-      "loja": "Mercado Livre",
-      "titulo": "Philco Fritadeiras PAF16A 220 - R$ 620,95",
-      "link": "https://meli.la/2qg3LKG",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_824605-MLA99466063096_112025-P.webp",
-      "preco": 470.95000000000005,
-      "precoDe": 649.45,
-      "desconto": 4,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:34:30.250Z"
-    },
-    {
-      "id": "54065",
-      "loja": "Mercado Livre",
-      "titulo": "Fritadeira Air Fryer Philco PAF16A 4 Em 1 Painel Digital 16l - R$ 529",
-      "link": "https://meli.la/1EUXWs6",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_682420-MLA99957851351_112025-P.webp",
-      "preco": 379,
-      "precoDe": 899,
-      "desconto": 41,
-      "cupom": "L40EL300BF150",
-      "enviadoEm": "2026-11-27T02:33:17.398Z"
     }
   ]
 }
