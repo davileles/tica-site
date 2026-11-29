@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T18:00:31.945Z",
+  "atualizadoEm": "2026-11-29T18:23:53.108Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -349,6 +349,30 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17858&id=1207116"
+    },
+    {
+      "codigo": "PETBLACK",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto válido para categoria Pets",
+      "validadeAte": "2026-11-30T18:15:55.000Z",
+      "url": null
+    },
+    {
+      "codigo": "BFSACOLA",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom válido para compras em Mercado no iFood",
+      "validadeAte": "2026-11-30T18:00:14.000Z",
+      "url": null
     },
     {
       "codigo": "QUEROBLACK",
@@ -1839,30 +1863,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "TUDOPARAOBRA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 80,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKVIPMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 60,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2026-12-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "TOCOUNOML",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2175,6 +2175,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "AUTOEFERAMENTAS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 249,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Código inexistente segundo o ML (reverificação pela extensão)",
+      "validadeAte": "2026-11-30T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MELIMODA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2256,18 +2268,6 @@
       "limite": 15,
       "observacao": "Válido em produtos selecionados conforme lista",
       "validadeAte": "2026-11-30T14:02:13.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TJ4MELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 159,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-11-30T15:00:08.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
