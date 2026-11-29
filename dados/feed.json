@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-11-29T21:30:47.583Z",
+  "atualizadoEm": "2026-11-29T22:34:05.525Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58028",
+      "loja": "Amazon",
+      "titulo": "The Macallan Whisky Double Cask 12 Anos 700ml",
+      "link": "https://www.amazon.com.br/dp/B079FYVVLF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ioJ6UO3mL._SL400_.jpg",
+      "preco": 614.9,
+      "precoDe": 1135,
+      "desconto": 39,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T22:28:39.111Z"
+    },
+    {
+      "id": "58022",
+      "loja": "Amazon",
+      "titulo": "Whisky Escocês Blended Special Batch Orange Rose Royal Salute The Fashion Collection Garrafa 700ml",
+      "link": "https://www.amazon.com.br/dp/B0CLT2MF7V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51tlCRpXyHL._SL400_.jpg",
+      "preco": 1521.9,
+      "precoDe": 1774.9,
+      "desconto": 10,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T22:25:12.803Z"
+    },
+    {
+      "id": "58013",
+      "loja": "Amazon",
+      "titulo": "Whisky Escocês Blended Grain Royal Salute, 21 Anos, 700ml",
+      "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RoeMGS7ML._SL400_.jpg",
+      "preco": 652,
+      "precoDe": 1364.9,
+      "desconto": 47,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T22:18:45.885Z"
+    },
+    {
+      "id": "58005",
+      "loja": "Amazon",
+      "titulo": "Licor Marie Brizard Pessego 700ml",
+      "link": "https://www.amazon.com.br/dp/B07XS8RL75?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21o2f7eTifL._SL400_.jpg",
+      "preco": 37.9,
+      "precoDe": 57,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T22:14:46.669Z"
+    },
+    {
+      "id": "58003",
+      "loja": "Amazon",
+      "titulo": "Vinho Tinto Chileno Perez Cruz Limited Edition Cot 750ml",
+      "link": "https://www.amazon.com.br/dp/B00GGNI2A0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21mAXYNcgcL._SL400_.jpg",
+      "preco": 80.9,
+      "precoDe": 89.9,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T22:13:44.260Z"
+    },
+    {
+      "id": "58000",
+      "loja": "Amazon",
+      "titulo": "Conjunto de Bowls Tigelas de Inox com Tampa Plástica Electrolux",
+      "link": "https://www.amazon.com.br/dp/B0C2ZNDWK6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/412fqEaHBcL._SL400_.jpg",
+      "preco": 59,
+      "precoDe": 159.9,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T22:11:54.237Z"
+    },
+    {
+      "id": "57997",
+      "loja": "Amazon",
+      "titulo": "Moscatel Rosé Espumante Vero 750 ml Garibaldi",
+      "link": "https://www.amazon.com.br/dp/B0FBJJ4M4Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gJG5Gzx0L._SL400_.jpg",
+      "preco": 34.9,
+      "precoDe": 43.78,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T22:09:03.157Z"
+    },
+    {
+      "id": "57995",
+      "loja": "Amazon",
+      "titulo": "Ypê Limpador Perfumado de Uso Geral Jardim Secreto Perfumes Galão 7l",
+      "link": "https://www.amazon.com.br/dp/B0DBN8SMK3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+E1zFm0gL._SL400_.jpg",
+      "preco": 41.14,
+      "precoDe": 52.23,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T22:07:28.098Z"
+    },
     {
       "id": "57940",
       "loja": "Amazon",
@@ -3015,18 +3111,6 @@
       "enviadoEm": "2026-11-28T02:53:16.245Z"
     },
     {
-      "id": "55934",
-      "loja": "Amazon",
-      "titulo": "Whisky Escocês Blended Special Batch Orange Rose Royal Salute The Fashion Collection Garrafa 700ml",
-      "link": "https://www.amazon.com.br/dp/B0CLT2MF7V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51tlCRpXyHL._SL400_.jpg",
-      "preco": 1596.9,
-      "precoDe": 1774.9,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T02:45:34.931Z"
-    },
-    {
       "id": "55919",
       "loja": "Amazon",
       "titulo": "Glenlivet Caribbean Reserve, 750 ml",
@@ -4935,18 +5019,6 @@
       "enviadoEm": "2026-11-27T15:31:13.199Z"
     },
     {
-      "id": "54773",
-      "loja": "Amazon",
-      "titulo": "Whisky Escocês Blended Grain Royal Salute, 21 Anos, 700ml",
-      "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41RoeMGS7ML._SL400_.jpg",
-      "preco": 671.11,
-      "precoDe": 1364.9,
-      "desconto": 45,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-27T15:29:41.395Z"
-    },
-    {
       "id": "54772",
       "loja": "Amazon",
       "titulo": "Ar Condicionado Split Hi Wall Inverter Hitachi Airhome 600 Frio 12.000 Btus 220v R-32",
@@ -5929,78 +6001,6 @@
       "desconto": 26,
       "cupom": null,
       "enviadoEm": "2026-11-27T12:39:44.948Z"
-    },
-    {
-      "id": "54495",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular 7.1/4 Brushless A Bat 20v  Csli1851 - Ingco",
-      "link": "https://meli.la/2RBmjSr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_873598-MLB121136213021_112026-O.webp",
-      "preco": 769.92,
-      "precoDe": 1099.9,
-      "desconto": 20,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:38:28.859Z"
-    },
-    {
-      "id": "54494",
-      "loja": "Mercado Livre",
-      "titulo": "Cooktop De Indução Pctq1 Função Turbo 4 Bocas Philco - R$ 934,06",
-      "link": "https://meli.la/2TWMZTE",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_607671-MLA100036947903_122025-P.webp",
-      "preco": 765.93,
-      "precoDe": 2990,
-      "desconto": 69,
-      "cupom": "RENOVACASA",
-      "enviadoEm": "2026-11-27T12:37:53.789Z"
-    },
-    {
-      "id": "54490",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo de Ferramentas Manuais Profissional 150 Peças SATA - ST09510L - R$ 900,81",
-      "link": "https://meli.la/2QcFqW2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_673158-MLA110010069218_042026-P.webp",
-      "preco": 790.81,
-      "precoDe": 1899,
-      "desconto": 53,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:35:42.035Z"
-    },
-    {
-      "id": "54488",
-      "loja": "Mercado Livre",
-      "titulo": "Proteína Adaptogen Tasty Whey 24g Sabor Churros 900g Sem Glúten - R$ 167,20",
-      "link": "https://meli.la/1ytFo4J",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_877551-MLA99499696020_112025-P.webp",
-      "preco": 133.76,
-      "precoDe": 269,
-      "desconto": 38,
-      "cupom": "CUIDADOML",
-      "enviadoEm": "2026-11-27T12:35:01.859Z"
-    },
-    {
-      "id": "54486",
-      "loja": "Amazon",
-      "titulo": "Fralda Pants Huggies Proteção Acolchoada Tamanho M 72 unidades – Fralda estilo roupinha, que veste como shortinho e com cintura acolchoada super macia que previne marquinhas, fácil",
-      "link": "https://www.amazon.com.br/dp/B08GZNWJ17?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51nHsKRubWL._SL400_.jpg",
-      "preco": 66.29,
-      "precoDe": 113.25,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:33:52.150Z"
-    },
-    {
-      "id": "54483",
-      "loja": "Mercado Livre",
-      "titulo": "Celular Samsung Galaxy S26+ 5G, 512GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.7&quot; Preto - R$ 4.698",
-      "link": "https://meli.la/1Z1QRuA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_939411-MLA109098250096_042026-P.webp",
-      "preco": 4383,
-      "precoDe": 5554,
-      "desconto": 21,
-      "cupom": "CONECTAML",
-      "enviadoEm": "2026-11-27T12:33:28.021Z"
     }
   ]
 }
