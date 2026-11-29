@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T21:23:51.568Z",
+  "atualizadoEm": "2026-11-29T21:30:47.583Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57940",
+      "loja": "Amazon",
+      "titulo": "Cafeteira Oster Inox, 1,2L, 110V, Preto/Inox, 750W, OCAF600",
+      "link": "https://www.amazon.com.br/dp/B093RXHCLR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31X-xa7H6HL._SL400_.jpg",
+      "preco": 116.64,
+      "precoDe": 214.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T21:28:30.328Z"
+    },
     {
       "id": "57923",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 21,
       "cupom": "CONECTAML",
       "enviadoEm": "2026-11-27T12:33:28.021Z"
-    },
-    {
-      "id": "54479",
-      "loja": "Mercado Livre",
-      "titulo": "Travel System Cosco Kids, Reverse Duo, 0 a 15kg, Preto Bronze - R$ 699,90",
-      "link": "https://meli.la/2e6Z8pz",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_890971-MLA99977367955_112025-P.webp",
-      "preco": 489.92999999999995,
-      "precoDe": 999,
-      "desconto": 30,
-      "cupom": "PRECINHO",
-      "enviadoEm": "2026-11-27T12:31:45.195Z"
     }
   ]
 }
