@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T22:34:05.525Z",
+  "atualizadoEm": "2026-11-29T23:04:05.525Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58062",
+      "loja": "Amazon",
+      "titulo": "Whisky Buchanan's Pineapple Abacaxi 750ml | Abacaxi, Buchanan's",
+      "link": "https://www.amazon.com.br/dp/B0CWS8GCNM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/319+BQCIKmL._SL400_.jpg",
+      "preco": 494.99,
+      "precoDe": 599.99,
+      "desconto": 5,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T22:57:55.427Z"
+    },
     {
       "id": "58028",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 60,
       "cupom": null,
       "enviadoEm": "2026-11-27T12:40:16.333Z"
-    },
-    {
-      "id": "54496",
-      "loja": "Amazon",
-      "titulo": "Wella Professionals Invigo Nutri-Enrich Kit - Shampoo + Condicionador | Kit Shampoo + Condicionador - 1L",
-      "link": "https://www.amazon.com.br/dp/B0HNMFS6J9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31iuSD1GC9L._SL400_.jpg",
-      "preco": 206.1,
-      "precoDe": 276.81,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:39:44.948Z"
     }
   ]
 }
