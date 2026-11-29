@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T21:35:05.847Z",
+  "atualizadoEm": "2026-11-29T22:04:05.836Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -24,18 +24,6 @@
       "limite": 50,
       "observacao": "Cupom válido para primeira compra no app Amazon",
       "validadeAte": "2026-11-30T19:57:36.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "SONHOSABADO",
-      "loja": "Amazon",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido no app Amazon",
-      "validadeAte": "2026-11-29T22:00:36.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -603,6 +591,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "6F9MELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-30T22:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PRESENTAOML",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -612,6 +612,18 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIS9D",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 60,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-30T22:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1296,6 +1308,18 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2026-11-30T13:45:31.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI33M",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 30,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-30T22:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
