@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T12:21:10.897Z",
+  "atualizadoEm": "2026-11-29T13:18:19.581Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1191,6 +1191,42 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "AMOMELI30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PROMONOML30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CUPOMDOML30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1223,6 +1259,18 @@
       "maximo": null,
       "limite": 500,
       "observacao": "Válido apenas em produtos selecionados conforme a lista fornecida",
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LEVEAGORA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 29,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em selecionados",
       "validadeAte": "2027-01-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -1851,18 +1899,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "CORREAQUIML25",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-11-29T13:01:12.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "BOMDEMAIS25",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1884,6 +1920,30 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "COMMELI25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VALEAPENANOMELI25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1920,6 +1980,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MAISOFERTAS22",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 22,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2151,15 +2223,27 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "CCOMELI",
+      "codigo": "SUPERPROMO15",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 199,
+      "minimo": null,
       "maximo": null,
-      "limite": 80,
-      "observacao": "Cupons em produtos selecionados",
-      "validadeAte": "2026-11-30T12:00:01.000Z",
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-11-30T13:00:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PROMOFLASH15",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2026-11-30T13:03:23.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2171,7 +2255,7 @@
       "maximo": null,
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-01T02:59:00.000Z",
+      "validadeAte": "2026-11-29T15:00:34.206Z",
       "url": "https://meli.la/2xystLt"
     },
     {
