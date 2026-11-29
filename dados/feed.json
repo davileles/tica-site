@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T20:51:14.086Z",
+  "atualizadoEm": "2026-11-29T21:00:47.583Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57898",
+      "loja": "Shopee",
+      "titulo": "Tapete Higiênico Blue Premium Cães 80x60cm 30 Unidades",
+      "link": "https://s.shopee.com.br/1CLN2U6Gg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpmie4xesirl6c_tn",
+      "preco": 74.9,
+      "precoDe": 110.15,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T20:52:43.932Z"
+    },
     {
       "id": "57885",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 34,
       "cupom": "CONECTAML",
       "enviadoEm": "2026-11-27T12:29:44.703Z"
-    },
-    {
-      "id": "54470",
-      "loja": "Amazon",
-      "titulo": "TRICICLO AVESPA MARAL PINK",
-      "link": "https://www.amazon.com.br/dp/B091664YFV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41D6WzS6x6L._SL400_.jpg",
-      "preco": 152.91,
-      "precoDe": 314.95,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:28:34.674Z"
     }
   ]
 }
