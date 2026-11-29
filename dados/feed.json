@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-29T19:00:47.583Z",
+  "atualizadoEm": "2026-11-29T19:17:45.801Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57769",
+      "loja": "Shopee",
+      "titulo": "Rádio Caixa de Som Bluetooth Recarregável  Lanterna Retro Portátil FM AM USB SD Pilha",
+      "link": "https://s.shopee.com.br/1qdzRBAV7U",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e_tn",
+      "preco": 71.9,
+      "precoDe": 140.98,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T19:07:45.796Z"
+    },
+    {
+      "id": "57766",
+      "loja": "Amazon",
+      "titulo": "Milwaukee Parafusadeira Furadeira 1/2\" - 18V 2606-20 Sem Bateria e Sem Carregador",
+      "link": "https://www.amazon.com.br/dp/B00I3PODXE?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41i36elpb0L._SL400_.jpg",
+      "preco": 712.79,
+      "precoDe": 1776.62,
+      "desconto": 56,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T19:06:04.526Z"
+    },
     {
       "id": "57743",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-11-27T11:18:56.791Z"
-    },
-    {
-      "id": "54336",
-      "loja": "Mercado Livre",
-      "titulo": "Smart Tv 65 4k Uhd Qled 65q6qv 65q6qv Hdr10 Dolby Hisense",
-      "link": "https://meli.la/33nU2sX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_873476-MLA119586676329_102026-O.webp",
-      "preco": 2629,
-      "precoDe": 3028,
-      "desconto": 13,
-      "cupom": "RENOVACASA",
-      "enviadoEm": "2026-11-27T11:17:10.083Z"
-    },
-    {
-      "id": "54316",
-      "loja": "Shopee",
-      "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-      "link": "https://s.shopee.com.br/1qdvi09q73",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6_tn",
-      "preco": 31.9,
-      "precoDe": 49.84,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:15:49.587Z"
     }
   ]
 }
