@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T22:04:05.836Z",
+  "atualizadoEm": "2026-11-29T22:34:07.366Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "DOMINGO150",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em selecionados",
+      "validadeAte": "2026-11-30T22:03:17.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BLACK60OFF",
       "loja": "Amazon",
@@ -96,6 +108,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-30T21:31:35.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "15DOMINGO",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 15,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-30T22:15:09.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
