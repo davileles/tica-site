@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-29T15:30:47.577Z",
+  "atualizadoEm": "2026-11-29T15:47:17.286Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57440",
+      "loja": "Mercado Livre",
+      "titulo": "Conjunto Calça E Blusa De Moletom Liso Masculino Unissex",
+      "link": "https://meli.la/2YhPg5E",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_773792-MLB115446588341_082026-O.webp",
+      "preco": 46.53999999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T15:37:17.283Z"
+    },
+    {
+      "id": "57437",
+      "loja": "Shopee",
+      "titulo": "Escova de dentes elétrica recarregável Sonic IPX7",
+      "link": "https://s.shopee.com.br/70M5M3mouT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly71fhy25v9x92_tn",
+      "preco": 16.99,
+      "precoDe": 80.9,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T15:34:40.441Z"
+    },
     {
       "id": "57428",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 27,
       "cupom": "CORREBLACK",
       "enviadoEm": "2026-11-27T03:22:09.042Z"
-    },
-    {
-      "id": "54151",
-      "loja": "Mercado Livre",
-      "titulo": "Mouse Sem Fio Logitech Lift Vertical - Grafite - R$ 224,91",
-      "link": "https://meli.la/2ABPTmg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_778957-MLA99483944292_112025-P.webp",
-      "preco": 224.91,
-      "precoDe": 379.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T03:21:32.696Z"
-    },
-    {
-      "id": "54147",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7&#x27;&#x27; Nfc Recursos Ai Android E Segurança Snapdragon - Preto - R",
-      "link": "https://meli.la/1BHKpDz",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.webp",
-      "preco": 1074,
-      "precoDe": 2538,
-      "desconto": 58,
-      "cupom": "ZB9MELI",
-      "enviadoEm": "2026-11-27T03:18:44.585Z"
     }
   ]
 }
