@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T02:31:09.141Z",
+  "atualizadoEm": "2026-11-29T02:37:46.169Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57087",
+      "loja": "Amazon",
+      "titulo": "Fisher Price - Aprender, brincar e desenhar",
+      "link": "https://www.amazon.com.br/dp/8538089196?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Kl7WNHVsL._SL400_.jpg",
+      "preco": 18.97,
+      "precoDe": 69.9,
+      "desconto": 64,
+      "cupom": "CIRABLACK",
+      "enviadoEm": "2026-11-29T02:32:37.412Z"
+    },
     {
       "id": "57083",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-11-27T02:37:39.267Z"
-    },
-    {
-      "id": "54070",
-      "loja": "Mercado Livre",
-      "titulo": "Controle S/ Fio Dualsense Playstation 5 - Chroma Pearl - R$ 417,57",
-      "link": "https://meli.la/2QMGsBn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_626667-MLA109098835111_032026-P.webp",
-      "preco": 334.06,
-      "precoDe": 549.9,
-      "desconto": 24,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:35:49.066Z"
     }
   ]
 }
