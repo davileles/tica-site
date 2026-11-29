@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T15:00:49.395Z",
+  "atualizadoEm": "2026-11-29T15:02:37.669Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2340,6 +2340,18 @@
       "limite": 15,
       "observacao": "Válido em produtos selecionados conforme lista",
       "validadeAte": "2026-11-30T14:02:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "TJ4MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-11-30T15:00:08.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
