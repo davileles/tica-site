@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-29T20:00:47.583Z",
+  "atualizadoEm": "2026-11-29T20:20:46.415Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57851",
+      "loja": "Shopee",
+      "titulo": "Tapete De Atividades Para Bebê Com Piano Musical Móbile Interativo Funny Dino Maxi Baby",
+      "link": "https://s.shopee.com.br/9fMqpv3b62",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mv4rng9f02kic5_tn",
+      "preco": 69.9,
+      "precoDe": 129.44,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T20:10:46.412Z"
+    },
+    {
+      "id": "57842",
+      "loja": "Amazon",
+      "titulo": "Laruno Cadeira de Escritório Comodoro P200 Mesh Reclinável Preta 120kg",
+      "link": "https://www.amazon.com.br/dp/B0GYQBPDG6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/412dqUjJ+5L._SL400_.jpg",
+      "preco": 237.9,
+      "precoDe": 317.99,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T20:02:05.608Z"
+    },
     {
       "id": "57838",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 70,
       "cupom": null,
       "enviadoEm": "2026-11-27T12:25:35.729Z"
-    },
-    {
-      "id": "54457",
-      "loja": "Mercado Livre",
-      "titulo": "Smart Tv 55 Pol Qned Mini Led Ai 4k Qned70 Webos 2026 LG - R$ 2.749",
-      "link": "https://meli.la/2u69BAh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687172-MLB112927265704_072026-P.webp",
-      "preco": 2419.12,
-      "precoDe": 2899,
-      "desconto": 5,
-      "cupom": "CONECTAML",
-      "enviadoEm": "2026-11-27T12:25:02.465Z"
-    },
-    {
-      "id": "54455",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 6 Ferramentas 42v Ingco Brushless 2 Baterias 600nm",
-      "link": "https://meli.la/1kgnfsZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_928596-MLA116117878192_092026-O.webp",
-      "preco": 2849,
-      "precoDe": 3699.9,
-      "desconto": 23,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:23:48.001Z"
     }
   ]
 }
