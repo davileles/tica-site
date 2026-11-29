@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T22:34:07.366Z",
+  "atualizadoEm": "2026-11-29T23:04:07.304Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Válido em selecionados",
       "validadeAte": "2026-11-30T22:03:17.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "OLHAOESPORTE",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 70,
+      "minimo": 500,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom exclusivo para Membros Prime",
+      "validadeAte": "2026-11-30T22:53:51.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
