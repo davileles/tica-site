@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-11-29T12:30:47.576Z",
+  "atualizadoEm": "2026-11-29T12:58:27.120Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57223",
+      "loja": "Amazon",
+      "titulo": "Apple AirPods 5 ​​​​​​​",
+      "link": "https://www.amazon.com.br/dp/B0HJB9STFM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21w+AvV7q+L._SL400_.jpg",
+      "preco": 1224,
+      "precoDe": 1499,
+      "desconto": 13,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-29T12:48:27.117Z"
+    },
+    {
+      "id": "57222",
+      "loja": "Shopee",
+      "titulo": "Relâmpago McQueen Caminhão Mack Mcqueen Carrinhos Do Relâmpago Mcqueen Mate Relâmpago Mcqueen",
+      "link": "https://s.shopee.com.br/7VILlSE9gx",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mpwc3oj49xxe16_tn",
+      "preco": 37.99,
+      "precoDe": 67.84,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T12:47:09.972Z"
+    },
+    {
+      "id": "57209",
+      "loja": "Amazon",
+      "titulo": "Stanley Copo Texturizado com Tampa Everyday Tumbler Black 473ml",
+      "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31dOnjjvpEL._SL400_.jpg",
+      "preco": 104.5,
+      "precoDe": 199,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T12:37:18.503Z"
+    },
     {
       "id": "57194",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 50,
       "cupom": "BAIXOU",
       "enviadoEm": "2026-11-27T02:55:48.986Z"
-    },
-    {
-      "id": "54109",
-      "loja": "Mercado Livre",
-      "titulo": "Mesa Computador Gamer 9409 Madesa Cor Preto em Vermelho - R$ 239,99",
-      "link": "https://meli.la/2YUaUue",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_673451-MLA99937775075_112025-P.webp",
-      "preco": 191.99,
-      "precoDe": 470.57,
-      "desconto": 49,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:54:32.995Z"
-    },
-    {
-      "id": "54106",
-      "loja": "Mercado Livre",
-      "titulo": "Saros - Playstation 5 - R$ 49",
-      "link": "https://meli.la/2SKVAzq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_607276-MLA105334179711_012026-P.webp",
-      "preco": 49,
-      "precoDe": 199,
-      "desconto": 75,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T02:53:19.225Z"
-    },
-    {
-      "id": "54105",
-      "loja": "Mercado Livre",
-      "titulo": "Mouse Sem Fio Logitech Mx Master 3s Bluetooth Edition Preto - R$ 409,90",
-      "link": "https://meli.la/1QXaCED",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_913337-MLA101933653278_122025-P.webp",
-      "preco": 327.91999999999996,
-      "precoDe": 599.9,
-      "desconto": 32,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:52:09.932Z"
     }
   ]
 }
