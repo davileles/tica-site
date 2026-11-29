@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-11-29T18:23:51.439Z",
+  "atualizadoEm": "2026-11-29T19:00:47.583Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57743",
+      "loja": "Mercado Livre",
+      "titulo": "Lixeira Sensor Automática Banheiro Cozinha 15l Inteligente Cor Cinza",
+      "link": "https://meli.la/2p7hR3K",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_618416-MLA97380546850_112025-O.webp",
+      "preco": 53.540000000000006,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAQUI",
+      "enviadoEm": "2026-11-29T18:58:11.711Z"
+    },
+    {
+      "id": "57732",
+      "loja": "Amazon",
+      "titulo": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
+      "link": "https://www.amazon.com.br/dp/B0FPMD9Z6X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41GyPPBLr2L._SL400_.jpg",
+      "preco": 15.1,
+      "precoDe": 19.9,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:50:31.742Z"
+    },
+    {
+      "id": "57726",
+      "loja": "Shopee",
+      "titulo": "Prateleira de Metal Adesiva Sem Furo para Banheiro e Cozinha, Organizador de Parede Porta Shampoo e Sabonete",
+      "link": "https://s.shopee.com.br/20xPc0cA60",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1uzb42hx4yd8_tn",
+      "preco": 16.99,
+      "precoDe": 32.67,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:46:29.308Z"
+    },
+    {
+      "id": "57724",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Black Label 12 Anos 1L",
+      "link": "https://www.amazon.com.br/dp/B004QEKTSO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31T3ato-nML._SL400_.jpg",
+      "preco": 78,
+      "precoDe": 222.9,
+      "desconto": 50,
+      "cupom": "DOMINGO30OFF",
+      "enviadoEm": "2026-11-29T18:44:57.549Z"
+    },
+    {
+      "id": "57721",
+      "loja": "Amazon",
+      "titulo": "Licor Cointreau Sabor Licor fino de Laranja 700 ml",
+      "link": "https://www.amazon.com.br/dp/B002VPUPMA?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zBBr9zMdL._SL400_.jpg",
+      "preco": 92.99,
+      "precoDe": 159.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:42:47.684Z"
+    },
+    {
+      "id": "57717",
+      "loja": "Amazon",
+      "titulo": "BLACK+DECKER Kit Micro Retifica RT18KA com 113 Acessórios 110V | 113 Acessórios",
+      "link": "https://www.amazon.com.br/dp/B076VHBQDQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Dy0Fm+TBL._SL400_.jpg",
+      "preco": 167.11,
+      "precoDe": 339,
+      "desconto": 34,
+      "cupom": "DOMINGO30OFF",
+      "enviadoEm": "2026-11-29T18:42:07.155Z"
+    },
+    {
+      "id": "57715",
+      "loja": "Shopee",
+      "titulo": "Kit Pijama Feminino 3 Peças Canelado com Renda, Regata de Alcinha, Shorts e Calça",
+      "link": "https://s.shopee.com.br/LpBcWfSxI",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mv5rgf27n09379_tn",
+      "preco": 68.97,
+      "precoDe": 80.2,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:41:30.694Z"
+    },
+    {
+      "id": "57707",
+      "loja": "Shopee",
+      "titulo": "Adesivo de Parede Cavalinhos Menino e Menina Infantil Decoração para Quarto Menina e Menino Arteira Design",
+      "link": "https://s.shopee.com.br/7VIM9XVQDo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l4-mqyng5xp16h27b_tn",
+      "preco": 34.2,
+      "precoDe": 38,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:37:32.128Z"
+    },
+    {
+      "id": "57699",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Com 10 Cuecas Boxer Masculina Microfibra Original ",
+      "link": "https://meli.la/1DMcCtB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882952-MLB106804965837_022026-O-kit-com-10-cuecas-boxer-masculina-microfibra-original.webp",
+      "preco": 52.53,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T18:35:21.802Z"
+    },
     {
       "id": "57663",
       "loja": "Mercado Livre",
@@ -5043,18 +5151,6 @@
       "enviadoEm": "2026-11-27T13:30:55.563Z"
     },
     {
-      "id": "54593",
-      "loja": "Amazon",
-      "titulo": "BLACK+DECKER Kit Micro Retifica RT18KA com 113 Acessórios 110V | 113 Acessórios",
-      "link": "https://www.amazon.com.br/dp/B076VHBQDQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Dy0Fm+TBL._SL400_.jpg",
-      "preco": 197.11,
-      "precoDe": 339,
-      "desconto": 34,
-      "cupom": "BLACK25OFF",
-      "enviadoEm": "2026-11-27T13:29:56.078Z"
-    },
-    {
       "id": "54592",
       "loja": "Amazon",
       "titulo": "WAP Serra Sabre Elétrica WF SA01 1200W 2800GPM 220V | Curso de 20mm, punho giratório",
@@ -5703,18 +5799,6 @@
       "enviadoEm": "2026-11-27T12:10:05.079Z"
     },
     {
-      "id": "54403",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker Black Label 12 Anos 1L",
-      "link": "https://www.amazon.com.br/dp/B004QEKTSO?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31T3ato-nML._SL400_.jpg",
-      "preco": 114.99,
-      "precoDe": 222.9,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:07:02.282Z"
-    },
-    {
       "id": "54395",
       "loja": "Amazon",
       "titulo": "Norske Tools NIBPI660 Broca de chave de fenda de torção de impacto 2,54 cm Nº 2 Ph (20 peças)",
@@ -5917,90 +6001,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-11-27T11:15:49.587Z"
-    },
-    {
-      "id": "54332",
-      "loja": "Mercado Livre",
-      "titulo": "iPhone 16e (128 GB) - Preto - R$ 3.099",
-      "link": "https://meli.la/2BS4tuy",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_961264-MLA95713213402_102025-P.webp",
-      "preco": 2856,
-      "precoDe": 3443,
-      "desconto": 17,
-      "cupom": "7CJMELI",
-      "enviadoEm": "2026-11-27T11:14:18.616Z"
-    },
-    {
-      "id": "54330",
-      "loja": "Amazon",
-      "titulo": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
-      "link": "https://www.amazon.com.br/dp/B0FHGDL31P?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41fjV7QR7XL._SL400_.jpg",
-      "preco": 17.01,
-      "precoDe": 32.49,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:13:00.130Z"
-    },
-    {
-      "id": "54315",
-      "loja": "Amazon",
-      "titulo": "Adega Brastemp 12 Garrafas com Painel Touch - BZC12BE",
-      "link": "https://www.amazon.com.br/dp/B07JP5KKK8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31YHyR34ZKL._SL400_.jpg",
-      "preco": 619,
-      "precoDe": 1169,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:11:40.840Z"
-    },
-    {
-      "id": "54328",
-      "loja": "Amazon",
-      "titulo": "DUX HUMAN HEALTH Whey Protein Concentrado 900g Chocolate – 23g de Proteína e 5g de BCAAs por Porção",
-      "link": "https://www.amazon.com.br/dp/B07MS89BTP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41c8RzaZ3wL._SL400_.jpg",
-      "preco": 149.9,
-      "precoDe": 189.99,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:10:10.754Z"
-    },
-    {
-      "id": "54318",
-      "loja": "Amazon",
-      "titulo": "Pack YoPRO Bebida Láctea UHT Morango 15g de Proteínas 250ml -24 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0CX9WV39T?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MdBQdU5XL._SL400_.jpg",
-      "preco": 122.19999999999999,
-      "precoDe": 192.19,
-      "desconto": 25,
-      "cupom": "YOPROQUINZE",
-      "enviadoEm": "2026-11-27T11:07:44.786Z"
-    },
-    {
-      "id": "54317",
-      "loja": "Shopee",
-      "titulo": "Cerveja Heineken Premium Lager 250ml Long Neck - 24 Unidades",
-      "link": "https://s.shopee.com.br/4fy75Ecexu",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mn1j1vty6u4kf4_tn",
-      "preco": 95.9,
-      "precoDe": 194.56,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:02:09.609Z"
-    },
-    {
-      "id": "54276",
-      "loja": "Amazon",
-      "titulo": "Philips Walita Fritadeira Airfryer Digital Série 3000 4,1L, Preta, 220V | Garantia de 2 Anos – 1400W de potência para frituras rápidas e crocantes sem complicação (RI9252/90)",
-      "link": "https://www.amazon.com.br/dp/B0BRLBZL32?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/319xWVhVtoL._SL400_.jpg",
-      "preco": 359.9,
-      "precoDe": 999.9,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T04:21:07.330Z"
     }
   ]
 }
