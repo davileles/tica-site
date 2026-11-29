@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T01:37:46.498Z",
+  "atualizadoEm": "2026-11-29T03:07:46.490Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -37,30 +37,6 @@
       "observacao": null,
       "validadeAte": "2026-11-29T12:01:04.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "AMEND35",
-      "loja": "BELEZA NA WEB",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": 109,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-29T02:59:59.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=29407&id=1207116"
-    },
-    {
-      "codigo": "CADIVEU30",
-      "loja": "BELEZA NA WEB",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 99,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-29T02:59:59.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=29407&id=1207116"
     },
     {
       "codigo": "GANHE25SIAGE",
@@ -555,18 +531,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LF4MELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
-      "validadeAte": "2026-11-29T03:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "AUTOPARTES",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -588,6 +552,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-11-29T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "5VZMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-11-30T03:00:06.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1260,18 +1236,6 @@
       "limite": 500,
       "observacao": "Válido apenas em produtos selecionados conforme a lista fornecida",
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LEVEAGORA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 29,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Cupons válidos em selecionados",
-      "validadeAte": "2026-11-29T02:59:01.413Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2196,18 +2160,6 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-11-29T19:51:58.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELINAFINAL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-11-29T02:59:31.411Z",
       "url": "https://meli.la/2xystLt"
     },
     {
