@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T14:00:35.362Z",
+  "atualizadoEm": "2026-11-29T14:21:36.268Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2328,6 +2328,18 @@
       "limite": 210,
       "observacao": null,
       "validadeAte": "2026-11-30T13:45:31.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MODAHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 59,
+      "maximo": null,
+      "limite": 15,
+      "observacao": "Válido em produtos selecionados conforme lista",
+      "validadeAte": "2026-11-30T14:02:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
