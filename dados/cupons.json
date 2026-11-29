@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T16:30:49.283Z",
+  "atualizadoEm": "2026-11-29T17:30:49.373Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1471,7 +1471,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
@@ -2208,18 +2208,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MODAPROMO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 59,
-      "maximo": null,
-      "limite": 15,
-      "observacao": "15% OFF em produtos selecionados com mínimo de R$ 59, desconto limitado a R$ 15",
-      "validadeAte": "2026-11-29T17:18:17.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
