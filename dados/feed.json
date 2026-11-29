@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-29T20:30:47.582Z",
+  "atualizadoEm": "2026-11-29T20:51:14.086Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57885",
+      "loja": "Amazon",
+      "titulo": "Nobreak Intelbras ATTIV Preto 1200VA Bivolt",
+      "link": "https://www.amazon.com.br/dp/B09MCXZVKN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/210OHZq66AL._SL400_.jpg",
+      "preco": 388.89,
+      "precoDe": 982.9,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T20:41:14.084Z"
+    },
+    {
+      "id": "57875",
+      "loja": "Shopee",
+      "titulo": "Tapete Yoga Pilates 1m x 50cm x 5mm Colchonete Academia Antiderrapante Ginástica Exercícios Fitness",
+      "link": "https://s.shopee.com.br/6L6OtEgH9p",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mr7glko194hyc1_tn",
+      "preco": 24.6,
+      "precoDe": 25.89,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T20:31:44.656Z"
+    },
     {
       "id": "57871",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-11-27T12:28:34.674Z"
-    },
-    {
-      "id": "54466",
-      "loja": "Mercado Livre",
-      "titulo": "Samsung Galaxy S26+ (256GB) - Preto + Galaxy Watch9 BT 44 mm - Grafite",
-      "link": "https://meli.la/1PnvhJU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_899512-MLA120536684536_112026-O.webp",
-      "preco": 4400,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:28:04.289Z"
-    },
-    {
-      "id": "54462",
-      "loja": "Mercado Livre",
-      "titulo": "Ar Split 12000 Btus Tcl Breeze In F Tac-12ctg3-inv-i/o 220v",
-      "link": "https://meli.la/2xKHpwA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_958520-MLB119416609610_112026-O.webp",
-      "preco": 1717.82,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "CONECTAML",
-      "enviadoEm": "2026-11-27T12:26:47.183Z"
     }
   ]
 }
