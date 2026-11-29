@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-29T19:59:46.882Z",
+  "atualizadoEm": "2026-11-29T20:00:47.583Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57838",
+      "loja": "Amazon",
+      "titulo": "Batedeira Planetária, Mondial, Branco, 700W, 220V - BP-03-W",
+      "link": "https://www.amazon.com.br/dp/B07WFHN6JG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31CQTevViFL._SL400_.jpg",
+      "preco": 207.4,
+      "precoDe": 469.9,
+      "desconto": 49,
+      "cupom": "DOMINGO30",
+      "enviadoEm": "2026-11-29T20:00:46.866Z"
+    },
     {
       "id": "57828",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 23,
       "cupom": "MELI1CL",
       "enviadoEm": "2026-11-27T12:23:48.001Z"
-    },
-    {
-      "id": "54450",
-      "loja": "Amazon",
-      "titulo": "Cápsulas de Café Especial Coffee Mais Caparaó, Compatível com Nespresso, Intensidade 5, 20 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0CPKHGM3V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31BKolCm+5L._SL400_.jpg",
-      "preco": 20.55,
-      "precoDe": 29.8,
-      "desconto": 14,
-      "cupom": "CAFE5OFF",
-      "enviadoEm": "2026-11-27T12:23:18.438Z"
     }
   ]
 }
