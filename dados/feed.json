@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-29T11:30:47.574Z",
+  "atualizadoEm": "2026-11-29T12:00:47.575Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57148",
+      "loja": "Amazon",
+      "titulo": "Personal Papel Higiênico Vip Folha Dupla, 16 Unidades Branco (Embalagem Pode Variar)",
+      "link": "https://www.amazon.com.br/dp/B07D5LTDT4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41hwGRpXHGL._SL400_.jpg",
+      "preco": 18,
+      "precoDe": 28.79,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T11:52:13.631Z"
+    },
+    {
+      "id": "57139",
+      "loja": "Shopee",
+      "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
+      "link": "https://s.shopee.com.br/1qdywh8LHH",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra15-m50cpye62n9qb3_tn",
+      "preco": 19.99,
+      "precoDe": 24.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T11:43:35.870Z"
+    },
     {
       "id": "57122",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 20,
       "cupom": "VIPTECH",
       "enviadoEm": "2026-11-27T02:46:55.624Z"
-    },
-    {
-      "id": "54095",
-      "loja": "Mercado Livre",
-      "titulo": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.195",
-      "link": "https://meli.la/2JJarT2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
-      "preco": 1045,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:45:44.712Z"
-    },
-    {
-      "id": "54094",
-      "loja": "Mercado Livre",
-      "titulo": "Laptop Gaming A16 Cvh Intel Core I7-13620h Rtx 5060 Gigabyte 32GB - R$ 9.479",
-      "link": "https://meli.la/2sxBfHV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_813865-MLA109474362837_032026-P.webp",
-      "preco": 9209,
-      "precoDe": 16692,
-      "desconto": 45,
-      "cupom": "CORREHOJEAGORA",
-      "enviadoEm": "2026-11-27T02:44:32.593Z"
     }
   ]
 }
