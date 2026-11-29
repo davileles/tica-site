@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-11-29T19:17:45.801Z",
+  "atualizadoEm": "2026-11-29T19:30:47.582Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57795",
+      "loja": "Amazon",
+      "titulo": "Personal Papel Higiênico Vip Folha Tripla, 32 Rolos De 20M",
+      "link": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41eNWHlnKdL._SL400_.jpg",
+      "preco": 35.16,
+      "precoDe": 65.2,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T19:30:26.642Z"
+    },
+    {
+      "id": "57794",
+      "loja": "Amazon",
+      "titulo": "LENOX Chave de fenda multi-bit 9 em 1 (LXHT68000)",
+      "link": "https://www.amazon.com.br/dp/B0CV4G9LFP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31VOIdodhVL._SL400_.jpg",
+      "preco": 45,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "BF40",
+      "enviadoEm": "2026-11-29T19:29:13.855Z"
+    },
+    {
+      "id": "57792",
+      "loja": "Shopee",
+      "titulo": "Suporte Celular Para-brisa Super Fixador Para Painel Carro",
+      "link": "https://s.shopee.com.br/60TYQIOD74",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82623-mlt4ygg1hq84fa_tn",
+      "preco": 27.89,
+      "precoDe": 32.81,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T19:28:39.631Z"
+    },
     {
       "id": "57769",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 70,
       "cupom": null,
       "enviadoEm": "2026-11-27T11:26:22.288Z"
-    },
-    {
-      "id": "54347",
-      "loja": "Amazon",
-      "titulo": "Achocolatado em Cápsula Nescafé Dolce Gusto Kopenhagen Língua de Gato 10 cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0FDCLCBZB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41F9wQaldHL._SL400_.jpg",
-      "preco": 13,
-      "precoDe": 26.39,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:23:02.455Z"
-    },
-    {
-      "id": "54345",
-      "loja": "Mercado Livre",
-      "titulo": "Caixa De Som Jbl Boombox 4 Bluetooth Portátil À Prova",
-      "link": "https://meli.la/1sZBGJd",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904804-MLB118584915231_102026-O.webp",
-      "preco": 1999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "RENOVACASA",
-      "enviadoEm": "2026-11-27T11:21:42.910Z"
-    },
-    {
-      "id": "54339",
-      "loja": "Mercado Livre",
-      "titulo": "Principia Kit Completo Para Pele Sensível Com Fps 60",
-      "link": "https://meli.la/2qnrzbE",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_675028-MLB114531335704_082026-O.webp",
-      "preco": 78.99,
-      "precoDe": 137,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T11:18:56.791Z"
     }
   ]
 }
