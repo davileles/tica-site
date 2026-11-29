@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-11-29T11:11:29.259Z",
+  "atualizadoEm": "2026-11-29T11:30:47.574Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "57122",
+      "loja": "Amazon",
+      "titulo": "Nescau Cereal Matinal Tradicional 210G",
+      "link": "https://www.amazon.com.br/dp/B07Z7CBKZP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/5102q4c57RL._SL400_.jpg",
+      "preco": 7.64,
+      "precoDe": 13.39,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T11:28:10.889Z"
+    },
+    {
+      "id": "57120",
+      "loja": "Amazon",
+      "titulo": "Refrigerante Zero Guaraná Antarctica, Lata 350ml, Pack com 12 unidades",
+      "link": "https://www.amazon.com.br/dp/B07XPK2DMQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fjVJPW5IL._SL400_.jpg",
+      "preco": 29.88,
+      "precoDe": 41.88,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T11:26:32.767Z"
+    },
+    {
+      "id": "57114",
+      "loja": "Shopee",
+      "titulo": "Pistola de Massagem Muscular Portátil Elétrica Profissional Recarregável USB com Múltiplas Ponteiras para Relaxamento",
+      "link": "https://s.shopee.com.br/20xP7YdJrZ",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8225c-mhjox6ltdn9ef0_tn",
+      "preco": 33.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-11-29T11:22:33.152Z"
+    },
     {
       "id": "57092",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 45,
       "cupom": "CORREHOJEAGORA",
       "enviadoEm": "2026-11-27T02:44:32.593Z"
-    },
-    {
-      "id": "54091",
-      "loja": "Mercado Livre",
-      "titulo": "Controle Sem Fio Xbox Series X|S Microsoft Azul Shock com Bluetooth - R$ 339,91",
-      "link": "https://meli.la/2UwiyNS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_838906-MLA86702461397_062025-P.webp",
-      "preco": 271.93,
-      "precoDe": 615.12,
-      "desconto": 45,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:43:12.404Z"
-    },
-    {
-      "id": "54084",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Wella Invigo Nutri Enrich Sh, Cond E Válvulas - R$ 251,02",
-      "link": "https://meli.la/295P5E9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_781998-MLA99841730423_112025-P.webp",
-      "preco": 239,
-      "precoDe": 379,
-      "desconto": 26,
-      "cupom": "BELEZAPREMIUM",
-      "enviadoEm": "2026-11-27T02:41:54.988Z"
-    },
-    {
-      "id": "54080",
-      "loja": "Mercado Livre",
-      "titulo": "Monitor Gamer Acer Nitro KG243Y P1bip 23,8″ | Full HD • 144Hz • 1ms VRB • IPS • HDMI • DisplayPort • ZeroFrame - R$ 531,05",
-      "link": "https://meli.la/1f7DoVm",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.webp",
-      "preco": 424.84,
-      "precoDe": 949,
-      "desconto": 44,
-      "cupom": "BAIXOU",
-      "enviadoEm": "2026-11-27T02:40:36.458Z"
     }
   ]
 }
