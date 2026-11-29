@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T12:02:13.936Z",
+  "atualizadoEm": "2026-11-29T12:21:10.897Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -24,6 +24,18 @@
       "limite": null,
       "observacao": "Válido no app Amazon",
       "validadeAte": "2026-11-29T22:00:36.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "IMPERDIVEL25",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 1000,
+      "observacao": "Exclusivo Prime, em produtos vendidos e entregues pela Amazon",
+      "validadeAte": "2026-11-30T12:12:51.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -539,18 +551,6 @@
       "maximo": null,
       "limite": 50,
       "observacao": "Cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "AUTOPARTES",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 45,
-      "minimo": 130,
-      "maximo": null,
-      "limite": 45,
-      "observacao": null,
       "validadeAte": "2026-12-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2103,6 +2103,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "LIVROSEJOGOS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PLANETA15",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2148,6 +2160,18 @@
       "limite": 80,
       "observacao": "Cupons em produtos selecionados",
       "validadeAte": "2026-11-30T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
