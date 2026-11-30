@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-11-30T12:18:09.223Z",
+  "atualizadoEm": "2026-11-30T12:40:33.019Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58370",
+      "loja": "Mercado Livre",
+      "titulo": "Chaleira Elétrica Luxena de Inox 1.8 L Com Desligamento Automático e Base Giratória Aquecimento Rápido Alça Ergonômica Para Escritório Casa Cozinha Viagem Fervedor De Água Moderno ",
+      "link": "https://meli.la/28AfNKc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_824533-MLA116136688874_092026-P.webp",
+      "preco": 33.91,
+      "precoDe": 129.9,
+      "desconto": 74,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T12:30:33.016Z"
+    },
+    {
+      "id": "58351",
+      "loja": "Shopee",
+      "titulo": "Compressa de Gaze 500 Unidades 13 Fios ou 11 Fios Flumine Premium Hidrófila Anvisa",
+      "link": "https://s.shopee.com.br/AKcYi5IZKb",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mrvnj5ketzpg7e_tn",
+      "preco": 29.98,
+      "precoDe": 41.07,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T12:25:32.081Z"
+    },
+    {
+      "id": "58344",
+      "loja": "Shopee",
+      "titulo": "Carregador USB-C de 20W Apple Branco Original - MUVU3BZ/A",
+      "link": "https://s.shopee.com.br/5fqj9DzgZl",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mu16ml0ip3igd5_tn",
+      "preco": 110.22000000000001,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T12:21:24.243Z"
+    },
     {
       "id": "58314",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-11-27T13:13:15.441Z"
-    },
-    {
-      "id": "54555",
-      "loja": "Mercado Livre",
-      "titulo": "Bit Impacto Phillips Ph2 15cm 1/4 Flextorq Dwaf6ph2ir Dewalt - R$ 33,70",
-      "link": "https://meli.la/2dNWg7J",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_694663-MLA99599992222_122025-P.webp",
-      "preco": 33.7,
-      "precoDe": 48.7,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T13:12:36.035Z"
-    },
-    {
-      "id": "54551",
-      "loja": "Amazon",
-      "titulo": "Vinho Tinto Trapiche Roble Pinot Noir, 750ml",
-      "link": "https://www.amazon.com.br/dp/B004B26I5O?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21zCP1L8aZL._SL400_.jpg",
-      "preco": 43.88,
-      "precoDe": 84.62,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T13:08:15.453Z"
-    },
-    {
-      "id": "54529",
-      "loja": "Amazon",
-      "titulo": "Liquidificador Ninja Kitchen System 3 em 1 110V | Função Processador e Triturador, Jarras de 2, 2L e 700 ml",
-      "link": "https://www.amazon.com.br/dp/B0DWBCG2M9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41bH+QMonyL._SL400_.jpg",
-      "preco": 1184.09,
-      "precoDe": 2099,
-      "desconto": 40,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-27T12:55:15.275Z"
     }
   ]
 }
