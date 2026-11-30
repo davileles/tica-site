@@ -1,19 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T21:35:39.249Z",
+  "atualizadoEm": "2026-11-30T22:18:10.864Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
-    {
-      "codigo": "DOMINGO150",
-      "loja": "Amazon",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em selecionados",
-      "validadeAte": "2026-11-30T22:03:17.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
     {
       "codigo": "OLHAOESPORTE",
       "loja": "Amazon",
@@ -27,15 +15,15 @@
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
-      "codigo": "15DOMINGO",
+      "codigo": "ULTIMOBLACK",
       "loja": "Amazon",
-      "tipo": "reais",
-      "valor": 15,
-      "minimo": 60,
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
       "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-30T22:15:09.000Z",
+      "limite": 40,
+      "observacao": "Cupom válido em produtos selecionados",
+      "validadeAte": "2026-12-01T22:00:05.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -531,18 +519,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "6F9MELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-30T22:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIQDA",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -576,18 +552,6 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIS9D",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 60,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-30T22:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1260,18 +1224,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELI33M",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 30,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-11-30T22:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
