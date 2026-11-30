@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-30T22:40:35.322Z",
+  "atualizadoEm": "2026-11-30T22:48:09.229Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59530",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Jogo Brocas Com Maleta 149 Peças Bosch Profissional - R$ 256",
+      "link": "https://meli.la/1QPN2LA",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_766969-MLB118584197890_102026-P.webp",
+      "preco": 256,
+      "precoDe": 399.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T22:41:15.442Z"
+    },
     {
       "id": "59515",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-11-27T19:44:33.949Z"
-    },
-    {
-      "id": "55333",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular Wesco 750W 120mm Para Madeira e Mármore Compacta - R$ 325",
-      "link": "https://meli.la/29wvmKD",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_762733-MLA100047275715_122025-P.webp",
-      "preco": 265,
-      "precoDe": 588.64,
-      "desconto": 45,
-      "cupom": "BLACKMELI",
-      "enviadoEm": "2026-11-27T19:44:04.021Z"
     }
   ]
 }
