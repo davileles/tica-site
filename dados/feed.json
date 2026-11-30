@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-30T19:46:33.160Z",
+  "atualizadoEm": "2026-11-30T20:09:17.254Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59243",
+      "loja": "Amazon",
+      "titulo": "Dove Óleo + Sérum Bifásico Bond Intense Repair 110 ml",
+      "link": "https://www.amazon.com.br/dp/B0CXBJMSQF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31hHknACNjL._SL400_.jpg",
+      "preco": 18,
+      "precoDe": 50.03,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T19:59:17.251Z"
+    },
+    {
+      "id": "59237",
+      "loja": "Shopee",
+      "titulo": "Tapete de Atividades Térmico Infantil Emborrachado Educativo Bebê Crianças Tatame Dobrável Estampas",
+      "link": "https://s.shopee.com.br/AUvzPRjU4S",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mic25g35m1vl17_tn",
+      "preco": 64.98,
+      "precoDe": 151.12,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T19:57:37.341Z"
+    },
     {
       "id": "59207",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 62,
       "cupom": "BLACKMELI",
       "enviadoEm": "2026-11-27T18:26:26.465Z"
-    },
-    {
-      "id": "55179",
-      "loja": "Mercado Livre",
-      "titulo": "Chinelo Lacoste Masculino Serve Slide 2.0 - Original",
-      "link": "https://meli.la/2WeRyv4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_972191-MLB80477440361_112024-O-chinelo-lacoste-masculino-serve-slide-20-original.webp",
-      "preco": 153.82,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "FORTUNABLACKNOV",
-      "enviadoEm": "2026-11-27T18:24:40.703Z"
-    },
-    {
-      "id": "55173",
-      "loja": "Mercado Livre",
-      "titulo": "Papel Higiênico Folha Dupla 30m L24p22 Personal - R$ 24,24",
-      "link": "https://meli.la/1pWftkv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_710576-MLA117488774728_102026-P.webp",
-      "preco": 24.24,
-      "precoDe": 37.68,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T18:23:01.820Z"
     }
   ]
 }
