@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-30T18:15:30.950Z",
+  "atualizadoEm": "2026-11-30T18:18:09.226Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59064",
+      "loja": "Mercado Livre",
+      "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED/Bluetooth, bateria durável, Compatível com PC/PS4/PS5/Nintendo Switch/Smartphone - Preto - R$ 313,15",
+      "link": "https://meli.la/2gyrAwR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687399-MLA107906656863_032026-P.webp",
+      "preco": 266.17999999999995,
+      "precoDe": 449.9,
+      "desconto": 30,
+      "cupom": "7HCMELI",
+      "enviadoEm": "2026-11-30T18:16:57.819Z"
+    },
     {
       "id": "59042",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "DESCONTO40",
       "enviadoEm": "2026-11-27T17:25:53.051Z"
-    },
-    {
-      "id": "55038",
-      "loja": "Amazon",
-      "titulo": "Vinho Tinto Bodegas Esteban Martin, Garnacha Syrah, 750ml | D.O.P. Cariñena",
-      "link": "https://www.amazon.com.br/dp/B095YLRY22?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/313LmY4NktL._SL400_.jpg",
-      "preco": 29.69,
-      "precoDe": 49.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T17:23:46.921Z"
     }
   ]
 }
