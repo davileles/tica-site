@@ -1,7 +1,67 @@
 {
-  "atualizadoEm": "2026-11-30T18:48:09.227Z",
+  "atualizadoEm": "2026-11-30T19:18:09.228Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59172",
+      "loja": "Shopee",
+      "titulo": "Secador de Cabelo com Difusor Profissional 127V 220V 110V 5 Temperaturas Íons Negativos Secagem Rápida Anti-Frizz LONYAN",
+      "link": "https://s.shopee.com.br/8pnlNSsY1H",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv17eeptn0n69d_tn",
+      "preco": 69,
+      "precoDe": 156.82,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T19:15:31.744Z"
+    },
+    {
+      "id": "59161",
+      "loja": "Amazon",
+      "titulo": "Clear Men Shampoo Anticaspa Ice Cool Menthol 400ml | Anticaspa refrescante mentolado",
+      "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41d2hMECTIL._SL400_.jpg",
+      "preco": 18.98,
+      "precoDe": 27.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T19:09:37.435Z"
+    },
+    {
+      "id": "59154",
+      "loja": "Mercado Livre",
+      "titulo": "Conjunto 6 Xic Pires Ryo Maresia Off White Marrom 220ml Oxford - R$ 115,80",
+      "link": "https://meli.la/2eKue9a",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_743659-MLA95659472992_102025-P.webp",
+      "preco": 115.8,
+      "precoDe": 183.38,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T19:04:34.736Z"
+    },
+    {
+      "id": "59139",
+      "loja": "Amazon",
+      "titulo": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "link": "https://www.amazon.com.br/dp/B07D5LZZCC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41aRvYjm3DL._SL400_.jpg",
+      "preco": 26,
+      "precoDe": 46.01,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T18:58:57.570Z"
+    },
+    {
+      "id": "59133",
+      "loja": "Shopee",
+      "titulo": "Rodo de Silicone Cabo 100CM/140CM Para Limpeza de Piso Vidros Com Gancho Secos e Molhados Uso Duplo Vassoura Mágica",
+      "link": "https://s.shopee.com.br/5AuSzGdHJJ",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h8-meyidaptp5agca_tn",
+      "preco": 19.9,
+      "precoDe": 42.34,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T18:54:08.163Z"
+    },
     {
       "id": "59110",
       "loja": "Mercado Livre",
@@ -5941,66 +6001,6 @@
       "desconto": 71,
       "cupom": null,
       "enviadoEm": "2026-11-27T18:11:12.010Z"
-    },
-    {
-      "id": "55150",
-      "loja": "Amazon",
-      "titulo": "Licor Baileys Original, 750ml",
-      "link": "https://www.amazon.com.br/dp/B004CY6VLC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31vZdHM+brL._SL400_.jpg",
-      "preco": 124.75,
-      "precoDe": 166.9,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T18:09:56.341Z"
-    },
-    {
-      "id": "55101",
-      "loja": "Amazon",
-      "titulo": "Viña Las Perdices Chac Chac Rose Malbec",
-      "link": "https://www.amazon.com.br/dp/B08V2QNMRL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21xMFYrPadL._SL400_.jpg",
-      "preco": 36.05,
-      "precoDe": 57.03,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T17:51:51.831Z"
-    },
-    {
-      "id": "55099",
-      "loja": "Amazon",
-      "titulo": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "link": "https://www.amazon.com.br/dp/B07D5LZZCC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41aRvYjm3DL._SL400_.jpg",
-      "preco": 26.5,
-      "precoDe": 46.01,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T17:51:17.802Z"
-    },
-    {
-      "id": "55098",
-      "loja": "Amazon",
-      "titulo": "Pack Bebida Mista Alcoólica Absolut Vodka Sprite - 6 unidades de lata 269ml",
-      "link": "https://www.amazon.com.br/dp/B0DSJPGPC7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51lXtA74MxL._SL400_.jpg",
-      "preco": 39.88,
-      "precoDe": 62.94,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T17:49:54.155Z"
-    },
-    {
-      "id": "55095",
-      "loja": "Shopee",
-      "titulo": "Cordas de Pular Profissionais Ajustáveis PVC 280cm - Versatilidade e Durabilidade！",
-      "link": "https://s.shopee.com.br/7Kysi6NDXl",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqbaxflj67swf3_tn",
-      "preco": 10.8,
-      "precoDe": 27,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T17:49:16.147Z"
     }
   ]
 }
