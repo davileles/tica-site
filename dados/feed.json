@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-30T11:41:05.312Z",
+  "atualizadoEm": "2026-11-30T11:48:09.223Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58252",
+      "loja": "Shopee",
+      "titulo": "Caixa de Ferramentas FATMAX PRO-STACK STANLEY FMST1-80103 3 Modulos",
+      "link": "https://s.shopee.com.br/2VthL3ZRzP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-ml6yoja36dc44d_tn",
+      "preco": 899,
+      "precoDe": 1096.34,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T11:46:53.685Z"
+    },
+    {
+      "id": "58243",
+      "loja": "Shopee",
+      "titulo": "Chaleira Elétrica Jarra Café Chá Inox 110v",
+      "link": "https://s.shopee.com.br/W8cx7j3jY",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mr7oweocldl204_tn",
+      "preco": 44.9,
+      "precoDe": 71.27,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T11:43:26.538Z"
+    },
     {
       "id": "58220",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 34,
       "cupom": "MELI1CL",
       "enviadoEm": "2026-11-27T12:48:36.244Z"
-    },
-    {
-      "id": "54514",
-      "loja": "Mercado Livre",
-      "titulo": "Máquina De Solda Inversora Portatil MMA 120a Eletrodo Eletrica IFP120 The Black Tools 220V Com Acessórios - R$ 276,78",
-      "link": "https://meli.la/1Crq2JS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_999262-MLA114424922130_082026-P.webp",
-      "preco": 276.78,
-      "precoDe": 453.74,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:48:07.423Z"
-    },
-    {
-      "id": "54511",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira Impacto 18v Einhell 80nm 2 Baterias Maleta",
-      "link": "https://meli.la/1NWwDjA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_829683-MLB120010105148_112026-O.webp",
-      "preco": 719.9,
-      "precoDe": 1200,
-      "desconto": 31,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:46:22.822Z"
     }
   ]
 }
