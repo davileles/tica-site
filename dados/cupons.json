@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T18:31:55.783Z",
+  "atualizadoEm": "2026-11-30T18:48:11.472Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -48,18 +48,6 @@
       "limite": 50,
       "observacao": "Cupom válido para primeira compra no app Amazon",
       "validadeAte": "2026-11-30T19:57:36.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "DOMINGO30OFF",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 55,
-      "observacao": "Cupom válido no app Amazon",
-      "validadeAte": "2026-11-30T18:33:02.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -504,6 +492,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-09-26T02:59:59.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
+    },
+    {
+      "codigo": "PLAYNOGAME",
+      "loja": "Kabum",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido exclusivamente para Jogos Sony da lista especificada",
+      "validadeAte": "2026-12-01T18:46:31.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
