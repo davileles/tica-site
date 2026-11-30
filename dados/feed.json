@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-30T11:48:09.223Z",
+  "atualizadoEm": "2026-11-30T11:58:38.696Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58254",
+      "loja": "Amazon",
+      "titulo": "Head & Shoulders Shampoo Anticaspa Fragrância Poderosa Old Spice 650 ml",
+      "link": "https://www.amazon.com.br/dp/B0CFGD4MNT?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41jDO8wz3nL._SL400_.jpg",
+      "preco": 24.99,
+      "precoDe": 44.45,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T11:48:38.693Z"
+    },
     {
       "id": "58252",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-11-27T12:49:49.786Z"
-    },
-    {
-      "id": "54516",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Ang 18v Dga504z + 2 Bat 3a.h + Carreg Makita",
-      "link": "https://meli.la/1gLKgy2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_806961-MLB117601114338_102026-O.webp",
-      "preco": 1789,
-      "precoDe": 2729.9,
-      "desconto": 34,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:48:36.244Z"
     }
   ]
 }
