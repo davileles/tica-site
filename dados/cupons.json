@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T15:48:10.987Z",
+  "atualizadoEm": "2026-11-30T18:15:32.721Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -459,15 +459,15 @@
       "url": null
     },
     {
-      "codigo": "BFSACOLA",
+      "codigo": "BFMERCADAO",
       "loja": "iFood",
       "tipo": "reais",
       "valor": 20,
       "minimo": null,
       "maximo": null,
       "limite": null,
-      "observacao": "Cupom válido para compras em Mercado no iFood",
-      "validadeAte": "2026-11-30T18:00:14.000Z",
+      "observacao": "Válido em mercados pelo iFood",
+      "validadeAte": "2026-12-01T18:00:34.000Z",
       "url": null
     },
     {
@@ -636,6 +636,18 @@
       "limite": null,
       "observacao": "Exclusivo Meli+",
       "validadeAte": "2026-12-01T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "KEKMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 1099,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-01T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2319,18 +2331,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "21NMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 249,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-11-30T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELI5GN",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -2364,6 +2364,18 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-12-01T15:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "7HCMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 150,
+      "maximo": null,
+      "limite": 50,
+      "observacao": null,
+      "validadeAte": "2026-12-01T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
