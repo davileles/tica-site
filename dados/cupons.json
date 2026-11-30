@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T13:17:34.546Z",
+  "atualizadoEm": "2026-11-30T13:48:11.107Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1323,18 +1323,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "NIVEANOMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 69,
-      "maximo": null,
-      "limite": 100,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELI33M",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -2223,51 +2211,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "BLACKISDIN20",
+      "codigo": "OFERTABF20",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 20,
-      "minimo": null,
+      "minimo": 159,
       "maximo": null,
-      "limite": 145,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKDARROW20",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 145,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKAVENE20",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 145,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKDUCRAY20",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 145,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
+      "limite": 200,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-01T13:45:05.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2352,42 +2304,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ELSEVENOMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 69,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLACKBELEZA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": null,
-      "maximo": null,
-      "limite": 145,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "15OFFWATCH",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 1000,
-      "maximo": null,
-      "limite": 210,
-      "observacao": null,
-      "validadeAte": "2026-11-30T13:45:31.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
