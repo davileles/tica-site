@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-30T22:48:09.229Z",
+  "atualizadoEm": "2026-11-30T23:11:03.894Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59555",
+      "loja": "Shopee",
+      "titulo": "Serra Circular Einhell 7.1/4 184mm 1410W TC-CS 1410/184 para Madeira Marcenaria Corte Reto Manual",
+      "link": "https://s.shopee.com.br/9zzj1ATsBi",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mofgbw1azl6t8b_tn",
+      "preco": 500.23,
+      "precoDe": 820.05,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T23:01:03.891Z"
+    },
+    {
+      "id": "59543",
+      "loja": "Mercado Livre",
+      "titulo": "Furadeira De Impacto Profissional 1/2. M0801b Makita Cor Azul Frequência 60hz - R$ 270",
+      "link": "https://meli.la/1hrWaHV",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_847007-MLA111162835017_052026-P.webp",
+      "preco": 270,
+      "precoDe": 331.17,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T22:51:14.647Z"
+    },
     {
       "id": "59530",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 43,
       "cupom": "BLACKMELI",
       "enviadoEm": "2026-11-27T19:46:08.339Z"
-    },
-    {
-      "id": "55338",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira De Impacto 13mm Stanley 750w 3.000rpm Shd750k-b2",
-      "link": "https://meli.la/2SkgVq2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_813477-MLB118138333280_102026-O.webp",
-      "preco": 279,
-      "precoDe": 372.9,
-      "desconto": 9,
-      "cupom": "BLACKMELI",
-      "enviadoEm": "2026-11-27T19:45:31.598Z"
-    },
-    {
-      "id": "55334",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira à Bateria Makita + KIT com 81 Acessórios Df001dw - Cor Azul-turquesa Frequência 60Hz",
-      "link": "https://meli.la/12W297m",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_799122-MLA99933372389_112025-O.webp",
-      "preco": 237.06,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T19:44:33.949Z"
     }
   ]
 }
