@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-11-30T21:10:48.401Z",
+  "atualizadoEm": "2026-11-30T21:35:37.482Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59371",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Cuecas Boxer Lupo Sem Costura Microfibra Masculino Box",
+      "link": "https://meli.la/1NFsfrU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_999308-MLB112582968559_062026-O-kit-4-cuecas-boxer-lupo-sem-costura-microfibra-masculino-box.webp",
+      "preco": 75.53,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CYBERMODA",
+      "enviadoEm": "2026-11-30T21:25:37.476Z"
+    },
+    {
+      "id": "59364",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW",
+      "link": "https://s.shopee.com.br/8AY4iwbQI7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9xdvlpne2ue8_tn",
+      "preco": 64.3,
+      "precoDe": 64.95,
+      "desconto": 1,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T21:21:58.699Z"
+    },
     {
       "id": "59326",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-11-27T18:42:00.299Z"
-    },
-    {
-      "id": "55228",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira Impacto Sem Fio 2 Baterias Recarregável 21V Bivolt + Kit Acessórios 136 Peças The Black Tools - R$ 246,90",
-      "link": "https://meli.la/2LcoPWB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_893272-MLA109592658570_042026-P.webp",
-      "preco": 271.91999999999996,
-      "precoDe": 499.9,
-      "desconto": 32,
-      "cupom": "MELIUOT",
-      "enviadoEm": "2026-11-27T18:41:31.543Z"
-    },
-    {
-      "id": "55225",
-      "loja": "Mercado Livre",
-      "titulo": "Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un",
-      "link": "https://meli.la/2f6Sqi3",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_753827-MLA80015367155_102024-O.webp",
-      "preco": 18.919999999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "FORTUNABLACKNOV",
-      "enviadoEm": "2026-11-27T18:38:20.637Z"
     }
   ]
 }
