@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-11-30T11:58:38.696Z",
+  "atualizadoEm": "2026-11-30T12:18:09.223Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "58314",
+      "loja": "Amazon",
+      "titulo": "Lenços Umedecidos Pampers Cuidado de bebê, 576 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0B9959CWN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31udLWhwNbL._SL400_.jpg",
+      "preco": 83.04,
+      "precoDe": 121.72,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T12:08:20.113Z"
+    },
+    {
+      "id": "58309",
+      "loja": "Amazon",
+      "titulo": "Celular Samsung Galaxy S26 FE 128GB, 8GB RAM Tela 6,7\" - Grafite | 128GB Armazenamento, 8GB RAM, Tela 6,7 Polegadas, Galaxy S26 FE",
+      "link": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31H8+6TeYvL._SL400_.jpg",
+      "preco": 3354,
+      "precoDe": 5499,
+      "desconto": 35,
+      "cupom": "SAMSUNG200",
+      "enviadoEm": "2026-11-30T12:07:03.235Z"
+    },
+    {
+      "id": "58306",
+      "loja": "Amazon",
+      "titulo": "Berço Co-Bed Safety 1st, Palace, Grey",
+      "link": "https://www.amazon.com.br/dp/B0F5X6LWJ9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41rciNLOmxL._SL400_.jpg",
+      "preco": 748,
+      "precoDe": 1299,
+      "desconto": 37,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-11-30T12:05:25.964Z"
+    },
+    {
+      "id": "58297",
+      "loja": "Shopee",
+      "titulo": "Comedouro 3 Litros Automatico Cachorro e Gato Prático - Alvorada",
+      "link": "https://s.shopee.com.br/5VXIvl7Ghi",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reo2-m926ynh1suyo8b_tn",
+      "preco": 19.88,
+      "precoDe": 26.86,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-11-30T12:04:33.301Z"
+    },
     {
       "id": "58254",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 40,
       "cupom": "BFSICREDI75",
       "enviadoEm": "2026-11-27T12:55:15.275Z"
-    },
-    {
-      "id": "54528",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira 5 Pol 800w Gws 18v 8 Com 2 Baterias 4ah, 1 Carregador Gal 18v 40 E Maleta Bosch - R$ 1.169",
-      "link": "https://meli.la/2hkJCu2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_885467-MLA99934291677_112025-P.webp",
-      "preco": 1059,
-      "precoDe": 1669,
-      "desconto": 30,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:54:05.858Z"
-    },
-    {
-      "id": "54527",
-      "loja": "Mercado Livre",
-      "titulo": "Mini Esmerilhadeira 3'' Sem Bateria Cagli7601 Ingco",
-      "link": "https://meli.la/2cE1Seo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_994464-MLA112162000853_052026-O.webp",
-      "preco": 229.43,
-      "precoDe": 359.9,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:53:25.504Z"
-    },
-    {
-      "id": "54518",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira Dewalt Dcd796 20v + 2 Baterias 2ah Xr + Carregador Cor Amarelo",
-      "link": "https://meli.la/2yBQjfc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_990466-MLA99959934471_112025-O.webp",
-      "preco": 1589,
-      "precoDe": 2291.1,
-      "desconto": 31,
-      "cupom": "MELI1CL",
-      "enviadoEm": "2026-11-27T12:50:22.263Z"
-    },
-    {
-      "id": "54444",
-      "loja": "Shopee",
-      "titulo": "Kit Completo Maca Power karseell  Máscara 500 g + condicionador 1L + Shampoo 1L + Óleo P 50ml",
-      "link": "https://s.shopee.com.br/6VPlLvzAP0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnb7dwwwmo748e_tn",
-      "preco": 350,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T12:49:49.786Z"
     }
   ]
 }
