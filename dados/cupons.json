@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T15:30:20.289Z",
+  "atualizadoEm": "2026-12-01T16:12:47.895Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2232,6 +2232,18 @@
       "limite": 15,
       "observacao": "15% OFF em produtos selecionados com mínimo de R$59, limitado a R$15 de desconto",
       "validadeAte": "2026-12-01T19:52:48.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "FORTUNADEZEMBRO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 20,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-02T16:11:56.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
