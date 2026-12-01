@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T19:00:49.247Z",
+  "atualizadoEm": "2026-12-01T20:00:49.846Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1759,10 +1759,10 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": 0,
+      "minimo": null,
       "maximo": null,
       "limite": 500,
-      "observacao": "Cupons em selecionados do Mercado Livre",
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2160,18 +2160,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CYBERMODA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 59,
-      "maximo": null,
-      "limite": 15,
-      "observacao": "15% OFF em produtos selecionados com mínimo de R$59, limitado a R$15 de desconto",
-      "validadeAte": "2026-12-01T19:52:48.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
