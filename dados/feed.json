@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-01T19:30:47.052Z",
+  "atualizadoEm": "2026-12-01T20:00:47.052Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60130",
+      "loja": "Shopee",
+      "titulo": "Lançamento De Smartwatch Relógio Inteligente Com Tela Infinita E Duas Alças , Estilo Tecnologia Para Homens Mulheres",
+      "link": "https://s.shopee.com.br/AAJAbXliWe",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mg5y351q9r7z3c_tn",
+      "preco": 47.99,
+      "precoDe": 129.7,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:55:10.940Z"
+    },
+    {
+      "id": "60129",
+      "loja": "Shopee",
+      "titulo": "Whisky Chivas Regal 12 Anos 1000ml",
+      "link": "https://s.shopee.com.br/20xSsKZBjg",
+      "imagem": "https://cf.shopee.com.br/file/5bb80b1f3a297106097fb825fb57c398_tn",
+      "preco": 267.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:52:10.940Z"
+    },
+    {
+      "id": "60127",
+      "loja": "Amazon",
+      "titulo": "Whisky Jim Beam Fire, Bourbon, 1L",
+      "link": "https://www.amazon.com.br/dp/B01IIIAICU?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41dPpTjA3dL._SL400_.jpg",
+      "preco": 115.34,
+      "precoDe": 134.9,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:43:44.120Z"
+    },
+    {
+      "id": "60126",
+      "loja": "Amazon",
+      "titulo": "Limoncello Andreatta | Garrafa 750ml | Licor Fino de Limão Siciliano",
+      "link": "https://www.amazon.com.br/dp/B0FBGV7GVL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31huc84hPDL._SL400_.jpg",
+      "preco": 62.7,
+      "precoDe": 83,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:40:55.827Z"
+    },
+    {
+      "id": "60122",
+      "loja": "Amazon",
+      "titulo": "Conhaque Fundador 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B01BDK0VAY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/314RdQ8TEKL._SL400_.jpg",
+      "preco": 143.91,
+      "precoDe": 159.8,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:39:32.648Z"
+    },
+    {
+      "id": "60121",
+      "loja": "Amazon",
+      "titulo": "Licor Free Afrika Pistache 900ml",
+      "link": "https://www.amazon.com.br/dp/B0H2Y99C62?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31EcvQvC1LL._SL400_.jpg",
+      "preco": 56.99,
+      "precoDe": 69.99,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:37:41.339Z"
+    },
+    {
+      "id": "60120",
+      "loja": "Amazon",
+      "titulo": "Lavadora de Alta Pressão WAP Eco Fit Plus WL1830, 220 volts | 1600W, 1700 PSI, Vazão 360 L/h",
+      "link": "https://www.amazon.com.br/dp/B0HGB42P45?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31FMIOMXAQL._SL400_.jpg",
+      "preco": 239,
+      "precoDe": 499.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:37:06.821Z"
+    },
+    {
+      "id": "60117",
+      "loja": "Shopee",
+      "titulo": "Protetor De Porta Aluminio Vedação Anti-Inchaço Veda Porta Salva Porta",
+      "link": "https://s.shopee.com.br/50b4Qbffl9",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mge5xvdicw783e_tn",
+      "preco": 25.42,
+      "precoDe": 29.91,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:34:03.082Z"
+    },
+    {
+      "id": "60111",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+      "link": "https://s.shopee.com.br/1gKbuelpIt",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
+      "preco": 109.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:31:04.325Z"
+    },
     {
       "id": "60109",
       "loja": "Amazon",
@@ -1573,18 +1681,6 @@
       "desconto": 17,
       "cupom": null,
       "enviadoEm": "2026-12-01T11:25:47.779Z"
-    },
-    {
-      "id": "59665",
-      "loja": "Shopee",
-      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
-      "link": "https://s.shopee.com.br/1gKbuelpIt",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
-      "preco": 109.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T11:22:50.950Z"
     },
     {
       "id": "59666",
@@ -5905,102 +6001,6 @@
       "desconto": null,
       "cupom": "BF40",
       "enviadoEm": "2026-11-28T14:01:55.350Z"
-    },
-    {
-      "id": "56274",
-      "loja": "Shopee",
-      "titulo": "Colchonete p/ Academia Premium 90x40x3 cm Espuma Macia D23 Impermeável Compacto Fit Mat Yoga Pilates",
-      "link": "https://s.shopee.com.br/7Kyu33dufP",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzjhnmdxayw586_tn",
-      "preco": 29.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:56:43.315Z"
-    },
-    {
-      "id": "56266",
-      "loja": "Amazon",
-      "titulo": "Concha y Toro Reservado Sweet Red 750ml",
-      "link": "https://www.amazon.com.br/dp/B07XLMFLFH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/311X9CEzTTL._SL400_.jpg",
-      "preco": 19.9,
-      "precoDe": 36.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:50:38.511Z"
-    },
-    {
-      "id": "56259",
-      "loja": "Amazon",
-      "titulo": "Copo de Treinamento com Alça Buba, Verde",
-      "link": "https://www.amazon.com.br/dp/B07WXZ39PW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kxJdVgtSL._SL400_.jpg",
-      "preco": 18.97,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:44:01.134Z"
-    },
-    {
-      "id": "56258",
-      "loja": "Amazon",
-      "titulo": "THERMOS Recipiente para comida FUNTAINER, para crianças, 295 ml, verde água",
-      "link": "https://www.amazon.com.br/dp/B08NCPJSTX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31e9FmfuidL._SL400_.jpg",
-      "preco": 99.81,
-      "precoDe": 172.68,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:43:27.909Z"
-    },
-    {
-      "id": "56247",
-      "loja": "Shopee",
-      "titulo": "Chapinha prancha Modelador E Alisador De Cabelo E Barba Masculino",
-      "link": "https://s.shopee.com.br/5qA6ErK2yT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0lx5a03o8sh41_tn",
-      "preco": 19.99,
-      "precoDe": 66.63,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:35:47.728Z"
-    },
-    {
-      "id": "56238",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
-      "link": "https://www.amazon.com.br/dp/B07MQG6SWC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31lVmXe4CVL._SL400_.jpg",
-      "preco": 31.34,
-      "precoDe": 59.99,
-      "desconto": 35,
-      "cupom": "BAYER",
-      "enviadoEm": "2026-11-28T13:28:26.276Z"
-    },
-    {
-      "id": "56225",
-      "loja": "Amazon",
-      "titulo": "Protex Sabonete Líquido para Bebê, Glicerinado, Pele Macia, 400ml | Fórmula Suave sem Álcool, Corantes e Parabenos, Fragrância Biodegradável, Hipoalergênico e Glicerinado",
-      "link": "https://www.amazon.com.br/dp/B09ZLS7X53?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eABZTMYVL._SL400_.jpg",
-      "preco": 14.24,
-      "precoDe": 34.17,
-      "desconto": 58,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:19:56.812Z"
-    },
-    {
-      "id": "56218",
-      "loja": "Shopee",
-      "titulo": "Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobrável Para Roupas E Brinquedos Cesto Infantil Casa Caixa Organizado",
-      "link": "https://s.shopee.com.br/8AY0zhlWHS",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-muyst4850bnk97_tn",
-      "preco": 13.99,
-      "precoDe": 25.91,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:14:43.943Z"
     }
   ]
 }
