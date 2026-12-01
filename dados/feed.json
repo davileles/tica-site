@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-01T16:00:47.046Z",
+  "atualizadoEm": "2026-12-01T16:12:45.831Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59964",
+      "loja": "Shopee",
+      "titulo": "Kit 2 Maletas Caixa de Ferramentas Grande Reforçada Multiuso Organizador Tática Resistente Cabe Makita Parafusadeira",
+      "link": "https://s.shopee.com.br/60TbNvedqC",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m07v5e30jmuhe1_tn",
+      "preco": 27.9,
+      "precoDe": 49.82,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:02:45.790Z"
+    },
+    {
+      "id": "59963",
+      "loja": "Shopee",
+      "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
+      "link": "https://s.shopee.com.br/AKcaXrXkhu",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9_tn",
+      "preco": 78.9,
+      "precoDe": 161.02,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:02:12.870Z"
+    },
     {
       "id": "59961",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 49,
       "cupom": "ULTIMACHANCE",
       "enviadoEm": "2026-11-28T02:56:50.355Z"
-    },
-    {
-      "id": "55957",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira De Impacto Dewalt Dcf860 1/4 20v Alto Torque Amarelo 20v - R$ 1.201",
-      "link": "https://meli.la/1VW2aU2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_656346-MLB88359686879_072025-P.webp",
-      "preco": 801,
-      "precoDe": 1319,
-      "desconto": 9,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:54:18.424Z"
-    },
-    {
-      "id": "55954",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Dewalt Dcd806b-b3 Impacto 1/2 - R$ 1.110",
-      "link": "https://meli.la/1BYbr9V",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_731759-MLB110799438460_052026-P.webp",
-      "preco": 710,
-      "precoDe": 1276,
-      "desconto": 13,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:53:47.289Z"
     }
   ]
 }
