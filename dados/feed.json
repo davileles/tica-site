@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-01T19:23:08.088Z",
+  "atualizadoEm": "2026-12-01T19:30:47.052Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60109",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Apple 700mL",
+      "link": "https://www.amazon.com.br/dp/B07T9LP2C3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31DL5U0pBXL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 144.9,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T19:28:42.787Z"
+    },
     {
       "id": "60102",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-11-28T13:14:43.943Z"
-    },
-    {
-      "id": "56211",
-      "loja": "Amazon",
-      "titulo": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "link": "https://www.amazon.com.br/dp/B07DYHDXX8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41qt+8jigtL._SL400_.jpg",
-      "preco": 50,
-      "precoDe": 67.53,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T13:08:41.199Z"
     }
   ]
 }
