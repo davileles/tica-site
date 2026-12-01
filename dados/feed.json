@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-01T13:18:39.454Z",
+  "atualizadoEm": "2026-12-01T13:30:47.045Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59813",
+      "loja": "Shopee",
+      "titulo": "Cama Pet Sherpa Redonda Antiestresse Caminha Super Macia Inverno Luxo Tamanhos P , M e G",
+      "link": "https://s.shopee.com.br/7fbpCTy9e8",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mo02ljo808ox01_tn",
+      "preco": 27.9,
+      "precoDe": 39.86,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T13:29:43.073Z"
+    },
+    {
+      "id": "59806",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Cafés Torrado E Moído Aromatizados - Todos os Aromas",
+      "link": "https://s.shopee.com.br/9fMtZtsXEW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msw5940yzax327_tn",
+      "preco": 113.91,
+      "precoDe": 119.91,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T13:25:52.460Z"
+    },
+    {
+      "id": "59805",
+      "loja": "Amazon",
+      "titulo": "Sabrina S Unha Almond Flor Cintilante SP1279 12UN PCT",
+      "link": "https://www.amazon.com.br/dp/B0GGDQ2FTQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315mzvahZ8L._SL400_.jpg",
+      "preco": 43.86,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T13:24:01.481Z"
+    },
     {
       "id": "59791",
       "loja": "Shopee",
@@ -85,18 +121,6 @@
       "desconto": 26,
       "cupom": null,
       "enviadoEm": "2026-12-01T12:37:58.757Z"
-    },
-    {
-      "id": "59748",
-      "loja": "Amazon",
-      "titulo": "Sabrina S Unha Almond Flor Cintilante SP1279 12UN PCT",
-      "link": "https://www.amazon.com.br/dp/B0GGDQ2FTQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/315mzvahZ8L._SL400_.jpg",
-      "preco": 43.86,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T12:37:02.572Z"
     },
     {
       "id": "59747",
@@ -5977,30 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-11-27T20:56:35.629Z"
-    },
-    {
-      "id": "55494",
-      "loja": "Amazon",
-      "titulo": "Fone de Ouvido Gamer Havit H2002d, Roxo e Branco | Com Microfone, Falante 53mm, Plug 3,5mm, Compatível com Xbox One e PS4",
-      "link": "https://www.amazon.com.br/dp/B0BTJC5BGR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Zk0-UU94L._SL400_.jpg",
-      "preco": 129.99,
-      "precoDe": 229,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T20:54:28.786Z"
-    },
-    {
-      "id": "55490",
-      "loja": "Amazon",
-      "titulo": "Fone de Ouvido Headset Havit H2015 Pro, Black | 5 Modos de Conexão, 2.4GHz, Bluetooth, Cabo USB e 3,5mm",
-      "link": "https://www.amazon.com.br/dp/B0H7L9RK6S?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fqqGaamRL._SL400_.jpg",
-      "preco": 139.99,
-      "precoDe": 333.2,
-      "desconto": 58,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T20:51:25.355Z"
     }
   ]
 }
