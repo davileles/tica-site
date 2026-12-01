@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-01T16:30:47.047Z",
+  "atualizadoEm": "2026-12-01T16:50:05.028Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59984",
+      "loja": "Shopee",
+      "titulo": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho",
+      "link": "https://s.shopee.com.br/5VXKpZmdyY",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmbxvjve9s7ff_tn",
+      "preco": 14.45,
+      "precoDe": 24.08,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:40:05.026Z"
+    },
+    {
+      "id": "59982",
+      "loja": "Amazon",
+      "titulo": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
+      "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31x5zA7qrnL._SL400_.jpg",
+      "preco": 94.86,
+      "precoDe": 141.84,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:36:56.405Z"
+    },
+    {
+      "id": "59978",
+      "loja": "Amazon",
+      "titulo": "Aperitivo Bitter Campari 748ml",
+      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31blnJEXZ8L._SL400_.jpg",
+      "preco": 40.74,
+      "precoDe": 59.9,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:32:29.571Z"
+    },
+    {
+      "id": "59976",
+      "loja": "Amazon",
+      "titulo": "Controle sem fio PlayStation DualSense™ – Chroma Indigo",
+      "link": "https://www.amazon.com.br/dp/B0FY66Q9MP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315clItHsmL._SL400_.jpg",
+      "preco": 404.1,
+      "precoDe": 549.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:31:06.257Z"
+    },
     {
       "id": "59975",
       "loja": "Amazon",
@@ -2545,18 +2593,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-11-30T14:32:45.982Z"
-    },
-    {
-      "id": "58609",
-      "loja": "Amazon",
-      "titulo": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
-      "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31x5zA7qrnL._SL400_.jpg",
-      "preco": 94.86,
-      "precoDe": 141.84,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:28:26.505Z"
     },
     {
       "id": "58607",
@@ -5965,42 +6001,6 @@
       "desconto": 5,
       "cupom": "ULTIMACHANCE",
       "enviadoEm": "2026-11-28T03:05:47.490Z"
-    },
-    {
-      "id": "55975",
-      "loja": "Amazon",
-      "titulo": "Câmera Inteligente iM6 com Conector E27 e Sensor Autotracking Intelbras",
-      "link": "https://www.amazon.com.br/dp/B0DPJSL6N9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21IUuRLsQfL._SL400_.jpg",
-      "preco": 152.15,
-      "precoDe": 566.9,
-      "desconto": 73,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T03:04:32.820Z"
-    },
-    {
-      "id": "55972",
-      "loja": "Mercado Livre",
-      "titulo": "Ar Split 12 Tcl Qf Tac-12chtg3-inv-i/tac-12chtg3-inv-o 220v Branco 220v - R$ 2.229",
-      "link": "https://meli.la/1YLMapX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_653497-MLB122377577421_112026-P.webp",
-      "preco": 1829,
-      "precoDe": 2492,
-      "desconto": 11,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T03:03:13.656Z"
-    },
-    {
-      "id": "55968",
-      "loja": "Mercado Livre",
-      "titulo": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz - R$ 2.390",
-      "link": "https://meli.la/16uJxpr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_793295-MLA119589322329_102026-P.webp",
-      "preco": 1990.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T03:00:39.248Z"
     }
   ]
 }
