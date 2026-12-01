@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2026-12-01T15:30:17.779Z",
+  "atualizadoEm": "2026-12-01T15:53:49.573Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59953",
+      "loja": "Amazon",
+      "titulo": "Camiseta Mizuno Basic Big Masculina, Verde, P",
+      "link": "https://www.amazon.com.br/dp/B0H5MBS68C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31poxqMNCML._SL400_.jpg",
+      "preco": 47.37,
+      "precoDe": 109.99,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:43:49.569Z"
+    },
+    {
+      "id": "59952",
+      "loja": "Shopee",
+      "titulo": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
+      "link": "https://s.shopee.com.br/70M8YIKrkL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439_tn",
+      "preco": 21.47,
+      "precoDe": 55.05,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:41:12.322Z"
+    },
+    {
+      "id": "59951",
+      "loja": "Mercado Livre",
+      "titulo": "Tanquinho Colormaq Lavadora Roupas Semi-automática Lcs 10kg Cor Branco - R$ 622,33",
+      "link": "https://meli.la/2Tw53DX",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_666321-MLA114452594671_072026-P.webp",
+      "preco": 622.33,
+      "precoDe": 835.9,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:39:47.986Z"
+    },
+    {
+      "id": "59950",
+      "loja": "Shopee",
+      "titulo": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
+      "link": "https://s.shopee.com.br/7VIP8pszFj",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6_tn",
+      "preco": 458.99,
+      "precoDe": 596.09,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:36:42.747Z"
+    },
+    {
+      "id": "59948",
+      "loja": "Mercado Livre",
+      "titulo": "Ar-condicionado Split Electrolux MaxComfort Inverter Frio 12.000 BTUs (NI12F/NE12F)",
+      "link": "https://meli.la/1kt1YkF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_971304-MLA115855903282_092026-O.webp",
+      "preco": 1614.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "HOMETECH",
+      "enviadoEm": "2026-12-01T15:35:23.498Z"
+    },
+    {
+      "id": "59946",
+      "loja": "Amazon",
+      "titulo": "Whisky Escocês Blended Grain Royal Salute, 21 Anos, 700ml",
+      "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RoeMGS7ML._SL400_.jpg",
+      "preco": 713.13,
+      "precoDe": 1364.9,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:33:46.415Z"
+    },
     {
       "id": "59936",
       "loja": "Shopee",
@@ -2917,18 +2989,6 @@
       "desconto": 10,
       "cupom": "BFSICREDI75",
       "enviadoEm": "2026-11-29T22:25:12.803Z"
-    },
-    {
-      "id": "58013",
-      "loja": "Amazon",
-      "titulo": "Whisky Escocês Blended Grain Royal Salute, 21 Anos, 700ml",
-      "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41RoeMGS7ML._SL400_.jpg",
-      "preco": 652,
-      "precoDe": 1364.9,
-      "desconto": 47,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-29T22:18:45.885Z"
     },
     {
       "id": "58005",
@@ -5941,66 +6001,6 @@
       "desconto": 29,
       "cupom": null,
       "enviadoEm": "2026-11-28T02:31:28.662Z"
-    },
-    {
-      "id": "55909",
-      "loja": "Amazon",
-      "titulo": "Máquina de lavar Ideal+ Panasonic 15Kg Lavagem Eficiente SmartSense Função Vanish Preta NA-F150B1B 127v",
-      "link": "https://www.amazon.com.br/dp/B0H4MQMYCJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31r9KeEiGIL._SL400_.jpg",
-      "preco": 1899,
-      "precoDe": 2599,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T02:28:39.769Z"
-    },
-    {
-      "id": "55868",
-      "loja": "Amazon",
-      "titulo": "LEGO Set Technic 42171 Mercedes-AMG F1 W14 E Performance 1642 peças",
-      "link": "https://www.amazon.com.br/dp/B0CGXZQYMV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51xWLhj8kAL._SL400_.jpg",
-      "preco": 911.4,
-      "precoDe": 2199.99,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T02:06:21.386Z"
-    },
-    {
-      "id": "55863",
-      "loja": "Mercado Livre",
-      "titulo": "Placa De Vídeo Peladn Rtx 4070 Armour, 12gb, Gddr6x, 192-bit - R$ 5.248",
-      "link": "https://meli.la/259b2X8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_787003-MLB116335765082_092026-P.webp",
-      "preco": 4916.34,
-      "precoDe": 8770,
-      "desconto": 44,
-      "cupom": "MELHORDABLACK",
-      "enviadoEm": "2026-11-28T02:03:41.442Z"
-    },
-    {
-      "id": "55860",
-      "loja": "Amazon",
-      "titulo": "Fireball Whisky Canela Kit com 12 Miniaturas de 50ml | Fireball Cinnamon Whisky Licor, whisky canadense com canela real, 33% vol, 50ml, marca de shot nº 1 da América! Sirva gelado",
-      "link": "https://www.amazon.com.br/dp/B0H7K69QHJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41P5VAQOtwL._SL400_.jpg",
-      "preco": 44.9,
-      "precoDe": 53.88,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T02:00:45.299Z"
-    },
-    {
-      "id": "55769",
-      "loja": "Amazon",
-      "titulo": "Licor de Café Cabra Lab 750ml",
-      "link": "https://www.amazon.com.br/dp/B0CC6BM3LF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KfRlZ41SL._SL400_.jpg",
-      "preco": 152.1,
-      "precoDe": 189,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T22:59:11.188Z"
     }
   ]
 }
