@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-01T16:12:45.831Z",
+  "atualizadoEm": "2026-12-01T16:30:47.047Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59975",
+      "loja": "Amazon",
+      "titulo": "LEGO Set Technic 42171 Mercedes-AMG F1 W14 E Performance 1642 peças",
+      "link": "https://www.amazon.com.br/dp/B0CGXZQYMV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51xWLhj8kAL._SL400_.jpg",
+      "preco": 911.9,
+      "precoDe": 2199.99,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:29:49.825Z"
+    },
+    {
+      "id": "59973",
+      "loja": "Mercado Livre",
+      "titulo": "Pneu Easymax Aro 16 Evoxx Nx 195/55r16 91h Xl",
+      "link": "https://meli.la/2MbRvkr",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_657726-MLB117115071408_102026-O.webp",
+      "preco": 252.36,
+      "precoDe": 311,
+      "desconto": 12,
+      "cupom": "RODALIVRE",
+      "enviadoEm": "2026-12-01T16:27:59.029Z"
+    },
+    {
+      "id": "59971",
+      "loja": "Shopee",
+      "titulo": "Kit 10 Cubo Mágico 5x5cm – Quebra-Cabeça Educativo Antiestresse para Crianças e Adultos",
+      "link": "https://s.shopee.com.br/LpEevdnVR",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-mgf55s056v4f41_tn",
+      "preco": 18.97,
+      "precoDe": 59.28,
+      "desconto": 68,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:23:19.349Z"
+    },
+    {
+      "id": "59970",
+      "loja": "Shopee",
+      "titulo": "Massageador Tecido Profundo Elétrico Costas Lombar Potente",
+      "link": "https://s.shopee.com.br/3g5gclLJiL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjpj30jjmoe9c2_tn",
+      "preco": 197.9,
+      "precoDe": 599.7,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T16:19:04.943Z"
+    },
     {
       "id": "59964",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": "ULTIMACHANCE",
       "enviadoEm": "2026-11-28T03:00:39.248Z"
-    },
-    {
-      "id": "55967",
-      "loja": "Mercado Livre",
-      "titulo": "Smart Tv Tcl 32 Polegadas Qled Full Hd S5k Wifi Bluetooth Google Tv 2 Hdmi Hdr10 Dolby Audio 32s5k - R$ 1.059",
-      "link": "https://meli.la/2qB61Uu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_895373-MLA115962251521_082026-P.webp",
-      "preco": 659,
-      "precoDe": 1555,
-      "desconto": 32,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:59:24.016Z"
-    },
-    {
-      "id": "55966",
-      "loja": "Mercado Livre",
-      "titulo": "Chave De Impacto 20v Dcf92m 1/2&#x27;&#x27; Dewalt Mclaren Com Maleta Preto - R$ 1.719",
-      "link": "https://meli.la/1ZqQd7h",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_811641-MLA115769435295_082026-P.webp",
-      "preco": 1319,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:58:04.728Z"
-    },
-    {
-      "id": "55962",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Angular Dcg45m Com Maleta Dewalt Mclaren Preto - R$ 1.418",
-      "link": "https://meli.la/2H7jHay",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_732707-MLB115347664703_072026-P.webp",
-      "preco": 1018,
-      "precoDe": 1719,
-      "desconto": 18,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:57:29.238Z"
-    },
-    {
-      "id": "55960",
-      "loja": "Mercado Livre",
-      "titulo": "Máquina de Lavar Electrolux Efficient 12kg Branca Compacta, Econômica e Pré-diluição (LET12) - R$ 1.554",
-      "link": "https://meli.la/2NDnkFo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_853894-MLA115393712018_082026-P.webp",
-      "preco": 1144,
-      "precoDe": 2249,
-      "desconto": 49,
-      "cupom": "ULTIMACHANCE",
-      "enviadoEm": "2026-11-28T02:56:50.355Z"
     }
   ]
 }
