@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-01T20:00:47.052Z",
+  "atualizadoEm": "2026-12-01T20:10:49.989Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60131",
+      "loja": "Mercado Livre",
+      "titulo": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
+      "link": "https://meli.la/2phGgZR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_877365-MLA84540253096_052025-O.webp",
+      "preco": 77.96,
+      "precoDe": 199.9,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T20:00:49.987Z"
+    },
     {
       "id": "60130",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-11-28T14:14:23.142Z"
-    },
-    {
-      "id": "56283",
-      "loja": "Amazon",
-      "titulo": "Garrafa de Água Zak Designs, Toy Story 4 Buzz e Woody, 450ml | Com Canudo, Tampa de Ação com uma Mão, Alça de Transporte Embutida",
-      "link": "https://www.amazon.com.br/dp/B07QNXJJ2H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Ga5NJA9kL._SL400_.jpg",
-      "preco": 47.61,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BF40",
-      "enviadoEm": "2026-11-28T14:01:55.350Z"
     }
   ]
 }
