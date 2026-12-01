@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-01T21:23:39.277Z",
+  "atualizadoEm": "2026-12-01T21:30:47.056Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60180",
+      "loja": "Amazon",
+      "titulo": "Assento de Elevação para Carro Cosco Kids Clippy, até 36kg, Preto",
+      "link": "https://www.amazon.com.br/dp/B0B9CK86RM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31CZOF7VE0L._SL400_.jpg",
+      "preco": 38.9,
+      "precoDe": 59.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T21:28:54.991Z"
+    },
+    {
+      "id": "60177",
+      "loja": "Shopee",
+      "titulo": "Termômetro De Testa Infravermelha Digital",
+      "link": "https://s.shopee.com.br/2gD9lvVTsY",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571_tn",
+      "preco": 24.88,
+      "precoDe": 118.48,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T21:26:32.586Z"
+    },
+    {
+      "id": "60176",
+      "loja": "Mercado Livre",
+      "titulo": "Esfregão Elétrico Recarregável 9 Em 1 Perfeita Limpeza Longo Branco - R$ 58,67",
+      "link": "https://meli.la/1sHzKjj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_628918-MLB118788231501_102026-P.webp",
+      "preco": 58.67,
+      "precoDe": 70.99,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T21:25:17.533Z"
+    },
+    {
+      "id": "60175",
+      "loja": "Mercado Livre",
+      "titulo": "Camiseta Ess Small Puma Logo Poly Feminina Puma Preto P - R$ 89,99",
+      "link": "https://meli.la/1YSpUpH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_820826-MLB115897539527_082026-P.webp",
+      "preco": 80.99,
+      "precoDe": 99.99,
+      "desconto": 10,
+      "cupom": "MODODIVA",
+      "enviadoEm": "2026-12-01T21:23:59.513Z"
+    },
     {
       "id": "60169",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-11-28T16:41:20.199Z"
-    },
-    {
-      "id": "56486",
-      "loja": "Amazon",
-      "titulo": "Gillette Mach3, Carga para Aparelho de Barbear com 3 Lâminas 8 Unidades",
-      "link": "https://www.amazon.com.br/dp/B07BKBTMLY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51eRKn34HQL._SL400_.jpg",
-      "preco": 36.14,
-      "precoDe": 68.77,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:33:10.517Z"
-    },
-    {
-      "id": "56481",
-      "loja": "Shopee",
-      "titulo": "Watersy Garrafa Térmica 17oz/510ml a Vácuo Inox 18/8 Antivazamento Portátil para Café Chá Água",
-      "link": "https://s.shopee.com.br/9078CYrreD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvfqhm987uv480_tn",
-      "preco": 22.99,
-      "precoDe": 88.42,
-      "desconto": 74,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:28:46.171Z"
-    },
-    {
-      "id": "56458",
-      "loja": "Fut Fanatics",
-      "titulo": "Tênis Aramis Journey Generation 2.0 Preto",
-      "link": "https://tidd.ly/4r56G0O",
-      "imagem": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aimages.tcdn.com.br%2Fimg%2Fimg_prod%2F311840%2Ftenis_aramis_journey_generation_2_0_preto_149420_1_ffee4bc7acad2b2636a62542bc05b7b2.jpg&feedId=46605&k=afc4f1f1176ecc0f47db82139323a3d7f9634df2",
-      "preco": 199.9,
-      "precoDe": 599.9,
-      "desconto": 67,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:14:21.302Z"
-    },
-    {
-      "id": "56455",
-      "loja": "Shopee",
-      "titulo": "Electro Nest Fone De Ouvido Com Fio 3.5mm Intra-Auricular Estéreo Baixo Microfone Fone EJ-30",
-      "link": "https://s.shopee.com.br/5VXG0gfXmS",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8u9p6k2oc1u3c_tn",
-      "preco": 12.99,
-      "precoDe": 27.64,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:07:48.893Z"
     }
   ]
 }
