@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T16:12:47.895Z",
+  "atualizadoEm": "2026-12-01T18:00:47.336Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -531,18 +531,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17835&id=1207116"
     },
     {
-      "codigo": "BFMERCADAO",
-      "loja": "iFood",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em mercados pelo iFood",
-      "validadeAte": "2026-12-01T18:00:34.000Z",
-      "url": null
-    },
-    {
       "codigo": "SUPERBLACK",
       "loja": "iFood",
       "tipo": "reais",
@@ -697,18 +685,6 @@
       "observacao": null,
       "validadeAte": "2026-12-02T13:00:36.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "KEKMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 1099,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-01T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRESENTAOML",
@@ -2208,18 +2184,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "7HCMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 150,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-01T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
