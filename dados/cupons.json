@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T13:00:47.454Z",
+  "atualizadoEm": "2026-12-01T13:18:41.260Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -684,6 +684,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-01T21:05:22.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "NATAL30",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 30,
+      "minimo": 150,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-02T13:00:36.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -2976,18 +2988,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-01T15:22:06.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "4FFN0V3MBR0",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 59,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-01T13:01:22.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
