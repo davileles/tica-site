@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-01T21:43:43.565Z",
+  "atualizadoEm": "2026-12-01T22:00:47.056Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60187",
+      "loja": "Amazon",
+      "titulo": "Fone de ouvido sem fio Lenovo E310",
+      "link": "https://www.amazon.com.br/dp/B0DJH3FC1V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21A9esnjGYL._SL400_.jpg",
+      "preco": 109,
+      "precoDe": 149,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T21:55:53.177Z"
+    },
     {
       "id": "60184",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-11-28T16:43:59.505Z"
-    },
-    {
-      "id": "56497",
-      "loja": "Amazon",
-      "titulo": "Havit Headphone Fone de Ouvido H2002d Red, Gamer, com Microfone, Falante 53mm, Plug 3, 5mm: compatível com XBOX ONE e PS4, HV-H2002d Cor Vermelho e Branco",
-      "link": "https://www.amazon.com.br/dp/B0BTJBNFSV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jnIlyYrtL._SL400_.jpg",
-      "preco": 124.99,
-      "precoDe": 229,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:41:20.199Z"
     }
   ]
 }
