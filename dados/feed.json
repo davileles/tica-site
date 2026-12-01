@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-01T15:53:49.573Z",
+  "atualizadoEm": "2026-12-01T16:00:47.046Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59961",
+      "loja": "Shopee",
+      "titulo": "Massageador Alivia Dor Muscular Corrida treino Liberação Miofacial 10 Velocidades BIVOLT SEM FIO Profissional",
+      "link": "https://s.shopee.com.br/9Kk3LiW2Cp",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msk6nmo7xvd1ba_tn",
+      "preco": 229,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:57:52.322Z"
+    },
+    {
+      "id": "59960",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Regal 12 anos Blended Escocês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B001HUBXJO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41j33+YOTPL._SL400_.jpg",
+      "preco": 79.11,
+      "precoDe": 149.9,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:55:32.603Z"
+    },
     {
       "id": "59953",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 13,
       "cupom": "ULTIMACHANCE",
       "enviadoEm": "2026-11-28T02:53:47.289Z"
-    },
-    {
-      "id": "55952",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 2 Pneus 205/55r16 Goodyear Eagle Sport 2 91v Aro 16 Índice de velocidade V - R$ 795,79",
-      "link": "https://meli.la/2aB1qnd",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_965977-MLA118557238113_102026-P.webp",
-      "preco": 595.79,
-      "precoDe": 1600,
-      "desconto": 50,
-      "cupom": "BFMP200",
-      "enviadoEm": "2026-11-28T02:53:16.245Z"
-    },
-    {
-      "id": "55919",
-      "loja": "Amazon",
-      "titulo": "Glenlivet Caribbean Reserve, 750 ml",
-      "link": "https://www.amazon.com.br/dp/B09851FR7R?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41RccdJkGgL._SL400_.jpg",
-      "preco": 249.9,
-      "precoDe": 349.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T02:31:28.662Z"
     }
   ]
 }
