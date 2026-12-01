@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-01T15:11:00.532Z",
+  "atualizadoEm": "2026-12-01T15:30:17.779Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59936",
+      "loja": "Shopee",
+      "titulo": "Depilador Elétrico Feminino Recarregável, Navalha Dupla - Removedor de Pelos",
+      "link": "https://s.shopee.com.br/6VPrvvx7ml",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5pey1oeyv6e1_tn",
+      "preco": 24.99,
+      "precoDe": 119,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:20:17.776Z"
+    },
+    {
+      "id": "59934",
+      "loja": "Shopee",
+      "titulo": "Kit Pack Organizador Necessaire Mala Bolsa de Viagem Bagagem Férias Roupa Hotel Passeio 4 Tamanhos P,M, G, XG",
+      "link": "https://s.shopee.com.br/2LaIxtn51D",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrsw27f9yujo37_tn",
+      "preco": 149.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T15:14:50.259Z"
+    },
     {
       "id": "59927",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-11-27T22:59:11.188Z"
-    },
-    {
-      "id": "55767",
-      "loja": "Amazon",
-      "titulo": "Concha y Toro Casillero Del Diablo Sauvignon Blanc 750ml",
-      "link": "https://www.amazon.com.br/dp/B004CSD33W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31pHC3OnOkL._SL400_.jpg",
-      "preco": 37,
-      "precoDe": 73.9,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T22:57:59.685Z"
-    },
-    {
-      "id": "55764",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira Impacto 18v 2 Baterias Maleta Makita",
-      "link": "https://meli.la/1DPtFYk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_822632-MLB106669887337_022026-O.webp",
-      "preco": 855.9,
-      "precoDe": 1699.9,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-11-27T22:56:02.335Z"
     }
   ]
 }
