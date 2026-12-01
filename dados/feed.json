@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-01T20:30:47.055Z",
+  "atualizadoEm": "2026-12-01T20:48:14.881Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60143",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/6fjIU5CdkJ",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m31syvxotyp390_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-01T20:38:14.878Z"
+    },
     {
       "id": "60140",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 70,
       "cupom": null,
       "enviadoEm": "2026-11-28T15:20:48.433Z"
-    },
-    {
-      "id": "56376",
-      "loja": "Amazon",
-      "titulo": "Dolce Gusto Nescafe Espresso Intenso 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B07H45BXFW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41rdntUZOZL._SL400_.jpg",
-      "preco": 14.99,
-      "precoDe": 22.25,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T15:08:27.468Z"
     }
   ]
 }
