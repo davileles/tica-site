@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-11-30T23:11:03.894Z",
+  "atualizadoEm": "2026-12-01T02:22:16.124Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "59625",
+      "loja": "Amazon",
+      "titulo": "Ar-Condicionado Janela Eletrônico Wi-Fi 10.000 btus Frio 127V AW-10CWBRVGU02 Hisense",
+      "link": "https://www.amazon.com.br/dp/B0F19CK9PK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51ymOaTi49L._SL400_.jpg",
+      "preco": 1375.14,
+      "precoDe": 2414,
+      "desconto": 40,
+      "cupom": "BFSICREDI75",
+      "enviadoEm": "2026-12-01T02:12:16.122Z"
+    },
     {
       "id": "59555",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 18,
       "cupom": "BLACKMELI",
       "enviadoEm": "2026-11-27T19:47:34.020Z"
-    },
-    {
-      "id": "55341",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto de soquetes 1/4 Bosch 35 unidades - R$ 228,89",
-      "link": "https://meli.la/2pz5gpi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_919840-MLA114189198494_082026-P.webp",
-      "preco": 183.10999999999999,
-      "precoDe": 399,
-      "desconto": 43,
-      "cupom": "BLACKMELI",
-      "enviadoEm": "2026-11-27T19:46:08.339Z"
     }
   ]
 }
