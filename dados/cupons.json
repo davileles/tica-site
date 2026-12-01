@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T11:58:59.838Z",
+  "atualizadoEm": "2026-12-01T12:00:47.626Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -747,18 +747,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
-      "codigo": "RELAX5",
-      "loja": "Kabum",
-      "tipo": "pct",
-      "valor": 5,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-01T12:00:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
-    },
-    {
       "codigo": "AWINMAC",
       "loja": "MAC Cosmeticos",
       "tipo": "pct",
@@ -783,18 +771,6 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "MELIQDA",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 1199,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Exclusivo Meli+",
-      "validadeAte": "2026-12-01T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "KEKMELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -816,30 +792,6 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIY02",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Exclusivo Meli+",
-      "validadeAte": "2026-12-01T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELI464",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 299,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Exclusivo Meli+",
-      "validadeAte": "2026-12-01T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2340,30 +2292,6 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-02T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELI5GN",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 15,
-      "minimo": 159,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Exclusivo Meli+",
-      "validadeAte": "2026-12-01T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIMAIS274G",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 249,
-      "maximo": null,
-      "limite": 70,
-      "observacao": "Exclusivo Meli+",
-      "validadeAte": "2026-12-01T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
