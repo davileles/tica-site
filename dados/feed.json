@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T19:51:36.837Z",
+  "atualizadoEm": "2026-12-02T20:07:48.215Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61154",
+      "loja": "Mercado Livre",
+      "titulo": "Geladeira Electrolux Frost Free 432L Efficient AutoSense Duplex Branca (TF70) - R$ 2.799",
+      "link": "https://meli.la/29xQ8ng",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940040-MLA84548535566_052025-P.webp",
+      "preco": 2549,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "TECHMELI",
+      "enviadoEm": "2026-12-02T19:58:12.450Z"
+    },
+    {
+      "id": "61147",
+      "loja": "Shopee",
+      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
+      "link": "https://s.shopee.com.br/6VPtpVVI8n",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37_tn",
+      "preco": 17.53,
+      "precoDe": 17.89,
+      "desconto": 2,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T19:52:22.175Z"
+    },
     {
       "id": "61134",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-11-29T12:47:09.972Z"
-    },
-    {
-      "id": "57209",
-      "loja": "Amazon",
-      "titulo": "Stanley Copo Texturizado com Tampa Everyday Tumbler Black 473ml",
-      "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31dOnjjvpEL._SL400_.jpg",
-      "preco": 104.5,
-      "precoDe": 199,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T12:37:18.503Z"
-    },
-    {
-      "id": "57194",
-      "loja": "Shopee",
-      "titulo": "Bola Voadora LED Boomerang Brinquedo Interativo Infantil Mini Drone Spinner Recarregável Presente",
-      "link": "https://s.shopee.com.br/6q2ewlj8Oj",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mpl56dwl5m2pbe_tn",
-      "preco": 26,
-      "precoDe": 50,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T12:25:41.805Z"
     }
   ]
 }
