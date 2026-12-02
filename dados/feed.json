@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-02T18:07:48.198Z",
+  "atualizadoEm": "2026-12-02T18:21:33.215Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60987",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Jogo 3 Alicates Corte, Bico, Universal Gedore Red 8 E 6",
+      "link": "https://meli.la/1hTtJRB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_835778-MLB81790646253_012025-O.webp",
+      "preco": 141.9,
+      "precoDe": 169.9,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:11:33.211Z"
+    },
+    {
+      "id": "60982",
+      "loja": "Amazon",
+      "titulo": "Lenços Umedecidos Huggies Rosto e Corpo Limpeza 4 x 48 Un | Higiene completa em pack quádruplo",
+      "link": "https://www.amazon.com.br/dp/B07MJ251Z8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41kdm-GOGJL._SL400_.jpg",
+      "preco": 24.93,
+      "precoDe": 32.6,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:09:32.091Z"
+    },
+    {
+      "id": "60978",
+      "loja": "Amazon",
+      "titulo": "Versace Bright Crystal Absolu Eau de Parfum Feminino 30 ml",
+      "link": "https://www.amazon.com.br/dp/B00GZP05V8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51VtMb0c7PL._SL400_.jpg",
+      "preco": 249.9,
+      "precoDe": 297,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:09:02.189Z"
+    },
     {
       "id": "60977",
       "loja": "Amazon",
@@ -5883,18 +5919,6 @@
       "enviadoEm": "2026-11-29T12:04:38.572Z"
     },
     {
-      "id": "57161",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Jogo 3 Alicates Corte, Bico, Universal Gedore Red 8 E 6 - R$ 137,64",
-      "link": "https://meli.la/1hTtJRB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_835778-MLB81790646253_012025-P.webp",
-      "preco": 137.64,
-      "precoDe": 169.9,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T12:02:50.648Z"
-    },
-    {
       "id": "57148",
       "loja": "Amazon",
       "titulo": "Personal Papel Higiênico Vip Folha Dupla, 16 Unidades Branco (Embalagem Pode Variar)",
@@ -5977,30 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-11-29T02:45:11.649Z"
-    },
-    {
-      "id": "57087",
-      "loja": "Amazon",
-      "titulo": "Fisher Price - Aprender, brincar e desenhar",
-      "link": "https://www.amazon.com.br/dp/8538089196?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51Kl7WNHVsL._SL400_.jpg",
-      "preco": 18.97,
-      "precoDe": 69.9,
-      "desconto": 64,
-      "cupom": "CIRABLACK",
-      "enviadoEm": "2026-11-29T02:32:37.412Z"
-    },
-    {
-      "id": "57082",
-      "loja": "Mercado Livre",
-      "titulo": "Aquecedor Mamadeira Elétrico Leite Duplo Esterilizador Multifuncional Bebê 8 Em1 Descongelar Leite Materno E Fórmula - R$ 139,80",
-      "link": "https://meli.la/1P3iPxg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_780845-MLA120410230921_102026-P.webp",
-      "preco": 125.82000000000001,
-      "precoDe": 459,
-      "desconto": 70,
-      "cupom": "MELINAFINAL",
-      "enviadoEm": "2026-11-29T02:18:38.938Z"
     }
   ]
 }
