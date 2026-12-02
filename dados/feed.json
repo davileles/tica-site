@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T19:37:48.214Z",
+  "atualizadoEm": "2026-12-02T19:51:36.837Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61134",
+      "loja": "Amazon",
+      "titulo": "Milwaukee Caixa Organizadora de Ferramentas Packout 3 Gavetas - 48-22-8443",
+      "link": "https://www.amazon.com.br/dp/B0H2736X35?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41uSK4F9IpL._SL400_.jpg",
+      "preco": 1282.4,
+      "precoDe": 1522.74,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T19:41:36.196Z"
+    },
     {
       "id": "61126",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-11-29T12:25:41.805Z"
-    },
-    {
-      "id": "57170",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Pares De Meias Femininas Cano Alto Polo Wear Sortido Sortido 34-38 - R$ 27",
-      "link": "https://meli.la/2KATkFk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_677278-MLB115783634779_082026-P.webp",
-      "preco": 27,
-      "precoDe": 79.99,
-      "desconto": 66,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T12:11:08.972Z"
     }
   ]
 }
