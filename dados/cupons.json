@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T22:21:45.022Z",
+  "atualizadoEm": "2026-12-02T23:26:39.192Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1971,18 +1971,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "TECH",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 300,
-      "observacao": null,
-      "validadeAte": "2026-12-02T23:00:35.072Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "LOGITECHG20",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2773,6 +2761,18 @@
       "observacao": null,
       "validadeAte": "2026-12-03T14:00:48.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "ZEROCOMGUIADOIS",
+      "loja": "Zé Delivery",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 0,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido para Cervejas Zero",
+      "validadeAte": "2026-12-03T23:20:20.000Z",
+      "url": "https://ze.onelink.me/qZhP/p8z09c1x"
     }
   ]
 }
