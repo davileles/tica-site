@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T14:52:32.055Z",
+  "atualizadoEm": "2026-12-02T15:07:47.994Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60672",
+      "loja": "Amazon",
+      "titulo": "Absorvente para Seios Amamente, 30 Unidades | Seios secos durante amamentação",
+      "link": "https://www.amazon.com.br/dp/B07M7Q36ZS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pjK7HWhAL._SL400_.jpg",
+      "preco": 17.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T14:59:39.728Z"
+    },
+    {
+      "id": "60660",
+      "loja": "Shopee",
+      "titulo": "kit 2 Escova Dental Elétrica Sonic X-3 USB Carregando IPX7 Vibração Ultra-Sônica À Prova D'água Adulta 6 Modos",
+      "link": "https://s.shopee.com.br/9fMvGxnqxV",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnnbdi1v4x6qac_tn",
+      "preco": 20.7,
+      "precoDe": 20.91,
+      "desconto": 1,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T14:56:13.608Z"
+    },
     {
       "id": "60643",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "MELIMODA",
       "enviadoEm": "2026-11-28T20:57:11.863Z"
-    },
-    {
-      "id": "56870",
-      "loja": "Amazon",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Branco | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 Microfones",
-      "link": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31IqF8zSwmL._SL400_.jpg",
-      "preco": 160.55,
-      "precoDe": 199,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T20:53:20.112Z"
-    },
-    {
-      "id": "56860",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira De Impacto A Bateria 3ah Dtd156 Makita Cor Azul-turquesa",
-      "link": "https://meli.la/2WdrjvF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_655850-MLA99443350976_112025-O.webp",
-      "preco": 1252.95,
-      "precoDe": 1475,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T20:47:14.712Z"
     }
   ]
 }
