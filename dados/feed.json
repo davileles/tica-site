@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T13:02:19.632Z",
+  "atualizadoEm": "2026-12-02T13:08:47.999Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60494",
+      "loja": "Amazon",
+      "titulo": "Creme para Pentear Johnson's Baby Cachos dos Sonhos, 200ml | Para Cabelos Cacheados, Com Manteiga de Karité",
+      "link": "https://www.amazon.com.br/dp/B07MT9LCV1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31BX5QJauSL._SL400_.jpg",
+      "preco": 24.69,
+      "precoDe": 49.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T13:07:24.025Z"
+    },
     {
       "id": "60467",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 34,
       "cupom": "BLACKFRIDAY",
       "enviadoEm": "2026-11-28T20:08:44.028Z"
-    },
-    {
-      "id": "56802",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Lenovo B210 Black 16 Polegadas - 4x40t84059",
-      "link": "https://meli.la/1vTf9E4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993690-MLB113384994448_072026-O.webp",
-      "preco": 53.21,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MODAPROMO",
-      "enviadoEm": "2026-11-28T20:07:29.668Z"
     }
   ]
 }
