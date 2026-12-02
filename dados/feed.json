@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-02T17:07:48.139Z",
+  "atualizadoEm": "2026-12-02T18:07:48.198Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60977",
+      "loja": "Amazon",
+      "titulo": "Perfume Eau de Parfum Lancôme Idôle Power Intense, 25ml | Maçã Pomarose com Toque Caramelizado, Rosa Damascena, Sândalo Cremoso, Aroma Frutado, Fragrância Intensa",
+      "link": "https://www.amazon.com.br/dp/B0DPNJ7Q9Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31b1pylSHZL._SL400_.jpg",
+      "preco": 254.99,
+      "precoDe": 349.99,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:07:47.628Z"
+    },
+    {
+      "id": "60975",
+      "loja": "Shopee",
+      "titulo": "Linha Pigmentada De Marcação Design De Sobrancelhas",
+      "link": "https://s.shopee.com.br/6q2k6r50pl",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr7f0zm8ngnh71_tn",
+      "preco": 7.99,
+      "precoDe": 29.59,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:06:34.179Z"
+    },
+    {
+      "id": "60957",
+      "loja": "Mercado Livre",
+      "titulo": "Opk Relógio Masculino Pulso De Preto Aço À Prova D'água 8145",
+      "link": "https://meli.la/2QLKUvd",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_669104-MLB97496791783_112025-O.webp",
+      "preco": 83.99,
+      "precoDe": 211.43,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T17:59:48.382Z"
+    },
+    {
+      "id": "60947",
+      "loja": "Mercado Livre",
+      "titulo": "Gloss Fran By Franciny Ehlke Liphoney Mel",
+      "link": "https://meli.la/1q79ZmN",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_968574-MLB118595705952_102026-O.webp",
+      "preco": 12.049999999999999,
+      "precoDe": 69.99,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T17:52:51.591Z"
+    },
+    {
+      "id": "60941",
+      "loja": "Shopee",
+      "titulo": "Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
+      "link": "https://s.shopee.com.br/9pgLf9JxbC",
+      "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed_tn",
+      "preco": 60.900000000000006,
+      "precoDe": 140.18,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T17:49:00.369Z"
+    },
+    {
+      "id": "60939",
+      "loja": "Mercado Livre",
+      "titulo": "Manta Liquida Emborrachada 18kg Impermebilizantae Premium",
+      "link": "https://meli.la/1o7u3GN",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_972787-MLA117377236153_092026-O.webp",
+      "preco": 165.3,
+      "precoDe": 174,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T17:47:45.435Z"
+    },
+    {
+      "id": "60934",
+      "loja": "Shopee",
+      "titulo": "Kit Waxy Whey 900g + BCAA 4,5g 100g + Power Creatina 100g + Coqueteleira 600ml - Bodybuilders",
+      "link": "https://s.shopee.com.br/AAJC3UGHHg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mldo0o8xvsp0f8_tn",
+      "preco": 129.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T17:45:27.667Z"
+    },
+    {
+      "id": "60929",
+      "loja": "Mercado Livre",
+      "titulo": "Caixa De Som Speaker Aiwa SP-05-LB 30w Bluetooth Ipx5",
+      "link": "https://meli.la/2S3EHJH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_931282-MLA99529785692_122025-O.webp",
+      "preco": 250.14999999999998,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CASAELUZ",
+      "enviadoEm": "2026-12-02T17:43:29.668Z"
+    },
     {
       "id": "60861",
       "loja": "Shopee",
@@ -5905,102 +6001,6 @@
       "desconto": 70,
       "cupom": "MELINAFINAL",
       "enviadoEm": "2026-11-29T02:18:38.938Z"
-    },
-    {
-      "id": "56994",
-      "loja": "Mercado Livre",
-      "titulo": "Gallo Azeitonas Verdes Fatiadas 24x160g - R$ 9,90",
-      "link": "https://meli.la/1NXQoMj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_961353-MLA112819258270_072026-P.webp",
-      "preco": 9.9,
-      "precoDe": 12.9,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T22:44:50.897Z"
-    },
-    {
-      "id": "56993",
-      "loja": "Amazon",
-      "titulo": "Veja Limpador para Limpeza Pesada Cloro Ativo 2 em 1 - 1L",
-      "link": "https://www.amazon.com.br/dp/B07DYYC9NR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31dUbIZgiSL._SL400_.jpg",
-      "preco": 8.98,
-      "precoDe": 25.24,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T22:43:36.878Z"
-    },
-    {
-      "id": "56991",
-      "loja": "Amazon",
-      "titulo": "Vodka Smirnoff 1750ml | Vodka nº 1 do mundo em garrafa econômica de 1,75L ideal para drinks",
-      "link": "https://www.amazon.com.br/dp/B005IZZDAY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31vrzk3W5NL._SL400_.jpg",
-      "preco": 39.99,
-      "precoDe": 63.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T22:42:11.754Z"
-    },
-    {
-      "id": "56986",
-      "loja": "Mercado Livre",
-      "titulo": "Máquina De Gelo Amvox Amg 113 13kg/24hrs 2 Tipos Gelo - R$ 249,90",
-      "link": "https://meli.la/1Y2yhsc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_771482-MLA101575613047_122025-P.webp",
-      "preco": 224.91,
-      "precoDe": 1199,
-      "desconto": 79,
-      "cupom": "MELINAFINAL",
-      "enviadoEm": "2026-11-28T22:22:45.237Z"
-    },
-    {
-      "id": "56975",
-      "loja": "Amazon",
-      "titulo": "Perfume Feminino Lancôme Idôle Eau de Parfum 100 ml | Fragrância floral clean com notas de Rosa, Jasmim e Almíscar Branco",
-      "link": "https://www.amazon.com.br/dp/B08F9ZQ52X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31-NNMPdIiL._SL400_.jpg",
-      "preco": 549,
-      "precoDe": 1069,
-      "desconto": 45,
-      "cupom": "SONHOSABADO",
-      "enviadoEm": "2026-11-28T22:14:34.042Z"
-    },
-    {
-      "id": "56972",
-      "loja": "Mercado Livre",
-      "titulo": "Geladeira LG Inverter 476L Duplex com Door Cooling Bivolt Black Inox - R$ 3.299",
-      "link": "https://meli.la/1gJJYSU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785952-MLA115892722468_092026-P.webp",
-      "preco": 3299,
-      "precoDe": 4699,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T22:11:45.496Z"
-    },
-    {
-      "id": "56970",
-      "loja": "Amazon",
-      "titulo": "Energético Monster Mango Loco, 473ml, Pack com 6 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0BYTLPHBC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/61zJofTCTnL._SL400_.jpg",
-      "preco": 48.99,
-      "precoDe": 62.94,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T22:10:00.983Z"
-    },
-    {
-      "id": "56951",
-      "loja": "Mercado Livre",
-      "titulo": "Short Lupo Attack Para Esporte Fitness Compressão Original",
-      "link": "https://meli.la/1Cqe97i",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_642034-MLB79723906499_102024-O-short-lupo-attack-para-esporte-fitness-compresso-original.webp",
-      "preco": 53.21,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MELIMODA",
-      "enviadoEm": "2026-11-28T21:57:09.166Z"
     }
   ]
 }
