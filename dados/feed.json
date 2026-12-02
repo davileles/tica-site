@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T20:56:38.459Z",
+  "atualizadoEm": "2026-12-02T21:14:06.155Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61219",
+      "loja": "Mercado Livre",
+      "titulo": "Celular Samsung Galaxy S26 FE 128GB, 8GB RAM Tela 6,7&quot; - Azul cobalto - R$ 3.198",
+      "link": "https://meli.la/1FtNrD1",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_895608-MLA117138199441_092026-P.webp",
+      "preco": 2973.6,
+      "precoDe": 5499,
+      "desconto": 46,
+      "cupom": "TECHMELI",
+      "enviadoEm": "2026-12-02T21:04:06.152Z"
+    },
+    {
+      "id": "61217",
+      "loja": "Amazon",
+      "titulo": "Nescau Bebida Láctea 180ml caixa com 27 unidades",
+      "link": "https://www.amazon.com.br/dp/B0CXJLK24Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/61gtHqTqSkL._SL400_.jpg",
+      "preco": 48,
+      "precoDe": 74.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T21:02:20.402Z"
+    },
     {
       "id": "61208",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-11-29T15:22:47.008Z"
-    },
-    {
-      "id": "57407",
-      "loja": "Shopee",
-      "titulo": "Creme Para Pentear Definição Natural 1kg",
-      "link": "https://s.shopee.com.br/3VmDABfF5d",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mpwvif6l0pvl1d_tn",
-      "preco": 37.5,
-      "precoDe": 42.13,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T15:13:36.264Z"
-    },
-    {
-      "id": "57377",
-      "loja": "Shopee",
-      "titulo": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-      "link": "https://s.shopee.com.br/AKcXHIc2c1",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67_tn",
-      "preco": 27.89,
-      "precoDe": 64.86,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T14:52:37.344Z"
     }
   ]
 }
