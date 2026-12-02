@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T19:07:48.648Z",
+  "atualizadoEm": "2026-12-02T20:07:50.281Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2091,18 +2091,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "CASAELUZ",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 150,
-      "observacao": "Cupons em selecionados",
-      "validadeAte": "2026-12-03T12:00:51.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "UPGRADEHOME",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2736,6 +2724,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T12:00:20.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "ULT1M0D0D14",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 110,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-03T20:00:56.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
