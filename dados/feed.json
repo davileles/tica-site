@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T21:26:38.459Z",
+  "atualizadoEm": "2026-12-02T21:54:20.823Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61269",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Potes de Vidro 1040ml com Divisória e Tampa Hermética Borossilicato Pítia",
+      "link": "https://meli.la/1krsJ8L",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929213-MLA115998942874_092026-O.webp",
+      "preco": 53.99,
+      "precoDe": 81.99,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T21:44:20.820Z"
+    },
     {
       "id": "61235",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 33,
       "cupom": "MODAHOJE",
       "enviadoEm": "2026-11-29T15:26:55.149Z"
-    },
-    {
-      "id": "57422",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Arabe Fakhar Platin Masculino 100ML Com Nf",
-      "link": "https://meli.la/1dubeo2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_955175-MLA113986071572_072026-O.webp",
-      "preco": 144.02,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "TJ4MELI",
-      "enviadoEm": "2026-11-29T15:25:14.427Z"
     }
   ]
 }
