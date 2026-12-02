@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T21:54:20.823Z",
+  "atualizadoEm": "2026-12-02T22:21:43.258Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61303",
+      "loja": "Mercado Livre",
+      "titulo": "Serra Mármore Elétrica Bosch Professional GDC150 125 mm 1500 W Azul - R$ 387,15",
+      "link": "https://meli.la/1MXMNSc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715551-MLA99980115349_112025-P.webp",
+      "preco": 387.15,
+      "precoDe": 619.58,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T22:11:43.255Z"
+    },
     {
       "id": "61269",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-11-29T15:27:54.251Z"
-    },
-    {
-      "id": "57424",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Lupo Max Feminino Academia Cintura Alta Treino",
-      "link": "https://meli.la/1YnPBgs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_661799-MLB111944434367_052026-O.webp",
-      "preco": 112,
-      "precoDe": 189.9,
-      "desconto": 33,
-      "cupom": "MODAHOJE",
-      "enviadoEm": "2026-11-29T15:26:55.149Z"
     }
   ]
 }
