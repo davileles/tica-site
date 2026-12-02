@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T14:37:47.993Z",
+  "atualizadoEm": "2026-12-02T14:52:32.055Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60643",
+      "loja": "Amazon",
+      "titulo": "Sabonete Líquido Johnson's Baby Hora do Sono, 200ml | Ajuda a Dormir Mais Rápido e por Mais Tempo, Essência Calm, Hipoalergênico",
+      "link": "https://www.amazon.com.br/dp/B06XK9H4PM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/3117IpPuU3L._SL400_.jpg",
+      "preco": 15.95,
+      "precoDe": 26.39,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T14:42:32.053Z"
+    },
     {
       "id": "60630",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 15,
       "cupom": null,
       "enviadoEm": "2026-11-28T20:47:14.712Z"
-    },
-    {
-      "id": "56858",
-      "loja": "Amazon",
-      "titulo": "Smart TV Semp 50 Polegadas LED Full HD S42R 50S42R | Roku TV, Wi-Fi, Dolby Audio, Brilho até 240 Nits",
-      "link": "https://www.amazon.com.br/dp/B0HC83LGJ2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/412b8-hp5jL._SL400_.jpg",
-      "preco": 1456.1,
-      "precoDe": 3099,
-      "desconto": 51,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-28T20:46:37.582Z"
     }
   ]
 }
