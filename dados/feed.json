@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-02T13:25:20.441Z",
+  "atualizadoEm": "2026-12-02T13:37:47.994Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60537",
+      "loja": "Amazon",
+      "titulo": "Sabonete Líquido de Glicerina Johnson's Baby, Refil, 380ml | Da Cabeça aos Pés, Com Glicerina Vegetal, Hipoalergênico, Livre de Parabenos",
+      "link": "https://www.amazon.com.br/dp/B085CZ2F4J?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41nbW3WDHdL._SL400_.jpg",
+      "preco": 17.95,
+      "precoDe": 36.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T13:31:39.199Z"
+    },
+    {
+      "id": "60535",
+      "loja": "Shopee",
+      "titulo": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
+      "link": "https://s.shopee.com.br/7VIQb7fsNR",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrk47ehpkr9j88_tn",
+      "preco": 43.99,
+      "precoDe": 99.98,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T13:31:05.126Z"
+    },
+    {
+      "id": "60533",
+      "loja": "Amazon",
+      "titulo": "Heinz Maionese Culinária 400G",
+      "link": "https://www.amazon.com.br/dp/B07YN9ZY51?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41XERl+SQHL._SL400_.jpg",
+      "preco": 9.9,
+      "precoDe": 14.89,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T13:29:20.995Z"
+    },
     {
       "id": "60505",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": "BLACKFRIDAY",
       "enviadoEm": "2026-11-28T20:33:30.533Z"
-    },
-    {
-      "id": "56835",
-      "loja": "Mercado Livre",
-      "titulo": "Chave De Impacto 1/2 Dcf922 + 2bat 5ah + Carregador Dewalt",
-      "link": "https://meli.la/1KGKBBi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_700693-MLB118672941841_102026-O.webp",
-      "preco": 3269.9,
-      "precoDe": 3707.76,
-      "desconto": 11,
-      "cupom": "BLACKFRIDAY",
-      "enviadoEm": "2026-11-28T20:31:42.880Z"
-    },
-    {
-      "id": "56831",
-      "loja": "Amazon",
-      "titulo": "Adaptador de corrente USB-C de 20 W",
-      "link": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21CYbc-tskL._SL400_.jpg",
-      "preco": 123.99,
-      "precoDe": 219,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T20:29:04.812Z"
-    },
-    {
-      "id": "56827",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Hidratação: Creme Cerave Sem Fragrância 454g + Cicaplast Baume B5+ 40ml",
-      "link": "https://meli.la/2kayqJT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_619497-MLB117967025857_092026-O.webp",
-      "preco": 125.52999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BLACKFRIDAY",
-      "enviadoEm": "2026-11-28T20:25:36.739Z"
     }
   ]
 }
