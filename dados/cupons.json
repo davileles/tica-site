@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T18:07:50.352Z",
+  "atualizadoEm": "2026-12-02T19:07:48.648Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -541,6 +541,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "TECHMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 250,
+      "minimo": 2299,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-03T19:05:19.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
