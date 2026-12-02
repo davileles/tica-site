@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T15:27:29.902Z",
+  "atualizadoEm": "2026-12-02T15:37:48.332Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2055,6 +2055,42 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIGARNIER",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 59,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T15:36:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELILOREAL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T15:36:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIELSEVE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 69,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T15:36:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "CASAELUZ",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2101,6 +2137,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17634&id=1207116"
+    },
+    {
+      "codigo": "KIDS",
+      "loja": "Riachuelo",
+      "tipo": "pct",
+      "valor": 50,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom válido para produtos de Infantil e Carter's",
+      "validadeAte": "2026-12-03T15:32:47.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=86587&id=1207116"
     },
     {
       "codigo": "GANHE10",
