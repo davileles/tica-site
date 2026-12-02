@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T11:21:49.014Z",
+  "atualizadoEm": "2026-12-02T12:16:11.187Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1971,111 +1971,27 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MUNDOINFANTIL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 12,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "HOMETECH",
+      "codigo": "CASAELUZ",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 10,
       "minimo": 199,
       "maximo": null,
       "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
+      "observacao": "Cupons em selecionados",
+      "validadeAte": "2026-12-03T12:00:51.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "CUIDADOESSENCIAL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MODODIVA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "GLOWUP",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 120,
-      "maximo": null,
-      "limite": 20,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "OBRAPRO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LARCOMESTILO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "RODALIVRE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CASAINTELIGENTE",
+      "codigo": "UPGRADEHOME",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 8,
       "minimo": 199,
       "maximo": null,
       "limite": 100,
-      "observacao": null,
-      "validadeAte": "2026-12-02T12:00:18.000Z",
+      "observacao": "Cupons em selecionados",
+      "validadeAte": "2026-12-03T12:00:51.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2664,6 +2580,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T03:00:35.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "40N0C4RR1NH0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-03T12:00:20.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
