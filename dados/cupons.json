@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T14:31:40.067Z",
+  "atualizadoEm": "2026-12-02T15:07:50.293Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1140,6 +1140,18 @@
       "limite": 500,
       "observacao": "Cupons válidos em selecionados no Mercado Livre",
       "validadeAte": "2026-12-03T13:34:08.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "AOPLFFKWFJIOQWFN",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 30,
+      "minimo": 299,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-03T15:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
