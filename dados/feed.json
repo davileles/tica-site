@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-02T16:19:53.767Z",
+  "atualizadoEm": "2026-12-02T16:35:06.944Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60795",
+      "loja": "Mercado Livre",
+      "titulo": "Carrinho Controle Remoto Recarregavel Rally Binquedo Jipe Max Carro Bateria Off Road Big Foot Estilo 4x4 Infantil Trilha LoveLaland",
+      "link": "https://meli.la/1Lq9VtK",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_677989-MLA113313152319_062026-O.webp",
+      "preco": 50.92,
+      "precoDe": 127,
+      "desconto": 47,
+      "cupom": "SEMPREML",
+      "enviadoEm": "2026-12-02T16:25:06.941Z"
+    },
+    {
+      "id": "60792",
+      "loja": "Shopee",
+      "titulo": "Controle Sem Fio Sony DualSense, PlayStation 5, Bluetooth, Midnight Black - CFI-ZCT2W",
+      "link": "https://s.shopee.com.br/60TczrJIAq",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-muaxydhp03rc63_tn",
+      "preco": 329,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "70D3D3SC0NT0",
+      "enviadoEm": "2026-12-02T16:24:35.926Z"
+    },
+    {
+      "id": "60783",
+      "loja": "Shopee",
+      "titulo": "Saco Plástico PP Transparente Incolor Brilhante Embalagem Kit 50 Celofane Unidades Diversas Medidas",
+      "link": "https://s.shopee.com.br/LpGFhynfx",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg0ecfh7hyiv98_tn",
+      "preco": 6.98,
+      "precoDe": 11.63,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T16:21:40.926Z"
+    },
     {
       "id": "60764",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-11-28T21:16:27.231Z"
-    },
-    {
-      "id": "56892",
-      "loja": "Amazon",
-      "titulo": "Vinho Fino Tinto Chileno Santa Loreto Varietal Carmenere 750ml",
-      "link": "https://www.amazon.com.br/dp/B0D544DQ8W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/316rkr1ek4L._SL400_.jpg",
-      "preco": 19.98,
-      "precoDe": 24.43,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T21:09:42.004Z"
-    },
-    {
-      "id": "56889",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume 212 Vip Black Ny Rodeo Masculino Eau De Parfum",
-      "link": "https://meli.la/1CuCmaD",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_609295-MLB117315393430_102026-O.webp",
-      "preco": 306.29,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MELINAFINAL",
-      "enviadoEm": "2026-11-28T21:07:20.598Z"
-    },
-    {
-      "id": "56887",
-      "loja": "Amazon",
-      "titulo": "Pack Monster Energy Mango Loco Ultra Fiesta Bebida Energética Zero Açúcar, Lata 473 ml – 6 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0F63PQS88?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41iXplYoC8L._SL400_.jpg",
-      "preco": 44.94,
-      "precoDe": 62.94,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T21:06:04.167Z"
     }
   ]
 }
