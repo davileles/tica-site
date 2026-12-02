@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T14:02:08.230Z",
+  "atualizadoEm": "2026-12-02T14:07:47.994Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60592",
+      "loja": "Amazon",
+      "titulo": "Styll Baby Bebê Conforto Drc G0+ Preto/Vermelho Até 13 Kg",
+      "link": "https://www.amazon.com.br/dp/B07JVNFVGY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/510v0jppEtL._SL400_.jpg",
+      "preco": 187.73,
+      "precoDe": 319.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T14:03:16.589Z"
+    },
     {
       "id": "60576",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-11-28T20:37:41.226Z"
-    },
-    {
-      "id": "56840",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia",
-      "link": "https://meli.la/1jwkirU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-O-kit-8-camisas-sandrini-dry-fit-masculina-caminhada-academia.webp",
-      "preco": 104,
-      "precoDe": 249.99,
-      "desconto": 52,
-      "cupom": "MELIMODA",
-      "enviadoEm": "2026-11-28T20:36:27.365Z"
     }
   ]
 }
