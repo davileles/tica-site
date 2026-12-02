@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T16:07:47.993Z",
+  "atualizadoEm": "2026-12-02T16:19:53.767Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60764",
+      "loja": "Amazon",
+      "titulo": "Kit Sabonete em Barra Pom Pom Glicerinado com 5 unidades de 70g cada",
+      "link": "https://www.amazon.com.br/dp/B0H9MGBM25?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31bXBHFXOjL._SL400_.jpg",
+      "preco": 14,
+      "precoDe": 24.52,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T16:09:53.694Z"
+    },
+    {
+      "id": "60761",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Brinquedos Educativos De Madeira Montessori Infantil",
+      "link": "https://meli.la/29Sg4kU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_894514-MLB115106821130_082026-O.webp",
+      "preco": 75.99,
+      "precoDe": 79.99,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T16:09:24.061Z"
+    },
     {
       "id": "60752",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 29,
       "cupom": null,
       "enviadoEm": "2026-11-28T21:06:04.167Z"
-    },
-    {
-      "id": "56886",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Jeans Pantalona Wide Leg Feminina Cintura Alta Larga",
-      "link": "https://meli.la/2YLNJPk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_614247-MLB118938892736_112026-O.webp",
-      "preco": 54.379999999999995,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MELIMODA",
-      "enviadoEm": "2026-11-28T21:05:19.640Z"
-    },
-    {
-      "id": "56884",
-      "loja": "Shopee",
-      "titulo": "Tapete Higiênico Cães Carvão Bambu Ativado Aroma Lavanda 30 Unidades Absorvente Anti Odor Tamanho 60x60cm / 80x60cm",
-      "link": "https://s.shopee.com.br/2qWVA21q88",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mrjuw7udmqdj44_tn",
-      "preco": 49.9,
-      "precoDe": 113.41,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T21:04:00.091Z"
     }
   ]
 }
