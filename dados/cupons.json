@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T15:37:48.332Z",
+  "atualizadoEm": "2026-12-02T16:07:50.226Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2712,6 +2712,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T03:00:35.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "70D3D3SC0NT0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 70,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-03T16:01:05.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
