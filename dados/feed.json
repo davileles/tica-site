@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T11:51:47.229Z",
+  "atualizadoEm": "2026-12-02T12:16:09.341Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60366",
+      "loja": "Shopee",
+      "titulo": "Balde Blocos de Montar 104 Peças Brinquedo Infantil Educativo Desenvolve Coordenação Motora Presente Dia Das Crianças",
+      "link": "https://s.shopee.com.br/qlWYzlEx0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mok04mldb951e6_tn",
+      "preco": 33.57,
+      "precoDe": 33.91,
+      "desconto": 1,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T12:06:09.339Z"
+    },
+    {
+      "id": "60348",
+      "loja": "Amazon",
+      "titulo": "Huggies Shampoo Chá de Camomila Seguro para Recém-Nascidos, 200ml | Seguro desde o nascimento",
+      "link": "https://www.amazon.com.br/dp/B07FT23TCW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Iz94UZY6L._SL400_.jpg",
+      "preco": 10,
+      "precoDe": 18.53,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T11:58:56.623Z"
+    },
     {
       "id": "60315",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 53,
       "cupom": null,
       "enviadoEm": "2026-11-28T19:38:37.242Z"
-    },
-    {
-      "id": "56769",
-      "loja": "Amazon",
-      "titulo": "Pack de Coca-Cola Lata 350ML 6 unidades",
-      "link": "https://www.amazon.com.br/dp/B09JZ8J5ZD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/5107PLcQ1YL._SL400_.jpg",
-      "preco": 17.96,
-      "precoDe": 24.24,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T19:36:55.345Z"
-    },
-    {
-      "id": "56734",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Flare Cintura Alta Academia Zero Transparência - R$ 28,21",
-      "link": "https://meli.la/1cykqNY",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_667429-MLB93045395408_092025-P.webp",
-      "preco": 28.21,
-      "precoDe": 59.9,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T19:09:29.202Z"
     }
   ]
 }
