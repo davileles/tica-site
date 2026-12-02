@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T13:02:21.480Z",
+  "atualizadoEm": "2026-12-02T13:37:50.252Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1143,6 +1143,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MIMOTOP30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T13:34:08.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1788,6 +1800,30 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SEUFAVORITO25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T13:34:08.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SHOWDEPROMO25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-03T13:34:08.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
