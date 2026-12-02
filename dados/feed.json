@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T18:21:33.215Z",
+  "atualizadoEm": "2026-12-02T18:37:48.211Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61023",
+      "loja": "Amazon",
+      "titulo": "Creatina Monohidratada Soldiers Nutrition 1200g | Creatina",
+      "link": "https://www.amazon.com.br/dp/B0GTRNTYDH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41HgQeLIXzL._SL400_.jpg",
+      "preco": 73.05,
+      "precoDe": 99.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:33:18.148Z"
+    },
+    {
+      "id": "61014",
+      "loja": "Shopee",
+      "titulo": "Máscara S.O.S Hidratação Óleo de Rícino Salon Line 1kg",
+      "link": "https://s.shopee.com.br/7Kz0jDSkml",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-muxl71c7bf2hc3_tn",
+      "preco": 24.2,
+      "precoDe": 29.51,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T18:27:32.692Z"
+    },
     {
       "id": "60987",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-11-29T11:22:33.152Z"
-    },
-    {
-      "id": "57092",
-      "loja": "Shopee",
-      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
-      "link": "https://s.shopee.com.br/2LaFUi8PTW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28_tn",
-      "preco": 201.9,
-      "precoDe": 310.62,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T11:01:29.256Z"
-    },
-    {
-      "id": "57089",
-      "loja": "Amazon",
-      "titulo": "MONDIAL Micro-Ondas, Branco, 1400W, 220V - MO-02-34-W | 1400W",
-      "link": "https://www.amazon.com.br/dp/B09NL9JQ23?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41kw2Rp0fOL._SL400_.jpg",
-      "preco": 398.65,
-      "precoDe": 785.45,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T02:45:11.649Z"
     }
   ]
 }
