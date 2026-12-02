@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T13:37:47.994Z",
+  "atualizadoEm": "2026-12-02T14:02:08.230Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60576",
+      "loja": "Shopee",
+      "titulo": "Colágeno Hidrolisado Verisol Premium Original com Vitamina C - 60 Cápsulas - Envio Rápido",
+      "link": "https://s.shopee.com.br/1gKdfsielW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkhm3wjpu0dj23_tn",
+      "preco": 26.9,
+      "precoDe": 122.27,
+      "desconto": 78,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T13:52:08.227Z"
+    },
     {
       "id": "60537",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 52,
       "cupom": "MELIMODA",
       "enviadoEm": "2026-11-28T20:36:27.365Z"
-    },
-    {
-      "id": "56837",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Casual Masculino Break Start adidas",
-      "link": "https://meli.la/1X8qeUB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_623527-MLB78059916797_072024-O.webp",
-      "preco": 227.8,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BLACKFRIDAY",
-      "enviadoEm": "2026-11-28T20:33:30.533Z"
     }
   ]
 }
