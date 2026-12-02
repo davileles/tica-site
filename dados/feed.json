@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-02T12:16:09.341Z",
+  "atualizadoEm": "2026-12-02T12:38:56.746Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60416",
+      "loja": "Amazon",
+      "titulo": "Huggies Fralda Pants Premium Natural Care G - 60 Un",
+      "link": "https://www.amazon.com.br/dp/B0BKLPZ4BH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51LhtXiumlL._SL400_.jpg",
+      "preco": 77.54,
+      "precoDe": 118.35,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T12:28:56.744Z"
+    },
+    {
+      "id": "60411",
+      "loja": "Shopee",
+      "titulo": "Carpete Adesivado Arranhador Premium para Gatos Protetor de Sofá e Cama Box - Alta Qualidade",
+      "link": "https://s.shopee.com.br/2gDAltSHjs",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjkpuwn342ddd3_tn",
+      "preco": 13.9,
+      "precoDe": 34.75,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T12:27:18.995Z"
+    },
     {
       "id": "60366",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "BF10",
       "enviadoEm": "2026-11-28T19:52:30.596Z"
-    },
-    {
-      "id": "56773",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 10 Cueca Boxer Microfibra Sem Costura Adulto Usee Brasil",
-      "link": "https://meli.la/32TUCbu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_764265-MLB95975419796_102025-O-kit-10-cueca-boxer-microfibra-sem-costura-adulto-usee-brasil.webp",
-      "preco": 59.790000000000006,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MODAPROMO",
-      "enviadoEm": "2026-11-28T19:40:15.589Z"
-    },
-    {
-      "id": "56770",
-      "loja": "Shopee",
-      "titulo": "Rejuvex Ultra - 120 Capsulas - Colágeno + Ácido Hialurônico | Pele Firme e Saudável",
-      "link": "https://s.shopee.com.br/5qA6div6p8",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-msn550g8pypw44_tn",
-      "preco": 44.9,
-      "precoDe": 95.53,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T19:38:37.242Z"
     }
   ]
 }
