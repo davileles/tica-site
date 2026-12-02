@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-02T18:58:45.743Z",
+  "atualizadoEm": "2026-12-02T19:25:35.773Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61103",
+      "loja": "Amazon",
+      "titulo": "Espumante Salton Brut Ouro Salton",
+      "link": "https://www.amazon.com.br/dp/B07XLMJFVK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31qKfjThJ5L._SL400_.jpg",
+      "preco": 45.59,
+      "precoDe": 51.35,
+      "desconto": 11,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T19:15:35.771Z"
+    },
+    {
+      "id": "61096",
+      "loja": "Amazon",
+      "titulo": "CRESCENT - JOGO DE SOQUETES SEXTAVADOS - 20 PCS",
+      "link": "https://www.amazon.com.br/dp/B07K7616H7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31pJ9Yx5M1L._SL400_.jpg",
+      "preco": 248.45,
+      "precoDe": 369.54,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T19:11:35.561Z"
+    },
+    {
+      "id": "61092",
+      "loja": "Shopee",
+      "titulo": "Peitoral e Guia para Cachorro Coleira Caes E Gatos Colete Regulavel Confortavel para Pet Pequeno",
+      "link": "https://s.shopee.com.br/8AY7leRFmP",
+      "imagem": "https://cf.shopee.com.br/file/61acc9ceab520f01c88143404e1ea3dd_tn",
+      "preco": 15.89,
+      "precoDe": 39.73,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T19:09:50.141Z"
+    },
     {
       "id": "61049",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-11-29T11:52:13.631Z"
-    },
-    {
-      "id": "57139",
-      "loja": "Shopee",
-      "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
-      "link": "https://s.shopee.com.br/1qdywh8LHH",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra15-m50cpye62n9qb3_tn",
-      "preco": 19.99,
-      "precoDe": 24.99,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T11:43:35.870Z"
-    },
-    {
-      "id": "57122",
-      "loja": "Amazon",
-      "titulo": "Nescau Cereal Matinal Tradicional 210G",
-      "link": "https://www.amazon.com.br/dp/B07Z7CBKZP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/5102q4c57RL._SL400_.jpg",
-      "preco": 7.64,
-      "precoDe": 13.39,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T11:28:10.889Z"
-    },
-    {
-      "id": "57120",
-      "loja": "Amazon",
-      "titulo": "Refrigerante Zero Guaraná Antarctica, Lata 350ml, Pack com 12 unidades",
-      "link": "https://www.amazon.com.br/dp/B07XPK2DMQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fjVJPW5IL._SL400_.jpg",
-      "preco": 29.88,
-      "precoDe": 41.88,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T11:26:32.767Z"
     }
   ]
 }
