@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-01T22:26:10.704Z",
+  "atualizadoEm": "2026-12-02T03:01:36.209Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60202",
+      "loja": "Mercado Livre",
+      "titulo": "Top Calvin Klein Regata Fitness Cotton Conforto Original Preto Liso M - R$ 49,99",
+      "link": "https://meli.la/2XwaLbV",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_841514-MLB113300671208_072026-P.webp",
+      "preco": 49.99,
+      "precoDe": 109.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T02:51:36.206Z"
+    },
+    {
+      "id": "60201",
+      "loja": "Shopee",
+      "titulo": "Pano De Chão Extra Grande - 50x80cm Fechado / 100x80cm Aberto Alta Qualidade - Neves - Kit Com 12un",
+      "link": "https://s.shopee.com.br/70M9I7yh3C",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-msvjoehff66d9b_tn",
+      "preco": 60.99,
+      "precoDe": 75.6,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T02:48:38.638Z"
+    },
+    {
+      "id": "60200",
+      "loja": "Mercado Livre",
+      "titulo": "Mangueira De Jardim 30m Metros Reforçada Trançada Não Dobra - R$ 54,99",
+      "link": "https://meli.la/25LUYGa",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945367-MLB119408210406_112026-P.webp",
+      "preco": 54.99,
+      "precoDe": 67.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T02:47:11.205Z"
+    },
     {
       "id": "60191",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 73,
       "cupom": null,
       "enviadoEm": "2026-11-28T17:31:47.353Z"
-    },
-    {
-      "id": "56534",
-      "loja": "Shopee",
-      "titulo": "Lencol Queen/Casal/King/Solteiro Jogo De Cama Casal 400 Fios Micropercal com Ponto Palito",
-      "link": "https://s.shopee.com.br/9AQYRkgRzd",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjg19lbzg077f7_tn",
-      "preco": 34.9,
-      "precoDe": 68.43,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T17:10:49.105Z"
-    },
-    {
-      "id": "56521",
-      "loja": "Amazon",
-      "titulo": "Shampoo Fusion Wella Professionals 1000 ml",
-      "link": "https://www.amazon.com.br/dp/B06Y1YBBMV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21AVEv2HJ-L._SL400_.jpg",
-      "preco": 119.91,
-      "precoDe": 261.36,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:59:23.036Z"
-    },
-    {
-      "id": "56509",
-      "loja": "Shopee",
-      "titulo": "Hilee Garrafa Térmica 304 Inox Free Sip com Canudo, Tampa Dupla, Anti Vazamento, Portátil",
-      "link": "https://s.shopee.com.br/gS0IgmoxS",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mod1j3vq2mf722_tn",
-      "preco": 79,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-28T16:49:47.302Z"
     }
   ]
 }
