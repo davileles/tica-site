@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T15:27:28.255Z",
+  "atualizadoEm": "2026-12-02T15:49:34.630Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "60718",
+      "loja": "Shopee",
+      "titulo": "Kit 3 Faixas Elásticas de Tecido Treino Yoga Resistentes Confortáveis e Antideslizantes",
+      "link": "https://s.shopee.com.br/5AuVxcSfB7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mm21sqywbx1j39_tn",
+      "preco": 17.26,
+      "precoDe": 35.96,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-02T15:39:34.627Z"
+    },
     {
       "id": "60695",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 22,
       "cupom": null,
       "enviadoEm": "2026-11-28T21:01:48.849Z"
-    },
-    {
-      "id": "56878",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto Masculino Linho Camisa Shorts Mauricinho Com Bolso",
-      "link": "https://meli.la/2UhYsfT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_814138-MLB82916842332_032025-O-conjunto-masculino-linho-camisa-shorts-mauricinho-com-bolso.webp",
-      "preco": 56.519999999999996,
-      "precoDe": 159.89,
-      "desconto": 58,
-      "cupom": "MODAPROMO",
-      "enviadoEm": "2026-11-28T20:59:03.772Z"
     }
   ]
 }
