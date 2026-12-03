@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T13:37:12.170Z",
+  "atualizadoEm": "2026-12-03T14:02:53.446Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -538,7 +538,7 @@
       "minimo": 399,
       "maximo": null,
       "limite": null,
-      "observacao": null,
+      "observacao": "Indisponível para a conta TSP segundo o ML: SOLD_OUT_USER: Você já usou este cupom.",
       "validadeAte": "2026-12-04T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2079,6 +2079,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-05T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MELIMX",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2111,7 +2123,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": null,
-      "validadeAte": "2026-12-04T12:00:07.000Z",
+      "validadeAte": "2026-12-04T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2748,18 +2760,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T14:09:51.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "H0R4D0CUP0M5",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 5,
-      "minimo": 25,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-03T14:00:48.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
