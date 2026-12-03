@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T18:18:14.536Z",
+  "atualizadoEm": "2026-12-03T18:48:14.284Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -517,6 +517,18 @@
       "observacao": null,
       "validadeAte": "2026-12-04T00:58:16.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "CUPOM5000TVSSG",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 5000,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom aparentemente vinculado à compra de Smart TV 85\" + Soundbar específicos",
+      "validadeAte": "2026-12-04T18:47:18.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "TVMELI",
