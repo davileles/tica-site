@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-03T21:47:43.435Z",
+  "atualizadoEm": "2026-12-03T22:15:56.140Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61963",
+      "loja": "Mercado Livre",
+      "titulo": "Conjunto Fitness Academia Top Shorts Meia Coxa Cintura Alta",
+      "link": "https://meli.la/1xmmwCU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_838950-MLB115443770508_082026-O-conjunto-fitness-academia-top-shorts-meia-coxa-cintura-alta.webp",
+      "preco": 38.9,
+      "precoDe": 55.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T22:05:56.136Z"
+    },
+    {
+      "id": "61960",
+      "loja": "Mercado Livre",
+      "titulo": "Conjunto De Panelas Antiaderente 10 Peças Cappuccino Imperial",
+      "link": "https://meli.la/2hScRJ7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_990661-MLA122796457473_112026-O.webp",
+      "preco": 154.86,
+      "precoDe": 178,
+      "desconto": 13,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T21:58:54.786Z"
+    },
+    {
+      "id": "61958",
+      "loja": "Amazon",
+      "titulo": "Lavadora Alta Pressão Lava Jato UWS2250 Lava Car Electrolux 2250PSI com 1800W Potencia UltraWash com Dispenser Detergente Integrado Alça Retrátil 220v",
+      "link": "https://www.amazon.com.br/dp/B0DD5PZ559?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41mvWUo96UL._SL400_.jpg",
+      "preco": 419.93,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T21:52:10.929Z"
+    },
     {
       "id": "61952",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 70,
       "cupom": null,
       "enviadoEm": "2026-11-30T15:36:03.820Z"
-    },
-    {
-      "id": "58739",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Jeans Masculina Original Elastano Lycra",
-      "link": "https://meli.la/2rJ8VcJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_784512-MLB120558739827_102026-O-calca-jeans-masculina-original-elastano-lycra.webp",
-      "preco": 39.99,
-      "precoDe": 78,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T15:30:19.693Z"
-    },
-    {
-      "id": "58727",
-      "loja": "Mercado Livre",
-      "titulo": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
-      "link": "https://meli.la/33rtjD5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_896929-MLB114435489234_082026-O-camiseta-basica-masculina-algodo-lisa-malha-peruana-premium.webp",
-      "preco": 27.900000000000002,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OPORTUNIDADE",
-      "enviadoEm": "2026-11-30T15:23:09.265Z"
-    },
-    {
-      "id": "58726",
-      "loja": "Shopee",
-      "titulo": "Mandril Para Furadeira + Adaptador Sds Martelete Engate Rápido Dewalt Makita Bosh Tramontina Vonder",
-      "link": "https://s.shopee.com.br/6VPqLB6AjP",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu6hqfdvgin988_tn",
-      "preco": 32.11,
-      "precoDe": 34.9,
-      "desconto": 8,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T15:21:48.594Z"
     }
   ]
 }
