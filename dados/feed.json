@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-03T20:18:12.800Z",
+  "atualizadoEm": "2026-12-03T20:48:12.801Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61920",
+      "loja": "Amazon",
+      "titulo": "Philips Walita Multiprocessador PowerChop 600 Plus 4 em 1 600W, 220V | Pica, Rala e Fatia – prepara massas, molhos e legumes com praticidade e rapidez (RI7300/92)",
+      "link": "https://www.amazon.com.br/dp/B0C6YCW4WW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41F5IEPDFsL._SL400_.jpg",
+      "preco": 219.9,
+      "precoDe": 329.9,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T20:39:12.510Z"
+    },
+    {
+      "id": "61918",
+      "loja": "Amazon",
+      "titulo": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
+      "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MouPIBKyL._SL400_.jpg",
+      "preco": 39.59,
+      "precoDe": 139.88,
+      "desconto": 72,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T20:34:54.660Z"
+    },
+    {
+      "id": "61916",
+      "loja": "Shopee",
+      "titulo": "Suporte Magnético 360° Dobrável p/ Celular com Sucção a Vácuo Forte – Carro Mesa Parede",
+      "link": "https://s.shopee.com.br/2VtmhsbWs3",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfprp3yzdrm497_tn",
+      "preco": 15.86,
+      "precoDe": 44.06,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T20:33:35.303Z"
+    },
+    {
+      "id": "61913",
+      "loja": "Mercado Livre",
+      "titulo": "Escova Secadora Britânia Nanocerâmica 1300w Infrared Bes24p Bivolt 127/220v",
+      "link": "https://meli.la/33zxry1",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_976805-MLB121307926241_112026-O.webp",
+      "preco": 85,
+      "precoDe": 119.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T20:28:32.734Z"
+    },
     {
       "id": "61907",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-11-30T14:56:08.978Z"
-    },
-    {
-      "id": "58669",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Pants Ajuste Total Tamanho XXXG,108 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0DFQJQGPL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51m-QJ7bk6L._SL400_.jpg",
-      "preco": 109.88,
-      "precoDe": 229.49,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:55:42.172Z"
-    },
-    {
-      "id": "58664",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "link": "https://s.shopee.com.br/7AfX6SDOZH",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c_tn",
-      "preco": 15.9,
-      "precoDe": 30,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:53:48.269Z"
-    },
-    {
-      "id": "58655",
-      "loja": "Shopee",
-      "titulo": "Startools KIt Chaleira Eletrica em Aço Inox e Sanduicheira Grill 2 em 1 - Seu dia a dia mais completo.",
-      "link": "https://s.shopee.com.br/2gD7jovHLk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mq0ur4ynuku9a7_tn",
-      "preco": 94.99,
-      "precoDe": 139.52,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:48:32.782Z"
-    },
-    {
-      "id": "58644",
-      "loja": "Shopee",
-      "titulo": "Mini Berço Ternurinha Com Colchao e Rodinhas",
-      "link": "https://s.shopee.com.br/3VmEiwkkAO",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0xfu2ou5uf4fb_tn",
-      "preco": 215.9,
-      "precoDe": 298.61,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:42:37.750Z"
     }
   ]
 }
