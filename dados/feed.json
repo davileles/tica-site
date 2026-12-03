@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-03T15:37:10.268Z",
+  "atualizadoEm": "2026-12-03T15:49:11.311Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61609",
+      "loja": "Mercado Livre",
+      "titulo": "Carolina Herrera 212 VIP ROSÉ EDP 80ml para feminino",
+      "link": "https://meli.la/2ey8NF8",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_751962-MLA74652760134_022024-O.webp",
+      "preco": 441.15,
+      "precoDe": 911.9,
+      "desconto": 43,
+      "cupom": "EEMELI",
+      "enviadoEm": "2026-12-03T15:40:52.797Z"
+    },
+    {
+      "id": "61607",
+      "loja": "Shopee",
+      "titulo": "Kit 10 Lençóis Descartáveis de Papel Hospitalar para Maca 50x50 cm cada rolo",
+      "link": "https://s.shopee.com.br/20xVmc3FFA",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82620-mky7ry9imkn5d7_tn",
+      "preco": 93.89,
+      "precoDe": 140.13,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T15:37:36.395Z"
+    },
     {
       "id": "61605",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "BF40",
       "enviadoEm": "2026-11-29T19:30:59.323Z"
-    },
-    {
-      "id": "57795",
-      "loja": "Amazon",
-      "titulo": "Personal Papel Higiênico Vip Folha Tripla, 32 Rolos De 20M",
-      "link": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eNWHlnKdL._SL400_.jpg",
-      "preco": 35.16,
-      "precoDe": 65.2,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T19:30:26.642Z"
-    },
-    {
-      "id": "57794",
-      "loja": "Amazon",
-      "titulo": "LENOX Chave de fenda multi-bit 9 em 1 (LXHT68000)",
-      "link": "https://www.amazon.com.br/dp/B0CV4G9LFP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VOIdodhVL._SL400_.jpg",
-      "preco": 45,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BF40",
-      "enviadoEm": "2026-11-29T19:29:13.855Z"
     }
   ]
 }
