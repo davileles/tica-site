@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T14:25:26.033Z",
+  "atualizadoEm": "2026-12-03T15:07:11.973Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2079,6 +2079,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIMAYBELLINE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-04T14:52:30.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "EEMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-04T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "LOJASOFICIAIS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2088,18 +2112,6 @@
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-05T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIMX",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-04T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2748,6 +2760,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T18:02:24.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "V1NH010OFF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": "R$ 10,00 de desconto em produtos selecionados com compra mínima de R$ 40,00",
+      "validadeAte": "2026-12-04T15:00:14.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
