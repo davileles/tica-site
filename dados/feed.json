@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-03T16:48:11.334Z",
+  "atualizadoEm": "2026-12-03T17:01:25.804Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61703",
+      "loja": "Mercado Livre",
+      "titulo": "Esmerilhadeira Lixadeira Angular 5  Bosch Com Regulagem 900w",
+      "link": "https://meli.la/2SQSapS",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_762723-MLB92570492905_092025-O.webp",
+      "preco": 599.9,
+      "precoDe": 1099,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T16:51:25.800Z"
+    },
+    {
+      "id": "61699",
+      "loja": "Amazon",
+      "titulo": "Cozinha Infantil 16 Peças Pia com Água Fogão Sonoro Rosa 69cm | Pia com Água, Fogão Sonoro",
+      "link": "https://www.amazon.com.br/dp/B0HF9ZHHPM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51adg3Ibc7L._SL400_.jpg",
+      "preco": 100.79,
+      "precoDe": 111.99,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T16:48:15.565Z"
+    },
     {
       "id": "61697",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-11-29T20:10:46.412Z"
-    },
-    {
-      "id": "57842",
-      "loja": "Amazon",
-      "titulo": "Laruno Cadeira de Escritório Comodoro P200 Mesh Reclinável Preta 120kg",
-      "link": "https://www.amazon.com.br/dp/B0GYQBPDG6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/412dqUjJ+5L._SL400_.jpg",
-      "preco": 237.9,
-      "precoDe": 317.99,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T20:02:05.608Z"
-    },
-    {
-      "id": "57838",
-      "loja": "Amazon",
-      "titulo": "Batedeira Planetária, Mondial, Branco, 700W, 220V - BP-03-W",
-      "link": "https://www.amazon.com.br/dp/B07WFHN6JG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31CQTevViFL._SL400_.jpg",
-      "preco": 207.4,
-      "precoDe": 469.9,
-      "desconto": 49,
-      "cupom": "DOMINGO30",
-      "enviadoEm": "2026-11-29T20:00:46.866Z"
     }
   ]
 }
