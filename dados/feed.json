@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-03T12:05:39.721Z",
+  "atualizadoEm": "2026-12-03T12:07:10.266Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61443",
+      "loja": "Shopee",
+      "titulo": "Arranhador Adesivo Premium:  Sofá, Cama e Móveis Para Gato - Protetor Pet",
+      "link": "https://s.shopee.com.br/30q2jxWblC",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116_tn",
+      "preco": 17.8,
+      "precoDe": 22.82,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T12:06:17.560Z"
+    },
     {
       "id": "61433",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 16,
       "cupom": null,
       "enviadoEm": "2026-11-29T17:25:16.655Z"
-    },
-    {
-      "id": "57586",
-      "loja": "Amazon",
-      "titulo": "Cafés Starbucks Colombia Moído - 250g",
-      "link": "https://www.amazon.com.br/dp/B082TKHHW2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41U4YAiDY4L._SL400_.jpg",
-      "preco": 40.75,
-      "precoDe": 46.6,
-      "desconto": 13,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T17:22:27.263Z"
     }
   ]
 }
