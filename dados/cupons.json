@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T16:18:13.345Z",
+  "atualizadoEm": "2026-12-03T16:48:13.515Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -517,6 +517,18 @@
       "observacao": null,
       "validadeAte": "2026-12-04T00:58:16.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "TVMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": 1599,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-04T16:30:03.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "TODOOSITE",
@@ -2052,18 +2064,6 @@
       "limite": 40,
       "observacao": "Válido em selecionados conforme lista fornecida",
       "validadeAte": "2026-12-04T14:52:30.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "1XMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 80,
-      "observacao": "Válido em selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-04T16:00:06.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
