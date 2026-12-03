@@ -1,7 +1,67 @@
 {
-  "atualizadoEm": "2026-12-03T11:07:10.265Z",
+  "atualizadoEm": "2026-12-03T11:34:01.175Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61417",
+      "loja": "Shopee",
+      "titulo": "TOYADENT PRO Escova de Dental Com Cerdas Premium Alemãs da Pedex +Capa Protetora",
+      "link": "https://s.shopee.com.br/9fMwdJDSh1",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo3mmcjo6bk26f_tn",
+      "preco": 17.9,
+      "precoDe": 29.83,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T11:24:01.171Z"
+    },
+    {
+      "id": "61416",
+      "loja": "Amazon",
+      "titulo": "Salton Espumante Brut Rose 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B007BQPH8G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31FBQxPHF0L._SL400_.jpg",
+      "preco": 28.4,
+      "precoDe": 41.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T11:22:08.537Z"
+    },
+    {
+      "id": "61415",
+      "loja": "Amazon",
+      "titulo": "Salton Espumante Brut 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B00RGKPDT0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31oaptMSSqL._SL400_.jpg",
+      "preco": 27.33,
+      "precoDe": 54,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T11:16:02.804Z"
+    },
+    {
+      "id": "61412",
+      "loja": "Shopee",
+      "titulo": "LICOR BALLENA GARRAFA 750ML",
+      "link": "https://s.shopee.com.br/6VPuqXw9J2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfd5580ipz491_tn",
+      "preco": 84.99,
+      "precoDe": 169.47,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T11:09:52.422Z"
+    },
+    {
+      "id": "61411",
+      "loja": "Amazon",
+      "titulo": "Whisky Bell's, 700ml",
+      "link": "https://www.amazon.com.br/dp/B07FPYWGSR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Rqza7Hl+L._SL400_.jpg",
+      "preco": 38.730000000000004,
+      "precoDe": 62.14,
+      "desconto": 27,
+      "cupom": "15% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-03T11:09:18.981Z"
+    },
     {
       "id": "61408",
       "loja": "Shopee",
@@ -5941,66 +6001,6 @@
       "desconto": null,
       "cupom": "MODAHOJE",
       "enviadoEm": "2026-11-29T16:21:40.773Z"
-    },
-    {
-      "id": "57493",
-      "loja": "Shopee",
-      "titulo": "Jogo de Palhetas Limpador de Parabrisa Palheta Silicone Fiat Palio Uno Mobi Siena Argo Punto Strada",
-      "link": "https://s.shopee.com.br/3B9MptvaDe",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mn26bqurhh50c3_tn",
-      "preco": 19.77,
-      "precoDe": 65.9,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T16:16:36.266Z"
-    },
-    {
-      "id": "57491",
-      "loja": "Mercado Livre",
-      "titulo": "Braé Essential Oil Blend Reparação E Proteção Térmica 60ml",
-      "link": "https://meli.la/1FwAZrs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_747071-MLA112400438167_052026-O.webp",
-      "preco": 59.99,
-      "precoDe": 74.99,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T16:14:42.176Z"
-    },
-    {
-      "id": "57485",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Gloss - Franciny Ehlke - Glosslicious - Trio De Gloss",
-      "link": "https://meli.la/2btZXD1",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_856233-MLB93551030496_102025-O.webp",
-      "preco": 53.9,
-      "precoDe": 99,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T16:10:15.992Z"
-    },
-    {
-      "id": "57463",
-      "loja": "Shopee",
-      "titulo": "Escova Removedora Rasqueadeira Tira Pelos Mortos - Pet, Animais, Gato - BNVT",
-      "link": "https://s.shopee.com.br/4fyAbDQEC1",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3dg900h03zsa3_tn",
-      "preco": 14.9,
-      "precoDe": 29.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T15:55:39.880Z"
-    },
-    {
-      "id": "57460",
-      "loja": "Amazon",
-      "titulo": "Granado, Perfume, Vintage, Oásis, 75 ml.",
-      "link": "https://www.amazon.com.br/dp/B0G1QDZ4BT?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/413qppgd3YL._SL400_.jpg",
-      "preco": 177.02,
-      "precoDe": 227.19,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T15:53:46.827Z"
     }
   ]
 }
