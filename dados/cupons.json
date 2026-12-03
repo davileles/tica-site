@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T04:37:10.562Z",
+  "atualizadoEm": "2026-12-03T12:05:41.613Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -588,6 +588,18 @@
       "limite": 250,
       "observacao": "Cupom válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-03T19:05:19.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "IKMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-04T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2115,15 +2127,39 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "UPGRADEHOME",
+      "codigo": "MELIMX",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-04T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CASAMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-04T12:00:07.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CONECTAMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 8,
       "minimo": 199,
       "maximo": null,
       "limite": 100,
-      "observacao": "Cupons em selecionados",
-      "validadeAte": "2026-12-03T12:00:51.000Z",
+      "observacao": null,
+      "validadeAte": "2026-12-04T12:00:07.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2724,18 +2760,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-03T16:01:05.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "40N0C4RR1NH0",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-03T12:00:20.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
