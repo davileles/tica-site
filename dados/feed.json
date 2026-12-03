@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2026-12-03T17:18:11.335Z",
+  "atualizadoEm": "2026-12-03T17:35:10.306Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61758",
+      "loja": "Amazon",
+      "titulo": "VERSACE 741007 Eros Flame - Perfume Masculino, Eau de Parfum, 30 Ml",
+      "link": "https://www.amazon.com.br/dp/B07K2D9FWW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51bmMqUuj6L._SL400_.jpg",
+      "preco": 283.9,
+      "precoDe": 311.25,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:25:10.303Z"
+    },
+    {
+      "id": "61757",
+      "loja": "Shopee",
+      "titulo": "Kit Hidratação Pele de Porcelana + Olhos de Gueixa +  Pele Plena Kokeshi",
+      "link": "https://s.shopee.com.br/70MBr3igWa",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqbxypplxc0055_tn",
+      "preco": 55.35,
+      "precoDe": 86.48,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:23:10.316Z"
+    },
+    {
+      "id": "61756",
+      "loja": "Mercado Livre",
+      "titulo": "Bolsa Para Ferramentas 14 Bolsos 16 Ingco Htbg281628",
+      "link": "https://meli.la/1Zq91Ry",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_872062-MLA107955216562_032026-O.webp",
+      "preco": 105.61,
+      "precoDe": 150.08,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:21:50.719Z"
+    },
+    {
+      "id": "61755",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo Soquetes Estriados 18 Peças Sata C/ Maleta St09203sj - R$ 331,42",
+      "link": "https://meli.la/2n8oBZF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_980710-MLB114692228668_082026-P.webp",
+      "preco": 331.42,
+      "precoDe": 400,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:21:09.239Z"
+    },
+    {
+      "id": "61752",
+      "loja": "Mercado Livre",
+      "titulo": "Broca Makita E-07032 - R$ 306,21",
+      "link": "https://meli.la/2jXDBLM",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_649222-MLA99412512134_112025-P.webp",
+      "preco": 306.21,
+      "precoDe": 332.3,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:19:41.194Z"
+    },
+    {
+      "id": "61746",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Chave Fixa 6 A 32 Mm Com 12 Peças - Gedore Red",
+      "link": "https://meli.la/1dHX9E2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_780586-MLB76764606512_062024-O.webp",
+      "preco": 333.68,
+      "precoDe": 364.95,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T17:19:09.202Z"
+    },
     {
       "id": "61743",
       "loja": "Mercado Livre",
@@ -5929,78 +6001,6 @@
       "desconto": 5,
       "cupom": "BFSICREDI75",
       "enviadoEm": "2026-11-29T22:57:55.427Z"
-    },
-    {
-      "id": "58028",
-      "loja": "Amazon",
-      "titulo": "The Macallan Whisky Double Cask 12 Anos 700ml",
-      "link": "https://www.amazon.com.br/dp/B079FYVVLF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ioJ6UO3mL._SL400_.jpg",
-      "preco": 614.9,
-      "precoDe": 1135,
-      "desconto": 39,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-29T22:28:39.111Z"
-    },
-    {
-      "id": "58022",
-      "loja": "Amazon",
-      "titulo": "Whisky Escocês Blended Special Batch Orange Rose Royal Salute The Fashion Collection Garrafa 700ml",
-      "link": "https://www.amazon.com.br/dp/B0CLT2MF7V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51tlCRpXyHL._SL400_.jpg",
-      "preco": 1521.9,
-      "precoDe": 1774.9,
-      "desconto": 10,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-29T22:25:12.803Z"
-    },
-    {
-      "id": "58005",
-      "loja": "Amazon",
-      "titulo": "Licor Marie Brizard Pessego 700ml",
-      "link": "https://www.amazon.com.br/dp/B07XS8RL75?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21o2f7eTifL._SL400_.jpg",
-      "preco": 37.9,
-      "precoDe": 57,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T22:14:46.669Z"
-    },
-    {
-      "id": "58003",
-      "loja": "Amazon",
-      "titulo": "Vinho Tinto Chileno Perez Cruz Limited Edition Cot 750ml",
-      "link": "https://www.amazon.com.br/dp/B00GGNI2A0?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21mAXYNcgcL._SL400_.jpg",
-      "preco": 80.9,
-      "precoDe": 89.9,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T22:13:44.260Z"
-    },
-    {
-      "id": "58000",
-      "loja": "Amazon",
-      "titulo": "Conjunto de Bowls Tigelas de Inox com Tampa Plástica Electrolux",
-      "link": "https://www.amazon.com.br/dp/B0C2ZNDWK6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/412fqEaHBcL._SL400_.jpg",
-      "preco": 59,
-      "precoDe": 159.9,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T22:11:54.237Z"
-    },
-    {
-      "id": "57997",
-      "loja": "Amazon",
-      "titulo": "Moscatel Rosé Espumante Vero 750 ml Garibaldi",
-      "link": "https://www.amazon.com.br/dp/B0FBJJ4M4Z?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31gJG5Gzx0L._SL400_.jpg",
-      "preco": 34.9,
-      "precoDe": 43.78,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T22:09:03.157Z"
     }
   ]
 }
