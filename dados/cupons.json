@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T15:37:12.418Z",
+  "atualizadoEm": "2026-12-03T16:18:13.345Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2055,27 +2055,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "EEMELI",
+      "codigo": "1XMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 200,
+      "minimo": 129,
       "maximo": null,
       "limite": 80,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-04T15:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LOJASOFICIAIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-05T02:59:00.000Z",
+      "observacao": "Válido em selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-04T16:00:06.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2677,18 +2665,6 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
-    },
-    {
-      "codigo": "70D3D3SC0NT0",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 70,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-03T16:01:05.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
       "codigo": "ULT1M0D0D14",
