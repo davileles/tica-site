@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-03T19:48:12.663Z",
+  "atualizadoEm": "2026-12-03T20:01:36.593Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61895",
+      "loja": "Shopee",
+      "titulo": "Shampoo Antiparasitário World Veterinária Dug's para Cães - 500ml",
+      "link": "https://s.shopee.com.br/6L6VE2Ohzo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mqddeln57gg1a1_tn",
+      "preco": 10.97,
+      "precoDe": 18.28,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T19:51:36.591Z"
+    },
+    {
+      "id": "61894",
+      "loja": "Amazon",
+      "titulo": "Camisa Santos Home 2026 Jogador S/N Umbro, Masculino, Branco/Gold, G",
+      "link": "https://www.amazon.com.br/dp/B0H1NDS97M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ZnLik0CAL._SL400_.jpg",
+      "preco": 203.95,
+      "precoDe": 499.99,
+      "desconto": 49,
+      "cupom": "20% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-03T19:50:11.663Z"
+    },
     {
       "id": "61892",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-11-30T14:27:27.463Z"
-    },
-    {
-      "id": "58595",
-      "loja": "Amazon",
-      "titulo": "NUK Kit Com 3 Chupetas Space 18+ Meses – Dia E Noite",
-      "link": "https://www.amazon.com.br/dp/B0C5N4QV2K?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417V6vIL5UL._SL400_.jpg",
-      "preco": 54.06,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T14:23:00.707Z"
-    },
-    {
-      "id": "58593",
-      "loja": "Amazon",
-      "titulo": "Carrinho de Bebe Infantil Berço Passeio Moises Reversível Bebê Conforto Base Auto Napoli Galzerano",
-      "link": "https://www.amazon.com.br/dp/B0CN756162?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bffaN-VzL._SL400_.jpg",
-      "preco": 817.5,
-      "precoDe": 1599.99,
-      "desconto": 44,
-      "cupom": "BFSICREDI75",
-      "enviadoEm": "2026-11-30T14:22:33.128Z"
     }
   ]
 }
