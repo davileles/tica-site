@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-03T14:02:51.591Z",
+  "atualizadoEm": "2026-12-03T14:07:10.268Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61556",
+      "loja": "Amazon",
+      "titulo": "Whisky Ballantine's Finest Blended Escocês - 1 Litro",
+      "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31i7hauZqVL._SL400_.jpg",
+      "preco": 64.26,
+      "precoDe": 105.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T14:05:00.217Z"
+    },
     {
       "id": "61550",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-11-29T18:42:47.684Z"
-    },
-    {
-      "id": "57717",
-      "loja": "Amazon",
-      "titulo": "BLACK+DECKER Kit Micro Retifica RT18KA com 113 Acessórios 110V | 113 Acessórios",
-      "link": "https://www.amazon.com.br/dp/B076VHBQDQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Dy0Fm+TBL._SL400_.jpg",
-      "preco": 167.11,
-      "precoDe": 339,
-      "desconto": 34,
-      "cupom": "DOMINGO30OFF",
-      "enviadoEm": "2026-11-29T18:42:07.155Z"
     }
   ]
 }
