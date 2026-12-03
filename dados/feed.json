@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-03T15:07:10.268Z",
+  "atualizadoEm": "2026-12-03T15:37:10.268Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61605",
+      "loja": "Mercado Livre",
+      "titulo": "Good Girl Carolina Herrera Edp - Perfume Feminino 150ml",
+      "link": "https://meli.la/2KgP2fn",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_874268-MLB93395394714_092025-O.webp",
+      "preco": 519.9,
+      "precoDe": 1145.9,
+      "desconto": 48,
+      "cupom": "EEMELI",
+      "enviadoEm": "2026-12-03T15:29:53.268Z"
+    },
     {
       "id": "61596",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "BF40",
       "enviadoEm": "2026-11-29T19:29:13.855Z"
-    },
-    {
-      "id": "57792",
-      "loja": "Shopee",
-      "titulo": "Suporte Celular Para-brisa Super Fixador Para Painel Carro",
-      "link": "https://s.shopee.com.br/60TYQIOD74",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82623-mlt4ygg1hq84fa_tn",
-      "preco": 27.89,
-      "precoDe": 32.81,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T19:28:39.631Z"
     }
   ]
 }
