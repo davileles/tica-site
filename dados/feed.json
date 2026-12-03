@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-02T22:46:03.345Z",
+  "atualizadoEm": "2026-12-03T03:07:10.254Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61396",
+      "loja": "Amazon",
+      "titulo": "Vinho Rosado Suave Quinta do Morgado, 750ml | Vinho rosado suave com sabor equilibrado e notas frutadas",
+      "link": "https://www.amazon.com.br/dp/B0FC8NCFG1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315K8SEKxUL._SL400_.jpg",
+      "preco": 13.41,
+      "precoDe": 31.3,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-03T03:01:23.060Z"
+    },
     {
       "id": "61331",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 79,
       "cupom": null,
       "enviadoEm": "2026-11-29T15:34:40.441Z"
-    },
-    {
-      "id": "57428",
-      "loja": "Amazon",
-      "titulo": "Personal Fralda Protect E Sec M Hiper, 70 Unidades | Alta absorção, versão protect",
-      "link": "https://www.amazon.com.br/dp/B0B7K738RQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41VhQ4JSbGL._SL400_.jpg",
-      "preco": 44.96,
-      "precoDe": 64.64,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-11-29T15:28:19.469Z"
     }
   ]
 }
