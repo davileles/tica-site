@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T01:07:10.958Z",
+  "atualizadoEm": "2026-12-03T01:37:10.903Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -552,6 +552,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-04T00:23:53.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "TEMGOLDENOVO",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 25,
+      "minimo": 125,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-04T01:11:09.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
