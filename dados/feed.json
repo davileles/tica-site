@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-04T21:04:47.778Z",
+  "atualizadoEm": "2026-12-04T21:06:34.124Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62588",
+      "loja": "Mercado Livre",
+      "titulo": "Top Basic New Horizon Alpha",
+      "link": "https://meli.la/31RdyGb",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_862279-MLB109033193642_032026-O-top-basic-new-horizon-alpha.webp",
+      "preco": 55.9,
+      "precoDe": 79.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T21:05:52.473Z"
+    },
     {
       "id": "62584",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-01T20:15:36.565Z"
-    },
-    {
-      "id": "60135",
-      "loja": "Mercado Livre",
-      "titulo": "O Boticário Boticollection Connexion Desodorante Colônia Masculino 100ml - R$ 66,56",
-      "link": "https://meli.la/1Us7B3Y",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_653956-MLA84554574556_052025-P.webp",
-      "preco": 66.56,
-      "precoDe": 179.9,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T20:12:34.738Z"
     }
   ]
 }
