@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T13:36:35.936Z",
+  "atualizadoEm": "2026-12-04T15:06:35.978Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -265,6 +265,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "CUPOMAPPNATALINO",
+      "loja": "Magazine Luiza",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": null,
+      "maximo": 1000,
+      "limite": null,
+      "observacao": "Cupom válido no app Magalu",
+      "validadeAte": "2026-12-05T15:02:40.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
       "codigo": "CUPOM5000TVSSG",
@@ -1731,6 +1743,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "VFMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 50,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-05T15:00:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1812,18 +1836,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIMAYBELLINE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-04T14:52:30.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2424,18 +2436,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-05T13:00:57.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "V1NH010OFF",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": "R$ 10,00 de desconto em produtos selecionados com compra mínima de R$ 40,00",
-      "validadeAte": "2026-12-04T15:00:14.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
