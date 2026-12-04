@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T15:06:35.978Z",
+  "atualizadoEm": "2026-12-04T15:19:55.203Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1632,6 +1632,18 @@
       "limite": 500,
       "observacao": "Cupons válidos em produtos selecionados",
       "validadeAte": "2026-12-05T13:01:26.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 50,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-04T16:00:31.306Z",
       "url": "https://meli.la/2xystLt"
     },
     {
