@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T16:03:42.815Z",
+  "atualizadoEm": "2026-12-04T16:36:35.926Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -288,18 +288,6 @@
       "limite": null,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-04T18:47:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-05T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1743,18 +1731,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "VFMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-05T15:00:04.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1839,27 +1815,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIK3",
+      "codigo": "SUPER15NATAL",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 399,
-      "maximo": null,
-      "limite": 170,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-05T16:00:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "PROMOTECHCASA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
       "minimo": 199,
       "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-05T02:59:00.000Z",
+      "limite": 40,
+      "observacao": "15% OFF em produtos selecionados, válido a partir de R$ 199 de compra, com limite máximo de desconto de R$ 40",
+      "validadeAte": "2026-12-05T16:30:30.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
