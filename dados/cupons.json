@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T16:36:35.926Z",
+  "atualizadoEm": "2026-12-04T18:06:36.187Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1824,6 +1824,30 @@
       "limite": 40,
       "observacao": "15% OFF em produtos selecionados, válido a partir de R$ 199 de compra, com limite máximo de desconto de R$ 40",
       "validadeAte": "2026-12-05T16:30:30.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "M4MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons com limite de desconto máximo de R$40",
+      "validadeAte": "2026-12-05T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIF6",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons com limite de desconto máximo de R$40",
+      "validadeAte": "2026-12-05T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
