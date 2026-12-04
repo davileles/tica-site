@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-04T19:55:33.302Z",
+  "atualizadoEm": "2026-12-04T20:06:34.008Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62563",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Gentleman Jack Tennessee Whiskey – 1 Litro",
+      "link": "https://www.amazon.com.br/dp/B07D7MC53G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PhNaSm3ZL._SL400_.jpg",
+      "preco": 136.91,
+      "precoDe": 239.9,
+      "desconto": 33,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T20:05:27.531Z"
+    },
+    {
+      "id": "62562",
+      "loja": "Shopee",
+      "titulo": "Máscara de Hidratação Matizadora Vermelha #todecacho Salon Line 500g",
+      "link": "https://s.shopee.com.br/8AYB1D8PZ1",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muxlzi424n441e_tn",
+      "preco": 34.02,
+      "precoDe": 42,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T20:04:46.978Z"
+    },
+    {
+      "id": "62560",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Apple 1L",
+      "link": "https://www.amazon.com.br/dp/B085P94ML6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31iea8JxMdL._SL400_.jpg",
+      "preco": 101.99,
+      "precoDe": 174.9,
+      "desconto": 31,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T20:03:29.171Z"
+    },
+    {
+      "id": "62556",
+      "loja": "Amazon",
+      "titulo": "Salton Espumante Series Brut",
+      "link": "https://www.amazon.com.br/dp/B07XYGV1PV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/217uHQiUrpL._SL400_.jpg",
+      "preco": 18.5,
+      "precoDe": 24.96,
+      "desconto": 13,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T19:57:14.495Z"
+    },
     {
       "id": "62552",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-01T19:10:06.860Z"
-    },
-    {
-      "id": "60093",
-      "loja": "Mercado Livre",
-      "titulo": "Moto Elétrica Infantil Scooter 6V - Tiffany",
-      "link": "https://meli.la/2u33Pfx",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_671309-MLA111396117746_052026-O.webp",
-      "preco": 475.3,
-      "precoDe": 790.9,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T18:58:31.148Z"
-    },
-    {
-      "id": "60092",
-      "loja": "Mercado Livre",
-      "titulo": "Jaqueta Motoqueiro Masculina Texx Ronin X11 Impermeável Full",
-      "link": "https://meli.la/1oSKaFn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_947429-MLB118791955127_102026-O-jaqueta-motoqueiro-masculina-texx-ronin-x11-impermeavel-full.webp",
-      "preco": 274.27,
-      "precoDe": 599,
-      "desconto": 50,
-      "cupom": "RODALIVRE",
-      "enviadoEm": "2026-12-01T18:57:59.221Z"
-    },
-    {
-      "id": "60091",
-      "loja": "Mercado Livre",
-      "titulo": "LEGO City Bonde Praiano Clássico 60506; Divertido conjunto de construção de trens; Presente para crianças e fãs de brinquedos ferroviários; 7+",
-      "link": "https://meli.la/22tNs7c",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_899630-MLA113074934978_072026-O.webp",
-      "preco": 382.24,
-      "precoDe": 599.99,
-      "desconto": 28,
-      "cupom": "MUNDOINFANTIL",
-      "enviadoEm": "2026-12-01T18:56:04.705Z"
-    },
-    {
-      "id": "60089",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Fila Masculino Racer Comet 2 Esportivo Corrida Treino",
-      "link": "https://meli.la/2LeHUMF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685397-MLB118913479289_102026-O-tnis-fila-masculino-racer-comet-2-esportivo-corrida-treino.webp",
-      "preco": 175.94,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "MODODIVA",
-      "enviadoEm": "2026-12-01T18:53:11.104Z"
     }
   ]
 }
