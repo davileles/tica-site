@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-04T23:06:34.193Z",
+  "atualizadoEm": "2026-12-04T23:18:45.328Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62628",
+      "loja": "Amazon",
+      "titulo": "Camisa Masculina New Balance Away Torcedor SPFC 2026, Vermelho/Branco/Preto, P",
+      "link": "https://www.amazon.com.br/dp/B0H6GXJC3Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PWNKfpQXL._SL400_.jpg",
+      "preco": 111.92,
+      "precoDe": 399.99,
+      "desconto": 65,
+      "cupom": "20% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-04T23:08:45.323Z"
+    },
     {
       "id": "62627",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-02T11:03:59.629Z"
-    },
-    {
-      "id": "60245",
-      "loja": "Amazon",
-      "titulo": "Lenço Umedecido Babysec Pacote Economico 192 folhas | Pacote econômico de lenços",
-      "link": "https://www.amazon.com.br/dp/B09S77G7N6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51MSa65GzDL._SL400_.jpg",
-      "preco": 17.99,
-      "precoDe": 29.09,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T11:03:30.851Z"
     }
   ]
 }
