@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-04T19:36:36.026Z",
+  "atualizadoEm": "2026-12-04T20:06:35.990Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "NATALPRIME20",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom exclusivo para Membros Prime",
+      "validadeAte": "2026-12-05T20:00:05.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BF100",
       "loja": "Brinox Shop",
