@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-04T22:06:34.130Z",
+  "atualizadoEm": "2026-12-04T22:18:31.454Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62616",
+      "loja": "Amazon",
+      "titulo": "Mateus Rose Vinho 750Ml",
+      "link": "https://www.amazon.com.br/dp/B001TP8O4E?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31b8B+ow-GL._SL400_.jpg",
+      "preco": 47.56,
+      "precoDe": 65.9,
+      "desconto": 15,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:08:31.450Z"
+    },
     {
       "id": "62615",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-01T21:55:53.177Z"
-    },
-    {
-      "id": "60184",
-      "loja": "Mercado Livre",
-      "titulo": "Forestory Interruptor Inteligente Dimmer Wifi 3 Botão Touch Alexa Touch Tuya Smart Life Alexa Google Home Aligenie Yandex Alice Smart Automação Compatível Wifi 2.4ghz Rf433 Bluetoo",
-      "link": "https://meli.la/2MuvpdT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_734441-MLA115661994928_092026-O.webp",
-      "preco": 50.99,
-      "precoDe": 150,
-      "desconto": 66,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T21:33:43.560Z"
     }
   ]
 }
