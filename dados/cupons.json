@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T21:04:49.852Z",
+  "atualizadoEm": "2026-12-04T22:03:01.574Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cupom exclusivo para Membros Prime",
       "validadeAte": "2026-12-05T20:00:05.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "FERR4MENTA10",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 04/12/2026: citado no post e confirmado na pagina do produto B07B89PJZK (so no app)",
+      "validadeAte": "2026-12-05T22:01:24.006Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
