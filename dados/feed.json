@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-04T00:00:19.954Z",
+  "atualizadoEm": "2026-12-04T11:06:34.003Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "61990",
+      "loja": "Amazon",
+      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
+      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
+      "preco": 275.44,
+      "precoDe": 529.07,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T11:03:48.463Z"
+    },
+    {
+      "id": "61989",
+      "loja": "Mercado Livre",
+      "titulo": "Máscara De Solda Automática Esab Swarm A20 DIN 9-13+ Lente Esab",
+      "link": "https://meli.la/23zRSUF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_902125-MLA99406994150_112025-O.webp",
+      "preco": 319.03,
+      "precoDe": 516.28,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T11:02:07.400Z"
+    },
+    {
+      "id": "61987",
+      "loja": "Shopee",
+      "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+      "link": "https://s.shopee.com.br/9fMyCeLskx",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6_tn",
+      "preco": 41.49,
+      "precoDe": 49.99,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T11:01:34.080Z"
+    },
     {
       "id": "61978",
       "loja": "Amazon",
@@ -1333,18 +1369,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-03T15:05:08.836Z"
-    },
-    {
-      "id": "61593",
-      "loja": "Amazon",
-      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
-      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
-      "preco": 275.44,
-      "precoDe": 529.07,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T15:02:47.695Z"
     },
     {
       "id": "61588",
@@ -5977,30 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-11-30T16:02:36.027Z"
-    },
-    {
-      "id": "58791",
-      "loja": "Shopee",
-      "titulo": "Saída de Maternidade Para Bebê Menina Soneca Laura com Manta - Tamanho P",
-      "link": "https://s.shopee.com.br/6AmzzI0lmZ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mlp2n1iaptl2d1_tn",
-      "preco": 92.8,
-      "precoDe": 128.5,
-      "desconto": 20,
-      "cupom": "4FFN0V3MBR0",
-      "enviadoEm": "2026-11-30T16:01:56.599Z"
-    },
-    {
-      "id": "58788",
-      "loja": "Shopee",
-      "titulo": "Carrinho Organizador Multiuso com Rodinhas 3 Andares para Banheiro Lavanderia Cozinha Compacto 10kg",
-      "link": "https://s.shopee.com.br/1LhkEFo5Yv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mnfulm2phede48_tn",
-      "preco": 79.9,
-      "precoDe": 230.51,
-      "desconto": 61,
-      "cupom": "4FFN0V3MBR0",
-      "enviadoEm": "2026-11-30T15:59:51.464Z"
     }
   ]
 }
