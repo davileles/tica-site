@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-04T19:36:34.008Z",
+  "atualizadoEm": "2026-12-04T19:55:33.302Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62552",
+      "loja": "Amazon",
+      "titulo": "Adidas Pro Invisible - Desodorante Masculino, 150Ml, 1 Unidade | Proteção contra odores, fragrância máscara",
+      "link": "https://www.amazon.com.br/dp/B07FWJVYNF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31SVOXcs+vL._SL400_.jpg",
+      "preco": 11.38,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T19:45:33.298Z"
+    },
+    {
+      "id": "62550",
+      "loja": "Shopee",
+      "titulo": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs  Cores Promoção",
+      "link": "https://s.shopee.com.br/8AYAzlihLG",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e_tn",
+      "preco": 29.89,
+      "precoDe": 53.37,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T19:43:46.433Z"
+    },
     {
       "id": "62547",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "MODODIVA",
       "enviadoEm": "2026-12-01T18:53:11.104Z"
-    },
-    {
-      "id": "60087",
-      "loja": "Shopee",
-      "titulo": "Manta Canelada Casal Premium Soft 2,00x1,80",
-      "link": "https://s.shopee.com.br/7fbpYcgERR",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnlvg1tbda8403_tn",
-      "preco": 33.9,
-      "precoDe": 63.96,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T18:52:00.380Z"
-    },
-    {
-      "id": "60083",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH Conjunto de chaves hexagonais com extremidade esférica métrica de 8 peças - 83520",
-      "link": "https://www.amazon.com.br/dp/B098V1HF47?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/317hgFYv3rL._SL400_.jpg",
-      "preco": 190.61,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T18:50:36.727Z"
     }
   ]
 }
