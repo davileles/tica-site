@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-04T22:55:01.561Z",
+  "atualizadoEm": "2026-12-04T23:06:34.193Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62627",
+      "loja": "Amazon",
+      "titulo": "Samsung Smart TV 50\" Mini LED 4K M75H + Soundbar Samsung HW-B400F",
+      "link": "https://www.amazon.com.br/dp/B0HG4QGX3Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/411UDWFNmSL._SL400_.jpg",
+      "preco": 2300.57,
+      "precoDe": 3038.44,
+      "desconto": 11,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:59:37.904Z"
+    },
+    {
+      "id": "62626",
+      "loja": "Amazon",
+      "titulo": "Concha y Toro Trivento Reserve White Malbec 750ml | Argentino",
+      "link": "https://www.amazon.com.br/dp/B0B15HBPGV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31OCmgt4EwL._SL400_.jpg",
+      "preco": 40.71,
+      "precoDe": 79.9,
+      "desconto": 40,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:56:03.559Z"
+    },
     {
       "id": "62625",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-02T11:03:30.851Z"
-    },
-    {
-      "id": "60238",
-      "loja": "Shopee",
-      "titulo": "1/2/3/4  Peças Mini Máquina Seladora Recarregável Para Embalagens Plásticas - Selagem Rápida/ Alta Qualidade/ Promoção",
-      "link": "https://s.shopee.com.br/5AuVeauYFo",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mmr759zcedj476_tn",
-      "preco": 11.99,
-      "precoDe": 26.07,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T11:01:36.533Z"
-    },
-    {
-      "id": "60202",
-      "loja": "Mercado Livre",
-      "titulo": "Top Calvin Klein Regata Fitness Cotton Conforto Original Preto Liso M - R$ 49,99",
-      "link": "https://meli.la/2XwaLbV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_841514-MLB113300671208_072026-P.webp",
-      "preco": 49.99,
-      "precoDe": 109.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T02:51:36.206Z"
     }
   ]
 }
