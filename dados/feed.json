@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-04T15:36:34.005Z",
+  "atualizadoEm": "2026-12-04T16:03:40.763Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62336",
+      "loja": "Amazon",
+      "titulo": "Regata Feminina New Balance Infinity Propel, Off White Angora, P",
+      "link": "https://www.amazon.com.br/dp/B0H6QQ7RLY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31voSJ020BL._SL400_.jpg",
+      "preco": 89.9,
+      "precoDe": 129.99,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T15:53:40.760Z"
+    },
+    {
+      "id": "62335",
+      "loja": "Mercado Livre",
+      "titulo": "Guarda Roupa Casal 6 Portas Easy Slim Com Espelho E Pés Amêndoa/Off white - R$ 692,92",
+      "link": "https://meli.la/1wYRrcn",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_854967-MLA118064137751_092026-P.webp",
+      "preco": 692.92,
+      "precoDe": 1607,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T15:52:16.103Z"
+    },
+    {
+      "id": "62331",
+      "loja": "Shopee",
+      "titulo": "Caminha Cama Pet com Fundo impermeável com Zíper para Cão Gato Grande, Médio e Pequeno",
+      "link": "https://s.shopee.com.br/W8jbU8H31",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk3niuyi7s3kd3_tn",
+      "preco": 58,
+      "precoDe": 90.63,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T15:48:03.477Z"
+    },
     {
       "id": "62322",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 75,
       "cupom": null,
       "enviadoEm": "2026-12-01T12:47:41.785Z"
-    },
-    {
-      "id": "59757",
-      "loja": "Shopee",
-      "titulo": "Kit 10 Pares Meias Lupo Sport Cano Invisível Algodão Soquete Sapatilha Unissex Original Confortável",
-      "link": "https://s.shopee.com.br/1BOLPOQjhN",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mq6aqvo690cje6_tn",
-      "preco": 81.99,
-      "precoDe": 136.65,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T12:43:51.924Z"
-    },
-    {
-      "id": "59751",
-      "loja": "Mercado Livre",
-      "titulo": "Smart TV Hisense HI-QLED 4K 85&quot; polegadas com Processador AI, Dolby Atmos e Compatibilidade Alexa -85Q6QVV - R$ 5.489",
-      "link": "https://meli.la/1pmDCaG",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_710174-MLA117706647229_092026-P.webp",
-      "preco": 5489,
-      "precoDe": 8499,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T12:39:37.864Z"
-    },
-    {
-      "id": "59750",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Honey 375mL",
-      "link": "https://www.amazon.com.br/dp/B09MJFYXCK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KcV3upjSL._SL400_.jpg",
-      "preco": 51.78,
-      "precoDe": 69.9,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T12:37:58.757Z"
     }
   ]
 }
