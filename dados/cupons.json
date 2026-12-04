@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T03:06:34.471Z",
+  "atualizadoEm": "2026-12-04T12:06:35.872Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -291,6 +291,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIQJ",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-05T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -303,15 +315,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "IKMELI",
+      "codigo": "6OMELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
       "minimo": 399,
       "maximo": null,
       "limite": null,
-      "observacao": "Indisponível para a conta TSP segundo o ML: SOLD_OUT_USER: Você já usou este cupom.",
-      "validadeAte": "2026-12-04T12:00:01.000Z",
+      "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-05T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -924,6 +936,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-04T13:30:48.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PEGUEISEU30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2026-12-05T12:00:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1743,6 +1767,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "WJMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-05T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1824,6 +1860,18 @@
       "limite": 40,
       "observacao": "Válido em selecionados conforme lista fornecida",
       "validadeAte": "2026-12-04T14:52:30.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PROMOTECHCASA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-05T12:00:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
