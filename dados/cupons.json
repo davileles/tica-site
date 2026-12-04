@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T18:06:36.187Z",
+  "atualizadoEm": "2026-12-04T18:36:35.772Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1815,6 +1815,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "AUTOEFERAMENTAS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Código inexistente segundo o ML (reverificação pela extensão)",
+      "validadeAte": "2026-12-06T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "SUPER15NATAL",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1848,6 +1860,18 @@
       "limite": 40,
       "observacao": "Cupons com limite de desconto máximo de R$40",
       "validadeAte": "2026-12-05T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SUPERMERCADO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-06T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
