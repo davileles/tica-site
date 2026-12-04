@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-04T22:02:59.799Z",
+  "atualizadoEm": "2026-12-04T22:06:34.130Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62615",
+      "loja": "Mercado Livre",
+      "titulo": "Poltrona Puff Sofá Inflável Aveludado Portátil",
+      "link": "https://meli.la/1Jy1Wd2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983102-MLB116585376128_092026-O.webp",
+      "preco": 56,
+      "precoDe": 108,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T22:06:13.823Z"
+    },
+    {
+      "id": "62614",
+      "loja": "Amazon",
+      "titulo": "Impressora multifuncional colorida HP DeskJet Ink Advantage 2975 (AJ4Y4A)",
+      "link": "https://www.amazon.com.br/dp/B0G491Z8QR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31MUkJ9kGrL._SL400_.jpg",
+      "preco": 309.84999999999997,
+      "precoDe": 499,
+      "desconto": 27,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:04:54.150Z"
+    },
     {
       "id": "62610",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 66,
       "cupom": null,
       "enviadoEm": "2026-12-01T21:33:43.560Z"
-    },
-    {
-      "id": "60180",
-      "loja": "Amazon",
-      "titulo": "Assento de Elevação para Carro Cosco Kids Clippy, até 36kg, Preto",
-      "link": "https://www.amazon.com.br/dp/B0B9CK86RM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31CZOF7VE0L._SL400_.jpg",
-      "preco": 38.9,
-      "precoDe": 59.9,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T21:28:54.991Z"
-    },
-    {
-      "id": "60177",
-      "loja": "Shopee",
-      "titulo": "Termômetro De Testa Infravermelha Digital",
-      "link": "https://s.shopee.com.br/2gD9lvVTsY",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571_tn",
-      "preco": 24.88,
-      "precoDe": 118.48,
-      "desconto": 79,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T21:26:32.586Z"
     }
   ]
 }
