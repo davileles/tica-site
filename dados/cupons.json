@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T12:06:35.872Z",
+  "atualizadoEm": "2026-12-04T12:36:35.895Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -279,18 +279,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "TVMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 200,
-      "minimo": 1599,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-04T16:30:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIQJ",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -300,18 +288,6 @@
       "limite": null,
       "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
       "validadeAte": "2026-12-05T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 399,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-05T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1659,6 +1635,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-05T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "SHOWDEPROMO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1871,7 +1859,7 @@
       "maximo": null,
       "limite": 150,
       "observacao": null,
-      "validadeAte": "2026-12-05T12:00:13.000Z",
+      "validadeAte": "2026-12-05T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
