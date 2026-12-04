@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-04T22:18:31.454Z",
+  "atualizadoEm": "2026-12-04T22:32:36.544Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62622",
+      "loja": "Amazon",
+      "titulo": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "link": "https://www.amazon.com.br/dp/B07DTN9W36?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ocp6S8YGL._SL400_.jpg",
+      "preco": 20.6,
+      "precoDe": 39.99,
+      "desconto": 39,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:22:36.540Z"
+    },
+    {
+      "id": "62621",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Piso Teto Convencional Hitachi 34000 Btus Frio Aircore 500 220v Monofásico",
+      "link": "https://www.amazon.com.br/dp/B0DXK54FCR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31cwiu4d4iL._SL400_.jpg",
+      "preco": 4715.29,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:21:10.350Z"
+    },
     {
       "id": "62616",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 19,
       "cupom": null,
       "enviadoEm": "2026-12-02T02:47:11.205Z"
-    },
-    {
-      "id": "60191",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Gkd Leg Grossa Cintura Alta Zero Transparência",
-      "link": "https://meli.la/2ZFvXtP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_679873-MLB108423104343_032026-O-calca-legging-gkd-leg-grossa-cintura-alta-zero-transparncia.webp",
-      "preco": 32.56,
-      "precoDe": 59.99,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T22:16:10.701Z"
-    },
-    {
-      "id": "60187",
-      "loja": "Amazon",
-      "titulo": "Fone de ouvido sem fio Lenovo E310",
-      "link": "https://www.amazon.com.br/dp/B0DJH3FC1V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21A9esnjGYL._SL400_.jpg",
-      "preco": 109,
-      "precoDe": 149,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-01T21:55:53.177Z"
     }
   ]
 }
