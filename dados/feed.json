@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-04T22:32:36.544Z",
+  "atualizadoEm": "2026-12-04T22:55:01.561Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62625",
+      "loja": "Mercado Livre",
+      "titulo": "Piso Vinílico Autocolante Amadeirado Régua M² Tubrax Angelim",
+      "link": "https://meli.la/1BvccyE",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_856742-MLB117564574678_102026-O.webp",
+      "preco": 46.9,
+      "precoDe": 99.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T22:45:01.556Z"
+    },
+    {
+      "id": "62624",
+      "loja": "Amazon",
+      "titulo": "Máscara Capilar Morte Súbita 15 Anos 950g - Lola from Rio | Tratamento intensivo para fios – 950g",
+      "link": "https://www.amazon.com.br/dp/B0H6GJ48BP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41uO+7KNRhL._SL400_.jpg",
+      "preco": 39.08,
+      "precoDe": 99,
+      "desconto": 54,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T22:38:51.110Z"
+    },
     {
       "id": "62622",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 55,
       "cupom": null,
       "enviadoEm": "2026-12-02T02:51:36.206Z"
-    },
-    {
-      "id": "60201",
-      "loja": "Shopee",
-      "titulo": "Pano De Chão Extra Grande - 50x80cm Fechado / 100x80cm Aberto Alta Qualidade - Neves - Kit Com 12un",
-      "link": "https://s.shopee.com.br/70M9I7yh3C",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-msvjoehff66d9b_tn",
-      "preco": 60.99,
-      "precoDe": 75.6,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T02:48:38.638Z"
-    },
-    {
-      "id": "60200",
-      "loja": "Mercado Livre",
-      "titulo": "Mangueira De Jardim 30m Metros Reforçada Trançada Não Dobra - R$ 54,99",
-      "link": "https://meli.la/25LUYGa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945367-MLB119408210406_112026-P.webp",
-      "preco": 54.99,
-      "precoDe": 67.9,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T02:47:11.205Z"
     }
   ]
 }
