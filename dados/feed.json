@@ -1,7 +1,127 @@
 {
-  "atualizadoEm": "2026-12-04T13:06:34.002Z",
+  "atualizadoEm": "2026-12-04T13:36:34.002Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62200",
+      "loja": "Amazon",
+      "titulo": "Tênis Olympikus Corre Grafeno 3",
+      "link": "https://www.amazon.com.br/dp/B0F8CSF81F?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31kMvrpWHuL._SL400_.jpg",
+      "preco": 365.40999999999997,
+      "precoDe": 549.99,
+      "desconto": 22,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T13:36:07.782Z"
+    },
+    {
+      "id": "62199",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Furadeira 21v 2 Baterias Acessórios E Maleta",
+      "link": "https://meli.la/1g3SDcj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_964433-MLB121160865937_112026-O.webp",
+      "preco": 78.99,
+      "precoDe": 249.99,
+      "desconto": 68,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T13:34:48.169Z"
+    },
+    {
+      "id": "62197",
+      "loja": "Mercado Livre",
+      "titulo": "Smart Tv Aoc 32  Led Hd 32s5155/78g Roku Wifi Hdmi Dolby",
+      "link": "https://meli.la/1qMxcte",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_889703-MLA95830616507_102025-O.webp",
+      "preco": 771,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PROMOTECHCASA",
+      "enviadoEm": "2026-12-04T13:33:32.856Z"
+    },
+    {
+      "id": "62194",
+      "loja": "Amazon",
+      "titulo": "Buba Kit Cuidados Com Estojo Verde",
+      "link": "https://www.amazon.com.br/dp/B0BZFDTWB7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41dJ4m94-BL._SL400_.jpg",
+      "preco": 42.47,
+      "precoDe": 99.9,
+      "desconto": 50,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T13:25:19.667Z"
+    },
+    {
+      "id": "62193",
+      "loja": "Amazon",
+      "titulo": "VANQUISH Alicate de corte lateral 3165",
+      "link": "https://www.amazon.com.br/dp/B0CFDK9H4B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41E0bhbEDnL._SL400_.jpg",
+      "preco": 77.25,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T13:24:53.137Z"
+    },
+    {
+      "id": "62192",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 15 Arandelas Slim 2 Focos Parede Muro Interna Externa",
+      "link": "https://meli.la/1Pp58ky",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_982858-MLB122335625463_112026-O.webp",
+      "preco": 265.2,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "APROVEITA22",
+      "enviadoEm": "2026-12-04T13:20:56.923Z"
+    },
+    {
+      "id": "62191",
+      "loja": "Amazon",
+      "titulo": "Hemmer Ketchup Tradicional Bisnaga 1kg",
+      "link": "https://www.amazon.com.br/dp/B07XPCK5H5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31hdkAsmYiL._SL400_.jpg",
+      "preco": 10.120000000000001,
+      "precoDe": 21.69,
+      "desconto": 45,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-04T13:19:42.639Z"
+    },
+    {
+      "id": "62185",
+      "loja": "Shopee",
+      "titulo": "Balança Digital De Vidro até 180Kg Portátil Corporal",
+      "link": "https://s.shopee.com.br/W8jQoyEpm",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mr092rpnk5j87a_tn",
+      "preco": 31.9,
+      "precoDe": 55.96,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T13:13:22.671Z"
+    },
+    {
+      "id": "62184",
+      "loja": "Mercado Livre",
+      "titulo": "Chave Catraca 19 Em 1 Com 8 Bits Duplos Sata - St09350 - R$ 167",
+      "link": "https://meli.la/2dJdJ1j",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_974798-MLB99715683669_112025-P.webp",
+      "preco": 167,
+      "precoDe": 197.27,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-04T13:11:50.403Z"
+    },
+    {
+      "id": "62182",
+      "loja": "Mercado Livre",
+      "titulo": "Tablet Positivo Vision TAB 7 - Processador Octa-Core 3GB RAM 64GB Armazenamento Tela 7” IPS Bateria 3100mAh, Android 14 Go, Wi-fi - Preto - R$ 434,13",
+      "link": "https://meli.la/2jiEV8x",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_656533-MLA111594960631_052026-P.webp",
+      "preco": 394.13,
+      "precoDe": 699,
+      "desconto": 38,
+      "cupom": "6OMELI",
+      "enviadoEm": "2026-12-04T13:09:55.494Z"
+    },
     {
       "id": "62175",
       "loja": "Amazon",
@@ -97,18 +217,6 @@
       "desconto": 13,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-04T12:41:30.701Z"
-    },
-    {
-      "id": "62139",
-      "loja": "Amazon",
-      "titulo": "VANQUISH Alicate de corte lateral 3165",
-      "link": "https://www.amazon.com.br/dp/B0CFDK9H4B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41E0bhbEDnL._SL400_.jpg",
-      "preco": 77.25,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T12:37:56.381Z"
     },
     {
       "id": "62131",
@@ -5893,114 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-11-30T19:15:31.744Z"
-    },
-    {
-      "id": "59154",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto 6 Xic Pires Ryo Maresia Off White Marrom 220ml Oxford - R$ 115,80",
-      "link": "https://meli.la/2eKue9a",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_743659-MLA95659472992_102025-P.webp",
-      "preco": 115.8,
-      "precoDe": 183.38,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T19:04:34.736Z"
-    },
-    {
-      "id": "59139",
-      "loja": "Amazon",
-      "titulo": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "link": "https://www.amazon.com.br/dp/B07D5LZZCC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41aRvYjm3DL._SL400_.jpg",
-      "preco": 26,
-      "precoDe": 46.01,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:58:57.570Z"
-    },
-    {
-      "id": "59133",
-      "loja": "Shopee",
-      "titulo": "Rodo de Silicone Cabo 100CM/140CM Para Limpeza de Piso Vidros Com Gancho Secos e Molhados Uso Duplo Vassoura Mágica",
-      "link": "https://s.shopee.com.br/5AuSzGdHJJ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h8-meyidaptp5agca_tn",
-      "preco": 19.9,
-      "precoDe": 42.34,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:54:08.163Z"
-    },
-    {
-      "id": "59110",
-      "loja": "Mercado Livre",
-      "titulo": "Chave Impacto 3/4 1626nm M18 Fuel Onekey Milwaukee 2864-259",
-      "link": "https://meli.la/1ffRqnm",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_830249-MLB121031062283_112026-O.webp",
-      "preco": 6365.61,
-      "precoDe": 9589,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:41:58.114Z"
-    },
-    {
-      "id": "59093",
-      "loja": "Shopee",
-      "titulo": "Ring Light Anel de Luz LED 10 Polegadas com Tripé 2,1m Suporte Celular Iluminador TikTok YouTube",
-      "link": "https://s.shopee.com.br/20xRBw9dYA",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-moy38cnzq0hv41_tn",
-      "preco": 46.99,
-      "precoDe": 79.64,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:32:59.142Z"
-    },
-    {
-      "id": "59072",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Parafusadeira Df330d Impacto Td090d Original Makita",
-      "link": "https://meli.la/1YG3LRh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_971205-MLB104020510484_012026-O.webp",
-      "preco": 1001.65,
-      "precoDe": 1358.33,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:21:53.893Z"
-    },
-    {
-      "id": "59068",
-      "loja": "Amazon",
-      "titulo": "Personal Fralda Baby Premium Pants G, 62 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0BGMD5LGF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hE5VBrwRL._SL400_.jpg",
-      "preco": 65.07,
-      "precoDe": 116.89,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:19:23.630Z"
-    },
-    {
-      "id": "59067",
-      "loja": "Amazon",
-      "titulo": "Fralda Infantil Personal Baby Protect e Sec M Mega 9x40pads Leve 40 pague 38 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0BDT2JD8T?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41DupqCSKGL._SL400_.jpg",
-      "preco": 25,
-      "precoDe": 36.96,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-11-30T18:18:54.050Z"
-    },
-    {
-      "id": "59064",
-      "loja": "Mercado Livre",
-      "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED/Bluetooth, bateria durável, Compatível com PC/PS4/PS5/Nintendo Switch/Smartphone - Preto - R$ 313,15",
-      "link": "https://meli.la/2gyrAwR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687399-MLA107906656863_032026-P.webp",
-      "preco": 266.17999999999995,
-      "precoDe": 449.9,
-      "desconto": 30,
-      "cupom": "7HCMELI",
-      "enviadoEm": "2026-11-30T18:16:57.819Z"
     }
   ]
 }
