@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T11:07:32.474Z",
+  "atualizadoEm": "2026-12-05T12:04:39.959Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -327,27 +327,15 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "MELIQJ",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
-      "validadeAte": "2026-12-05T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "6OMELI",
+      "codigo": "MELI2E",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
       "minimo": 399,
       "maximo": null,
       "limite": null,
-      "observacao": "Três cupons distintos para Mercado Livre com valores mínimos de compra",
-      "validadeAte": "2026-12-05T12:00:01.000Z",
+      "observacao": null,
+      "validadeAte": "2026-12-06T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -936,18 +924,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "PEGUEISEU30",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-05T12:00:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1599,6 +1575,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "VOLTAAQUI25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2026-12-06T12:01:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1920,6 +1908,42 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-06T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIAP",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 500,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-06T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIXV",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-06T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LARCONECTADO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-06T12:01:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
