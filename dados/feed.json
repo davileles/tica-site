@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-05T21:07:30.715Z",
+  "atualizadoEm": "2026-12-05T21:37:30.719Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62970",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Furadeira The Black Tools Profissional TB12A + Kit Jogo De Ferramentas Completo 122 Peças Com Maleta",
+      "link": "https://meli.la/2aXPSQC",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_943456-MLA122284076055_112026-O.webp",
+      "preco": 148,
+      "precoDe": 289.9,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T21:31:23.780Z"
+    },
+    {
+      "id": "62969",
+      "loja": "Amazon",
+      "titulo": "Kit de brocas Wiha 79242, com 11 peças (T5-T30), verde/branco",
+      "link": "https://www.amazon.com.br/dp/B001US4RMI?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31+lE-cGWdL._SL400_.jpg",
+      "preco": 113.1,
+      "precoDe": 141.47,
+      "desconto": 6,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T21:21:35.716Z"
+    },
     {
       "id": "62965",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 16,
       "cupom": null,
       "enviadoEm": "2026-12-03T18:15:00.160Z"
-    },
-    {
-      "id": "61812",
-      "loja": "Shopee",
-      "titulo": "Cesto Organizador de Brinquedos e Roupas infantil Menino Menina Algodão Varias Estampas 35Cm",
-      "link": "https://s.shopee.com.br/AKcdsbGp4Y",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mtrnomd76warb1_tn",
-      "preco": 59.43,
-      "precoDe": 104.26,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:13:39.947Z"
-    },
-    {
-      "id": "61811",
-      "loja": "Shopee",
-      "titulo": "Cápsula Nespresso Chocolate Cappuccino Cacau Café Italle 30 Capsulas",
-      "link": "https://s.shopee.com.br/5fqoJv694O",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m18gyik2bp7k43_tn",
-      "preco": 43.53,
-      "precoDe": 80.61,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:12:18.124Z"
     }
   ]
 }
