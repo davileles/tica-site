@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-05T22:01:21.928Z",
+  "atualizadoEm": "2026-12-05T22:35:52.083Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62978",
+      "loja": "Amazon",
+      "titulo": "Carlos I Brandy de Jerez Solera Gran Reserva Super Premium 700ml",
+      "link": "https://www.amazon.com.br/dp/B004JV7QX0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Opgy-In-L._SL400_.jpg",
+      "preco": 161.65,
+      "precoDe": 287,
+      "desconto": 34,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T22:25:52.080Z"
+    },
+    {
+      "id": "62977",
+      "loja": "Amazon",
+      "titulo": "Malibu, Rum Sabor Coco - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07XRTY3NH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31go+A3kj9L._SL400_.jpg",
+      "preco": 48.44,
+      "precoDe": 83,
+      "desconto": 31,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T22:22:25.885Z"
+    },
     {
       "id": "62972",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-03T18:21:43.962Z"
-    },
-    {
-      "id": "61816",
-      "loja": "Shopee",
-      "titulo": "Escorregador Infantil Inflável 4,88m – H2OGO Bestway – Água, Risada e Curtição",
-      "link": "https://s.shopee.com.br/6L6V7ipCaq",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyl-mdhk7pxfh2w419_tn",
-      "preco": 149.99,
-      "precoDe": 223.87,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:19:29.875Z"
-    },
-    {
-      "id": "61814",
-      "loja": "Shopee",
-      "titulo": "Mesa Infantil de Atividades Patrulha Canina para Desenhar e Colorir com 15 Papel e Lápis de Cor",
-      "link": "https://s.shopee.com.br/7Kz2JQFMPU",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m8-mvrgh8q0ucqo6a_tn",
-      "preco": 79.9,
-      "precoDe": 89.78,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:17:32.270Z"
     }
   ]
 }
