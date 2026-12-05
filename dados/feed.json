@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-05T22:35:52.083Z",
+  "atualizadoEm": "2026-12-05T22:53:52.992Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62987",
+      "loja": "Amazon",
+      "titulo": "Vodka Absolut Tabasco 750ml",
+      "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31NnJstSriL._SL400_.jpg",
+      "preco": 59.489999999999995,
+      "precoDe": 117.9,
+      "desconto": 41,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T22:43:52.988Z"
+    },
+    {
+      "id": "62985",
+      "loja": "Amazon",
+      "titulo": "Vodka Absolut Vanilia - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B0058GVP9Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31JRbcu-JyL._SL400_.jpg",
+      "preco": 58.809999999999995,
+      "precoDe": 117.9,
+      "desconto": 41,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T22:43:19.884Z"
+    },
     {
       "id": "62978",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 73,
       "cupom": null,
       "enviadoEm": "2026-12-03T18:32:29.930Z"
-    },
-    {
-      "id": "61830",
-      "loja": "Shopee",
-      "titulo": "Organizador Giratório 360 Multiuso Para Cozinha Molhos Geladeira Armário Mesa Bar Restaurante Cosméticos Perfume",
-      "link": "https://s.shopee.com.br/AUw45mu2XK",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824iw-mpdxnwyjrf2mde_tn",
-      "preco": 32.9,
-      "precoDe": 35,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:25:31.932Z"
-    },
-    {
-      "id": "61818",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo Chaves Combinadas Kit 12 Peças Gedore Robust 06 A 22mm",
-      "link": "https://meli.la/2rTVobq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_755559-MLB101297595982_122025-O.webp",
-      "preco": 118.9,
-      "precoDe": 149.9,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:21:43.962Z"
     }
   ]
 }
