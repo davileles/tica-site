@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T14:37:32.478Z",
+  "atualizadoEm": "2026-12-05T15:07:32.397Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -315,18 +315,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
     },
     {
-      "codigo": "CUPOMAPPNATALINO",
-      "loja": "Magazine Luiza",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": null,
-      "maximo": 1000,
-      "limite": null,
-      "observacao": "Cupom válido no app Magalu",
-      "validadeAte": "2026-12-05T15:02:40.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -348,6 +336,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-06T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIH3",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 129,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-06T15:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
