@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2026-12-05T20:07:30.714Z",
+  "atualizadoEm": "2026-12-05T20:37:30.714Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62951",
+      "loja": "Shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "link": "https://s.shopee.com.br/9pgQdGfyT2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397_tn",
+      "preco": 39.8,
+      "precoDe": 147.41,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T20:35:23.335Z"
+    },
+    {
+      "id": "62950",
+      "loja": "Amazon",
+      "titulo": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2, Anti Tártaro, Contra Sensibilidade, 90g cada",
+      "link": "https://www.amazon.com.br/dp/B09J1WPYSB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41AL80JrYGL._SL400_.jpg",
+      "preco": 22.01,
+      "precoDe": 36.9,
+      "desconto": 30,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T20:31:48.191Z"
+    },
+    {
+      "id": "62949",
+      "loja": "Mercado Livre",
+      "titulo": "Baba Eletronica Visão Noturna Vb603 Video Voz Camera S/ Fio Cor Branco 127/220v - R$ 196,57",
+      "link": "https://meli.la/2o22T1F",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_826486-MLA112994427279_062026-P.webp",
+      "preco": 167.07999999999998,
+      "precoDe": 289.08,
+      "desconto": 32,
+      "cupom": "MELI7A",
+      "enviadoEm": "2026-12-05T20:25:00.146Z"
+    },
+    {
+      "id": "62948",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 10 Calcinhas Tanga Sem Costura Corte Laser Sensitiv",
+      "link": "https://meli.la/2tHA5ys",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983555-MLB120813059568_112026-O-kit-10-calcinhas-tanga-sem-costura-corte-laser-sensitiv.webp",
+      "preco": 49.57,
+      "precoDe": 89.95,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T20:23:37.886Z"
+    },
+    {
+      "id": "62947",
+      "loja": "Shopee",
+      "titulo": "Shampoo SOS Cachos Kids Super Óleos 300ml",
+      "link": "https://s.shopee.com.br/8fUTDgL7BB",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-msbvvyd3tdds66_tn",
+      "preco": 18.9,
+      "precoDe": 23.05,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T20:14:29.672Z"
+    },
+    {
+      "id": "62945",
+      "loja": "Amazon",
+      "titulo": "Kit 5 Pacotes Café Especial em Grãos Coffee++ Variedades: Chapada de Minas, Sul de Minas, Cerrado Mineiro, Arara e Clássico - 100% Arábica (5x250g)",
+      "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51OsxFzQxoL._SL400_.jpg",
+      "preco": 87.35000000000001,
+      "precoDe": 129.9,
+      "desconto": 21,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T20:10:39.538Z"
+    },
     {
       "id": "62944",
       "loja": "Amazon",
@@ -5631,18 +5703,6 @@
       "enviadoEm": "2026-12-03T19:06:37.294Z"
     },
     {
-      "id": "61860",
-      "loja": "Amazon",
-      "titulo": "Kit 5 Pacotes Café Especial em Grãos Coffee++ Variedades: Chapada de Minas, Sul de Minas, Cerrado Mineiro, Arara e Clássico - 100% Arábica (5x250g)",
-      "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51OsxFzQxoL._SL400_.jpg",
-      "preco": 108.17,
-      "precoDe": 129.9,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:03:42.547Z"
-    },
-    {
       "id": "61854",
       "loja": "Amazon",
       "titulo": "Ibimboo Kit Cortador Tesoura Branco",
@@ -5941,66 +6001,6 @@
       "desconto": 10,
       "cupom": null,
       "enviadoEm": "2026-12-03T17:47:39.795Z"
-    },
-    {
-      "id": "61775",
-      "loja": "Shopee",
-      "titulo": "Kit Berço Trançado Urso Teddy Azul – 11 Peças | Padrão Americano",
-      "link": "https://s.shopee.com.br/4fyH6KES9u",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuj-mkjq5fmg0xz70c_tn",
-      "preco": 134.9,
-      "precoDe": 267.07,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T17:45:38.413Z"
-    },
-    {
-      "id": "61774",
-      "loja": "Shopee",
-      "titulo": "Camiseta Natal Em Família Adulto E Infantil Monte seu Kit Envio Imediato Fim de Ano Natalina Pai Mãe Filhos",
-      "link": "https://s.shopee.com.br/20xVvINVQ6",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mv0ney0qfi808e_tn",
-      "preco": 27.96,
-      "precoDe": 69.9,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T17:43:49.649Z"
-    },
-    {
-      "id": "61758",
-      "loja": "Amazon",
-      "titulo": "VERSACE 741007 Eros Flame - Perfume Masculino, Eau de Parfum, 30 Ml",
-      "link": "https://www.amazon.com.br/dp/B07K2D9FWW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51bmMqUuj6L._SL400_.jpg",
-      "preco": 283.9,
-      "precoDe": 311.25,
-      "desconto": 9,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T17:25:10.303Z"
-    },
-    {
-      "id": "61757",
-      "loja": "Shopee",
-      "titulo": "Kit Hidratação Pele de Porcelana + Olhos de Gueixa +  Pele Plena Kokeshi",
-      "link": "https://s.shopee.com.br/70MBr3igWa",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqbxypplxc0055_tn",
-      "preco": 55.35,
-      "precoDe": 86.48,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T17:23:10.316Z"
-    },
-    {
-      "id": "61756",
-      "loja": "Mercado Livre",
-      "titulo": "Bolsa Para Ferramentas 14 Bolsos 16 Ingco Htbg281628",
-      "link": "https://meli.la/1Zq91Ry",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_872062-MLA107955216562_032026-O.webp",
-      "preco": 105.61,
-      "precoDe": 150.08,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T17:21:50.719Z"
     }
   ]
 }
