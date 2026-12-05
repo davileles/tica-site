@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T03:07:31.208Z",
+  "atualizadoEm": "2026-12-05T11:07:32.474Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1507,7 +1507,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
@@ -1774,7 +1774,7 @@
       "minimo": 119,
       "maximo": null,
       "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-06T03:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
