@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T12:04:39.959Z",
+  "atualizadoEm": "2026-12-05T12:37:32.737Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -325,6 +325,18 @@
       "observacao": "Cupom válido no app Magalu",
       "validadeAte": "2026-12-05T15:02:40.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-07T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "MELI2E",
@@ -1851,18 +1863,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "AUTOEFERAMENTAS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 159,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Código inexistente segundo o ML (reverificação pela extensão)",
-      "validadeAte": "2026-12-06T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "SUPER15NATAL",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1872,42 +1872,6 @@
       "limite": 40,
       "observacao": "15% OFF em produtos selecionados, válido a partir de R$ 199 de compra, com limite máximo de desconto de R$ 40",
       "validadeAte": "2026-12-05T16:30:30.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "M4MELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 159,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Cupons com limite de desconto máximo de R$40",
-      "validadeAte": "2026-12-05T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIF6",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Cupons com limite de desconto máximo de R$40",
-      "validadeAte": "2026-12-05T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SUPERMERCADO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-06T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
