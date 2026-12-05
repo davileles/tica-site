@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-05T15:37:30.712Z",
+  "atualizadoEm": "2026-12-05T15:48:17.285Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62825",
+      "loja": "Amazon",
+      "titulo": "Cachaça de Jambu - Jambuzera 500ml",
+      "link": "https://www.amazon.com.br/dp/B08HT16FKW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315VDU3RSWL._SL400_.jpg",
+      "preco": 45.13,
+      "precoDe": 89.67,
+      "desconto": 41,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T15:38:17.282Z"
+    },
+    {
+      "id": "62823",
+      "loja": "Shopee",
+      "titulo": "2026 Novo Q71 Fones de ouvido Bluetooth sem fio OWS fones de ouvido esportivos com clipe",
+      "link": "https://s.shopee.com.br/1gKiZo8qVw",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zub-mkkp8o2qrxfl50_tn",
+      "preco": 42.8,
+      "precoDe": 147.59,
+      "desconto": 71,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T15:37:39.434Z"
+    },
     {
       "id": "62822",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "CASAMELI",
       "enviadoEm": "2026-12-03T12:10:38.747Z"
-    },
-    {
-      "id": "61443",
-      "loja": "Shopee",
-      "titulo": "Arranhador Adesivo Premium:  Sofá, Cama e Móveis Para Gato - Protetor Pet",
-      "link": "https://s.shopee.com.br/30q2jxWblC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116_tn",
-      "preco": 17.8,
-      "precoDe": 22.82,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T12:06:17.560Z"
-    },
-    {
-      "id": "61432",
-      "loja": "Amazon",
-      "titulo": "Sabonete Líquido Johnson's Baby, Glicerina e Camomila, 180ml | Livre de Parabenos e Sulfatos, Dermatologicamente Testado, Fórmula Suave",
-      "link": "https://www.amazon.com.br/dp/B0D6C272X7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41w4THGWD6L._SL400_.jpg",
-      "preco": 10.92,
-      "precoDe": 18.79,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T11:54:23.472Z"
     }
   ]
 }
