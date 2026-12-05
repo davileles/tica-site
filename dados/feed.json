@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-05T11:37:30.710Z",
+  "atualizadoEm": "2026-12-05T12:04:38.315Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62683",
+      "loja": "Amazon",
+      "titulo": "Tênis Star Bebê Mania Casual Conforto Branco (Branco, BR, Bebê, Numérico, 16)",
+      "link": "https://www.amazon.com.br/dp/B0D6TGX4CY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41K+VCNykXL._SL400_.jpg",
+      "preco": 22.86,
+      "precoDe": 39.9,
+      "desconto": 33,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T11:54:38.312Z"
+    },
+    {
+      "id": "62682",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Chinelos Estampados Polo Wear - R$ 59,99",
+      "link": "https://meli.la/151uxvu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
+      "preco": 59.99,
+      "precoDe": 99.99,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T11:54:04.069Z"
+    },
+    {
+      "id": "62678",
+      "loja": "Amazon",
+      "titulo": "Aparelho de Depilação para Área Íntima Gillette Venus, 1 Unidade | Para Mulheres",
+      "link": "https://www.amazon.com.br/dp/B0BZCGQSDZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41iCH0fcqaL._SL400_.jpg",
+      "preco": 23.8,
+      "precoDe": 44.35,
+      "desconto": 37,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T11:51:05.786Z"
+    },
+    {
+      "id": "62677",
+      "loja": "Amazon",
+      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
+      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
+      "preco": 275.44,
+      "precoDe": 529.07,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T11:48:37.846Z"
+    },
+    {
+      "id": "62676",
+      "loja": "Amazon",
+      "titulo": "WAP Vaporizador De Roupas Dobrável WAPORE TRAVEL Portátil Para Viagens Aquece Em 15seg Tira Mau Cheiro (220, Volts)",
+      "link": "https://www.amazon.com.br/dp/B0GKJ9S2G1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31NN0DMcc2L._SL400_.jpg",
+      "preco": 113.77,
+      "precoDe": 169.9,
+      "desconto": 21,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T11:45:06.551Z"
+    },
+    {
+      "id": "62675",
+      "loja": "Shopee",
+      "titulo": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
+      "link": "https://s.shopee.com.br/20xYiMijSS",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mnxpmvljjwucb8_tn",
+      "preco": 22.99,
+      "precoDe": 47.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T11:43:51.891Z"
+    },
+    {
+      "id": "62674",
+      "loja": "Amazon",
+      "titulo": "Composto Lácteo em Pó Ninho 1+, Sem Glúten, 2 Latas de 800g | Para 1 a 3 Anos",
+      "link": "https://www.amazon.com.br/dp/B08VZBKQYB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41K32umQwiL._SL400_.jpg",
+      "preco": 67.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T11:42:09.837Z"
+    },
+    {
+      "id": "62673",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 15 (128 GB) — Preto",
+      "link": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31D4BM+RLkL._SL400_.jpg",
+      "preco": 2974.15,
+      "precoDe": 5999,
+      "desconto": 42,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T11:41:36.418Z"
+    },
     {
       "id": "62668",
       "loja": "Amazon",
@@ -3219,18 +3315,6 @@
       "enviadoEm": "2026-12-04T11:53:01.795Z"
     },
     {
-      "id": "62037",
-      "loja": "Amazon",
-      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
-      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
-      "preco": 275.44,
-      "precoDe": 529.07,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T11:51:40.362Z"
-    },
-    {
       "id": "62036",
       "loja": "Amazon",
       "titulo": "Livro Magnético Janod, Profissões",
@@ -5917,90 +6001,6 @@
       "desconto": 41,
       "cupom": null,
       "enviadoEm": "2026-12-02T14:03:16.589Z"
-    },
-    {
-      "id": "60576",
-      "loja": "Shopee",
-      "titulo": "Colágeno Hidrolisado Verisol Premium Original com Vitamina C - 60 Cápsulas - Envio Rápido",
-      "link": "https://s.shopee.com.br/1gKdfsielW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkhm3wjpu0dj23_tn",
-      "preco": 26.9,
-      "precoDe": 122.27,
-      "desconto": 78,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:52:08.227Z"
-    },
-    {
-      "id": "60537",
-      "loja": "Amazon",
-      "titulo": "Sabonete Líquido de Glicerina Johnson's Baby, Refil, 380ml | Da Cabeça aos Pés, Com Glicerina Vegetal, Hipoalergênico, Livre de Parabenos",
-      "link": "https://www.amazon.com.br/dp/B085CZ2F4J?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41nbW3WDHdL._SL400_.jpg",
-      "preco": 17.95,
-      "precoDe": 36.99,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:31:39.199Z"
-    },
-    {
-      "id": "60535",
-      "loja": "Shopee",
-      "titulo": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
-      "link": "https://s.shopee.com.br/7VIQb7fsNR",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrk47ehpkr9j88_tn",
-      "preco": 43.99,
-      "precoDe": 99.98,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:31:05.126Z"
-    },
-    {
-      "id": "60505",
-      "loja": "Amazon",
-      "titulo": "Leave-in Spray Rapunzel Milk Lola Cosmetics, 250ml | Fios macios e desembaraçados – 250ml",
-      "link": "https://www.amazon.com.br/dp/B074LSYFTJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/319xwb8nH-L._SL400_.jpg",
-      "preco": 19,
-      "precoDe": 59.9,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:15:20.439Z"
-    },
-    {
-      "id": "60495",
-      "loja": "Shopee",
-      "titulo": "Carregador Turbo 45W USB-C Carregamento  Rápido com Cabo Tipo-C 1 Metro para Android galaxy",
-      "link": "https://s.shopee.com.br/1qe3pGbnt1",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-ms3e5fq877yf3b_tn",
-      "preco": 29.9,
-      "precoDe": 61.02,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:09:26.271Z"
-    },
-    {
-      "id": "60494",
-      "loja": "Amazon",
-      "titulo": "Creme para Pentear Johnson's Baby Cachos dos Sonhos, 200ml | Para Cabelos Cacheados, Com Manteiga de Karité",
-      "link": "https://www.amazon.com.br/dp/B07MT9LCV1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31BX5QJauSL._SL400_.jpg",
-      "preco": 24.69,
-      "precoDe": 49.99,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T13:07:24.025Z"
-    },
-    {
-      "id": "60467",
-      "loja": "Amazon",
-      "titulo": "Bicicleta De Equilibrio Buba, Bege, 4 Rodas",
-      "link": "https://www.amazon.com.br/dp/B0FBNJM6G3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/415COLAj8hL._SL400_.jpg",
-      "preco": 123.79,
-      "precoDe": 171,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T12:52:19.631Z"
     }
   ]
 }
