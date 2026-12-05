@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T15:07:32.397Z",
+  "atualizadoEm": "2026-12-05T15:37:32.443Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -324,18 +324,6 @@
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-07T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELI2E",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-06T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1836,18 +1824,6 @@
       "limite": 40,
       "observacao": "15% OFF em produtos selecionados, válido a partir de R$ 199 de compra, com limite máximo de desconto de R$ 40",
       "validadeAte": "2026-12-05T16:30:30.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIAP",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 500,
-      "maximo": null,
-      "limite": 100,
-      "observacao": null,
-      "validadeAte": "2026-12-06T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
