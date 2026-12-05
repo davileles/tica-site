@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-05T14:37:30.710Z",
+  "atualizadoEm": "2026-12-05T15:07:30.711Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62803",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Blackberry 1L",
+      "link": "https://www.amazon.com.br/dp/B0GWRPB2J9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41z8X3warkL._SL400_.jpg",
+      "preco": 101.99,
+      "precoDe": 174.9,
+      "desconto": 31,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:58:06.491Z"
+    },
+    {
+      "id": "62801",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Fire 1L",
+      "link": "https://www.amazon.com.br/dp/B01I1316QE?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31yu8CpLcsL._SL400_.jpg",
+      "preco": 101.91000000000001,
+      "precoDe": 174.9,
+      "desconto": 31,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:57:24.208Z"
+    },
+    {
+      "id": "62798",
+      "loja": "Amazon",
+      "titulo": "Ypê Pack Detergente Neutro 500ml (6 unidades)",
+      "link": "https://www.amazon.com.br/dp/B096ZVGWYB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51L9wKzZ05L._SL400_.jpg",
+      "preco": 12.78,
+      "precoDe": 24.39,
+      "desconto": 38,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:56:46.650Z"
+    },
+    {
+      "id": "62797",
+      "loja": "Shopee",
+      "titulo": "Corda Pular Aço Crossfit 3M Rolamento Speed Profissional Corda Crossfit Entrega Rápida",
+      "link": "https://s.shopee.com.br/9Kk9f0m2Ud",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mqwxai001xj7a0_tn",
+      "preco": 22.99,
+      "precoDe": 69.67,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T14:55:34.517Z"
+    },
+    {
+      "id": "62796",
+      "loja": "Amazon",
+      "titulo": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "link": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41sPJYtG3SL._SL400_.jpg",
+      "preco": 34.93000000000001,
+      "precoDe": 83.76,
+      "desconto": 51,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:53:57.418Z"
+    },
+    {
+      "id": "62791",
+      "loja": "Amazon",
+      "titulo": "Panela de Pressão Clock Original com Fechamento Interno 4,5 Litros",
+      "link": "https://www.amazon.com.br/dp/B0DGMDJPPK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31VABtmasdL._SL400_.jpg",
+      "preco": 84.16000000000001,
+      "precoDe": 177.99,
+      "desconto": 44,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:49:11.376Z"
+    },
+    {
+      "id": "62790",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Honey 1L",
+      "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41aFb+ORHpL._SL400_.jpg",
+      "preco": 98.69,
+      "precoDe": 174.9,
+      "desconto": 34,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:47:16.138Z"
+    },
+    {
+      "id": "62787",
+      "loja": "Amazon",
+      "titulo": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
+      "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MouPIBKyL._SL400_.jpg",
+      "preco": 33.650000000000006,
+      "precoDe": 139.88,
+      "desconto": 72,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:40:51.606Z"
+    },
+    {
+      "id": "62786",
+      "loja": "Amazon",
+      "titulo": "Drambuie Licor 750 Ml | Licor de whisky",
+      "link": "https://www.amazon.com.br/dp/B001TOEMUK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41iltpZkL6L._SL400_.jpg",
+      "preco": 123.16000000000001,
+      "precoDe": 329,
+      "desconto": 56,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T14:39:33.362Z"
+    },
     {
       "id": "62783",
       "loja": "Amazon",
@@ -4443,18 +4551,6 @@
       "enviadoEm": "2026-12-03T20:51:45.435Z"
     },
     {
-      "id": "61924",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Blackberry 1L",
-      "link": "https://www.amazon.com.br/dp/B0GWRPB2J9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41z8X3warkL._SL400_.jpg",
-      "preco": 119.99,
-      "precoDe": 174.9,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:48:45.037Z"
-    },
-    {
       "id": "61920",
       "loja": "Amazon",
       "titulo": "Philips Walita Multiprocessador PowerChop 600 Plus 4 em 1 600W, 220V | Pica, Rala e Fatia – prepara massas, molhos e legumes com praticidade e rapidez (RI7300/92)",
@@ -4465,18 +4561,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-03T20:39:12.510Z"
-    },
-    {
-      "id": "61918",
-      "loja": "Amazon",
-      "titulo": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MouPIBKyL._SL400_.jpg",
-      "preco": 39.59,
-      "precoDe": 139.88,
-      "desconto": 72,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:34:54.660Z"
     },
     {
       "id": "61916",
@@ -5917,90 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-03T11:16:02.804Z"
-    },
-    {
-      "id": "61412",
-      "loja": "Shopee",
-      "titulo": "LICOR BALLENA GARRAFA 750ML",
-      "link": "https://s.shopee.com.br/6VPuqXw9J2",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfd5580ipz491_tn",
-      "preco": 84.99,
-      "precoDe": 169.47,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T11:09:52.422Z"
-    },
-    {
-      "id": "61411",
-      "loja": "Amazon",
-      "titulo": "Whisky Bell's, 700ml",
-      "link": "https://www.amazon.com.br/dp/B07FPYWGSR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Rqza7Hl+L._SL400_.jpg",
-      "preco": 38.730000000000004,
-      "precoDe": 62.14,
-      "desconto": 27,
-      "cupom": "15% DE DESCONTO NO CARRINHO",
-      "enviadoEm": "2026-12-03T11:09:18.981Z"
-    },
-    {
-      "id": "61408",
-      "loja": "Shopee",
-      "titulo": "Kit 10 Panos De Limpeza Microfibra alta absorção Multiuso",
-      "link": "https://s.shopee.com.br/8VAzDcUlX5",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv7t7mbr17nl1d_tn",
-      "preco": 16.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T11:02:59.054Z"
-    },
-    {
-      "id": "61396",
-      "loja": "Amazon",
-      "titulo": "Vinho Rosado Suave Quinta do Morgado, 750ml | Vinho rosado suave com sabor equilibrado e notas frutadas",
-      "link": "https://www.amazon.com.br/dp/B0FC8NCFG1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/315K8SEKxUL._SL400_.jpg",
-      "preco": 13.41,
-      "precoDe": 31.3,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T03:01:23.060Z"
-    },
-    {
-      "id": "61331",
-      "loja": "Amazon",
-      "titulo": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
-      "link": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31X88PN9acL._SL400_.jpg",
-      "preco": 89,
-      "precoDe": 119.9,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T22:36:03.343Z"
-    },
-    {
-      "id": "61303",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Mármore Elétrica Bosch Professional GDC150 125 mm 1500 W Azul - R$ 387,15",
-      "link": "https://meli.la/1MXMNSc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715551-MLA99980115349_112025-P.webp",
-      "preco": 387.15,
-      "precoDe": 619.58,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T22:11:43.255Z"
-    },
-    {
-      "id": "61269",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Potes de Vidro 1040ml com Divisória e Tampa Hermética Borossilicato Pítia",
-      "link": "https://meli.la/1krsJ8L",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929213-MLA115998942874_092026-O.webp",
-      "preco": 53.99,
-      "precoDe": 81.99,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-02T21:44:20.820Z"
     }
   ]
 }
