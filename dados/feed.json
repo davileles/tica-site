@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-05T15:48:17.285Z",
+  "atualizadoEm": "2026-12-05T16:07:30.711Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "62835",
+      "loja": "Amazon",
+      "titulo": "Camiseta Puma Palmeiras Torcedor Home Jersey 26, Verde, P, Masculino",
+      "link": "https://www.amazon.com.br/dp/B0G4NG3CTH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ECxdk0lbL._SL400_.jpg",
+      "preco": 199.4,
+      "precoDe": 429.99,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T16:04:36.348Z"
+    },
+    {
+      "id": "62834",
+      "loja": "Amazon",
+      "titulo": "Mouse sem fio Logitech MX Master 4 com o Desempenho avançado e a Sensação tátil do Haptic feedback, Design ergonômico, Rolagem ultra rápida, Conexão USB-C ou Bluetooth, Windows, ma",
+      "link": "https://www.amazon.com.br/dp/B0FPM2VC6Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/310ndKM4NmL._SL400_.jpg",
+      "preco": 371.35,
+      "precoDe": 799.9,
+      "desconto": 45,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-05T16:03:19.592Z"
+    },
+    {
+      "id": "62831",
+      "loja": "Shopee",
+      "titulo": "Electro Nest Fone De Ouvido Com Fio 3.5mm Intra-Auricular Estéreo Baixo Microfone Fone EJ-30",
+      "link": "https://s.shopee.com.br/4qHkN4MZaP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8u9p6k2oc1u3c_tn",
+      "preco": 12.99,
+      "precoDe": 35.11,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T15:58:35.561Z"
+    },
+    {
+      "id": "62829",
+      "loja": "Mercado Livre",
+      "titulo": "Furadeira Impacto Makita Hp1640kx1 760w 220v Com Brocas",
+      "link": "https://meli.la/2vAye1q",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_614550-MLB95057476744_102025-O.webp",
+      "preco": 500,
+      "precoDe": 629,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-05T15:51:35.829Z"
+    },
     {
       "id": "62825",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 30,
       "cupom": "IKMELI",
       "enviadoEm": "2026-12-03T12:25:32.034Z"
-    },
-    {
-      "id": "61463",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira De Impacto 1/4'' Atomic Brushless DEWALT DCF850B-B3",
-      "link": "https://meli.la/2bDEsJa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_646355-MLA99483377410_112025-O.webp",
-      "preco": 835,
-      "precoDe": 969.99,
-      "desconto": 10,
-      "cupom": "IKMELI",
-      "enviadoEm": "2026-12-03T12:24:14.518Z"
-    },
-    {
-      "id": "61461",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Parafusadeira Furadeira 4 Em 1 66 Nm Cdli206686-9 Ingco",
-      "link": "https://meli.la/2gYSGZS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904841-MLB115056025952_082026-O.webp",
-      "preco": 1264.91,
-      "precoDe": 1449.9,
-      "desconto": 10,
-      "cupom": "IKMELI",
-      "enviadoEm": "2026-12-03T12:23:03.352Z"
-    },
-    {
-      "id": "61454",
-      "loja": "Amazon",
-      "titulo": "Shampoo Johnson's Baby Cheirinho Prolongado, 200ml",
-      "link": "https://www.amazon.com.br/dp/B077C3NM6L?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31l9eFtzdaL._SL400_.jpg",
-      "preco": 12.34,
-      "precoDe": 24.79,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T12:12:04.011Z"
-    },
-    {
-      "id": "61449",
-      "loja": "Mercado Livre",
-      "titulo": "Galaxy A57 5G (128GB) - Cinza + Galaxy Watch8 BT 40mm - Grafite",
-      "link": "https://meli.la/2Co8gSv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_691433-MLA120716971628_112026-O.webp",
-      "preco": 2269,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "CASAMELI",
-      "enviadoEm": "2026-12-03T12:10:38.747Z"
     }
   ]
 }
