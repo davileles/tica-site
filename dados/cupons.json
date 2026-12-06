@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T22:01:40.745Z",
+  "atualizadoEm": "2026-12-06T22:26:26.846Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -288,18 +288,6 @@
       "limite": null,
       "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
       "validadeAte": "2026-12-07T22:00:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 399,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-07T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1635,6 +1623,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-07T00:00:36.917Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "SHOWDEPROMO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1848,18 +1848,6 @@
       "limite": 40,
       "observacao": "Dois cupons em selecionados no Mercado Livre",
       "validadeAte": "2026-12-07T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ZTMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 99,
-      "maximo": null,
-      "limite": 30,
-      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-07T18:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
