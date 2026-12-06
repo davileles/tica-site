@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T19:12:04.983Z",
+  "atualizadoEm": "2026-12-06T19:26:25.094Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63286",
+      "loja": "Amazon",
+      "titulo": "Suco de Uva Integral Aurora tto 1,5l vd",
+      "link": "https://www.amazon.com.br/dp/B00GZ6MP7E?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31vwkHSWKuL._SL400_.jpg",
+      "preco": 10.34,
+      "precoDe": 22.97,
+      "desconto": 47,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T19:22:17.617Z"
+    },
+    {
+      "id": "63285",
+      "loja": "Shopee",
+      "titulo": "Rádio Caixa de Som Bluetooth Recarregável  Lanterna Retro Portátil FM AM USB SD Pilha",
+      "link": "https://s.shopee.com.br/4fyLzY5M0R",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e_tn",
+      "preco": 72.9,
+      "precoDe": 140.19,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T19:20:58.485Z"
+    },
+    {
+      "id": "63283",
+      "loja": "Mercado Livre",
+      "titulo": "Moletom Blusa Frio Unissex Gola Redonda Careca Liso",
+      "link": "https://meli.la/1fvryuw",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_873238-MLB91876523693_092025-O-moletom-blusa-frio-unissex-gola-redonda-careca-liso.webp",
+      "preco": 35.89,
+      "precoDe": 57.9,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T19:14:20.509Z"
+    },
     {
       "id": "63280",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 31,
       "cupom": null,
       "enviadoEm": "2026-12-04T13:53:34.547Z"
-    },
-    {
-      "id": "62220",
-      "loja": "Amazon",
-      "titulo": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "link": "https://www.amazon.com.br/dp/B07DYHDXX8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41qt+8jigtL._SL400_.jpg",
-      "preco": 45.029999999999994,
-      "precoDe": 67.53,
-      "desconto": 22,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T13:52:59.599Z"
-    },
-    {
-      "id": "62219",
-      "loja": "Amazon",
-      "titulo": "Granado Kit, Glicerina, 2 Sabonetes Barra, 90g + Sabonete Líquido Tradicional 120ml",
-      "link": "https://www.amazon.com.br/dp/B0FNRV1Z13?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HSLrYBhIL._SL400_.jpg",
-      "preco": 20.23,
-      "precoDe": 34,
-      "desconto": 30,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T13:51:43.886Z"
-    },
-    {
-      "id": "62218",
-      "loja": "Mercado Livre",
-      "titulo": "Adega De Vinho Climatizada Electrolux 8 Garrafas Acb08",
-      "link": "https://meli.la/1FJwxVH",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_683564-MLB94682073936_102025-O.webp",
-      "preco": 589.0899999999999,
-      "precoDe": 689,
-      "desconto": 5,
-      "cupom": "PROMOTECHCASA",
-      "enviadoEm": "2026-12-04T13:50:26.223Z"
     }
   ]
 }
