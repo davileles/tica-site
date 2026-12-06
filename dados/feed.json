@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-06T19:26:25.094Z",
+  "atualizadoEm": "2026-12-06T19:40:04.639Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63290",
+      "loja": "Amazon",
+      "titulo": "3 Corações Café Torrado e Moído Premium Estrada Real, 500G vácuo",
+      "link": "https://www.amazon.com.br/dp/B07DRNS8G1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41rDbQLU8zL._SL400_.jpg",
+      "preco": 22.080000000000002,
+      "precoDe": 61.57,
+      "desconto": 58,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T19:30:04.635Z"
+    },
+    {
+      "id": "63288",
+      "loja": "Mercado Livre",
+      "titulo": " Bota Adventure Masculina Coturno Botina Oferta Limitada",
+      "link": "https://meli.la/1cmdmof",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-O-bota-adventure-masculina-coturno-botina-oferta-limitada.webp",
+      "preco": 75.9,
+      "precoDe": 119.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T19:27:18.166Z"
+    },
     {
       "id": "63286",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 15,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-04T13:55:30.581Z"
-    },
-    {
-      "id": "62222",
-      "loja": "Mercado Livre",
-      "titulo": "Cooktop Itatiaia Essencial 4 Bocas cor Preto",
-      "link": "https://meli.la/2ybNhf3",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744038-MLA112582906036_062026-O.webp",
-      "preco": 300.77,
-      "precoDe": 599,
-      "desconto": 44,
-      "cupom": "PROMOTECHCASA",
-      "enviadoEm": "2026-12-04T13:54:49.377Z"
-    },
-    {
-      "id": "62221",
-      "loja": "Mercado Livre",
-      "titulo": "Disco De Corte Para Metal 14 Ingco",
-      "link": "https://meli.la/25gnM5D",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_835994-MLA99943519479_112025-O.webp",
-      "preco": 31.49,
-      "precoDe": 45.79,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T13:53:34.547Z"
     }
   ]
 }
