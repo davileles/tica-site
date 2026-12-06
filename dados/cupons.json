@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T16:21:46.069Z",
+  "atualizadoEm": "2026-12-06T18:13:36.621Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1791,30 +1791,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI2A",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-07T16:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ITENSPARACASA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-06T18:00:34.116Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "9LMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1827,27 +1803,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "0PMELI",
+      "codigo": "ZTMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 10,
-      "minimo": 999,
+      "minimo": 99,
       "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-07T16:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ESPORTES",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-06T18:00:34.116Z",
+      "limite": 30,
+      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-07T18:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
