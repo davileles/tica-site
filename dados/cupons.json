@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T15:56:26.798Z",
+  "atualizadoEm": "2026-12-06T16:06:23.165Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1791,6 +1791,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELI2A",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-07T16:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "9LMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1800,6 +1812,18 @@
       "limite": 40,
       "observacao": "Dois cupons em selecionados no Mercado Livre",
       "validadeAte": "2026-12-07T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "0PMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 999,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-07T16:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
