@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-06T22:26:25.098Z",
+  "atualizadoEm": "2026-12-06T22:51:17.896Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63349",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Aparador reto, pontas sem corte, 20,32 cm G108B",
+      "link": "https://www.amazon.com.br/dp/B073GD7VZP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21zzmOpR2tL._SL400_.jpg",
+      "preco": 59.73,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T22:41:17.890Z"
+    },
     {
       "id": "63347",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 19,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-04T14:55:08.038Z"
-    },
-    {
-      "id": "62295",
-      "loja": "Amazon",
-      "titulo": "Widi Care Tratando a Jubinha Condicionador - 300ml | Maciez, Perfume e Brilho Para Todas as Curvaturas",
-      "link": "https://www.amazon.com.br/dp/B0CLHJWYVS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31CqLv1PsRL._SL400_.jpg",
-      "preco": 21.36,
-      "precoDe": 30.99,
-      "desconto": 19,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T14:53:52.177Z"
     }
   ]
 }
