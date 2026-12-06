@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-06T18:56:25.093Z",
+  "atualizadoEm": "2026-12-06T19:12:04.983Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63280",
+      "loja": "Amazon",
+      "titulo": "GEARWRENCH Conjunto de brocas hexagonais métricas, 8 peças, para chaves de 6 e 12 pontos - 81550",
+      "link": "https://www.amazon.com.br/dp/B01N6BQMWN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31K7PW65cSL._SL400_.jpg",
+      "preco": 70.04,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T19:02:04.977Z"
+    },
+    {
+      "id": "63278",
+      "loja": "Shopee",
+      "titulo": "Prateleira de Metal Adesiva Sem Furo para Banheiro e Cozinha, Organizador de Parede Porta Shampoo e Sabonete",
+      "link": "https://s.shopee.com.br/8KreKm2toT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1uzb42hx4yd8_tn",
+      "preco": 16.99,
+      "precoDe": 32.67,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T19:00:02.270Z"
+    },
+    {
+      "id": "63277",
+      "loja": "Amazon",
+      "titulo": "EA Sports FC 27 - PlayStation 5",
+      "link": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51LGs+Q4Q4L._SL400_.jpg",
+      "preco": 222,
+      "precoDe": 379.9,
+      "desconto": 42,
+      "cupom": "GAMES15OFF",
+      "enviadoEm": "2026-12-06T18:58:42.829Z"
+    },
+    {
+      "id": "63274",
+      "loja": "Mercado Livre",
+      "titulo": "Esmerilhadeira 20v Brushless Baterias 4ah Ingco 900w Prof.",
+      "link": "https://meli.la/1R4gMhB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_753696-MLB102674210291_122025-O.webp",
+      "preco": 663,
+      "precoDe": 1152.79,
+      "desconto": 40,
+      "cupom": "ZTMELI",
+      "enviadoEm": "2026-12-06T18:56:44.429Z"
+    },
     {
       "id": "63271",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 5,
       "cupom": "PROMOTECHCASA",
       "enviadoEm": "2026-12-04T13:50:26.223Z"
-    },
-    {
-      "id": "62209",
-      "loja": "Shopee",
-      "titulo": "Cafeteira Oster Inox Compacta 0,75L",
-      "link": "https://s.shopee.com.br/4VesELuKtV",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-muushhdatn2c10_tn",
-      "preco": 89.9,
-      "precoDe": 150.55,
-      "desconto": 27,
-      "cupom": "APROVEIT4AF",
-      "enviadoEm": "2026-12-04T13:44:21.819Z"
-    },
-    {
-      "id": "62202",
-      "loja": "Amazon",
-      "titulo": "Pomada para Assadura Bepantriz, Kit com 3 Unidades de 30g | Hidrata a Pele, Trata Fissuras e Feridas Leves",
-      "link": "https://www.amazon.com.br/dp/B096TGHJWJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fA-1u7k9L._SL400_.jpg",
-      "preco": 16.139999999999997,
-      "precoDe": 27,
-      "desconto": 30,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T13:37:50.230Z"
-    },
-    {
-      "id": "62198",
-      "loja": "Shopee",
-      "titulo": "Bebê Reborn Boneca Menina Realista Angel Original Corpinho Em Silicone Com Bolsa Maternidade",
-      "link": "https://s.shopee.com.br/6L6WP297tq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-msk8gogff7r921_tn",
-      "preco": 75.9,
-      "precoDe": 185.12,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T13:37:24.551Z"
-    },
-    {
-      "id": "62200",
-      "loja": "Amazon",
-      "titulo": "Tênis Olympikus Corre Grafeno 3",
-      "link": "https://www.amazon.com.br/dp/B0F8CSF81F?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kMvrpWHuL._SL400_.jpg",
-      "preco": 365.40999999999997,
-      "precoDe": 549.99,
-      "desconto": 22,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T13:36:07.782Z"
     }
   ]
 }
