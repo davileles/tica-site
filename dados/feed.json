@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-06T16:41:28.774Z",
+  "atualizadoEm": "2026-12-06T16:56:25.092Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63168",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+      "link": "https://s.shopee.com.br/4B25EGOwUb",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23_tn",
+      "preco": 39.99,
+      "precoDe": 99.98,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T16:51:14.533Z"
+    },
+    {
+      "id": "63167",
+      "loja": "Amazon",
+      "titulo": "Café Pilão Torrado e Moído Tradicional Vácuo 250 gramas",
+      "link": "https://www.amazon.com.br/dp/B0044BW6U8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41m0p7g8HFL._SL400_.jpg",
+      "preco": 10.85,
+      "precoDe": 17.84,
+      "desconto": 28,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T16:49:53.735Z"
+    },
+    {
+      "id": "63166",
+      "loja": "Mercado Livre",
+      "titulo": "Bicicleta Elétrica Para Adultos Xroymexroy Eb5 750w 35 Km/h",
+      "link": "https://meli.la/2s8mrfi",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_928695-MLB105975479475_012026-O.webp",
+      "preco": 4409,
+      "precoDe": 7999,
+      "desconto": 43,
+      "cupom": "0PMELI",
+      "enviadoEm": "2026-12-06T16:48:39.264Z"
+    },
+    {
+      "id": "63165",
+      "loja": "Mercado Livre",
+      "titulo": "Smart TV Hisense FHD 43\" Polegadas 43A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa",
+      "link": "https://meli.la/1QCXkui",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_915141-MLA117714821183_092026-O.webp",
+      "preco": 1336.5,
+      "precoDe": 2999,
+      "desconto": 50,
+      "cupom": "0PMELI",
+      "enviadoEm": "2026-12-06T16:42:37.117Z"
+    },
     {
       "id": "63164",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-04T12:03:32.076Z"
-    },
-    {
-      "id": "62059",
-      "loja": "Amazon",
-      "titulo": "Lenços Umedecidos Huggies Rosto e Corpo Limpeza 4 x 48 Un | Higiene completa em pack quádruplo",
-      "link": "https://www.amazon.com.br/dp/B07MJ251Z8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41kdm-GOGJL._SL400_.jpg",
-      "preco": 22.009999999999998,
-      "precoDe": 32.6,
-      "desconto": 21,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T12:00:46.783Z"
-    },
-    {
-      "id": "62058",
-      "loja": "Amazon",
-      "titulo": "Composto Lácteo, Nestlé, Ninho Forti+, Pacote, 750g",
-      "link": "https://www.amazon.com.br/dp/B082JG4L27?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41JfRCi8vOL._SL400_.jpg",
-      "preco": 29.23,
-      "precoDe": 38.99,
-      "desconto": 12,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T12:00:15.356Z"
-    },
-    {
-      "id": "62047",
-      "loja": "Amazon",
-      "titulo": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-      "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31sDnQhgqUL._SL400_.jpg",
-      "preco": 21.5,
-      "precoDe": 42.34,
-      "desconto": 40,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:58:12.916Z"
-    },
-    {
-      "id": "62046",
-      "loja": "Amazon",
-      "titulo": "Cadeira de Escritório Ergonômica BlidShop Bari, Apoio de Cabeça 2D | Cinza, Tela Mesh Respirável, Apoio Lombar, Suporta até 120kg",
-      "link": "https://www.amazon.com.br/dp/B0GKJ176M1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41BjG8b7RVL._SL400_.jpg",
-      "preco": 201.79000000000002,
-      "precoDe": 314.56,
-      "desconto": 25,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:56:55.579Z"
     }
   ]
 }
