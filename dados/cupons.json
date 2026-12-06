@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T11:07:32.561Z",
+  "atualizadoEm": "2026-12-06T12:14:48.304Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -253,6 +253,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "9EMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 899,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Dois cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-07T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "TODOOSITE",
@@ -1491,18 +1503,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "VOLTAAQUI25",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-06T12:01:16.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEUMIMO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1516,6 +1516,18 @@
     },
     {
       "codigo": "CHEGOUCUPOM",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PEGUEOFF",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
@@ -1764,6 +1776,18 @@
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-07T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "9LMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Dois cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-07T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
