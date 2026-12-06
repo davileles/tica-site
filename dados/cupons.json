@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T18:26:26.840Z",
+  "atualizadoEm": "2026-12-06T22:01:40.745Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -279,6 +279,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIE9",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-07T22:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -288,6 +300,18 @@
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-07T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "4UMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-07T22:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1728,6 +1752,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-28T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIB5",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
+      "validadeAte": "2026-12-07T22:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
