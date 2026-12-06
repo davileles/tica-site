@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-06T13:26:25.090Z",
+  "atualizadoEm": "2026-12-06T13:41:30.163Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63050",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Camisetas Aramis Basic Lisa Preta/grafite",
+      "link": "https://meli.la/2tHhoi5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_704907-MLB118502021507_092026-O.webp",
+      "preco": 169,
+      "precoDe": 499.99,
+      "desconto": 66,
+      "cupom": "9LMELI",
+      "enviadoEm": "2026-12-06T13:31:30.159Z"
+    },
+    {
+      "id": "63049",
+      "loja": "Shopee",
+      "titulo": "Capa Volante Carro Couro Universal  Costurada acessórios para carro",
+      "link": "https://s.shopee.com.br/6An9O3QQ0P",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0us9vcjpk0w5c_tn",
+      "preco": 16.58,
+      "precoDe": 30.15,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T13:27:49.038Z"
+    },
     {
       "id": "63046",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 5,
       "cupom": null,
       "enviadoEm": "2026-12-03T20:02:39.717Z"
-    },
-    {
-      "id": "61895",
-      "loja": "Shopee",
-      "titulo": "Shampoo Antiparasitário World Veterinária Dug's para Cães - 500ml",
-      "link": "https://s.shopee.com.br/6L6VE2Ohzo",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mqddeln57gg1a1_tn",
-      "preco": 10.97,
-      "precoDe": 18.28,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:51:36.591Z"
-    },
-    {
-      "id": "61894",
-      "loja": "Amazon",
-      "titulo": "Camisa Santos Home 2026 Jogador S/N Umbro, Masculino, Branco/Gold, G",
-      "link": "https://www.amazon.com.br/dp/B0H1NDS97M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ZnLik0CAL._SL400_.jpg",
-      "preco": 203.95,
-      "precoDe": 499.99,
-      "desconto": 49,
-      "cupom": "20% DE DESCONTO NO CARRINHO",
-      "enviadoEm": "2026-12-03T19:50:11.663Z"
     }
   ]
 }
