@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T17:26:25.091Z",
+  "atualizadoEm": "2026-12-06T17:47:00.033Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63194",
+      "loja": "Amazon",
+      "titulo": "The Macallan 18 Anos Double Cask Scotch Whisky Escocês 700ml",
+      "link": "https://www.amazon.com.br/dp/B08DYDD7SR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41xMC5rQqzL._SL400_.jpg",
+      "preco": 2523.67,
+      "precoDe": 3164,
+      "desconto": 6,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T17:37:00.030Z"
+    },
+    {
+      "id": "63193",
+      "loja": "Shopee",
+      "titulo": "1/2/4 PCS Luminária Parede Solar  100 Leds Com Sensor de Movimento Jardim Externa Prova D'água Casa",
+      "link": "https://s.shopee.com.br/5fqt420Xxl",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b9-msuv9j38rl6t71_tn",
+      "preco": 22.99,
+      "precoDe": 41.8,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T17:34:58.997Z"
+    },
+    {
+      "id": "63192",
+      "loja": "Mercado Livre",
+      "titulo": "Bicicleta Elétrica 500W 48V Bateria de Lítio Dobrável com Banco Baú Traseiro Farol Freio Hidráulico Aro 14 Velocidade 32km/h Autonomia Até 25km Preta Mobilidade Urbana",
+      "link": "https://meli.la/31rxcwG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_898721-MLA117422707110_102026-O.webp",
+      "preco": 2499.99,
+      "precoDe": 4989.99,
+      "desconto": 47,
+      "cupom": "0PMELI",
+      "enviadoEm": "2026-12-06T17:33:33.453Z"
+    },
     {
       "id": "63186",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 32,
       "cupom": null,
       "enviadoEm": "2026-12-04T12:24:34.203Z"
-    },
-    {
-      "id": "62095",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo Soquetes Extratores 10-19mm Encaixe 3/8 5pçs Sata Preto - R$ 147,92",
-      "link": "https://meli.la/1oYoxdK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_907960-MLA112816163161_062026-P.webp",
-      "preco": 147.92,
-      "precoDe": 199.9,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T12:24:02.601Z"
-    },
-    {
-      "id": "62092",
-      "loja": "Mercado Livre",
-      "titulo": "Seladora A Vacuo Embalagens 6 Em 1 E Cortador Inclui 50 Sacos 30cm mini seladora vacuo domestica",
-      "link": "https://meli.la/1aVTvD8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695875-MLA120703456953_112026-O.webp",
-      "preco": 78.55,
-      "precoDe": 219,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-04T12:22:59.615Z"
-    },
-    {
-      "id": "62091",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Perfumes Polo Verde + Azzuron 100ml O Melhor Classico",
-      "link": "https://meli.la/2Z29xA1",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_706421-MLB109464578933_032026-O.webp",
-      "preco": 112.22999999999999,
-      "precoDe": 169.9,
-      "desconto": 15,
-      "cupom": "DESCONTODOML22",
-      "enviadoEm": "2026-12-04T12:21:38.918Z"
     }
   ]
 }
