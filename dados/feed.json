@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T16:21:44.379Z",
+  "atualizadoEm": "2026-12-06T16:41:28.774Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63164",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Camisa Polo Piquet Masculina Casual Premium",
+      "link": "https://meli.la/2ESNvFD",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_807882-MLB89806143762_082025-O-kit-2-camisa-polo-piquet-masculina-casual-premium.webp",
+      "preco": 48.93000000000001,
+      "precoDe": 88.9,
+      "desconto": 21,
+      "cupom": "PECHINCHA",
+      "enviadoEm": "2026-12-06T16:31:28.770Z"
+    },
+    {
+      "id": "63163",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Fire 700mL",
+      "link": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31b84N8y+yL._SL400_.jpg",
+      "preco": 67.91,
+      "precoDe": 144.9,
+      "desconto": 45,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T16:30:12.314Z"
+    },
+    {
+      "id": "63162",
+      "loja": "Shopee",
+      "titulo": "Jogo de Palhetas Limpador de Parabrisa Palheta Silicone Fiat Palio Uno Mobi Siena Argo Punto Strada",
+      "link": "https://s.shopee.com.br/3VmOPat6c0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mn26bqurhh50c3_tn",
+      "preco": 19.77,
+      "precoDe": 65.9,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T16:28:58.694Z"
+    },
     {
       "id": "63160",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 25,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-04T11:56:55.579Z"
-    },
-    {
-      "id": "62045",
-      "loja": "Amazon",
-      "titulo": "Mini Sanduicheira Elétrica Grill Antiaderente 600w 220V - Gaabor",
-      "link": "https://www.amazon.com.br/dp/B0CK5Y5DVL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/317oz1uOAOL._SL400_.jpg",
-      "preco": 72.39,
-      "precoDe": 104.63,
-      "desconto": 19,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:54:20.254Z"
-    },
-    {
-      "id": "62039",
-      "loja": "Amazon",
-      "titulo": "GA.MA ITALY Aparador de Pelos Multi-Styler GCX623 Sport Bivolt",
-      "link": "https://www.amazon.com.br/dp/B07VQWPRRD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31W-DpW6fCL._SL400_.jpg",
-      "preco": 79.93,
-      "precoDe": 159.9,
-      "desconto": 41,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:53:01.795Z"
-    },
-    {
-      "id": "62036",
-      "loja": "Amazon",
-      "titulo": "Livro Magnético Janod, Profissões",
-      "link": "https://www.amazon.com.br/dp/B0DFMNT5H7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51gDCxZpDxL._SL400_.jpg",
-      "preco": 77.52000000000001,
-      "precoDe": 125.9,
-      "desconto": 28,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:50:09.208Z"
     }
   ]
 }
