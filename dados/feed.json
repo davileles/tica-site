@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T14:46:39.602Z",
+  "atualizadoEm": "2026-12-06T14:56:25.090Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63068",
+      "loja": "Amazon",
+      "titulo": "Gin Tanqueray London Dry, 750ml",
+      "link": "https://www.amazon.com.br/dp/B006I1M8ZU?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mKO5ZVn0L._SL400_.jpg",
+      "preco": 65.48,
+      "precoDe": 142.9,
+      "desconto": 46,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T14:54:34.731Z"
+    },
+    {
+      "id": "63067",
+      "loja": "Mercado Livre",
+      "titulo": "Trena Emborrachada Com Botão Duplo E Com Auto-trava Ingco",
+      "link": "https://meli.la/24oybM4",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_751326-MLA99566831406_122025-O.webp",
+      "preco": 36.99,
+      "precoDe": 52.54,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T14:51:45.291Z"
+    },
+    {
+      "id": "63066",
+      "loja": "Shopee",
+      "titulo": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
+      "link": "https://s.shopee.com.br/8Kre3lAkOc",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67_tn",
+      "preco": 27.89,
+      "precoDe": 64.86,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T14:51:09.435Z"
+    },
     {
       "id": "63063",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-03T20:54:25.423Z"
-    },
-    {
-      "id": "61930",
-      "loja": "Amazon",
-      "titulo": "Vermute Martini Rosato 750ml",
-      "link": "https://www.amazon.com.br/dp/B07XLBFZSP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31d0Nbj7TSL._SL400_.jpg",
-      "preco": 36.52,
-      "precoDe": 42.9,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:53:12.803Z"
-    },
-    {
-      "id": "61926",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Profissional Furadeira E Chave Impacto Ws1007k Wesco - R$ 559",
-      "link": "https://meli.la/1st2ncH",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695941-MLB121387002549_112026-P.webp",
-      "preco": 559,
-      "precoDe": 809.99,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:51:45.435Z"
-    },
-    {
-      "id": "61920",
-      "loja": "Amazon",
-      "titulo": "Philips Walita Multiprocessador PowerChop 600 Plus 4 em 1 600W, 220V | Pica, Rala e Fatia – prepara massas, molhos e legumes com praticidade e rapidez (RI7300/92)",
-      "link": "https://www.amazon.com.br/dp/B0C6YCW4WW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41F5IEPDFsL._SL400_.jpg",
-      "preco": 219.9,
-      "precoDe": 329.9,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:39:12.510Z"
     }
   ]
 }
