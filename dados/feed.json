@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T14:26:25.090Z",
+  "atualizadoEm": "2026-12-06T14:46:39.602Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63063",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Crystal Gold | Crystal, Gold",
+      "link": "https://www.amazon.com.br/dp/B0FS2BP5Q8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31D6-fsPWcL._SL400_.jpg",
+      "preco": 79.92,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ELO20OFF",
+      "enviadoEm": "2026-12-06T14:36:39.600Z"
+    },
+    {
+      "id": "63062",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Gold Label, 750ml",
+      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/3135lQn9taL._SL400_.jpg",
+      "preco": 186.91,
+      "precoDe": 343.9,
+      "desconto": 36,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T14:34:12.948Z"
+    },
+    {
+      "id": "63061",
+      "loja": "Mercado Livre",
+      "titulo": "Caixa De Ferramentas De Plástico Stanley Stst18631 Com Rodas",
+      "link": "https://meli.la/2if9ENQ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_683760-MLB121405780001_112026-O.webp",
+      "preco": 489.3,
+      "precoDe": 699,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T14:31:34.877Z"
+    },
     {
       "id": "63060",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-03T20:39:12.510Z"
-    },
-    {
-      "id": "61916",
-      "loja": "Shopee",
-      "titulo": "Suporte Magnético 360° Dobrável p/ Celular com Sucção a Vácuo Forte – Carro Mesa Parede",
-      "link": "https://s.shopee.com.br/2VtmhsbWs3",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfprp3yzdrm497_tn",
-      "preco": 15.86,
-      "precoDe": 44.06,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:33:35.303Z"
-    },
-    {
-      "id": "61913",
-      "loja": "Mercado Livre",
-      "titulo": "Escova Secadora Britânia Nanocerâmica 1300w Infrared Bes24p Bivolt 127/220v",
-      "link": "https://meli.la/33zxry1",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_976805-MLB121307926241_112026-O.webp",
-      "preco": 85,
-      "precoDe": 119.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:28:32.734Z"
-    },
-    {
-      "id": "61907",
-      "loja": "Shopee",
-      "titulo": "Kit 6 Peças Conjunto de Bebê Menina Menino e Neutro Infantil Boddy Manga Longa e Calça",
-      "link": "https://s.shopee.com.br/4Ver47uvdw",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mnkcrqavm3us10_tn",
-      "preco": 122.19,
-      "precoDe": 179.69,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:14:01.139Z"
     }
   ]
 }
