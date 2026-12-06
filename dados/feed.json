@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T21:41:39.240Z",
+  "atualizadoEm": "2026-12-06T21:56:25.098Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63337",
+      "loja": "Mercado Livre",
+      "titulo": "Furadeira de impacto parafusadeira hanabi 80n.m 21v60hz 13mm brushless 2 baterias 4.0ah",
+      "link": "https://meli.la/1CwakMc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_854557-MLA99502239936_112025-O.webp",
+      "preco": 399.99,
+      "precoDe": 499.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T21:51:40.358Z"
+    },
+    {
+      "id": "63336",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Presente Magnific Rouge Camélia Eudora Original",
+      "link": "https://meli.la/2RbuBUF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_870466-MLB119863517925_102026-O.webp",
+      "preco": 129,
+      "precoDe": 159.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T21:48:32.390Z"
+    },
+    {
+      "id": "63335",
+      "loja": "Mercado Livre",
+      "titulo": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
+      "link": "https://meli.la/1NcBS4h",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_648695-MLB86118941158_062025-O-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
+      "preco": 59.17,
+      "precoDe": 129.35,
+      "desconto": 39,
+      "cupom": "SONOMELI",
+      "enviadoEm": "2026-12-06T21:47:18.887Z"
+    },
     {
       "id": "63332",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": "PROMOTECHCASA",
       "enviadoEm": "2026-12-04T14:43:15.268Z"
-    },
-    {
-      "id": "62282",
-      "loja": "Amazon",
-      "titulo": "Nutren Suplemento Alimentar Kids Chocolate 350G.",
-      "link": "https://www.amazon.com.br/dp/B07ZD9H561?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51-lXHp1UgL._SL400_.jpg",
-      "preco": 25.49,
-      "precoDe": 38.69,
-      "desconto": 22,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T14:42:03.929Z"
-    },
-    {
-      "id": "62281",
-      "loja": "Amazon",
-      "titulo": "Buba Garrafinha Aventuras Astronauta 400Ml Azul",
-      "link": "https://www.amazon.com.br/dp/B0BBJFTSKR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31tmG9CRyRL._SL400_.jpg",
-      "preco": 18.7,
-      "precoDe": 37.9,
-      "desconto": 42,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T14:41:29.073Z"
-    },
-    {
-      "id": "62272",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Starlink Mini X Internet Via Satélite ( Antena + Router)",
-      "link": "https://meli.la/2zA9sTP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_637591-MLB117096812334_102026-O.webp",
-      "preco": 375.34000000000003,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PROMOTECHCASA",
-      "enviadoEm": "2026-12-04T14:27:01.536Z"
     }
   ]
 }
