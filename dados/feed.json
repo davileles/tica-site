@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T11:37:30.735Z",
+  "atualizadoEm": "2026-12-06T11:55:30.969Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63009",
+      "loja": "Amazon",
+      "titulo": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
+      "link": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31X88PN9acL._SL400_.jpg",
+      "preco": 76.25,
+      "precoDe": 119.9,
+      "desconto": 25,
+      "cupom": "PORTO15OFF",
+      "enviadoEm": "2026-12-06T11:53:48.098Z"
+    },
+    {
+      "id": "63007",
+      "loja": "Amazon",
+      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
+      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
+      "preco": 275.44,
+      "precoDe": 529.07,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T11:50:45.459Z"
+    },
+    {
+      "id": "63005",
+      "loja": "Shopee",
+      "titulo": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
+      "link": "https://s.shopee.com.br/6An9GtceOD",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra15-m50cpye62n9qb3_tn",
+      "preco": 19.99,
+      "precoDe": 24.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T11:43:40.457Z"
+    },
     {
       "id": "63001",
       "loja": "Mercado Livre",
@@ -1981,18 +2017,6 @@
       "desconto": 37,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-05T11:51:05.786Z"
-    },
-    {
-      "id": "62677",
-      "loja": "Amazon",
-      "titulo": "Tramontina 41072030, Corta Vergalhão 30'', Amarelo",
-      "link": "https://www.amazon.com.br/dp/B076M6XBCF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VP11vLijL._SL400_.jpg",
-      "preco": 275.44,
-      "precoDe": 529.07,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-05T11:48:37.846Z"
     },
     {
       "id": "62676",
@@ -5977,30 +6001,6 @@
       "desconto": 5,
       "cupom": null,
       "enviadoEm": "2026-12-03T19:06:37.294Z"
-    },
-    {
-      "id": "61854",
-      "loja": "Amazon",
-      "titulo": "Ibimboo Kit Cortador Tesoura Branco",
-      "link": "https://www.amazon.com.br/dp/B07SGS9RG9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41p1S9jlCSL._SL400_.jpg",
-      "preco": 19.99,
-      "precoDe": 24.99,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:56:49.015Z"
-    },
-    {
-      "id": "61850",
-      "loja": "Shopee",
-      "titulo": "Kit Passeio Infantil Buba Mochila Térmica Garrafa Inox Potes Unicórnio Rosa",
-      "link": "https://s.shopee.com.br/BVrojOVAJ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-msy3hmhschl226_tn",
-      "preco": 208.98,
-      "precoDe": 289.85,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T18:56:22.497Z"
     }
   ]
 }
