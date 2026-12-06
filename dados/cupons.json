@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-06T15:26:27.147Z",
+  "atualizadoEm": "2026-12-06T15:56:26.798Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "SAMSUNG200",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 06/12/2026: citado no post e confirmado na pagina do produto B0HJ9XLZG5",
+      "validadeAte": "2026-12-07T15:27:08.073Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BF100",
       "loja": "Brinox Shop",
