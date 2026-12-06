@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-06T12:14:46.525Z",
+  "atualizadoEm": "2026-12-06T12:54:30.968Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63028",
+      "loja": "Shopee",
+      "titulo": "Relâmpago McQueen Caminhão Mack Mcqueen Carrinhos Do Relâmpago Mcqueen Mate Relâmpago Mcqueen",
+      "link": "https://s.shopee.com.br/5qAIwYgrkS",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mpwc3oj49xxe16_tn",
+      "preco": 33.99,
+      "precoDe": 60.7,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T12:45:51.606Z"
+    },
+    {
+      "id": "63026",
+      "loja": "Amazon",
+      "titulo": "Jogo de Soquetes de Impacto Profundos Gearwrench, SAE, 8 Peças | 9,5 mm (3/8\")",
+      "link": "https://www.amazon.com.br/dp/B01CDJ5D98?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21YqVMlq8US._SL400_.jpg",
+      "preco": 108.16,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T12:37:33.000Z"
+    },
+    {
+      "id": "63023",
+      "loja": "Amazon",
+      "titulo": "Kit Morte Súbita - Shampoo e Máscara - Edição comemorativa - Lola From Rio | Limpeza e maciez em dupla – Súbita Shampoo",
+      "link": "https://www.amazon.com.br/dp/B0GZWH9D3W?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51VGnaYz0rL._SL400_.jpg",
+      "preco": 19.78,
+      "precoDe": 89.9,
+      "desconto": 72,
+      "cupom": "ELO20OFF",
+      "enviadoEm": "2026-12-06T12:33:38.994Z"
+    },
+    {
+      "id": "63022",
+      "loja": "Mercado Livre",
+      "titulo": "Calvin Klein Ck Be Unissex - Edt 100ml Beleza Na Web",
+      "link": "https://meli.la/1i8izHH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_752503-MLB121465569133_112026-O.webp",
+      "preco": 179.1,
+      "precoDe": 548.9,
+      "desconto": 64,
+      "cupom": "9LMELI",
+      "enviadoEm": "2026-12-06T12:32:21.390Z"
+    },
     {
       "id": "63013",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-03T19:35:36.959Z"
-    },
-    {
-      "id": "61881",
-      "loja": "Shopee",
-      "titulo": "Rejuvex Ultra Life In - Colágeno + Biotina + Retinol + Ácido Hialurônico | Pele Firme e Saudável",
-      "link": "https://s.shopee.com.br/9pgNMvJVJv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mt8h0fvkos1tb3_tn",
-      "preco": 28.29,
-      "precoDe": 54.4,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:30:26.281Z"
-    },
-    {
-      "id": "61880",
-      "loja": "Shopee",
-      "titulo": "Mini Lavadora De Roupas Automática Balde Dobrável 11 Litros Máquina Compacta Bivolt Lava Roupas Íntimas E Bebê",
-      "link": "https://s.shopee.com.br/5AuXoL24Rd",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zs-mjzcv7kklpfo84_tn",
-      "preco": 119.49,
-      "precoDe": 259.76,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:29:06.989Z"
-    },
-    {
-      "id": "61871",
-      "loja": "Shopee",
-      "titulo": "Vestido Infantil Liso Trapézio Godê Laço Alça Delicado Chique Elegante Criança",
-      "link": "https://s.shopee.com.br/2VtmcsQDw4",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvexup4q1fr737_tn",
-      "preco": 54.34,
-      "precoDe": 79.91,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:20:46.286Z"
-    },
-    {
-      "id": "61869",
-      "loja": "Shopee",
-      "titulo": "Mochila Bolsa Térmica 3 Potinhos Potes Marmita Infantil Kit Escolar Papinha Papa BPA Free Alça Buba",
-      "link": "https://s.shopee.com.br/4fyHCa6tpq",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-ms1t9v681beuca_tn",
-      "preco": 139.98,
-      "precoDe": 249.97,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T19:16:44.542Z"
     }
   ]
 }
