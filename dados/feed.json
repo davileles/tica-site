@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-06T13:56:25.091Z",
+  "atualizadoEm": "2026-12-06T14:21:16.120Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63058",
+      "loja": "Amazon",
+      "titulo": "Jogo de Soquetes de Impacto Profundos Gearwrench, SAE, 8 Peças | 9,5 mm (3/8\")",
+      "link": "https://www.amazon.com.br/dp/B01CDJ5D98?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21YqVMlq8US._SL400_.jpg",
+      "preco": 108.16,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T14:11:16.117Z"
+    },
+    {
+      "id": "63057",
+      "loja": "Shopee",
+      "titulo": "1 Rosa/Preto/Azul Cesto De Roupa Caixa Dobrável Para Armazenagem E Organização De Vestuário Brinquedos",
+      "link": "https://s.shopee.com.br/5fqsq1dg6t",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mt4n85gao35x12_tn",
+      "preco": 13.99,
+      "precoDe": 43.72,
+      "desconto": 68,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T14:09:55.306Z"
+    },
+    {
+      "id": "63056",
+      "loja": "Amazon",
+      "titulo": "Martelo de Face Plana Dupla Fiskars Pro IsoCore, 1,8kg, 35,5cm",
+      "link": "https://www.amazon.com.br/dp/B08447T9MX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31hyrVXBWEL._SL400_.jpg",
+      "preco": 159.57999999999998,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ELO20OFF",
+      "enviadoEm": "2026-12-06T14:01:52.451Z"
+    },
     {
       "id": "63052",
       "loja": "Shopee",
@@ -37,18 +73,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-06T13:27:49.038Z"
-    },
-    {
-      "id": "63046",
-      "loja": "Amazon",
-      "titulo": "Jogo de Soquetes de Impacto Profundos Gearwrench, SAE, 8 Peças | 9,5 mm (3/8\")",
-      "link": "https://www.amazon.com.br/dp/B01CDJ5D98?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21YqVMlq8US._SL400_.jpg",
-      "preco": 108.16,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-06T13:24:24.227Z"
     },
     {
       "id": "63041",
@@ -5977,30 +6001,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-03T20:12:34.148Z"
-    },
-    {
-      "id": "61905",
-      "loja": "Shopee",
-      "titulo": "Regata Feminina Laforet Forrada Avulsa ou Kit com 2 Blusa Social Casual Elegante Trabalho",
-      "link": "https://s.shopee.com.br/3VmJs0S4gn",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mw79ai01dpmo10_tn",
-      "preco": 26.12,
-      "precoDe": 90.07,
-      "desconto": 71,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:08:46.154Z"
-    },
-    {
-      "id": "61904",
-      "loja": "Shopee",
-      "titulo": "kit higiene do bebê porcelana ovelhinha unissex com nome",
-      "link": "https://s.shopee.com.br/4qHhSB3Olm",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcz5f30d6wht44_tn",
-      "preco": 191.85,
-      "precoDe": 223,
-      "desconto": 5,
-      "cupom": null,
-      "enviadoEm": "2026-12-03T20:04:34.455Z"
     }
   ]
 }
