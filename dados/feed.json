@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-06T15:56:25.091Z",
+  "atualizadoEm": "2026-12-06T16:21:44.379Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63160",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira e Furadeira de Impacto 13mm 20V STANLEY SCD711 Com 2 Velocidades",
+      "link": "https://meli.la/2pmKX4M",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715472-MLA99472758068_112025-O.webp",
+      "preco": 396,
+      "precoDe": 490,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T16:11:44.377Z"
+    },
+    {
+      "id": "63159",
+      "loja": "Shopee",
+      "titulo": "Escova Removedora Rasqueadeira Tira Pelos Mortos - Pet, Animais, Gato - BNVT",
+      "link": "https://s.shopee.com.br/AKciWi329f",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3dg900h03zsa3_tn",
+      "preco": 14.9,
+      "precoDe": 29.8,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-06T16:07:57.664Z"
+    },
     {
       "id": "63155",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 28,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-04T11:50:09.208Z"
-    },
-    {
-      "id": "62035",
-      "loja": "Amazon",
-      "titulo": "Livro Magnético Vida Animal - 40 Peças, Janod",
-      "link": "https://www.amazon.com.br/dp/B0DFMPN1DW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Kq-cswbWL._SL400_.jpg",
-      "preco": 79.7,
-      "precoDe": 165.9,
-      "desconto": 43,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:49:41.937Z"
-    },
-    {
-      "id": "62034",
-      "loja": "Amazon",
-      "titulo": "Pip e Posy - O sapinho de dormir: 4",
-      "link": "https://www.amazon.com.br/dp/6586070708?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/61vU7fZCHPL._SL400_.jpg",
-      "preco": 47.29,
-      "precoDe": 69.9,
-      "desconto": 20,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T11:48:20.475Z"
     }
   ]
 }
