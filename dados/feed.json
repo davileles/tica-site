@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-07T22:41:21.494Z",
+  "atualizadoEm": "2026-12-07T23:08:46.819Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "64262",
+      "loja": "Amazon",
+      "titulo": "Truss NOVO Shampoo Uso Obrigatório 300 ml",
+      "link": "https://www.amazon.com.br/dp/B0D9YT8FGP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31jBAaAdkQL._SL400_.jpg",
+      "preco": 68.97,
+      "precoDe": 109.99,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T22:58:46.816Z"
+    },
+    {
+      "id": "64261",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil Emborrachado Tatame de Atividades Dobrável Térmico Impermeável Confortável para Bebê",
+      "link": "https://s.shopee.com.br/2gDJRNTnH6",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8jmsqjqww1e5_tn",
+      "preco": 99.9,
+      "precoDe": 124.88,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T22:53:46.022Z"
+    },
+    {
+      "id": "64256",
+      "loja": "Amazon",
+      "titulo": "Geladeira Inteligente B= Smart Brastemp Frost Free Inverse 500L Branca - BRE66AB Bivolt",
+      "link": "https://www.amazon.com.br/dp/B0GL3P9P61?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21Hp9obR6iL._SL400_.jpg",
+      "preco": 3497.89,
+      "precoDe": 4749,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T22:46:10.169Z"
+    },
     {
       "id": "64252",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 68,
       "cupom": null,
       "enviadoEm": "2026-12-06T14:09:55.306Z"
-    },
-    {
-      "id": "63056",
-      "loja": "Amazon",
-      "titulo": "Martelo de Face Plana Dupla Fiskars Pro IsoCore, 1,8kg, 35,5cm",
-      "link": "https://www.amazon.com.br/dp/B08447T9MX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31hyrVXBWEL._SL400_.jpg",
-      "preco": 159.57999999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-06T14:01:52.451Z"
-    },
-    {
-      "id": "63052",
-      "loja": "Shopee",
-      "titulo": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
-      "link": "https://s.shopee.com.br/3LSy2I9a1l",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1_tn",
-      "preco": 11.8,
-      "precoDe": 21.45,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-06T13:48:50.261Z"
-    },
-    {
-      "id": "63050",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Camisetas Aramis Basic Lisa Preta/grafite",
-      "link": "https://meli.la/2tHhoi5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_704907-MLB118502021507_092026-O.webp",
-      "preco": 169,
-      "precoDe": 499.99,
-      "desconto": 66,
-      "cupom": "9LMELI",
-      "enviadoEm": "2026-12-06T13:31:30.159Z"
     }
   ]
 }
