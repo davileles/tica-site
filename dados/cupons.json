@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-07T00:04:34.729Z",
+  "atualizadoEm": "2026-12-07T02:03:35.689Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "TDP7",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 340,
+      "minimo": 2780,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP6",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 260,
+      "minimo": 2100,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP5",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 180,
+      "minimo": 1420,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP4",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 95,
+      "minimo": 750,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP3",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 45,
+      "minimo": 350,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP2",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 25,
+      "minimo": 200,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP1",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 12,
+      "minimo": 95,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
+      "validadeAte": "2026-12-08T01:44:12.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
     {
       "codigo": "SAMSUNG200",
       "loja": "Amazon",
