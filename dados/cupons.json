@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T18:11:22.212Z",
+  "atualizadoEm": "2026-12-07T18:41:22.664Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -456,6 +456,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T12:03:05.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "PAYDAY150",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 1500,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-08T18:12:41.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -2091,15 +2103,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "Y5MELI",
+      "codigo": "SUPERMERCADO",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 200,
+      "minimo": 149,
       "maximo": null,
-      "limite": 80,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-08T16:00:00.000Z",
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2124,6 +2136,18 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-12-08T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "ENTREGASFULL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
