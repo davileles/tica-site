@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T11:33:37.133Z",
+  "atualizadoEm": "2026-12-07T12:03:37.036Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -108,6 +108,18 @@
       "limite": null,
       "observacao": "Válido para produtos vendidos e entregues pela Amazon",
       "validadeAte": "2026-12-08T11:02:56.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "CURTENATAL",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0719S9TPB",
+      "validadeAte": "2026-12-08T11:58:11.123Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -387,39 +399,15 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "9EMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 899,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Dois cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-07T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIE9",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
-      "validadeAte": "2026-12-07T22:00:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "4UMELI",
+      "codigo": "UDMELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
       "minimo": 399,
       "maximo": null,
       "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
-      "validadeAte": "2026-12-07T22:00:03.000Z",
+      "observacao": null,
+      "validadeAte": "2026-12-08T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1020,6 +1008,30 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTANACOMPRA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos para produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-08T11:43:55.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CUPOMRELAMPAGO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos para produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-08T11:43:55.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1707,6 +1719,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "ECONOMIACOMMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos para produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-08T11:43:55.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1863,18 +1887,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIB5",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com valores mínimos de compra",
-      "validadeAte": "2026-12-07T22:00:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIEA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1884,6 +1896,18 @@
       "limite": 40,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-08T03:00:05.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MAISOFERTAS20",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos para produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-08T11:43:55.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1959,15 +1983,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "9LMELI",
+      "codigo": "0UMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 10,
-      "minimo": 159,
+      "minimo": 999,
       "maximo": null,
-      "limite": 40,
-      "observacao": "Dois cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-07T12:00:01.000Z",
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-08T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
