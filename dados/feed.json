@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-07T16:03:35.365Z",
+  "atualizadoEm": "2026-12-07T16:33:35.365Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63902",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Stanley + Serra Circular + Ganhe Bateria 20v",
+      "link": "https://meli.la/1heBQcZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_888460-MLB110133214311_042026-O.webp",
+      "preco": 1865,
+      "precoDe": 2287,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:31:43.508Z"
+    },
+    {
+      "id": "63901",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Starlink Mini X Internet Via Satélite ( Antena + Router) - R$ 377,54",
+      "link": "https://meli.la/2zA9sTP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_637591-MLB117096812334_102026-P.webp",
+      "preco": 339.79,
+      "precoDe": 474.55,
+      "desconto": 20,
+      "cupom": "OFERTATECHCASA",
+      "enviadoEm": "2026-12-07T16:30:11.756Z"
+    },
+    {
+      "id": "63891",
+      "loja": "Shopee",
+      "titulo": "[ Joelheiras De Compressão ] Estabilizadora Tensor Alívio De Dor No Joelho 360°",
+      "link": "https://s.shopee.com.br/2Vtso3GlZJ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhxit07uu2v59a_tn",
+      "preco": 24.99,
+      "precoDe": 47.15,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:21:22.283Z"
+    },
+    {
+      "id": "63890",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira/furadeira C/ Impacto Vonder Pfv120i - R$ 119",
+      "link": "https://meli.la/2udD4S5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_649066-MLU77352156131_062024-P.webp",
+      "preco": 119,
+      "precoDe": 359,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:20:04.053Z"
+    },
+    {
+      "id": "63886",
+      "loja": "Amazon",
+      "titulo": "Maleta Casual Lenovo T210 para Notebook 15,6\" Cinza - GX40Q17231 | Compartimento acolchoado para notebook com organização prática para acessórios",
+      "link": "https://www.amazon.com.br/dp/B075Y73SDV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pAuu0OHzL._SL400_.jpg",
+      "preco": 43.339999999999996,
+      "precoDe": 99,
+      "desconto": 27,
+      "cupom": "CASANATAL40",
+      "enviadoEm": "2026-12-07T16:13:16.376Z"
+    },
+    {
+      "id": "63885",
+      "loja": "Amazon",
+      "titulo": "THERMOS Garrafa infantil FUNTAINER com canudo, 350 ml, Minecraft | Garrafa de água infantil isolada de aço inoxidável, mantém as bebidas frias por mais tempo para escola e lazer, s",
+      "link": "https://www.amazon.com.br/dp/B091BD15NP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41mqk1hvNDL._SL400_.jpg",
+      "preco": 134.12,
+      "precoDe": 166.11,
+      "desconto": 5,
+      "cupom": "TERMICOS15",
+      "enviadoEm": "2026-12-07T16:11:59.974Z"
+    },
+    {
+      "id": "63878",
+      "loja": "Amazon",
+      "titulo": "Secret Desodorante Antitranspirante em Gel Proteção de Algodão 45g",
+      "link": "https://www.amazon.com.br/dp/B07CN2KFQY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fT0Go9DNL._SL400_.jpg",
+      "preco": 15.53,
+      "precoDe": 25.88,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:06:15.129Z"
+    },
+    {
+      "id": "63875",
+      "loja": "Amazon",
+      "titulo": "MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 110V - VTX-40-8P",
+      "link": "https://www.amazon.com.br/dp/B07YL7P5XY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51g-qKlEZ-L._SL400_.jpg",
+      "preco": 152.91,
+      "precoDe": 269.9,
+      "desconto": 37,
+      "cupom": "VENTILAR10",
+      "enviadoEm": "2026-12-07T16:04:53.435Z"
+    },
     {
       "id": "63872",
       "loja": "Amazon",
@@ -5905,102 +6001,6 @@
       "desconto": 27,
       "cupom": "PORTO15OFF",
       "enviadoEm": "2026-12-05T13:47:21.106Z"
-    },
-    {
-      "id": "62757",
-      "loja": "Amazon",
-      "titulo": "Fórmula Infantil Aptamil Premium 1 800g - Kit 2 latas",
-      "link": "https://www.amazon.com.br/dp/B0H34DL5KF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/411BnSNA6ZL._SL400_.jpg",
-      "preco": 117.57,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:46:52.323Z"
-    },
-    {
-      "id": "62756",
-      "loja": "Amazon",
-      "titulo": "Fórmula Infantil Aptamil Profutura Gold 1 800g - Kit 2 latas",
-      "link": "https://www.amazon.com.br/dp/B0H386VZBK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41WF0NU0d7L._SL400_.jpg",
-      "preco": 195.45,
-      "precoDe": 259.99,
-      "desconto": 12,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:46:21.266Z"
-    },
-    {
-      "id": "62755",
-      "loja": "Amazon",
-      "titulo": "Kit 12 Bolas de Natal Douradas 4cm Lisas Foscas e Glitter | 3 Acabamentos, Decoração de Árvore, Cor Dourada, 4cm de Diâmetro, 12 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0HJ3DGHG6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/61lJMj7sYJL._SL400_.jpg",
-      "preco": 10.96,
-      "precoDe": 32.9,
-      "desconto": 61,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:45:53.862Z"
-    },
-    {
-      "id": "62751",
-      "loja": "Amazon",
-      "titulo": "LORENZETTI Resistência 220V 7500W Eletrônico Advanced/Top 3056F, 7589076, Metal, Pequeno",
-      "link": "https://www.amazon.com.br/dp/B0772XQ8QL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/316pjfWL4UL._SL400_.jpg",
-      "preco": 26.31,
-      "precoDe": 70.45,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-05T13:44:45.022Z"
-    },
-    {
-      "id": "62754",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo De Soquete 10 A 19mm Com Chave Catraca/ajustável Sata ST09000 Cor Verde",
-      "link": "https://meli.la/1EfRfDn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_753240-MLA99865462821_112025-O.webp",
-      "preco": 351.21,
-      "precoDe": 369.7,
-      "desconto": 5,
-      "cupom": null,
-      "enviadoEm": "2026-12-05T13:43:25.378Z"
-    },
-    {
-      "id": "62752",
-      "loja": "Amazon",
-      "titulo": "Pé-de-cabra Estwing Pro Claw, 25,4 cm | Aço forjado, Aderência antiderrapante",
-      "link": "https://www.amazon.com.br/dp/B004397VEW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/314axyGmJ9L._SL400_.jpg",
-      "preco": 106.5,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "20FFNOV",
-      "enviadoEm": "2026-12-05T13:42:51.865Z"
-    },
-    {
-      "id": "62750",
-      "loja": "Amazon",
-      "titulo": "Chaves Phillips isoladas IPHS2 Fluke",
-      "link": "https://www.amazon.com.br/dp/B07SFZR6T1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VzoNYEHQL._SL400_.jpg",
-      "preco": 269.08,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:42:17.114Z"
-    },
-    {
-      "id": "62749",
-      "loja": "Amazon",
-      "titulo": "Fogão Elétrico Portátil Cooktop Elgin Double Cook 2 Bocas - 110V",
-      "link": "https://www.amazon.com.br/dp/B0DCM31SDG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21sZg5BCr-L._SL400_.jpg",
-      "preco": 57.53000000000001,
-      "precoDe": 159.9,
-      "desconto": 58,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:41:40.191Z"
     }
   ]
 }
