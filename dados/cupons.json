@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T13:03:37.144Z",
+  "atualizadoEm": "2026-12-07T13:33:37.466Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -144,6 +144,18 @@
       "limite": null,
       "observacao": "Válido para produtos vendidos e entregues pela Amazon",
       "validadeAte": "2026-12-08T12:03:32.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "CASANATAL40",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0GV5H1TTQ",
+      "validadeAte": "2026-12-08T13:23:53.571Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -2031,6 +2043,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BASEFORTE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 12,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "HORADABRINCADEIRA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 12,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 50,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ESPORTES",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2052,6 +2088,90 @@
       "limite": 150,
       "observacao": null,
       "validadeAte": "2026-12-08T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOOKDODIA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PELEILUMINADA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VIDASAUDAVEL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 50,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTATECHCASA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 150,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CANTONOVO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GARAGEMPRO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PROMOMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-08T13:27:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
