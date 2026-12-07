@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T13:33:37.466Z",
+  "atualizadoEm": "2026-12-07T14:03:37.604Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -96,6 +96,30 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 06/12/2026: citado no post e confirmado na pagina do produto B0HJ9XLZG5",
       "validadeAte": "2026-12-07T15:27:08.073Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "CONSTRUAAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 60,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B001D1FL2M (so no app)",
+      "validadeAte": "2026-12-08T13:52:25.365Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "ESPECIALAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 60,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B000X4OF22 (so no app)",
+      "validadeAte": "2026-12-08T14:00:53.723Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -444,6 +468,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T10:03:16.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "NATALINA12",
+      "loja": "Magazine Luiza",
+      "tipo": "pct",
+      "valor": 12,
+      "minimo": null,
+      "maximo": 2000,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-08T14:02:53.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
