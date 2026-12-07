@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T11:03:37.448Z",
+  "atualizadoEm": "2026-12-07T11:33:37.133Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -96,6 +96,30 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 06/12/2026: citado no post e confirmado na pagina do produto B0HJ9XLZG5",
       "validadeAte": "2026-12-07T15:27:08.073Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "NATALFELIZ",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido para produtos vendidos e entregues pela Amazon",
+      "validadeAte": "2026-12-08T11:02:56.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "ELETRONATAL",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido para produtos vendidos e entregues pela Amazon. Válido em selecionados.",
+      "validadeAte": "2026-12-08T11:05:57.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
