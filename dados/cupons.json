@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T10:33:35.768Z",
+  "atualizadoEm": "2026-12-07T11:03:37.448Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1858,7 +1858,7 @@
       "minimo": 119,
       "maximo": null,
       "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-08T03:00:05.000Z",
       "url": "https://meli.la/2xystLt"
     },
