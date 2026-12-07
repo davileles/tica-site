@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T15:03:37.602Z",
+  "atualizadoEm": "2026-12-07T15:33:37.649Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -85,18 +85,6 @@
       "observacao": "Evento Temporada de Presentes - múltiplos cupons escalonados por valor de compra",
       "validadeAte": "2026-12-08T01:44:12.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
-    },
-    {
-      "codigo": "SAMSUNG200",
-      "loja": "Amazon",
-      "tipo": "reais",
-      "valor": 200,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 06/12/2026: citado no post e confirmado na pagina do produto B0HJ9XLZG5",
-      "validadeAte": "2026-12-07T15:27:08.073Z",
-      "url": "https://link.amazon/B0aA3uVrC"
     },
     {
       "codigo": "CONSTRUAAPP",
@@ -493,18 +481,6 @@
       "observacao": null,
       "validadeAte": "2026-12-08T14:02:53.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 399,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-09T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "UDMELI",
@@ -2016,6 +1992,18 @@
       "limite": 40,
       "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
       "validadeAte": "2026-12-08T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "IDEIASDEPRESENTES",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 99,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-07T16:00:31.167Z",
       "url": "https://meli.la/2xystLt"
     },
     {
