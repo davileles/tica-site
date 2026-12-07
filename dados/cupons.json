@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T16:03:37.337Z",
+  "atualizadoEm": "2026-12-07T16:33:37.275Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -456,6 +456,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T12:03:05.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "FERIAS20",
+      "loja": "Magazine Luiza",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "20% OFF com limite de desconto de até R$500",
+      "validadeAte": "2026-12-08T16:04:48.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -1983,18 +1995,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI0R",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 99,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-08T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2067,6 +2067,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "LIVROSEJOGOS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-07T18:00:37.314Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "Y5MELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2100,18 +2112,6 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-08T13:27:13.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ESPORTES",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
