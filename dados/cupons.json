@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T17:11:22.218Z",
+  "atualizadoEm": "2026-12-07T18:11:22.212Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -132,6 +132,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B00631GUJ0",
       "validadeAte": "2026-12-08T12:41:21.652Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "ACELERA45",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 45,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0G4NKLR9Y",
+      "validadeAte": "2026-12-08T17:54:07.894Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -447,6 +459,18 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
+      "codigo": "VIRADA120",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 120,
+      "minimo": 1000,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-08T18:01:26.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
       "codigo": "FERIAS20",
       "loja": "Magazine Luiza",
       "tipo": "pct",
@@ -481,6 +505,18 @@
       "observacao": null,
       "validadeAte": "2026-12-08T14:02:53.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "KFMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": 1599,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-08T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "UDMELI",
@@ -2055,18 +2091,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LIVROSEJOGOS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 80,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-07T18:00:37.314Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "Y5MELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2076,6 +2100,30 @@
       "limite": 80,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-08T16:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI4J",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-08T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "02MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-12-08T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
