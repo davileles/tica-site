@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-06T22:51:17.896Z",
+  "atualizadoEm": "2026-12-07T11:03:35.365Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63388",
+      "loja": "Amazon",
+      "titulo": "Parafusadeira e Furadeira a Bateria Tramontina, 7,2V, 20 Peças",
+      "link": "https://www.amazon.com.br/dp/B088PPH4VK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41hfBa34DgL._SL400_.jpg",
+      "preco": 170.87,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T11:03:06.850Z"
+    },
+    {
+      "id": "63382",
+      "loja": "Shopee",
+      "titulo": "10 metros Borracha Protetora para Porta de Carro e Bordas Veiculo Universal Carro Preto Fosco",
+      "link": "https://s.shopee.com.br/20xbrD8nld",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsxtf5ubcdu512_tn",
+      "preco": 23.49,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T11:01:28.137Z"
+    },
     {
       "id": "63349",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 6,
       "cupom": "PROMOTECHCASA",
       "enviadoEm": "2026-12-04T14:57:46.305Z"
-    },
-    {
-      "id": "62298",
-      "loja": "Amazon",
-      "titulo": "SIÀGE MÁSCARA CAPILAR GLOW EXPERT 250g | Nutrição intensa e brilho",
-      "link": "https://www.amazon.com.br/dp/B0BVSV8H6H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/419t-9EXbtL._SL400_.jpg",
-      "preco": 34.349999999999994,
-      "precoDe": 54.48,
-      "desconto": 26,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T14:56:26.589Z"
-    },
-    {
-      "id": "62297",
-      "loja": "Amazon",
-      "titulo": "Widi Care Finalizando a Jubinha Efeito Levinho Creme de Pentear - 300ml | Para ondinhas e cachinhos",
-      "link": "https://www.amazon.com.br/dp/B0CLFS1583?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31RyHn4371L._SL400_.jpg",
-      "preco": 21.16,
-      "precoDe": 30.8,
-      "desconto": 19,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-04T14:55:08.038Z"
     }
   ]
 }
