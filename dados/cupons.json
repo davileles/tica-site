@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:03:37.604Z",
+  "atualizadoEm": "2026-12-07T15:03:37.602Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -120,6 +120,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B000X4OF22 (so no app)",
       "validadeAte": "2026-12-08T14:00:53.723Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "AUTOMOTIVOS",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 60,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B008XN7SM4 (so no app)",
+      "validadeAte": "2026-12-08T14:50:00.603Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -504,18 +516,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIVY",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 35,
-      "minimo": 129,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-07T15:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2004,6 +2004,18 @@
       "limite": 500,
       "observacao": "Cupons válidos para produtos selecionados no Mercado Livre",
       "validadeAte": "2026-12-08T11:43:55.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI0R",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 99,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-08T15:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
