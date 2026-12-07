@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-07T23:08:46.819Z",
+  "atualizadoEm": "2026-12-07T23:56:59.658Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "64265",
+      "loja": "Amazon",
+      "titulo": "NIVEA Hidratante Corporal Cuida & Repara 400ml, Hidratação Profunda 72h, Acalma Pele Ressecada, Cuidado Intensivo, Pele Seca e Extrasseca",
+      "link": "https://www.amazon.com.br/dp/B0DPJJTFP6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31kvFkvTleL._SL400_.jpg",
+      "preco": 29.99,
+      "precoDe": 48.99,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T23:46:59.655Z"
+    },
     {
       "id": "64262",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-06T14:11:16.117Z"
-    },
-    {
-      "id": "63057",
-      "loja": "Shopee",
-      "titulo": "1 Rosa/Preto/Azul Cesto De Roupa Caixa Dobrável Para Armazenagem E Organização De Vestuário Brinquedos",
-      "link": "https://s.shopee.com.br/5fqsq1dg6t",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mt4n85gao35x12_tn",
-      "preco": 13.99,
-      "precoDe": 43.72,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-06T14:09:55.306Z"
     }
   ]
 }
