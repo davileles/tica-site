@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-07T16:33:35.365Z",
+  "atualizadoEm": "2026-12-07T16:42:20.079Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63910",
+      "loja": "Amazon",
+      "titulo": "Mentos Pure Fresh Mint Refil - Goma de Mascar Sem Açúcar Sabor Menta - 56g | 28 Unidades",
+      "link": "https://www.amazon.com.br/dp/B09TB8WWQP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/410QuGUtYbL._SL400_.jpg",
+      "preco": 9.81,
+      "precoDe": 12.82,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:39:26.834Z"
+    },
+    {
+      "id": "63906",
+      "loja": "Mercado Livre",
+      "titulo": "Philco 96662932 Elétrica - Branco",
+      "link": "https://meli.la/2dNkamx",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_952375-MLA114456361939_072026-O.webp",
+      "preco": 1557.9,
+      "precoDe": 2759.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:38:14.313Z"
+    },
+    {
+      "id": "63905",
+      "loja": "Amazon",
+      "titulo": "LEGO DUPLO Floresta de Descoberta com Animais Selvagens 10480 | Brinquedo De Construção Para Crianças, Anos 3+, Desenvolve A Coordenação Motora Fina, 131 Peças, Ótima Opção Para Pr",
+      "link": "https://www.amazon.com.br/dp/B0G2T2MZSW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51zVeyX1HxL._SL400_.jpg",
+      "preco": 308.14,
+      "precoDe": 699.99,
+      "desconto": 27,
+      "cupom": "NATALFELIZ",
+      "enviadoEm": "2026-12-07T16:36:51.368Z"
+    },
+    {
+      "id": "63904",
+      "loja": "Amazon",
+      "titulo": "Hastes Flexíveis Clingo - Branco",
+      "link": "https://www.amazon.com.br/dp/B07D5JZ4B8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Ue+cDnIxL._SL400_.jpg",
+      "preco": 8,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T16:36:20.042Z"
+    },
     {
       "id": "63902",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-05T13:52:26.670Z"
-    },
-    {
-      "id": "62762",
-      "loja": "Amazon",
-      "titulo": "Fralda Cremer Jumbo M 22 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0H1K5C532?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51MPWFDf6LL._SL400_.jpg",
-      "preco": 16.139999999999997,
-      "precoDe": 22.97,
-      "desconto": 17,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:51:04.282Z"
-    },
-    {
-      "id": "62760",
-      "loja": "Amazon",
-      "titulo": "Mili Toalhas Umedecidas Baby, Uso Bebê, Com Aloe Vera e Calêndula, Dermatologicamente Testadas, 50 Unidades",
-      "link": "https://www.amazon.com.br/dp/B07GC7TF7W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41pkLJqDH4L._SL400_.jpg",
-      "preco": 4.18,
-      "precoDe": 9.42,
-      "desconto": 48,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:50:30.824Z"
-    },
-    {
-      "id": "62759",
-      "loja": "Amazon",
-      "titulo": "Protex Baby Glicerina Natural Sabonete Líquido Refil, 800 ml | Fórmula com pH Balanceado, Testado por Pediatras e Dermatologistas, Fragrância Biodegradável",
-      "link": "https://www.amazon.com.br/dp/B0D1DSFV8C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41kQ0LdlTsL._SL400_.jpg",
-      "preco": 18.689999999999998,
-      "precoDe": 44.36,
-      "desconto": 50,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:47:51.509Z"
-    },
-    {
-      "id": "62758",
-      "loja": "Amazon",
-      "titulo": "Fórmula Infantil Aptamil Pepti 800g - Kit 2 latas",
-      "link": "https://www.amazon.com.br/dp/B0DV9T8MFS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hZYoLGFAL._SL400_.jpg",
-      "preco": 302.24,
-      "precoDe": 489.98,
-      "desconto": 27,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T13:47:21.106Z"
     }
   ]
 }
