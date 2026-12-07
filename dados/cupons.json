@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T12:33:37.417Z",
+  "atualizadoEm": "2026-12-07T13:03:37.144Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -99,6 +99,18 @@
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
+      "codigo": "APROVEITA50",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 50,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B00631GUJ0",
+      "validadeAte": "2026-12-08T12:41:21.652Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
       "codigo": "NATALFELIZ",
       "loja": "Amazon",
       "tipo": "pct",
@@ -118,8 +130,8 @@
       "minimo": null,
       "maximo": null,
       "limite": null,
-      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0719S9TPB",
-      "validadeAte": "2026-12-08T11:58:11.123Z",
+      "observacao": "Válido para produtos selecionados vendidos e entregues pela Amazon",
+      "validadeAte": "2026-12-08T12:46:08.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
