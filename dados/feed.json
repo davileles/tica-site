@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-07T17:11:20.177Z",
+  "atualizadoEm": "2026-12-07T17:33:25.364Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "63958",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Bermuda Masculina Jeans Preta Lisa E Azul Bigode",
+      "link": "https://meli.la/1jwXY42",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_602231-MLB117725603364_102026-O.webp",
+      "preco": 77.94,
+      "precoDe": 129.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T17:23:25.360Z"
+    },
+    {
+      "id": "63957",
+      "loja": "Amazon",
+      "titulo": "Mattel Brick Shop Elite Carrinha Chevy de 1962 Personalizada",
+      "link": "https://www.amazon.com.br/dp/B0DQY6MFGF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51WblH9SlCL._SL400_.jpg",
+      "preco": 241.99,
+      "precoDe": 499.99,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T17:22:09.324Z"
+    },
+    {
+      "id": "63956",
+      "loja": "Amazon",
+      "titulo": "Mouse Pad Gamer Control Profissional 49x42 Deskpad Hexágono Branco Preto Liso Ergonômico - Titorion (GIRL)",
+      "link": "https://www.amazon.com.br/dp/B0H85PL5LY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31YKACObrGL._SL400_.jpg",
+      "preco": 64.98,
+      "precoDe": 99.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T17:20:51.484Z"
+    },
+    {
+      "id": "63951",
+      "loja": "Amazon",
+      "titulo": "Titorion Mouse Pad Gamer Control 49x42cm Deskpad Profissional Ergonômico (Void)",
+      "link": "https://www.amazon.com.br/dp/B0HS8GBH5J?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41r4goVIQTL._SL400_.jpg",
+      "preco": 64.98,
+      "precoDe": 99.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T17:19:24.532Z"
+    },
+    {
+      "id": "63950",
+      "loja": "Amazon",
+      "titulo": "Fralda Pampers Premium Care Pants Tamanho XG, Fácil de Vestir, 96 Unidades",
+      "link": "https://www.amazon.com.br/dp/B08K4JSQ2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51FcIe8TCCL._SL400_.jpg",
+      "preco": 123.4,
+      "precoDe": 182.45,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-07T17:17:31.839Z"
+    },
+    {
+      "id": "63949",
+      "loja": "Amazon",
+      "titulo": "Biscoito Wafer Hershey’s Chocotubes, 25g, Pack com 15 Unidades | Frutas Vermelhas",
+      "link": "https://www.amazon.com.br/dp/B0F23LYWCD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41llg8fvcjL._SL400_.jpg",
+      "preco": 22.770000000000003,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CURTENATAL",
+      "enviadoEm": "2026-12-07T17:16:58.809Z"
+    },
+    {
+      "id": "63948",
+      "loja": "Amazon",
+      "titulo": "Carregador de Pilhas AA/AAA Bivolt com 8 Pilhas Incluidas Multi - CB093",
+      "link": "https://www.amazon.com.br/dp/B0755NGBXK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41l76CAE7NL._SL400_.jpg",
+      "preco": 77.4,
+      "precoDe": 149.9,
+      "desconto": 14,
+      "cupom": "CASANATAL40",
+      "enviadoEm": "2026-12-07T17:15:33.671Z"
+    },
+    {
+      "id": "63947",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Esportivo Masculino Voa 2 Olympikus",
+      "link": "https://meli.la/1ong9HA",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_758819-MLB82785016095_022025-O.webp",
+      "preco": 168.42999999999998,
+      "precoDe": 329.99,
+      "desconto": 43,
+      "cupom": "PELEILUMINADA",
+      "enviadoEm": "2026-12-07T17:14:16.035Z"
+    },
     {
       "id": "63942",
       "loja": "Amazon",
@@ -5905,102 +6001,6 @@
       "desconto": 67,
       "cupom": null,
       "enviadoEm": "2026-12-05T14:55:34.517Z"
-    },
-    {
-      "id": "62796",
-      "loja": "Amazon",
-      "titulo": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "link": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41sPJYtG3SL._SL400_.jpg",
-      "preco": 34.93000000000001,
-      "precoDe": 83.76,
-      "desconto": 51,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:53:57.418Z"
-    },
-    {
-      "id": "62791",
-      "loja": "Amazon",
-      "titulo": "Panela de Pressão Clock Original com Fechamento Interno 4,5 Litros",
-      "link": "https://www.amazon.com.br/dp/B0DGMDJPPK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VABtmasdL._SL400_.jpg",
-      "preco": 84.16000000000001,
-      "precoDe": 177.99,
-      "desconto": 44,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:49:11.376Z"
-    },
-    {
-      "id": "62790",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Honey 1L",
-      "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41aFb+ORHpL._SL400_.jpg",
-      "preco": 98.69,
-      "precoDe": 174.9,
-      "desconto": 34,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:47:16.138Z"
-    },
-    {
-      "id": "62787",
-      "loja": "Amazon",
-      "titulo": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MouPIBKyL._SL400_.jpg",
-      "preco": 33.650000000000006,
-      "precoDe": 139.88,
-      "desconto": 72,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:40:51.606Z"
-    },
-    {
-      "id": "62786",
-      "loja": "Amazon",
-      "titulo": "Drambuie Licor 750 Ml | Licor de whisky",
-      "link": "https://www.amazon.com.br/dp/B001TOEMUK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41iltpZkL6L._SL400_.jpg",
-      "preco": 123.16000000000001,
-      "precoDe": 329,
-      "desconto": 56,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:39:33.362Z"
-    },
-    {
-      "id": "62783",
-      "loja": "Amazon",
-      "titulo": "Vodka HYPE, Premium, 1l | 100% Cana-de-Açúcar, Não Filtrada, Produção Artesanal e Sustentável",
-      "link": "https://www.amazon.com.br/dp/B0DP3CL297?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31n63bPyGxL._SL400_.jpg",
-      "preco": 24.56,
-      "precoDe": 44.9,
-      "desconto": 36,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:35:19.398Z"
-    },
-    {
-      "id": "62782",
-      "loja": "Shopee",
-      "titulo": "Coleira de Cachorro Peitoral Trela Para Cães Cão Cachorros e Gatos Pet Colete Com Guia Malha de Náilon",
-      "link": "https://s.shopee.com.br/3LSwUWfExd",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g4-mfbjm2tucjka7d_tn",
-      "preco": 21.9,
-      "precoDe": 49.77,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-05T14:34:34.799Z"
-    },
-    {
-      "id": "62781",
-      "loja": "Amazon",
-      "titulo": "Limoncello Andreatta | Garrafa 750ml | Licor Fino de Limão Siciliano",
-      "link": "https://www.amazon.com.br/dp/B0FBGV7GVL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31huc84hPDL._SL400_.jpg",
-      "preco": 53.290000000000006,
-      "precoDe": 83,
-      "desconto": 24,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-05T14:33:16.272Z"
     }
   ]
 }
