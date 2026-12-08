@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T19:38:21.730Z",
+  "atualizadoEm": "2026-12-08T19:58:41.114Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1971,6 +1971,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "SAMSUNG10OFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 900,
+      "maximo": null,
+      "limite": 533,
+      "observacao": "Cupom válido em itens selecionados",
+      "validadeAte": "2026-12-09T19:50:45.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "CANTONOVO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2581,6 +2593,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "CLASSICO50",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 249,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-09T19:49:11.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
       "codigo": "3U4M0MU1T0",
