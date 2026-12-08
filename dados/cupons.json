@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T17:08:21.492Z",
+  "atualizadoEm": "2026-12-08T18:08:21.668Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -25,18 +25,6 @@
       "observacao": "Cupons devem ser resgatados no aplicativo AliExpress",
       "validadeAte": "2026-12-09T12:16:46.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
-    },
-    {
-      "codigo": "ACELERA45",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 45,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0G4NKLR9Y",
-      "validadeAte": "2026-12-08T17:54:07.894Z",
-      "url": "https://link.amazon/B0aA3uVrC"
     },
     {
       "codigo": "BF100",
@@ -324,18 +312,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T18:12:41.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "VIRADA120",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 120,
-      "minimo": 1000,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-08T18:01:26.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -1923,6 +1899,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIUM",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-12-09T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "ETMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-09T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "BASEFORTE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2664,6 +2664,18 @@
       "limite": null,
       "observacao": "Válido em vendedores nacionais",
       "validadeAte": "2026-12-09T16:45:13.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "GOOGLE10",
+      "loja": "Shopee",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 100,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Sem limite de desconto",
+      "validadeAte": "2026-12-09T18:02:24.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
