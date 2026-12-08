@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T18:08:21.668Z",
+  "atualizadoEm": "2026-12-08T18:38:21.320Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -303,18 +303,6 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "PAYDAY150",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 1500,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-08T18:12:41.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
       "codigo": "RENA50",
       "loja": "Magazine Luiza",
       "tipo": "reais",
@@ -325,18 +313,6 @@
       "observacao": null,
       "validadeAte": "2026-12-09T00:01:20.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "5YMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-09T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "MELIXY",
@@ -1887,15 +1863,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LIVROSEJOGOS",
+      "codigo": "ENTREGASFULL",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 200,
+      "minimo": 159,
       "maximo": null,
-      "limite": 80,
+      "limite": 30,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-10T02:59:00.000Z",
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1983,30 +1959,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "OFFPRATECHCASA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-09T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BUMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 150,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-09T16:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "CANTONOVO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2028,18 +1980,6 @@
       "limite": 20,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "OFERTAS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 200,
-      "observacao": null,
-      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
