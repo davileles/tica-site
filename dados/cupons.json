@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T15:08:22.820Z",
+  "atualizadoEm": "2026-12-08T15:21:36.395Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1935,30 +1935,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIIY",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-09T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 60,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-09T12:25:17.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "BASEFORTE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2016,18 +1992,6 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "USMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-09T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
