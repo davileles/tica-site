@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-08T12:08:21.641Z",
+  "atualizadoEm": "2026-12-08T12:38:21.214Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "TDP9",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 560,
+      "minimo": 4500,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons devem ser resgatados no aplicativo AliExpress",
+      "validadeAte": "2026-12-09T12:16:46.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
+    {
+      "codigo": "TDP8",
+      "loja": "AliExpress",
+      "tipo": "reais",
+      "valor": 470,
+      "minimo": 3800,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons devem ser resgatados no aplicativo AliExpress",
+      "validadeAte": "2026-12-09T12:16:46.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=18879&id=1207116"
+    },
     {
       "codigo": "CONSTRUAAPP",
       "loja": "Amazon",
@@ -467,18 +491,6 @@
       "maximo": null,
       "limite": 500,
       "observacao": null,
-      "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "GARANTIDO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 29,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2027-01-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -1980,6 +1992,18 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-09T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 60,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-09T12:25:17.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
