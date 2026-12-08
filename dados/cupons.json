@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T20:08:21.818Z",
+  "atualizadoEm": "2026-12-08T21:10:03.904Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,6 +300,42 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T22:03:02.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "300PAYDAY",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 300,
+      "minimo": 3200,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons válidos no app Magalu com valores mínimos de compra específicos para cada desconto",
+      "validadeAte": "2026-12-09T21:06:03.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "PAYDAY200",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": 2200,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons válidos no app Magalu com valores mínimos de compra específicos para cada desconto",
+      "validadeAte": "2026-12-09T21:06:03.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "PAYDAY100OFF",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 1200,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons válidos no app Magalu com valores mínimos de compra específicos para cada desconto",
+      "validadeAte": "2026-12-09T21:06:03.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
