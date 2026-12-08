@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-08T21:10:01.945Z",
+  "atualizadoEm": "2026-12-08T21:15:20.806Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65090",
+      "loja": "Amazon",
+      "titulo": "Saliníssima Cachaça Salinissima Prata 670Ml",
+      "link": "https://www.amazon.com.br/dp/B07SHNYVT2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31pRmMaAAAL._SL400_.jpg",
+      "preco": 28.4,
+      "precoDe": 41.44,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:14:51.144Z"
+    },
+    {
+      "id": "65088",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
+      "link": "https://s.shopee.com.br/4Vez6gmFK2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec_tn",
+      "preco": 22.9,
+      "precoDe": 49.78,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:13:19.464Z"
+    },
+    {
+      "id": "65087",
+      "loja": "Amazon",
+      "titulo": "CACHAÇA GERMANA 1L CARVALHO",
+      "link": "https://www.amazon.com.br/dp/B07ZJWDKZF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31kQujtsBpL._SL400_.jpg",
+      "preco": 76.49,
+      "precoDe": 123.3,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:12:02.673Z"
+    },
+    {
+      "id": "65085",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Perfume Asad Lattafa 25ml 4 Peças",
+      "link": "https://meli.la/2mqaG8p",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945966-MLA112364792940_062026-O.webp",
+      "preco": 310.36,
+      "precoDe": 403.04,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:11:01.508Z"
+    },
     {
       "id": "65081",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 13,
       "cupom": "ELO20OFF",
       "enviadoEm": "2026-12-07T13:10:39.729Z"
-    },
-    {
-      "id": "63597",
-      "loja": "Amazon",
-      "titulo": "Combo Furadeira GSB 13RE + Esmerilhadeira GWS 850 127V Bosch",
-      "link": "https://www.amazon.com.br/dp/B0DGY5JMTS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41YECQJRhUL._SL400_.jpg",
-      "preco": 405.5,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:09:18.482Z"
-    },
-    {
-      "id": "63596",
-      "loja": "Amazon",
-      "titulo": "LACOSTE L1212 BLANC EDT 175ML",
-      "link": "https://www.amazon.com.br/dp/B0CQ31ZMWQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/317glHGnYVL._SL400_.jpg",
-      "preco": 294.59000000000003,
-      "precoDe": 799,
-      "desconto": 39,
-      "cupom": "CURTENATAL",
-      "enviadoEm": "2026-12-07T13:08:40.246Z"
-    },
-    {
-      "id": "63590",
-      "loja": "Amazon",
-      "titulo": "Pampers Sabonete Liquido Refil Glicerina 350ml | Limpeza suave para bebês",
-      "link": "https://www.amazon.com.br/dp/B0CNQ9C8TC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hy9WSeTEL._SL400_.jpg",
-      "preco": 12.989999999999998,
-      "precoDe": 29.9,
-      "desconto": 46,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:07:20.685Z"
-    },
-    {
-      "id": "63589",
-      "loja": "Amazon",
-      "titulo": "Travel System Cosco Kids, Toffy Trio, 0 a 15kg, Bege",
-      "link": "https://www.amazon.com.br/dp/B0FPD75RPH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41-TfyUvDiL._SL400_.jpg",
-      "preco": 558.59,
-      "precoDe": 1088.71,
-      "desconto": 14,
-      "cupom": "NATALFELIZ",
-      "enviadoEm": "2026-12-07T13:06:44.775Z"
     }
   ]
 }
