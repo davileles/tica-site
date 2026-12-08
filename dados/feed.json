@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-08T21:15:20.806Z",
+  "atualizadoEm": "2026-12-08T21:32:07.740Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65098",
+      "loja": "Amazon",
+      "titulo": "Channellock Alicate de corte 358",
+      "link": "https://www.amazon.com.br/dp/B00004SBD8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31km74ScMWL._SL400_.jpg",
+      "preco": 103.33999999999997,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ESPECIALAPP",
+      "enviadoEm": "2026-12-08T21:22:07.738Z"
+    },
+    {
+      "id": "65097",
+      "loja": "Amazon",
+      "titulo": "Ypióca Cachaça 150 Anos 700Ml",
+      "link": "https://www.amazon.com.br/dp/B07XS9F94Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41InbqUkjVL._SL400_.jpg",
+      "preco": 71.01,
+      "precoDe": 84.9,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:21:32.324Z"
+    },
+    {
+      "id": "65094",
+      "loja": "Amazon",
+      "titulo": "Ventilador de parede Oscilante New 50cm Preto 220V Ventisol | Classificação A em consumo de energia",
+      "link": "https://www.amazon.com.br/dp/B09Z1L8Q3C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41qiZUiHYKL._SL400_.jpg",
+      "preco": 139.3,
+      "precoDe": 199,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:17:43.939Z"
+    },
+    {
+      "id": "65091",
+      "loja": "Amazon",
+      "titulo": "Chaleira Elétrica Inox 1,8L 110V Premium Aquecimento Rápido Desligamento Automático Base Giratória 360 Alça Ergonômica Segura Chá Café",
+      "link": "https://www.amazon.com.br/dp/B0H2FK4R5D?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Yrtx7ZrrL._SL400_.jpg",
+      "preco": 31.98,
+      "precoDe": 49.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:16:19.285Z"
+    },
     {
       "id": "65090",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 70,
       "cupom": "APROVEITA50",
       "enviadoEm": "2026-12-07T13:13:47.768Z"
-    },
-    {
-      "id": "63610",
-      "loja": "Amazon",
-      "titulo": "Milwaukee Jogo Soquete Impacto Enc. 3/8\" Curto/Longo 43 Pçs Mm/Pol 49-66-7009",
-      "link": "https://www.amazon.com.br/dp/B09XYVV556?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/416vStGNyYL._SL400_.jpg",
-      "preco": 1498.75,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:13:12.014Z"
-    },
-    {
-      "id": "63600",
-      "loja": "Amazon",
-      "titulo": "Jogo de Chaves Combinadas com Catraca Bosch, 6-21mm, 15 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0GTN391QW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31zZT6MMU8L._SL400_.jpg",
-      "preco": 177.5,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:12:33.748Z"
-    },
-    {
-      "id": "63599",
-      "loja": "Amazon",
-      "titulo": "Carrinho Hot Wheels Monster Truck, com Rodas Coloridas, Brinquedo com Estampas e Visuais Aleatórios, Não é Possível Escolher Modelo",
-      "link": "https://www.amazon.com.br/dp/B07S3FBJ5P?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/510A6ibmOtL._SL400_.jpg",
-      "preco": 26.099999999999998,
-      "precoDe": 69.9,
-      "desconto": 53,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:12:01.387Z"
-    },
-    {
-      "id": "63598",
-      "loja": "Amazon",
-      "titulo": "Ninho, Leite Po Integral, Pacote 750g",
-      "link": "https://www.amazon.com.br/dp/B0964WBFFG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41J3H4SjExL._SL400_.jpg",
-      "preco": 29.52,
-      "precoDe": 42.29,
-      "desconto": 13,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:10:39.729Z"
     }
   ]
 }
