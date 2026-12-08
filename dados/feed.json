@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-08T22:37:08.387Z",
+  "atualizadoEm": "2026-12-08T22:45:20.821Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65124",
+      "loja": "Mercado Livre",
+      "titulo": "Top Calvin Klein Regata Fitness Cotton Conforto Original",
+      "link": "https://meli.la/2c23erE",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_656866-MLB113299183542_072026-O.webp",
+      "preco": 48.4,
+      "precoDe": 109.99,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T22:40:25.584Z"
+    },
     {
       "id": "65122",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "APROVEITA50",
       "enviadoEm": "2026-12-07T13:16:45.674Z"
-    },
-    {
-      "id": "63616",
-      "loja": "Amazon",
-      "titulo": "Colgate Creme Dental Total Antitártaro com Flúor 2x180g",
-      "link": "https://www.amazon.com.br/dp/B0HFTR49ZF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41BNWoVqy0L._SL400_.jpg",
-      "preco": 20.39,
-      "precoDe": 38.45,
-      "desconto": 12,
-      "cupom": "CURTENATAL",
-      "enviadoEm": "2026-12-07T13:16:12.126Z"
     }
   ]
 }
