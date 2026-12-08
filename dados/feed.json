@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-08T15:08:19.341Z",
+  "atualizadoEm": "2026-12-08T15:21:34.319Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "64650",
+      "loja": "Shopee",
+      "titulo": "Kit Chocotone  400g + Panettone Frutas Bacouducco 400g",
+      "link": "https://s.shopee.com.br/4qHp6QeZC4",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgc8gy8u6vpcc4_tn",
+      "preco": 32.99,
+      "precoDe": 69.34,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T15:11:34.316Z"
+    },
+    {
+      "id": "64649",
+      "loja": "Amazon",
+      "titulo": "Whisky Old Parr 18 Anos, 750ml",
+      "link": "https://www.amazon.com.br/dp/B07YM874SG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Ofk2gHfcL._SL400_.jpg",
+      "preco": 287.91,
+      "precoDe": 499.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T15:10:22.163Z"
+    },
     {
       "id": "64648",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-06T19:14:20.509Z"
-    },
-    {
-      "id": "63280",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH Conjunto de brocas hexagonais métricas, 8 peças, para chaves de 6 e 12 pontos - 81550",
-      "link": "https://www.amazon.com.br/dp/B01N6BQMWN?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31K7PW65cSL._SL400_.jpg",
-      "preco": 70.04,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PORTO15OFF",
-      "enviadoEm": "2026-12-06T19:02:04.977Z"
-    },
-    {
-      "id": "63278",
-      "loja": "Shopee",
-      "titulo": "Prateleira de Metal Adesiva Sem Furo para Banheiro e Cozinha, Organizador de Parede Porta Shampoo e Sabonete",
-      "link": "https://s.shopee.com.br/8KreKm2toT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1uzb42hx4yd8_tn",
-      "preco": 16.99,
-      "precoDe": 32.67,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-06T19:00:02.270Z"
     }
   ]
 }
