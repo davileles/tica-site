@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-08T20:46:20.435Z",
+  "atualizadoEm": "2026-12-08T21:10:01.945Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65081",
+      "loja": "Amazon",
+      "titulo": "Heinz Ketchup Bacon & Cebola Caramelizada 397g",
+      "link": "https://www.amazon.com.br/dp/B07YN9M2MH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LAto2RmYL._SL400_.jpg",
+      "preco": 9.89,
+      "precoDe": 15.79,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T21:00:01.941Z"
+    },
+    {
+      "id": "65079",
+      "loja": "Mercado Livre",
+      "titulo": "Camiseta Masculina Academia Dry Lupo Blusa Sport Fit",
+      "link": "https://meli.la/2b5at8b",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_932628-MLB123045230749_122026-O.webp",
+      "preco": 59.99,
+      "precoDe": 78.9,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T20:57:05.708Z"
+    },
+    {
+      "id": "65076",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/3B9bUnN8hn",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m31syvxotyp390_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T20:51:33.710Z"
+    },
+    {
+      "id": "65075",
+      "loja": "Mercado Livre",
+      "titulo": "Chinelo Havaianas Dual Masculina - R$ 49,90",
+      "link": "https://meli.la/1nxU6Vo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_895611-MLB71856953547_092023-P.webp",
+      "preco": 49.9,
+      "precoDe": 79.99,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T20:48:10.628Z"
+    },
     {
       "id": "65074",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 14,
       "cupom": "NATALFELIZ",
       "enviadoEm": "2026-12-07T13:06:44.775Z"
-    },
-    {
-      "id": "63588",
-      "loja": "Amazon",
-      "titulo": "Smirnoff Vodka Nº 21 998ml | Vodka premium triplamente destilada, com sabor suave e versátil.",
-      "link": "https://www.amazon.com.br/dp/B07R1GV92N?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kAcpmzjOL._SL400_.jpg",
-      "preco": 23.919999999999998,
-      "precoDe": 43.9,
-      "desconto": 32,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:05:26.227Z"
-    },
-    {
-      "id": "63587",
-      "loja": "Amazon",
-      "titulo": "Martelete Perfurador Bosch GBH 18V-18 X, Sem Bateria",
-      "link": "https://www.amazon.com.br/dp/B0FWMMWH5T?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41AA0iNH9xL._SL400_.jpg",
-      "preco": 501.5,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:04:59.443Z"
-    },
-    {
-      "id": "63586",
-      "loja": "Amazon",
-      "titulo": "Azeite Andorinha Spray Extra Virgem 200ml",
-      "link": "https://www.amazon.com.br/dp/B07FYNMF8B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+PMWXc+KL._SL400_.jpg",
-      "preco": 21.18,
-      "precoDe": 59.9,
-      "desconto": 56,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:04:22.735Z"
-    },
-    {
-      "id": "63581",
-      "loja": "Amazon",
-      "titulo": "Heineken Cerveja Lata 473ml Pack 12 Unidades",
-      "link": "https://www.amazon.com.br/dp/B09CR3T4QN?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41FIozdgRxL._SL400_.jpg",
-      "preco": 55.92,
-      "precoDe": 81.48,
-      "desconto": 14,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:02:57.378Z"
     }
   ]
 }
