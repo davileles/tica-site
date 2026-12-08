@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-08T20:38:19.996Z",
+  "atualizadoEm": "2026-12-08T20:46:20.435Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65074",
+      "loja": "Amazon",
+      "titulo": "Multiprocessador Oster 3 Em 1, OMPR680, 127V",
+      "link": "https://www.amazon.com.br/dp/B0H5RJ5JBQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41L7pjcuGTL._SL400_.jpg",
+      "preco": 123.4,
+      "precoDe": 229,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T20:43:26.061Z"
+    },
     {
       "id": "65070",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 14,
       "cupom": "ELO20OFF",
       "enviadoEm": "2026-12-07T13:02:57.378Z"
-    },
-    {
-      "id": "63580",
-      "loja": "Amazon",
-      "titulo": "Sabonete Líquido Johnson's Baby, Glicerina e Camomila, 180ml | Livre de Parabenos e Sulfatos, Dermatologicamente Testado, Fórmula Suave",
-      "link": "https://www.amazon.com.br/dp/B0D6C272X7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41w4THGWD6L._SL400_.jpg",
-      "preco": 9.190000000000001,
-      "precoDe": 18.79,
-      "desconto": 39,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-07T13:02:25.145Z"
     }
   ]
 }
