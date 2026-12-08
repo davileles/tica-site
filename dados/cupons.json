@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T15:21:36.395Z",
+  "atualizadoEm": "2026-12-08T16:08:21.604Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -348,18 +348,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-09T00:01:20.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "FERIAS20",
-      "loja": "Magazine Luiza",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "20% OFF com limite de desconto de até R$500",
-      "validadeAte": "2026-12-08T16:04:48.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -2004,6 +1992,18 @@
       "limite": 150,
       "observacao": null,
       "validadeAte": "2026-12-09T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "BUMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 999,
+      "maximo": null,
+      "limite": 150,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-09T16:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
