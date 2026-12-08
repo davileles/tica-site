@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-08T22:45:20.821Z",
+  "atualizadoEm": "2026-12-08T23:00:30.574Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65128",
+      "loja": "Amazon",
+      "titulo": "Rum Bacardi Big Apple 700ml",
+      "link": "https://www.amazon.com.br/dp/B0DLX423SX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Ps1OawuuL._SL400_.jpg",
+      "preco": 31.36,
+      "precoDe": 45.9,
+      "desconto": 20,
+      "cupom": "15% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-08T22:50:30.571Z"
+    },
     {
       "id": "65124",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-07T13:17:24.173Z"
-    },
-    {
-      "id": "63617",
-      "loja": "Amazon",
-      "titulo": "Chave de Impacto Biturbo 18V GDS 18V-1000 Bosch",
-      "link": "https://www.amazon.com.br/dp/B0BZFM42M7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bQqu3UPtL._SL400_.jpg",
-      "preco": 661.05,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:16:45.674Z"
     }
   ]
 }
