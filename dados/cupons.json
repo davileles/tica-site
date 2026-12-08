@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T19:58:41.114Z",
+  "atualizadoEm": "2026-12-08T20:08:21.818Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,18 +300,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-08T22:03:02.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "HOHOHO220",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 220,
-      "minimo": 2000,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-08T20:02:04.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
@@ -1887,18 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIUM",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 159,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-09T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "ETMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1932,18 +1908,6 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LOJASOFICIAIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-10T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
