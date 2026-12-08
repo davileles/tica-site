@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-07T23:56:59.658Z",
+  "atualizadoEm": "2026-12-08T11:08:19.319Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "64289",
+      "loja": "Amazon",
+      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
+      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
+      "preco": 34.99,
+      "precoDe": 37.24,
+      "desconto": 6,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T11:04:14.675Z"
+    },
+    {
+      "id": "64286",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW",
+      "link": "https://s.shopee.com.br/4fyOd46Cgc",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9xdvlpne2ue8_tn",
+      "preco": 62.95,
+      "precoDe": 64.9,
+      "desconto": 3,
+      "cupom": null,
+      "enviadoEm": "2026-12-08T11:02:17.258Z"
+    },
     {
       "id": "64265",
       "loja": "Amazon",
@@ -1789,18 +1813,6 @@
       "desconto": 13,
       "cupom": null,
       "enviadoEm": "2026-12-07T16:03:22.845Z"
-    },
-    {
-      "id": "63867",
-      "loja": "Amazon",
-      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
-      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
-      "preco": 34.99,
-      "precoDe": 37.24,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T16:00:35.669Z"
     },
     {
       "id": "63863",
@@ -5989,18 +6001,6 @@
       "desconto": 23,
       "cupom": null,
       "enviadoEm": "2026-12-06T14:21:44.038Z"
-    },
-    {
-      "id": "63058",
-      "loja": "Amazon",
-      "titulo": "Jogo de Soquetes de Impacto Profundos Gearwrench, SAE, 8 Peças | 9,5 mm (3/8\")",
-      "link": "https://www.amazon.com.br/dp/B01CDJ5D98?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21YqVMlq8US._SL400_.jpg",
-      "preco": 108.16,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-06T14:11:16.117Z"
     }
   ]
 }
