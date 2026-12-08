@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-08T21:44:18.049Z",
+  "atualizadoEm": "2026-12-08T22:01:33.534Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65111",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Furadeira E Parafusadeira 12v De Impacto Wesco",
+      "link": "https://meli.la/2VszBNy",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_721715-MLB111345790087_052026-O.webp",
+      "preco": 669,
+      "precoDe": 939.99,
+      "desconto": 26,
+      "cupom": "BASEFORTE",
+      "enviadoEm": "2026-12-08T21:51:33.532Z"
+    },
     {
       "id": "65105",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "APROVEITA50",
       "enviadoEm": "2026-12-07T13:14:57.320Z"
-    },
-    {
-      "id": "63613",
-      "loja": "Amazon",
-      "titulo": "Chave de impacto GDS 18V-350 350Nm 2300rpm Sem Bateria Sem Fio Bosch",
-      "link": "https://www.amazon.com.br/dp/B0DY2P9F8Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51GK4NzurWL._SL400_.jpg",
-      "preco": 394.39,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-07T13:14:27.698Z"
     }
   ]
 }
