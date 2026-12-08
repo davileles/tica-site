@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T12:38:21.214Z",
+  "atualizadoEm": "2026-12-08T13:08:21.193Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -63,18 +63,6 @@
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
-      "codigo": "APROVEITA50",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 50,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B00631GUJ0",
-      "validadeAte": "2026-12-08T12:41:21.652Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
       "codigo": "ACELERA45",
       "loja": "Amazon",
       "tipo": "pct",
@@ -84,18 +72,6 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 07/12/2026: citado no post e confirmado na pagina do produto B0G4NKLR9Y",
       "validadeAte": "2026-12-08T17:54:07.894Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "CURTENATAL",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 40,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido para produtos selecionados vendidos e entregues pela Amazon",
-      "validadeAte": "2026-12-08T12:46:08.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1983,6 +1959,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "LIVROSEJOGOS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-10T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MELIIY",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2028,6 +2016,18 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-10T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2087,7 +2087,7 @@
       "maximo": null,
       "limite": 150,
       "observacao": null,
-      "validadeAte": "2026-12-09T12:00:02.000Z",
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2133,9 +2133,9 @@
       "valor": 8,
       "minimo": 199,
       "maximo": null,
-      "limite": 100,
+      "limite": 200,
       "observacao": null,
-      "validadeAte": "2026-12-09T12:00:00.000Z",
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2725,6 +2725,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "DEZEMBROSH0AF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 15,
+      "minimo": 89,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-09T12:41:52.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
 }
