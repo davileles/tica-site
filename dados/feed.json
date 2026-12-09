@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-09T22:44:55.036Z",
+  "atualizadoEm": "2026-12-09T23:11:05.364Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66071",
+      "loja": "Mercado Livre",
+      "titulo": "Bicicleta Elétrica Fat Bike Bateria 48v Adulto/juvenil Pedal",
+      "link": "https://meli.la/2qXdHYU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_606003-MLB121730959191_112026-O.webp",
+      "preco": 4888.99,
+      "precoDe": 8799.99,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T23:01:05.360Z"
+    },
+    {
+      "id": "66070",
+      "loja": "Mercado Livre",
+      "titulo": "Hidratante + Sabonete Liq.  Ameixa E Flor De Baunilha Natura",
+      "link": "https://meli.la/1Q9zGvH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_925210-MLB120082502360_112026-O.webp",
+      "preco": 71,
+      "precoDe": 146,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T22:59:42.071Z"
+    },
+    {
+      "id": "66066",
+      "loja": "Mercado Livre",
+      "titulo": "Caixa Jogo De Ferramentas 110 Peças Aço Cr-v The Black Tools",
+      "link": "https://meli.la/2zFtP6k",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929662-MLB120480177551_102026-O.webp",
+      "preco": 328,
+      "precoDe": 769.09,
+      "desconto": 53,
+      "cupom": "BASEFORTE",
+      "enviadoEm": "2026-12-09T22:51:47.325Z"
+    },
     {
       "id": "66062",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 65,
       "cupom": null,
       "enviadoEm": "2026-12-07T18:51:10.229Z"
-    },
-    {
-      "id": "64061",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira Impacto 16v Profissional Hanabi Azul 127/220v - R$ 271,32",
-      "link": "https://meli.la/2CBxzrk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_743662-MLB120131211605_102026-P.webp",
-      "preco": 271.32,
-      "precoDe": 399,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T18:41:54.503Z"
-    },
-    {
-      "id": "64054",
-      "loja": "Amazon",
-      "titulo": "Huggies Fralda Pants Descartável Proteção Acolchoada XXG - 144 fraldas",
-      "link": "https://www.amazon.com.br/dp/B0FPSX9VDZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/517o5HvjvcL._SL400_.jpg",
-      "preco": 179.91,
-      "precoDe": 289,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T18:39:00.392Z"
-    },
-    {
-      "id": "64049",
-      "loja": "Mercado Livre",
-      "titulo": "Smart TV Samsung 50&quot; Crystal UHD 4K, Crystal Processor 4K, HDR10+, Bluetooth, Wi-Fi - LH50BEHHVGGXZD - R$ 2.399",
-      "link": "https://meli.la/1LbVD9G",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_809595-MLA119100243482_112026-P.webp",
-      "preco": 2199,
-      "precoDe": 8000,
-      "desconto": 70,
-      "cupom": "KFMELI",
-      "enviadoEm": "2026-12-07T18:36:51.546Z"
     }
   ]
 }
