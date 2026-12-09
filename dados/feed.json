@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-09T18:45:21.487Z",
+  "atualizadoEm": "2026-12-09T19:15:21.486Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65893",
+      "loja": "Shopee",
+      "titulo": "Máscara S.O.S Hidratação Óleo de Rícino Salon Line 1kg",
+      "link": "https://s.shopee.com.br/5AuhMYSB8F",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-muxl71c7bf2hc3_tn",
+      "preco": 24.2,
+      "precoDe": 29.51,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T19:12:27.842Z"
+    },
+    {
+      "id": "65890",
+      "loja": "Amazon",
+      "titulo": "Pantene Sérum Leave-in Bambu Força Nutrição Controle de Frizz 95 ml",
+      "link": "https://www.amazon.com.br/dp/B0GKCCZ7CY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ykETt2K4L._SL400_.jpg",
+      "preco": 20.89,
+      "precoDe": 49.9,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T19:08:31.420Z"
+    },
+    {
+      "id": "65889",
+      "loja": "Amazon",
+      "titulo": "Lanterna GoGreen Power GG-THEBULLRD, vermelha",
+      "link": "https://www.amazon.com.br/dp/B09DT5DTDV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LxyyegeOL._SL400_.jpg",
+      "preco": 18.66,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CONSTRUAAPP",
+      "enviadoEm": "2026-12-09T19:02:47.885Z"
+    },
+    {
+      "id": "65886",
+      "loja": "Amazon",
+      "titulo": "Whisky Bell's, 700ml",
+      "link": "https://www.amazon.com.br/dp/B07FPYWGSR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Rqza7Hl+L._SL400_.jpg",
+      "preco": 45.57,
+      "precoDe": 62.14,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T18:55:40.010Z"
+    },
+    {
+      "id": "65883",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra - R$ 109,64",
+      "link": "https://meli.la/125ywtB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.webp",
+      "preco": 93.19,
+      "precoDe": 299.98,
+      "desconto": 63,
+      "cupom": "MELIYR",
+      "enviadoEm": "2026-12-09T18:54:33.319Z"
+    },
+    {
+      "id": "65878",
+      "loja": "Amazon",
+      "titulo": "Armário Multiuso 2 Portas Aramóveis New",
+      "link": "https://www.amazon.com.br/dp/B0CMJ9PYB9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21hrlA-RUmL._SL400_.jpg",
+      "preco": 196.65,
+      "precoDe": 264.99,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T18:52:56.120Z"
+    },
+    {
+      "id": "65876",
+      "loja": "Shopee",
+      "titulo": "Linha Pigmentada De Marcação Design De Sobrancelhas",
+      "link": "https://s.shopee.com.br/7fc2JhjjfJ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr7f0zm8ngnh71_tn",
+      "preco": 7.99,
+      "precoDe": 29.59,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T18:51:29.294Z"
+    },
+    {
+      "id": "65875",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Whiskey McLaren F1 Racing Edition 700mL 86 Proof",
+      "link": "https://www.amazon.com.br/dp/B0F2MMLDYK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31on6aFPMcL._SL400_.jpg",
+      "preco": 122.55,
+      "precoDe": 149.9,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T18:48:29.686Z"
+    },
+    {
+      "id": "65874",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Shorts Esportivos Plus Size Masculino Secagem Rápida",
+      "link": "https://meli.la/2GdBQdg",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_644371-MLB81242786529_122024-O-kit-3-shorts-esportivos-plus-size-masculino-secagem-rapida.webp",
+      "preco": 76.25999999999999,
+      "precoDe": 121.33,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T18:47:48.518Z"
+    },
     {
       "id": "65871",
       "loja": "Mercado Livre",
@@ -5223,18 +5331,6 @@
       "enviadoEm": "2026-12-07T19:50:22.318Z"
     },
     {
-      "id": "64114",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
-      "link": "https://meli.la/125ywtB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-O-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
-      "preco": 98.03,
-      "precoDe": 299.98,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T19:47:22.689Z"
-    },
-    {
       "id": "64103",
       "loja": "Shopee",
       "titulo": "Mini Máquina Seladora De Embalagem 2 em 1 Recarregável 5v Bivolt",
@@ -5905,102 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-07T17:19:24.532Z"
-    },
-    {
-      "id": "63950",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Premium Care Pants Tamanho XG, Fácil de Vestir, 96 Unidades",
-      "link": "https://www.amazon.com.br/dp/B08K4JSQ2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51FcIe8TCCL._SL400_.jpg",
-      "preco": 123.4,
-      "precoDe": 182.45,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:17:31.839Z"
-    },
-    {
-      "id": "63949",
-      "loja": "Amazon",
-      "titulo": "Biscoito Wafer Hershey’s Chocotubes, 25g, Pack com 15 Unidades | Frutas Vermelhas",
-      "link": "https://www.amazon.com.br/dp/B0F23LYWCD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41llg8fvcjL._SL400_.jpg",
-      "preco": 22.770000000000003,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "CURTENATAL",
-      "enviadoEm": "2026-12-07T17:16:58.809Z"
-    },
-    {
-      "id": "63948",
-      "loja": "Amazon",
-      "titulo": "Carregador de Pilhas AA/AAA Bivolt com 8 Pilhas Incluidas Multi - CB093",
-      "link": "https://www.amazon.com.br/dp/B0755NGBXK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41l76CAE7NL._SL400_.jpg",
-      "preco": 77.4,
-      "precoDe": 149.9,
-      "desconto": 14,
-      "cupom": "CASANATAL40",
-      "enviadoEm": "2026-12-07T17:15:33.671Z"
-    },
-    {
-      "id": "63947",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Esportivo Masculino Voa 2 Olympikus",
-      "link": "https://meli.la/1ong9HA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_758819-MLB82785016095_022025-O.webp",
-      "preco": 168.42999999999998,
-      "precoDe": 329.99,
-      "desconto": 43,
-      "cupom": "PELEILUMINADA",
-      "enviadoEm": "2026-12-07T17:14:16.035Z"
-    },
-    {
-      "id": "63942",
-      "loja": "Amazon",
-      "titulo": "Oikos - Kit 7 Organizadores De Geladeira com Tampa",
-      "link": "https://www.amazon.com.br/dp/B0GHPJJZL9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51b-0wFLvLL._SL400_.jpg",
-      "preco": 47.940000000000005,
-      "precoDe": 115,
-      "desconto": 31,
-      "cupom": "CASANATAL40",
-      "enviadoEm": "2026-12-07T17:09:48.347Z"
-    },
-    {
-      "id": "63937",
-      "loja": "Mercado Livre",
-      "titulo": "Bicicleta Elétrica S9 750w Freio  Nfc 45km 2026 Lançamento",
-      "link": "https://meli.la/2c3HGcB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_606234-MLB119488175186_112026-O.webp",
-      "preco": 4550,
-      "precoDe": 6500,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:08:24.546Z"
-    },
-    {
-      "id": "63934",
-      "loja": "Shopee",
-      "titulo": "Karaokê Bluetooth com 2 Microfones Sem Fio Caixa de Som Portátil 5W Recarregável",
-      "link": "https://s.shopee.com.br/6VQ1cMxXRQ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jl-mpido8umydqje7_tn",
-      "preco": 36.99,
-      "precoDe": 80.41,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:05:00.643Z"
-    },
-    {
-      "id": "63932",
-      "loja": "Mercado Livre",
-      "titulo": "Guarda-roupas Demóbile 66510 de mdp com 4 portas de dobradiças - Cor Amendola Touch",
-      "link": "https://meli.la/1mRbCbV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_999218-MLU76911504874_062024-O.webp",
-      "preco": 1023.53,
-      "precoDe": 1506.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:02:40.458Z"
     }
   ]
 }
