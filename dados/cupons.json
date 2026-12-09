@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T17:45:23.496Z",
+  "atualizadoEm": "2026-12-09T18:02:56.315Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1875,30 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "AUTOEFERAMENTAS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Código inexistente segundo o ML (reverificação pela extensão)",
-      "validadeAte": "2026-12-09T18:00:34.723Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ETMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-09T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIFY",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1932,6 +1908,30 @@
       "limite": 15,
       "observacao": "Cupom válido em selecionados conforme lista fornecida",
       "validadeAte": "2026-12-10T17:36:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIYR",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 20,
+      "observacao": null,
+      "validadeAte": "2026-12-10T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI1P",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-10T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2652,18 +2652,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-09T19:49:11.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "GOOGLE10",
-      "loja": "Shopee",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 100,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Sem limite de desconto",
-      "validadeAte": "2026-12-09T18:02:24.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
