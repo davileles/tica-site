@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T19:22:28.211Z",
+  "atualizadoEm": "2026-12-09T19:43:46.188Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1935,18 +1935,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI1P",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-10T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "BASEFORTE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2039,6 +2027,18 @@
       "maximo": null,
       "limite": 20,
       "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GARAGEMPRO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
