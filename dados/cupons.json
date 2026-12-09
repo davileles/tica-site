@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T19:15:23.394Z",
+  "atualizadoEm": "2026-12-09T19:22:28.211Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1632,6 +1632,18 @@
       "limite": 500,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-10T13:53:27.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VEMPROMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Válido para produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-10T19:21:26.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
