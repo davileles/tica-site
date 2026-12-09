@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-09T19:15:21.486Z",
+  "atualizadoEm": "2026-12-09T19:32:33.107Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65897",
+      "loja": "Mercado Livre",
+      "titulo": "Balcão de Cozinha Atenas 4 Portas 3 Gavetas Nature/off - todas as opções de Cor",
+      "link": "https://meli.la/2w3j7uP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993208-MLU77336689393_062024-O.webp",
+      "preco": 489.99,
+      "precoDe": 882.33,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T19:22:33.104Z"
+    },
     {
       "id": "65893",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-07T17:20:51.484Z"
-    },
-    {
-      "id": "63951",
-      "loja": "Amazon",
-      "titulo": "Titorion Mouse Pad Gamer Control 49x42cm Deskpad Profissional Ergonômico (Void)",
-      "link": "https://www.amazon.com.br/dp/B0HS8GBH5J?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41r4goVIQTL._SL400_.jpg",
-      "preco": 64.98,
-      "precoDe": 99.9,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:19:24.532Z"
     }
   ]
 }
