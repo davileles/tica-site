@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-09T19:32:33.107Z",
+  "atualizadoEm": "2026-12-09T19:43:44.064Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65902",
+      "loja": "Shopee",
+      "titulo": "Mix Misturador Cafe Bebidas Batedor De Ovos Automático Elétrico Inox",
+      "link": "https://s.shopee.com.br/gSI1j8TOQ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mqxs2z7sqzut5f_tn",
+      "preco": 11.99,
+      "precoDe": 39.97,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T19:33:44.061Z"
+    },
     {
       "id": "65897",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-07T17:22:09.324Z"
-    },
-    {
-      "id": "63956",
-      "loja": "Amazon",
-      "titulo": "Mouse Pad Gamer Control Profissional 49x42 Deskpad Hexágono Branco Preto Liso Ergonômico - Titorion (GIRL)",
-      "link": "https://www.amazon.com.br/dp/B0H85PL5LY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31YKACObrGL._SL400_.jpg",
-      "preco": 64.98,
-      "precoDe": 99.9,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:20:51.484Z"
     }
   ]
 }
