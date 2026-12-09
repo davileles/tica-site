@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T15:15:24.116Z",
+  "atualizadoEm": "2026-12-09T16:02:30.467Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1815,18 +1815,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "ENTREGASFULL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-09T16:00:32.171Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIM1",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1920,6 +1908,18 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-09T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIFY",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-10T16:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
