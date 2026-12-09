@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T16:02:30.467Z",
+  "atualizadoEm": "2026-12-09T16:15:23.534Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -325,18 +325,6 @@
       "observacao": "Cupons válidos no app Magalu com valores mínimos de compra específicos para cada desconto",
       "validadeAte": "2026-12-09T21:06:03.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 120,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 120,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-11T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "MELIVALEMAIS",
@@ -1815,18 +1803,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIM1",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-10T15:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1944,18 +1920,6 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LOOKDODIA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 20,
-      "observacao": "Cupons em selecionados do Mercado Livre",
-      "validadeAte": "2026-12-10T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
