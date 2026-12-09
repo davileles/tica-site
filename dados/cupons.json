@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T14:15:23.394Z",
+  "atualizadoEm": "2026-12-09T14:43:10.796Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,6 +300,18 @@
       "limite": null,
       "observacao": "Cupons válidos no app Magalu com valores mínimos de compra específicos para cada desconto",
       "validadeAte": "2026-12-09T21:06:03.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "INFLUDEZ200",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": 2000,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom válido no app Magalu",
+      "validadeAte": "2026-12-10T14:30:44.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
