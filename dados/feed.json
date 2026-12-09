@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-09T22:26:19.913Z",
+  "atualizadoEm": "2026-12-09T22:44:55.036Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66062",
+      "loja": "Amazon",
+      "titulo": "Gillette Venus Pele Sensível Carga para Aparelho de Depilar, 16 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0H9NZD4QZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fS+QilHGL._SL400_.jpg",
+      "preco": 64.06,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CURTENATAL",
+      "enviadoEm": "2026-12-09T22:34:55.029Z"
+    },
+    {
+      "id": "66059",
+      "loja": "Amazon",
+      "titulo": "Whisky Escocês Blended Grain Royal Salute, 21 Anos, 700ml",
+      "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RoeMGS7ML._SL400_.jpg",
+      "preco": 727,
+      "precoDe": 1364.9,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T22:31:36.734Z"
+    },
     {
       "id": "66055",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 70,
       "cupom": "KFMELI",
       "enviadoEm": "2026-12-07T18:36:51.546Z"
-    },
-    {
-      "id": "64047",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 2 Camisetas Calvin Klein Manga Longa Algodão Blu045 Preto Caveirão M Liso - R$ 167,22",
-      "link": "https://meli.la/1CWKGMb",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_634373-MLB116994269462_102026-P.webp",
-      "preco": 167.22,
-      "precoDe": 349,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T18:34:04.083Z"
-    },
-    {
-      "id": "64045",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Reserva Roma Masculino Casual Cano Baixo Elegante - R$ 197,99",
-      "link": "https://meli.la/33phYVy",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_876206-MLB85157928606_052025-P.webp",
-      "preco": 178.19,
-      "precoDe": 399.99,
-      "desconto": 51,
-      "cupom": "LOOKDODIA",
-      "enviadoEm": "2026-12-07T18:32:37.550Z"
     }
   ]
 }
