@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T23:11:07.715Z",
+  "atualizadoEm": "2026-12-09T23:45:22.432Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2089,6 +2089,18 @@
       "observacao": null,
       "validadeAte": "2026-12-10T22:48:35.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=70694&id=1207116"
+    },
+    {
+      "codigo": "DATADUPLA",
+      "loja": "Riachuelo",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-10T23:23:15.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=86587&id=1207116"
     },
     {
       "codigo": "GANHE10",
