@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-09T14:45:21.486Z",
+  "atualizadoEm": "2026-12-09T14:57:38.976Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65481",
+      "loja": "Shopee",
+      "titulo": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+      "link": "https://s.shopee.com.br/2gDM5gJiXW",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa_tn",
+      "preco": 42.89,
+      "precoDe": 194.95,
+      "desconto": 78,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:47:38.972Z"
+    },
+    {
+      "id": "65478",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 15 (256 GB) — Rosa",
+      "link": "https://www.amazon.com.br/dp/B0CHXRDKQF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31+wvapysNL._SL400_.jpg",
+      "preco": 4433,
+      "precoDe": 8099,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:46:16.094Z"
+    },
     {
       "id": "65476",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 34,
       "cupom": "NATALFELIZ",
       "enviadoEm": "2026-12-07T14:40:39.978Z"
-    },
-    {
-      "id": "63769",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Premium Care Pants Tamanho G, Fácil de Vestir, 112 Unidades",
-      "link": "https://www.amazon.com.br/dp/B08K4MXDVX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/5149fJ5cJGL._SL400_.jpg",
-      "preco": 113.9,
-      "precoDe": 182.48,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T14:39:11.230Z"
-    },
-    {
-      "id": "63765",
-      "loja": "Mercado Livre",
-      "titulo": "Babá Eletrônica Bebê S/fio Com Áudio Bidirecional - Motorola",
-      "link": "https://meli.la/2wyFHE9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_656340-MLB99140071917_112025-O.webp",
-      "preco": 280.75,
-      "precoDe": 999.9,
-      "desconto": 68,
-      "cupom": "HORADABRINCADEIRA",
-      "enviadoEm": "2026-12-07T14:37:24.267Z"
     }
   ]
 }
