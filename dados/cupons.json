@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T00:15:21.372Z",
+  "atualizadoEm": "2026-12-09T00:45:21.249Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1944,6 +1944,18 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFFPRATECHCASA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 150,
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
+      "validadeAte": "2026-12-09T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
