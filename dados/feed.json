@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-09T14:43:08.897Z",
+  "atualizadoEm": "2026-12-09T14:45:21.486Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65476",
+      "loja": "Mercado Livre",
+      "titulo": "Smart TVHisense FHD 40\" Polegadas 40A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa",
+      "link": "https://meli.la/1S4Cv4r",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-O.webp",
+      "preco": 1106.1,
+      "precoDe": 2599,
+      "desconto": 53,
+      "cupom": "AQUITEMPROMO",
+      "enviadoEm": "2026-12-09T14:43:52.665Z"
+    },
     {
       "id": "65464",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 68,
       "cupom": "HORADABRINCADEIRA",
       "enviadoEm": "2026-12-07T14:37:24.267Z"
-    },
-    {
-      "id": "63763",
-      "loja": "Amazon",
-      "titulo": "Kit de chaves de porcas magnéticas DEWALT DW2235IR, 5 peças | DEWALT Conjunto de chaves de porca, pronto para impacto, magnético, 5 peças (DW2235IR). Projetado para um desempenho d",
-      "link": "https://www.amazon.com.br/dp/B003JQJYHM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31nPN7B674S._SL400_.jpg",
-      "preco": 64.27999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:36:58.133Z"
     }
   ]
 }
