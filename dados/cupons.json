@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T16:15:23.534Z",
+  "atualizadoEm": "2026-12-09T16:44:05.940Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1875,6 +1875,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "AUTOEFERAMENTAS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Código inexistente segundo o ML (reverificação pela extensão)",
+      "validadeAte": "2026-12-09T18:00:34.723Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ETMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1956,6 +1968,18 @@
       "limite": 150,
       "observacao": null,
       "validadeAte": "2026-12-10T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "TOYSPLUS10",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-10T16:34:10.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
