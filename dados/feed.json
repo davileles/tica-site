@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-09T21:11:25.352Z",
+  "atualizadoEm": "2026-12-09T21:15:21.850Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65971",
+      "loja": "Amazon",
+      "titulo": "Chandon Espumante Baby Brut Rosé 187 Ml",
+      "link": "https://www.amazon.com.br/dp/B07HM7PL64?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21ENGHmM-gL._SL400_.jpg",
+      "preco": 39.42,
+      "precoDe": 51.75,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T21:15:07.980Z"
+    },
     {
       "id": "65950",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-07T18:08:24.639Z"
-    },
-    {
-      "id": "64013",
-      "loja": "Amazon",
-      "titulo": "Concha y Toro Diablo Assemblage Tinto Red 750ml",
-      "link": "https://www.amazon.com.br/dp/B082VWW1CF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31BRnIGEowL._SL400_.jpg",
-      "preco": 49.9,
-      "precoDe": 62.72,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T18:07:54.695Z"
     }
   ]
 }
