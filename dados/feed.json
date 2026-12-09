@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-09T17:45:21.487Z",
+  "atualizadoEm": "2026-12-09T18:02:54.192Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65736",
+      "loja": "Mercado Livre",
+      "titulo": "Shampoo Natura Tododia Manga Rosa E Água De Coco 300ml",
+      "link": "https://meli.la/13DpnT5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_813960-MLB122282131069_112026-O.webp",
+      "preco": 17.99,
+      "precoDe": 35.9,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T17:52:54.187Z"
+    },
+    {
+      "id": "65733",
+      "loja": "Mercado Livre",
+      "titulo": "Bebê Boneca Reborn Menina Maddie Unicórnio Corpinho Silicone",
+      "link": "https://meli.la/1NRTcko",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_659154-MLA107901202678_032026-O.webp",
+      "preco": 87.33,
+      "precoDe": 189.9,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T17:51:25.395Z"
+    },
+    {
+      "id": "65728",
+      "loja": "Amazon",
+      "titulo": "Huggies Fralda Pants Premium Natural Care G - 60 Un",
+      "link": "https://www.amazon.com.br/dp/B0BKLPZ4BH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51LhtXiumlL._SL400_.jpg",
+      "preco": 75.99,
+      "precoDe": 118.35,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T17:46:07.992Z"
+    },
     {
       "id": "65726",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-07T15:56:29.599Z"
-    },
-    {
-      "id": "63861",
-      "loja": "Amazon",
-      "titulo": "Amazon Echo Dot (Geração mais recente), Smart speaker compacto com som espetacular e casa inteligente, o Melhor Echo Dot, Ideal para quartos, home office, Desenvolvido para Alexa+,",
-      "link": "https://www.amazon.com.br/dp/B0GMKBR3QH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21T0XqKIZpL._SL400_.jpg",
-      "preco": 549,
-      "precoDe": 819,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T15:54:59.301Z"
-    },
-    {
-      "id": "63860",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Tática Grande Masculina Resistente Viagem Reforçada Preto Liso - R$ 62,99",
-      "link": "https://meli.la/1fF9KUj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_978527-MLA117067220586_102026-P.webp",
-      "preco": 62.99,
-      "precoDe": 99.99,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T15:53:33.350Z"
-    },
-    {
-      "id": "63859",
-      "loja": "Amazon",
-      "titulo": "Performance Tool M7034B Martelo de bola de 680 g com cabo de fibra de vidro | Cabeça de aço de alto carbono forjada. Estrutura resistente com uma aderência de almofada de borracha",
-      "link": "https://www.amazon.com.br/dp/B000N349V0?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jJq9vMw3L._SL400_.jpg",
-      "preco": 21.210000000000004,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "AUTOMOTIVOS",
-      "enviadoEm": "2026-12-07T15:51:27.458Z"
     }
   ]
 }
