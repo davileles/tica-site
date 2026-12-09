@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-09T13:36:46.369Z",
+  "atualizadoEm": "2026-12-09T13:45:21.488Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65350",
+      "loja": "Shopee",
+      "titulo": "Carregador Turbo 45W USB-C Carregamento  Rápido com Cabo Tipo-C 1 Metro para Android galaxy",
+      "link": "https://s.shopee.com.br/115828bALj",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-ms3e5fq877yf3b_tn",
+      "preco": 29.9,
+      "precoDe": 61.02,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T13:42:39.221Z"
+    },
+    {
+      "id": "65358",
+      "loja": "Amazon",
+      "titulo": "Cosco Kids, Travel System Toffy, Preto Absoluto",
+      "link": "https://www.amazon.com.br/dp/B0BVXB6SHF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41uGaan2UTL._SL400_.jpg",
+      "preco": 664.9,
+      "precoDe": 999,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T13:40:58.632Z"
+    },
+    {
+      "id": "65346",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Cerâmica Infantil Brinquedo Máquina Modelar Argiila",
+      "link": "https://meli.la/338jMqv",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_975982-MLB120221342178_112026-O.webp",
+      "preco": 124.99,
+      "precoDe": 169,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T13:40:26.414Z"
+    },
+    {
+      "id": "65345",
+      "loja": "Amazon",
+      "titulo": "Hellmann's Maionese Light 500g",
+      "link": "https://www.amazon.com.br/dp/B08665CRL6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MxPsqg2dL._SL400_.jpg",
+      "preco": 8.54,
+      "precoDe": 12.95,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T13:39:53.425Z"
+    },
     {
       "id": "65311",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": "ESPECIALAPP",
       "enviadoEm": "2026-12-07T14:26:19.210Z"
-    },
-    {
-      "id": "63742",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH 7 peças Conjunto de gancho e palheta - 84000H",
-      "link": "https://www.amazon.com.br/dp/B08528HPHP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HcbPEdRmL._SL400_.jpg",
-      "preco": 85.93,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:25:02.727Z"
-    },
-    {
-      "id": "63740",
-      "loja": "Amazon",
-      "titulo": "Neiko Conjunto De Soquetes De Impacto De Unidade 02440A 3/8' 44 Peças De Sorção Profunda E Rasa | Tamanhos Padrão Sae E Métricos (5/16 Polegadas A 3/4 Polegadas E 8-19 Mm) | Aço Cr",
-      "link": "https://www.amazon.com.br/dp/B078KFWYKT?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51A9vLYWAYL._SL400_.jpg",
-      "preco": 279.6,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:23:46.750Z"
-    },
-    {
-      "id": "63738",
-      "loja": "Amazon",
-      "titulo": "Red Devil Faca de massa flexível 4206 de 5 cm, multi | Série profissional 4200, lâmina laqueada de precisão, cabo de nylon preto, cabeça de fixação de unhas banhada a latão",
-      "link": "https://www.amazon.com.br/dp/B00004YNLR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31SltmMg4FL._SL400_.jpg",
-      "preco": 20.24,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:23:15.793Z"
-    },
-    {
-      "id": "63734",
-      "loja": "Amazon",
-      "titulo": "Lisle Removedor de acabamento de ponta dupla",
-      "link": "https://www.amazon.com.br/dp/B0BBNCW37P?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/115D-37ht5L._SL400_.jpg",
-      "preco": 45.28,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:21:47.176Z"
     }
   ]
 }
