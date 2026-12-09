@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-09T13:45:21.488Z",
+  "atualizadoEm": "2026-12-09T14:15:21.486Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65445",
+      "loja": "Amazon",
+      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
+      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
+      "preco": 34.99,
+      "precoDe": 37.24,
+      "desconto": 6,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:13:50.904Z"
+    },
+    {
+      "id": "65443",
+      "loja": "Amazon",
+      "titulo": "Brastoy Placa de Montessori Sensorial para Crianças Maleta Educativa Brinquedos (Rosa)",
+      "link": "https://www.amazon.com.br/dp/B0CYZK5XRR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51lgFTJSk4L._SL400_.jpg",
+      "preco": 48.78,
+      "precoDe": 57.06,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:12:14.756Z"
+    },
+    {
+      "id": "65442",
+      "loja": "Amazon",
+      "titulo": "Placa de Montessori Sensorial para Crianças Maleta Educativa Brinquedo | (Azul)",
+      "link": "https://www.amazon.com.br/dp/B0CZ3WTMCP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51vqkJsLvHL._SL400_.jpg",
+      "preco": 45.33,
+      "precoDe": 76,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:11:45.280Z"
+    },
+    {
+      "id": "65431",
+      "loja": "Amazon",
+      "titulo": "Jogo de Panelas 19 Peças Aço Cirurgico Inox Tampa de Vidro Para Fogão Gás e Indução Premium",
+      "link": "https://www.amazon.com.br/dp/B0FT58H2QP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51nhI7cm5PL._SL400_.jpg",
+      "preco": 242.1,
+      "precoDe": 315,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:07:14.440Z"
+    },
+    {
+      "id": "65430",
+      "loja": "Mercado Livre",
+      "titulo": "Proteína Dark Lab One Whey em pó Baunilha - todas as opções de Sabor e Conteúdo",
+      "link": "https://meli.la/2ZaUCSH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_967211-MLA117715763495_092026-O.webp",
+      "preco": 59.59,
+      "precoDe": 78.9,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:05:49.538Z"
+    },
+    {
+      "id": "65429",
+      "loja": "Shopee",
+      "titulo": "Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
+      "link": "https://s.shopee.com.br/gSHf5UOTd",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrk47ehpkr9j88_tn",
+      "preco": 38.69,
+      "precoDe": 99.21,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T14:04:21.622Z"
+    },
+    {
+      "id": "65427",
+      "loja": "Mercado Livre",
+      "titulo": "Fogão Itatiaia Electra Glass Plus - todas as opções de Cor e Quantidade de bocas",
+      "link": "https://meli.la/1NpCxaK",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_700280-MLA100454842794_122025-O.webp",
+      "preco": 724.97,
+      "precoDe": 1541.33,
+      "desconto": 48,
+      "cupom": "AQUITEMPROMO",
+      "enviadoEm": "2026-12-09T14:02:45.187Z"
+    },
+    {
+      "id": "65406",
+      "loja": "Amazon",
+      "titulo": "Garrafa Térmica PINKAH, Aço Inox, Isolamento a Vácuo, 600ml | Tampa com Alça em Arco e Trava, Para Bebidas Quentes e Frias",
+      "link": "https://www.amazon.com.br/dp/B0F63XPHXV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/214Cp3J-yOL._SL400_.jpg",
+      "preco": 27.659999999999997,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ACELERA45",
+      "enviadoEm": "2026-12-09T13:54:16.521Z"
+    },
     {
       "id": "65350",
       "loja": "Shopee",
@@ -49,18 +145,6 @@
       "desconto": 34,
       "cupom": null,
       "enviadoEm": "2026-12-09T13:39:53.425Z"
-    },
-    {
-      "id": "65311",
-      "loja": "Amazon",
-      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
-      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
-      "preco": 34.99,
-      "precoDe": 37.24,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T13:26:46.366Z"
     },
     {
       "id": "65309",
@@ -5917,90 +6001,6 @@
       "desconto": 58,
       "cupom": "LOOKDODIA",
       "enviadoEm": "2026-12-07T14:32:37.876Z"
-    },
-    {
-      "id": "63755",
-      "loja": "Amazon",
-      "titulo": "Neiko Adaptador de torque digital 20743A de 1,9 cm (3/4 polegada), 45,7 a 228,5 mb, conversor de chave de torque/adaptador de chave de torque, alerta de configuração de torque, cal",
-      "link": "https://www.amazon.com.br/dp/B009GLITFW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41R6XNkz7xL._SL400_.jpg",
-      "preco": 249.2,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:31:19.491Z"
-    },
-    {
-      "id": "63754",
-      "loja": "Amazon",
-      "titulo": "Fralda Pants Huggies Proteção Acolchoada Tamanho G 60 unidades – Fralda estilo roupinha, que veste como shortinho e com cintura acolchoada super macia que previne marquinhas, fácil",
-      "link": "https://www.amazon.com.br/dp/B07GR5T4RF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51pJLarXKuL._SL400_.jpg",
-      "preco": 62.69,
-      "precoDe": 113.25,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T14:30:43.809Z"
-    },
-    {
-      "id": "63752",
-      "loja": "Amazon",
-      "titulo": "OEMTOOLS Copo magnético para porcas 25114, tigelas magnéticas para segurar porcas e parafusos, copo de 15 cm de diâmetro, ímã revestido adere a todas as superfícies de trabalho de ",
-      "link": "https://www.amazon.com.br/dp/B071R697R9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/410DY5B21VL._SL400_.jpg",
-      "preco": 28.03,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:30:09.700Z"
-    },
-    {
-      "id": "63751",
-      "loja": "Amazon",
-      "titulo": "Conjunto de Chaves para Porcas de Roda Neiko 02457A, 16 Peças | Soquetes SAE e Métricos, Para Remoção de Travas de Roda",
-      "link": "https://www.amazon.com.br/dp/B08H5QFCKV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51F1wRjeKoL._SL400_.jpg",
-      "preco": 110.07999999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:29:31.903Z"
-    },
-    {
-      "id": "63749",
-      "loja": "Amazon",
-      "titulo": "Gearwrench Gearwrench conjunto de ferramentas de mecânica padrão e profunda de 6 pontos. com 54 peças. unidade 1/4",
-      "link": "https://www.amazon.com.br/dp/B000NIAIE2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HG2zj-OgL._SL400_.jpg",
-      "preco": 310.41999999999996,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:28:13.083Z"
-    },
-    {
-      "id": "63746",
-      "loja": "Amazon",
-      "titulo": "Chicago Pneumatic 8940168375 SS414WP 1/2\" Dr Metric Whl Pro",
-      "link": "https://www.amazon.com.br/dp/B01HS466SU?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41WiWOjn1yL._SL400_.jpg",
-      "preco": 90.79999999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:27:39.165Z"
-    },
-    {
-      "id": "63744",
-      "loja": "Amazon",
-      "titulo": "KORR Toques KSI002 soquete magnético de velas de ignição de 5/8 polegadas, unidade de 3/8 polegadas, extensão giratória de comprimento de 15 cm",
-      "link": "https://www.amazon.com.br/dp/B09DS4PNLM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41sXybdDnCL._SL400_.jpg",
-      "preco": 35.82,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-07T14:26:19.210Z"
     }
   ]
 }
