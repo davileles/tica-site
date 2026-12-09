@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-09T20:14:01.240Z",
+  "atualizadoEm": "2026-12-09T20:31:24.230Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "65919",
+      "loja": "Mercado Livre",
+      "titulo": "Ar Condicionado HW Inverter Agratto LCST18F-02I 18000 Btus Frio",
+      "link": "https://meli.la/2T36XP8",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_787335-MLA99457412316_112025-O.webp",
+      "preco": 2418.49,
+      "precoDe": 3789,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T20:21:24.226Z"
+    },
+    {
+      "id": "65915",
+      "loja": "Shopee",
+      "titulo": "Perfume Touti VIP Masculino Feminino 50ml Alta Fixação Fragrâncias Mais Vendidas",
+      "link": "https://s.shopee.com.br/1158TG9Mjo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb0530cqv855a5_tn",
+      "preco": 38,
+      "precoDe": 44.71,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-09T20:16:02.397Z"
+    },
     {
       "id": "65914",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-07T17:53:13.534Z"
-    },
-    {
-      "id": "63981",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão",
-      "link": "https://meli.la/1F4gi5m",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_824603-MLB119140711303_102026-O.webp",
-      "preco": 69.9,
-      "precoDe": 141.9,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:48:50.983Z"
-    },
-    {
-      "id": "63979",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Sacos de Lixo Perfumados Lavanda  10 Litros 160 Saquinhos Pia e Banheiro Neutraliza Odores",
-      "link": "https://s.shopee.com.br/5VXUTSTUci",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muwrdyvbrvnn51_tn",
-      "preco": 24.9,
-      "precoDe": 48.82,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T17:47:32.440Z"
     }
   ]
 }
