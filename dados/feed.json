@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-10T16:17:49.701Z",
+  "atualizadoEm": "2026-12-10T16:28:37.070Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66546",
+      "loja": "Mercado Livre",
+      "titulo": "Furadeira martelete parafusadeira sem fio The Black Tools TB-21PX - todas as opções de cor e voltagem",
+      "link": "https://meli.la/1twLpFY",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_981459-MLA117136184907_092026-O.webp",
+      "preco": 101.92999999999999,
+      "precoDe": 259.9,
+      "desconto": 51,
+      "cupom": "53MELI",
+      "enviadoEm": "2026-12-10T16:22:08.865Z"
+    },
+    {
+      "id": "66545",
+      "loja": "Amazon",
+      "titulo": "Cadeira Dobrável Camping Praia Portátil Reforçada | Design compacto e prático",
+      "link": "https://www.amazon.com.br/dp/B0H5FYKQJP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41xwx5Paq+L._SL400_.jpg",
+      "preco": 40.41,
+      "precoDe": 49.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T16:20:52.482Z"
+    },
+    {
+      "id": "66544",
+      "loja": "Shopee",
+      "titulo": "Kit com 6/8 Carrinhos Com e Sem Fricção Filme Carros Relâmpago Mcqueen Brinquedo Infantil Envio Imediato",
+      "link": "https://s.shopee.com.br/20xgzlXvR9",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma8k5h88c0hl95_tn",
+      "preco": 22.48,
+      "precoDe": 54.83,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T16:18:58.176Z"
+    },
     {
       "id": "66525",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-08T12:16:21.999Z"
-    },
-    {
-      "id": "64386",
-      "loja": "Amazon",
-      "titulo": "Máquina de Lavar Cinza Platinum Brastemp 14kg com Smart Sensor e Função Reduzir Tempo - BWJ14A9 220v",
-      "link": "https://www.amazon.com.br/dp/B0G4WLCTDW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31i0YsyGKlL._SL400_.jpg",
-      "preco": 1780.98,
-      "precoDe": 2059.99,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T12:10:57.590Z"
-    },
-    {
-      "id": "64383",
-      "loja": "Amazon",
-      "titulo": "Perfume adidas Vibes Power Zone Eau de Parfum 100ml",
-      "link": "https://www.amazon.com.br/dp/B0FFBM9QW3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31oOfCyRhXL._SL400_.jpg",
-      "preco": 49.8,
-      "precoDe": 189,
-      "desconto": 56,
-      "cupom": "CURTENATAL",
-      "enviadoEm": "2026-12-08T12:09:32.456Z"
-    },
-    {
-      "id": "64382",
-      "loja": "Amazon",
-      "titulo": "Ar Condicionado Prime Air Espelhado Inverter 12000 Btus Quente e Frio 12qe 220v",
-      "link": "https://www.amazon.com.br/dp/B0HQPG8FW3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21Q3b+DJF6L._SL400_.jpg",
-      "preco": 1839.9,
-      "precoDe": 1949.9,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T12:08:21.102Z"
     }
   ]
 }
