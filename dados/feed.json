@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-10T19:58:37.140Z",
+  "atualizadoEm": "2026-12-10T20:21:19.063Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66736",
+      "loja": "Shopee",
+      "titulo": "Shampoo , Condicionador Tátil Premium , Para Cabelos Finos E Suaves , 550ml",
+      "link": "https://s.shopee.com.br/6AnGDK6X6c",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mgdh1vkf28sq70_tn",
+      "preco": 113.99,
+      "precoDe": 158.32,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:11:19.059Z"
+    },
+    {
+      "id": "66734",
+      "loja": "Amazon",
+      "titulo": "Columbia Jaqueta feminina Switchback IV, Pó rosa, M | Resistente à água, embalável, bolsos de mão com zíper, ajuste estendido disponível",
+      "link": "https://www.amazon.com.br/dp/B0FYK97T7W?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31FuhbyS5mL._SL400_.jpg",
+      "preco": 241.39,
+      "precoDe": 464.3,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:09:40.624Z"
+    },
+    {
+      "id": "66733",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Reparo Pneus 23 Remendo Macarrão Moto Carro Sem Câmara",
+      "link": "https://meli.la/1QHwMgx",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904487-MLB105697271093_012026-O.webp",
+      "preco": 24.5,
+      "precoDe": 39.97,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:07:49.671Z"
+    },
+    {
+      "id": "66732",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 18 Pro de 256 GB — Glacial",
+      "link": "https://www.amazon.com.br/dp/B0HJB6FZGB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31oTUpTaWYL._SL400_.jpg",
+      "preco": 10199.15,
+      "precoDe": 11999,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:06:28.152Z"
+    },
     {
       "id": "66725",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:52:49.245Z"
-    },
-    {
-      "id": "64556",
-      "loja": "Amazon",
-      "titulo": "Kit brocas e bits PRO Impact & Multiconstruction 20un Bosch",
-      "link": "https://www.amazon.com.br/dp/B083DMLQMK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41OXeVGy-xL._SL400_.jpg",
-      "preco": 133.95,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-08T13:48:01.876Z"
-    },
-    {
-      "id": "64548",
-      "loja": "Amazon",
-      "titulo": "Philips OneBlade Barbeador e Aparador Elétrico: Raspa, Apara e Contorna | Barbeia e apara sem irritar a pele | Uso a Seco ou Molhado | Lâmina Dupla Face | 3 Pentes | QP2724/10",
-      "link": "https://www.amazon.com.br/dp/B0C2J8DQC1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41V2VqCfoEL._SL400_.jpg",
-      "preco": 120.6,
-      "precoDe": 244.74,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:47:24.364Z"
-    },
-    {
-      "id": "64546",
-      "loja": "Amazon",
-      "titulo": "O que tem dentro da sua fralda?",
-      "link": "https://www.amazon.com.br/dp/8574122858?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51xZB7E9mBL._SL400_.jpg",
-      "preco": 48.1,
-      "precoDe": 87.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:46:01.278Z"
-    },
-    {
-      "id": "64543",
-      "loja": "Amazon",
-      "titulo": "KIT LED NIGHT BREAKER CROSS H1 OSRAM - 64150CW NBC - Potência 27W - Tensão 12V - 3 anos de Garantia - 6000K Branca Azulada",
-      "link": "https://www.amazon.com.br/dp/B0D439ST8M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31k1yYCqOrL._SL400_.jpg",
-      "preco": 124.76,
-      "precoDe": 438,
-      "desconto": 43,
-      "cupom": "APROVEITA50",
-      "enviadoEm": "2026-12-08T13:45:30.299Z"
     }
   ]
 }
