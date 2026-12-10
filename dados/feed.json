@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-10T18:28:37.074Z",
+  "atualizadoEm": "2026-12-10T18:58:29.878Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66695",
+      "loja": "Mercado Livre",
+      "titulo": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braçadeira Pulso Manguito Ajustável Memória Leitura Adultos Cria",
+      "link": "https://meli.la/22s1ut5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_751463-MLA115785632275_082026-P.webp",
+      "preco": 39.9,
+      "precoDe": 79.9,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:48:29.875Z"
+    },
+    {
+      "id": "66688",
+      "loja": "Shopee",
+      "titulo": "Peitoral Para Cachorro + Guia Nylon Conjunto Ajustável Passeio",
+      "link": "https://s.shopee.com.br/4Vf28NjvV7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-molm14xtl9fk0d_tn",
+      "preco": 22.9,
+      "precoDe": 26.94,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:45:52.045Z"
+    },
+    {
+      "id": "66683",
+      "loja": "Shopee",
+      "titulo": "Cápsula Nespresso Chocolate Cappuccino Cacau Café Italle 30 Capsulas",
+      "link": "https://s.shopee.com.br/9pgYThTQJg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m18gyik2bp7k43_tn",
+      "preco": 43.53,
+      "precoDe": 80.61,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:38:50.857Z"
+    },
+    {
+      "id": "66678",
+      "loja": "Amazon",
+      "titulo": "Cadence Cafeteira Elétrica VamBora, 470ML, CAF207, 127V",
+      "link": "https://www.amazon.com.br/dp/B0FLZ93VT3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315Yf6JmIDL._SL400_.jpg",
+      "preco": 80.92,
+      "precoDe": 189.9,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:36:17.091Z"
+    },
     {
       "id": "66669",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:29:31.496Z"
-    },
-    {
-      "id": "64508",
-      "loja": "Shopee",
-      "titulo": "Patinete Elétrico Dobrável 350W | 3 Velocidades Ajustáveis | Amortecimento Reforçado | Suporta até 100KG",
-      "link": "https://s.shopee.com.br/2BH3oI7Mz7",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mnddtntgasqs21_tn",
-      "preco": 749.99,
-      "precoDe": 1491.21,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:27:20.040Z"
-    },
-    {
-      "id": "64507",
-      "loja": "Shopee",
-      "titulo": "Colônia Infantil Cheiro de Aventura (100ml) - Spoiler",
-      "link": "https://s.shopee.com.br/5qAMAvrR4a",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mv7lbytu9ds3ee_tn",
-      "preco": 55.92,
-      "precoDe": 99.86,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:25:45.637Z"
-    },
-    {
-      "id": "64503",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Alicate D202-6, alicate de corte diagonal com nariz cônico, facas endurecidas por indução e junta rebitada a quente, 15 cm",
-      "link": "https://www.amazon.com.br/dp/B000V6LV9W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21TjfqpSZdL._SL400_.jpg",
-      "preco": 137.55,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACELERA45",
-      "enviadoEm": "2026-12-08T13:24:00.144Z"
-    },
-    {
-      "id": "64502",
-      "loja": "Mercado Livre",
-      "titulo": "Wella Professionals Ultimate Luxe Oil - Óleo Capilar 100ml",
-      "link": "https://meli.la/2xfgi8s",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_613453-MLB115902136518_092026-O.webp",
-      "preco": 144.9,
-      "precoDe": 249.9,
-      "desconto": 36,
-      "cupom": "USMELI",
-      "enviadoEm": "2026-12-08T13:23:20.169Z"
     }
   ]
 }
