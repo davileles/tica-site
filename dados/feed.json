@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-10T12:37:22.546Z",
+  "atualizadoEm": "2026-12-10T13:05:47.430Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66310",
+      "loja": "Amazon",
+      "titulo": "Fralda Pampers Supersequinha Tamanho G 80 Unidades",
+      "link": "https://www.amazon.com.br/dp/B07X4GVF9H?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51fmR+tg5ML._SL400_.jpg",
+      "preco": 79,
+      "precoDe": 109.78,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:55:47.427Z"
+    },
+    {
+      "id": "66308",
+      "loja": "Amazon",
+      "titulo": "Pote para comida FunTainer Thermos, 295 ml, roxo",
+      "link": "https://www.amazon.com.br/dp/B08NCG2YPF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LNE8oeDaL._SL400_.jpg",
+      "preco": 100.4,
+      "precoDe": 177.25,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:55:18.189Z"
+    },
+    {
+      "id": "66306",
+      "loja": "Mercado Livre",
+      "titulo": "Ventilador de Teto Sayonara POP Com Luz LED e Controle Remoto, 6 Pás Silencioso Bivolt - R$ 45,99",
+      "link": "https://meli.la/29dnxRn",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_728528-MLA114856948353_072026-P.webp",
+      "preco": 45.99,
+      "precoDe": 89.9,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:54:03.442Z"
+    },
+    {
+      "id": "66304",
+      "loja": "Amazon",
+      "titulo": "Malco AVM7 Mini Corte de Aviação Offset, Corte Direito",
+      "link": "https://www.amazon.com.br/dp/B00QV2NOS6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZuOFzF1PL._SL400_.jpg",
+      "preco": 77.94999999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAPP",
+      "enviadoEm": "2026-12-10T12:51:31.017Z"
+    },
+    {
+      "id": "66300",
+      "loja": "Shopee",
+      "titulo": "Caneleira Tornozeleira de Peso UNIDADE de 500G 1KG 2KG 3KG 4KG 5KG Preta Rosa Exercício Musculação Fisioterapia Academia",
+      "link": "https://s.shopee.com.br/5fqz82lrLv",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2kklpwdfk75c_tn",
+      "preco": 14.98,
+      "precoDe": 42.8,
+      "desconto": 65,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:49:14.227Z"
+    },
+    {
+      "id": "66299",
+      "loja": "Amazon",
+      "titulo": "Balança Digital Até 50 Kg",
+      "link": "https://www.amazon.com.br/dp/B08M6G3CFG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31F9qwWEHoL._SL400_.jpg",
+      "preco": 6.98,
+      "precoDe": 20.81,
+      "desconto": 66,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:46:51.574Z"
+    },
+    {
+      "id": "66296",
+      "loja": "Amazon",
+      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 200g | 200g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+      "link": "https://www.amazon.com.br/dp/B0GQ52NKY5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/311xySYtryL._SL400_.jpg",
+      "preco": 69,
+      "precoDe": 99.9,
+      "desconto": 31,
+      "cupom": "BAYER20",
+      "enviadoEm": "2026-12-10T12:41:49.277Z"
+    },
+    {
+      "id": "66295",
+      "loja": "Mercado Livre",
+      "titulo": "Baba Eletrônica Baby Monitor Vb603 Visão Noturna Dual Audio Cor Branco Estary Shop - R$ 205,32",
+      "link": "https://meli.la/1XJxRjs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_982627-MLA120917152715_112026-P.webp",
+      "preco": 185.32,
+      "precoDe": 236,
+      "desconto": 13,
+      "cupom": "MELI2Z",
+      "enviadoEm": "2026-12-10T12:41:17.691Z"
+    },
+    {
+      "id": "66286",
+      "loja": "Amazon",
+      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
+      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
+      "preco": 34.99,
+      "precoDe": 37.24,
+      "desconto": 6,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T12:37:48.887Z"
+    },
     {
       "id": "66285",
       "loja": "Mercado Livre",
@@ -193,18 +301,6 @@
       "desconto": 60,
       "cupom": null,
       "enviadoEm": "2026-12-10T11:51:25.216Z"
-    },
-    {
-      "id": "66207",
-      "loja": "Amazon",
-      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
-      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
-      "preco": 34.99,
-      "precoDe": 37.24,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T11:50:39.854Z"
     },
     {
       "id": "66200",
@@ -5905,102 +6001,6 @@
       "desconto": 75,
       "cupom": null,
       "enviadoEm": "2026-12-07T21:28:53.464Z"
-    },
-    {
-      "id": "64180",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Lixadeira Angular 880w 115mm 11000rpm Hanabi Cor Azul-petróleo Frequência 60hz - R$ 131,07",
-      "link": "https://meli.la/1WA8ti2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_795250-MLA120094006067_102026-P.webp",
-      "preco": 131.07,
-      "precoDe": 219,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T21:21:43.452Z"
-    },
-    {
-      "id": "64178",
-      "loja": "Amazon",
-      "titulo": "Southwire Descascador SA822, fio automático 8-22 AWG",
-      "link": "https://www.amazon.com.br/dp/B01ADWQKYO?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31aJeXZdroL._SL400_.jpg",
-      "preco": 95.39999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACELERA45",
-      "enviadoEm": "2026-12-07T21:17:05.649Z"
-    },
-    {
-      "id": "64176",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Masculino Asad Bourbon 100ml marca Isabelle La Belle",
-      "link": "https://meli.la/1tv2gxW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_682372-MLA103217659554_012026-O.webp",
-      "preco": 72.2,
-      "precoDe": 149.9,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T21:15:38.523Z"
-    },
-    {
-      "id": "64175",
-      "loja": "Shopee",
-      "titulo": "Secador de Cabelo com Difusor Profissional 127V 220V 110V 5 Temperaturas Íons Negativos Secagem Rápida Anti-Frizz LONYAN",
-      "link": "https://s.shopee.com.br/1gKm8GrP6h",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv17eeptn0n69d_tn",
-      "preco": 99,
-      "precoDe": 157.14,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T21:08:00.638Z"
-    },
-    {
-      "id": "64169",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular 5 Pol 6.900rpm Bateria 21v The Black Tools",
-      "link": "https://meli.la/1gmpx4y",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_647708-MLB120178189240_112026-O.webp",
-      "preco": 324.99,
-      "precoDe": 589.9,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T21:00:24.016Z"
-    },
-    {
-      "id": "64165",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular A Bateria Sem Escova Hanabi 2x Baterias 21v",
-      "link": "https://meli.la/16v29Hj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_959985-MLB108164377991_032026-O.webp",
-      "preco": 401.28,
-      "precoDe": 599,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T20:59:00.109Z"
-    },
-    {
-      "id": "64162",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Angular 5 Bosch Gws 180-li Sem Bateria - R$ 662,15",
-      "link": "https://meli.la/13qGQJv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_962058-MLA99944065187_112025-P.webp",
-      "preco": 622.15,
-      "precoDe": 843,
-      "desconto": 21,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-07T20:58:14.865Z"
-    },
-    {
-      "id": "64157",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Angular Brushless 4.1/2 Cagli271532-9 Ingco Cor Amarelo",
-      "link": "https://meli.la/1FgHZxD",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_804051-MLA119030358869_102026-O.webp",
-      "preco": 979,
-      "precoDe": 1235.84,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T20:56:31.249Z"
     }
   ]
 }
