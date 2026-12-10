@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-10T20:58:37.140Z",
+  "atualizadoEm": "2026-12-10T21:28:37.141Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66772",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
+      "link": "https://meli.la/2hUCLJu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_812719-MLB92851761813_092025-O-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.webp",
+      "preco": 32.050000000000004,
+      "precoDe": 78.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T21:24:42.012Z"
+    },
+    {
+      "id": "66770",
+      "loja": "Shopee",
+      "titulo": "Tapete de Banheiro Bolinha Macarrão Dedinho Antiderrapante Várias Cores",
+      "link": "https://s.shopee.com.br/6fjWsbf68q",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckrhbrs1nup9b_tn",
+      "preco": 17.59,
+      "precoDe": 36.65,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T21:14:55.877Z"
+    },
+    {
+      "id": "66769",
+      "loja": "Amazon",
+      "titulo": "Wera 932/918/6 Conjunto Chave de Fenda Kraftform Chiseldriver com Rack 6 Peças (4 Fendas + 2 Pozidriv)",
+      "link": "https://www.amazon.com.br/dp/B0009QX24G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zz4uKLlyL._SL400_.jpg",
+      "preco": 314.81000000000006,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAPP",
+      "enviadoEm": "2026-12-10T21:11:49.525Z"
+    },
+    {
+      "id": "66765",
+      "loja": "Amazon",
+      "titulo": "Max Titanium Top Whey Bar 12 Unidades De 41G (Chocolate Com Avelã) | Fonte de proteínas",
+      "link": "https://www.amazon.com.br/dp/B0B321TDNX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PKbPI3CRL._SL400_.jpg",
+      "preco": 55.94,
+      "precoDe": 74.99,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T21:08:17.034Z"
+    },
+    {
+      "id": "66763",
+      "loja": "Amazon",
+      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
+      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31PoOjtIpvL._SL400_.jpg",
+      "preco": 299.19,
+      "precoDe": 549.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T21:06:49.600Z"
+    },
+    {
+      "id": "66762",
+      "loja": "Mercado Livre",
+      "titulo": "Lavadora de Alta Pressão Mondial Aqua Power II LAP-02-GY - todas as opções de cor e voltagem",
+      "link": "https://meli.la/2KR8N28",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_827291-MLA120371283201_102026-O.webp",
+      "preco": 269.99,
+      "precoDe": 599,
+      "desconto": 50,
+      "cupom": "BASEFORTE",
+      "enviadoEm": "2026-12-10T21:05:27.491Z"
+    },
+    {
+      "id": "66761",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
+      "link": "https://www.amazon.com.br/dp/B00861CC7Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31PJAy5NZ3L._SL400_.jpg",
+      "preco": 89.91,
+      "precoDe": 177.9,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T21:02:23.357Z"
+    },
+    {
+      "id": "66759",
+      "loja": "Amazon",
+      "titulo": "Geladeira Duplex Philco 458L Frost Free Eco Inverter PRF45A Cor Inox 127V | Econômica A+++, Smart Sensor e Ice Twist",
+      "link": "https://www.amazon.com.br/dp/B0GX6YJ16J?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/215TQs1aFJL._SL400_.jpg",
+      "preco": 3029.9,
+      "precoDe": 4450.9,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:59:51.830Z"
+    },
     {
       "id": "66757",
       "loja": "Mercado Livre",
@@ -5905,102 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-08T15:02:55.326Z"
-    },
-    {
-      "id": "64633",
-      "loja": "Amazon",
-      "titulo": "Concha y Toro Casillero Del Diablo Malbec 750ml | Vinho chileno Malbec, intenso, frutado e com taninos macios.",
-      "link": "https://www.amazon.com.br/dp/B07KR5DTQ2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ALo4gNHcL._SL400_.jpg",
-      "preco": 37.9,
-      "precoDe": 40.9,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:57:24.922Z"
-    },
-    {
-      "id": "64630",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Com 5 Cuecas Boxer Masculina Microfibra Original ",
-      "link": "https://meli.la/1icjKnC",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_724220-MLB105700958883_012026-O-kit-com-5-cuecas-boxer-masculina-microfibra-original.webp",
-      "preco": 31.990000000000002,
-      "precoDe": 69,
-      "desconto": 42,
-      "cupom": "MELISUPERCLUB",
-      "enviadoEm": "2026-12-08T14:56:47.300Z"
-    },
-    {
-      "id": "64622",
-      "loja": "Mercado Livre",
-      "titulo": "Notebook ASUS Vivobook Go 15, AMD Athlon Silver 10, 4GB RAM, 128GB SSD, Windows 11 Home, Tela 15,6\" LCD LED FHD nível IPS, Rose Pink - E1504FA-BQ5313WS",
-      "link": "https://meli.la/1oFH4ft",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662172-MLA111321258724_052026-O.webp",
-      "preco": 1747.08,
-      "precoDe": 3199,
-      "desconto": 41,
-      "cupom": "OFERTAS",
-      "enviadoEm": "2026-12-08T14:54:47.607Z"
-    },
-    {
-      "id": "64617",
-      "loja": "Shopee",
-      "titulo": "Creme para Pentear Cachos Ostentação 1kg",
-      "link": "https://s.shopee.com.br/AKclcvkTrB",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-muxr1hl9yk9162_tn",
-      "preco": 37.55,
-      "precoDe": 42.19,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:47:07.816Z"
-    },
-    {
-      "id": "64609",
-      "loja": "Amazon",
-      "titulo": "Warner Manufacturing 11504A ProGrip Series Painter's Combo Pack, 5 em 1 (90189) e Faca de massa flexível de 7,6 cm (90133), ferramenta de pintura profissional, vermelho e amarelo",
-      "link": "https://www.amazon.com.br/dp/B09FRK2YB4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31SBWWbdPBL._SL400_.jpg",
-      "preco": 61,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACELERA45",
-      "enviadoEm": "2026-12-08T14:43:16.360Z"
-    },
-    {
-      "id": "64608",
-      "loja": "Shopee",
-      "titulo": "Cadeira Camping Dobravel Suporta 120kg Porta‑Copos Apoio de Costas Para Pesca Praia Jardim com Bolsa",
-      "link": "https://s.shopee.com.br/2BH3tYC0Oh",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-msw5sizaa32c2a_tn",
-      "preco": 46.8,
-      "precoDe": 101.74,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:42:38.641Z"
-    },
-    {
-      "id": "64607",
-      "loja": "Shopee",
-      "titulo": "Kit Jogo Tapete de Banheiro Antiderrapante Absorvente 58x38cm Bolinha Macarrão Tecido Microfibra Macio Versátil",
-      "link": "https://s.shopee.com.br/8KrhErOXEV",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mut6mnlpyz9e00_tn",
-      "preco": 26.97,
-      "precoDe": 46.5,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:41:20.176Z"
-    },
-    {
-      "id": "64597",
-      "loja": "Amazon",
-      "titulo": "QBuen bomba de leite oculta sem as mãos, Bomba de tirar leite elétrica vestível, 3 modos e 9 ajustes de marcha, design sem BPA e à prova de vazamentos, Quatro tamanhos de flange de",
-      "link": "https://www.amazon.com.br/dp/B0HK2ZNPPD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41yLpfgalnL._SL400_.jpg",
-      "preco": 99.99,
-      "precoDe": 159.99,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:30:29.905Z"
     }
   ]
 }
