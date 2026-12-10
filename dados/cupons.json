@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T17:58:38.823Z",
+  "atualizadoEm": "2026-12-10T18:21:50.069Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1899,18 +1899,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIYR",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 20,
-      "observacao": null,
-      "validadeAte": "2026-12-10T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "AVENE15",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1959,6 +1947,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TDMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 99,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
+      "validadeAte": "2026-12-11T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LYMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 999,
+      "maximo": null,
+      "limite": 160,
+      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
+      "validadeAte": "2026-12-11T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "BASEFORTE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1995,6 +2007,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "12PETSHOP12",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 12,
+      "minimo": 99,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
+      "validadeAte": "2026-12-11T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "LOOKDODIA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2015,6 +2039,18 @@
       "maximo": null,
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CANTONOVO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
