@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-10T20:28:37.140Z",
+  "atualizadoEm": "2026-12-10T20:58:37.140Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66757",
+      "loja": "Mercado Livre",
+      "titulo": "Piano Digital 88 Teclas Dobrável Sensível 128 Timbres Midi",
+      "link": "https://meli.la/1hdQy9C",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_917369-MLB120409514691_102026-O.webp",
+      "preco": 571.99,
+      "precoDe": 1099.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:55:47.350Z"
+    },
+    {
+      "id": "66756",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/6VQ6eqCEIH",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmpu5t4d8q9w1d_tn",
+      "preco": 21.98,
+      "precoDe": 46.77,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:53:46.404Z"
+    },
+    {
+      "id": "66754",
+      "loja": "Amazon",
+      "titulo": "Conjunto de Massinha de Modelar Play-Doh, Besouros e Insetos",
+      "link": "https://www.amazon.com.br/dp/B0GPRTSM2G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51BzyMHaHZL._SL400_.jpg",
+      "preco": 29.99,
+      "precoDe": 49.99,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:49:31.999Z"
+    },
+    {
+      "id": "66753",
+      "loja": "Amazon",
+      "titulo": "Vodka Smirnoff Ice 269ml - Pack 6 unidades",
+      "link": "https://www.amazon.com.br/dp/B0FXD54332?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ykIBMKM7L._SL400_.jpg",
+      "preco": 27.790000000000003,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "SMICE20OFF",
+      "enviadoEm": "2026-12-10T20:48:06.466Z"
+    },
+    {
+      "id": "66750",
+      "loja": "Amazon",
+      "titulo": "Fechadura Eletronica Inteligente Digital Biométrica com Tela 3,5\", App Wi-Fi, Teclado, Cartão/NFC e Chave – Alarme Anti-arrombamento, Cilindro Nível C, Bateria 2500 mAh, para Porta",
+      "link": "https://www.amazon.com.br/dp/B0FRFMHF43?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/311W1LGl2WL._SL400_.jpg",
+      "preco": 285,
+      "precoDe": 399.99,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:44:21.482Z"
+    },
+    {
+      "id": "66748",
+      "loja": "Amazon",
+      "titulo": "Whisky Buchanan's Special Reserve 18 anos 750ml",
+      "link": "https://www.amazon.com.br/dp/B00L28I1MI?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Nafie5o6L._SL400_.jpg",
+      "preco": 536.38,
+      "precoDe": 584.9,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:40:41.566Z"
+    },
+    {
+      "id": "66744",
+      "loja": "Shopee",
+      "titulo": "Suporte Magnético 360° Dobrável p/ Celular com Sucção a Vácuo Forte – Carro Mesa Parede",
+      "link": "https://s.shopee.com.br/7AfnQbSmdv",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfprp3yzdrm497_tn",
+      "preco": 19.88,
+      "precoDe": 47.33,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:32:27.820Z"
+    },
+    {
+      "id": "66742",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis De Corrida Skyrocket Lite 2 Puma",
+      "link": "https://meli.la/2y2LcNh",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_634523-MLB113348278886_072026-O.webp",
+      "preco": 145.74,
+      "precoDe": 349.99,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T20:31:08.644Z"
+    },
     {
       "id": "66741",
       "loja": "Mercado Livre",
@@ -5905,102 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-08T14:30:29.905Z"
-    },
-    {
-      "id": "64594",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira angular Bosch GWS-15 P - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1hpsgNF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_692918-MLA116188165079_082026-O.webp",
-      "preco": 609.91,
-      "precoDe": 799.9,
-      "desconto": 20,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-08T14:30:00.033Z"
-    },
-    {
-      "id": "64591",
-      "loja": "Amazon",
-      "titulo": "Buba Kit Cuidados Baby Cinza Tamanho Único | Escova, Pente, Tesoura, Cortador de Unhas",
-      "link": "https://www.amazon.com.br/dp/B086JCX68G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31L0EY8bhBL._SL400_.jpg",
-      "preco": 25.9,
-      "precoDe": 47.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:26:26.465Z"
-    },
-    {
-      "id": "64590",
-      "loja": "Shopee",
-      "titulo": " Tomada de Carregador para Carro com Dupla Entrada Tipo-C e Duplas USB, 4 Portas, Carregamento Rápido, à Prova d'Água",
-      "link": "https://s.shopee.com.br/5VXVqbZFTP",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pg-mp4m6nw7jxmq22_tn",
-      "preco": 23.49,
-      "precoDe": 37.89,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:26:00.919Z"
-    },
-    {
-      "id": "64584",
-      "loja": "Shopee",
-      "titulo": "Kit de Conjunto Facas Coloridas/Pretos Tesoura Descascador Cozinha Gourmet 6 Peças",
-      "link": "https://s.shopee.com.br/BVzUPPeMB",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcel-m65hf8tzwkwu8a_tn",
-      "preco": 23.9,
-      "precoDe": 79.67,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:20:19.546Z"
-    },
-    {
-      "id": "64582",
-      "loja": "Amazon",
-      "titulo": "Cerveja Budweiser, American Lager, Lata Sleek 350ml, Pack com 12 unidades",
-      "link": "https://www.amazon.com.br/dp/B0CH1DKT6N?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eod8JHQkL._SL400_.jpg",
-      "preco": 43.64,
-      "precoDe": 55.08,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:14:32.501Z"
-    },
-    {
-      "id": "64581",
-      "loja": "Shopee",
-      "titulo": "Caixa de Som Bluetooth JBL Boombox 4 Preta, Bateria de Até 34H,  à Prova d’Água e Resistente a Poeira IP68 e 210W",
-      "link": "https://s.shopee.com.br/8VB7PBGWkH",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-mr9daxuo07wn1f_tn",
-      "preco": 2113.47,
-      "precoDe": 3689.12,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:12:30.570Z"
-    },
-    {
-      "id": "64574",
-      "loja": "Mercado Livre",
-      "titulo": "Secador de Cabelo Philco PSDE17A - todas as opções de Voltagem",
-      "link": "https://meli.la/2K32bez",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_825461-MLA113291055968_072026-O.webp",
-      "preco": 288.04,
-      "precoDe": 493.9,
-      "desconto": 35,
-      "cupom": "USMELI",
-      "enviadoEm": "2026-12-08T14:06:11.335Z"
-    },
-    {
-      "id": "64573",
-      "loja": "Shopee",
-      "titulo": "Brinquedo Caminhão Dinossauro Engolidor 2026 Porta-Carrinhos com 4 Carrinhos de Metal – Kit Infantil🦖🚚",
-      "link": "https://s.shopee.com.br/3B9b2o6yLW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnz5ipg57t3539_tn",
-      "preco": 71.98,
-      "precoDe": 257.07,
-      "desconto": 72,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T14:04:55.754Z"
     }
   ]
 }
