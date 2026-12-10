@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-10T17:58:37.073Z",
+  "atualizadoEm": "2026-12-10T18:21:48.123Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66653",
+      "loja": "Mercado Livre",
+      "titulo": "Fone de Ouvido Bluetooth 5.4 soundcore P30i da Anker, Cancelamento de Ruído Adaptativo, Graves Poderosos, 45H de Reprodução, Estojo 2-em-1 com Suporte para Celular, IP54, Fone sem ",
+      "link": "https://meli.la/2DsXJrY",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_632086-MLA99883538649_112025-P.webp",
+      "preco": 299,
+      "precoDe": 624,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:11:48.121Z"
+    },
+    {
+      "id": "66652",
+      "loja": "Amazon",
+      "titulo": "Pack Bebida Mista Alcoólica Absolut Vodka Sprite - 6 unidades de lata 269ml",
+      "link": "https://www.amazon.com.br/dp/B0DSJPGPC7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51lXtA74MxL._SL400_.jpg",
+      "preco": 39.86,
+      "precoDe": 62.94,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:10:13.874Z"
+    },
+    {
+      "id": "66645",
+      "loja": "Shopee",
+      "titulo": "Kit Whey Protein Fusion + Bcaa + Creatina + Shaker - Espartanos",
+      "link": "https://s.shopee.com.br/4fySHkVIV0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-msflhqky5jicbf_tn",
+      "preco": 199.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:03:34.800Z"
+    },
+    {
+      "id": "66640",
+      "loja": "Mercado Livre",
+      "titulo": "Copo térmico Romantic Crown 12V - todas as opções de Cor e Padrão e Capacidade em volume",
+      "link": "https://meli.la/1TaqH9s",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_762324-MLA114173652868_082026-O.webp",
+      "preco": 48.99,
+      "precoDe": 76.99,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T18:00:50.140Z"
+    },
     {
       "id": "66635",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 18,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:21:47.412Z"
-    },
-    {
-      "id": "64500",
-      "loja": "Mercado Livre",
-      "titulo": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W - R$ 319,20",
-      "link": "https://meli.la/1EoBQxZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_948051-MLA119960877876_112026-P.webp",
-      "preco": 269,
-      "precoDe": 519.9,
-      "desconto": 48,
-      "cupom": "MELIIY",
-      "enviadoEm": "2026-12-08T13:20:06.912Z"
-    },
-    {
-      "id": "64496",
-      "loja": "Amazon",
-      "titulo": "Le Petit – O livro do Bebê",
-      "link": "https://www.amazon.com.br/dp/8550702781?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51Q1cA-pJdL._SL400_.jpg",
-      "preco": 104.09,
-      "precoDe": 174.9,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:14:56.905Z"
-    },
-    {
-      "id": "64494",
-      "loja": "Amazon",
-      "titulo": "Canguru Cosco Kids, Loop, Preto",
-      "link": "https://www.amazon.com.br/dp/B084DSPYG8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31SlMAAJUML._SL400_.jpg",
-      "preco": 103.55,
-      "precoDe": 147.9,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:14:32.286Z"
-    },
-    {
-      "id": "64490",
-      "loja": "Shopee",
-      "titulo": "Boneca Bebê Reborn Unicórnio Menina Original Realista de Silicone Pode Dar Banho Com Bolsa Maternidade",
-      "link": "https://s.shopee.com.br/LpPbmL1zE",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mul5acri4f7l1d_tn",
-      "preco": 75.9,
-      "precoDe": 168.67,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:13:58.228Z"
     }
   ]
 }
