@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-09T23:11:05.364Z",
+  "atualizadoEm": "2026-12-10T10:37:22.545Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66084",
+      "loja": "Amazon",
+      "titulo": "Creme Bepantol Baby para assadura, Hipoalergênica, 120g",
+      "link": "https://www.amazon.com.br/dp/B07MLKGDDH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41LpekJHiVL._SL400_.jpg",
+      "preco": 41.39,
+      "precoDe": 64.79,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T10:36:00.275Z"
+    },
     {
       "id": "66071",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 18,
       "cupom": null,
       "enviadoEm": "2026-12-07T18:52:36.103Z"
-    },
-    {
-      "id": "64070",
-      "loja": "Mercado Livre",
-      "titulo": "Secador De Cabelo TaiffStyle Profissional Motor Ac 2000w Taiff Cor Preto - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/2nFYZt2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_860901-MLA99936562703_112025-O.webp",
-      "preco": 119.66999999999999,
-      "precoDe": 404.91,
-      "desconto": 65,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T18:51:10.229Z"
     }
   ]
 }
