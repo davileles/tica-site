@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-10T17:28:37.072Z",
+  "atualizadoEm": "2026-12-10T17:51:51.808Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66623",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Alicate de trabalho de vergalhão 201-7CST com ação de mola, facas endurecidas por indução e têmpera de cabo",
+      "link": "https://www.amazon.com.br/dp/B00093DYS8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21SuxAUsJ3L._SL400_.jpg",
+      "preco": 152.09,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAPP",
+      "enviadoEm": "2026-12-10T17:41:51.805Z"
+    },
+    {
+      "id": "66615",
+      "loja": "Amazon",
+      "titulo": "Kit de Acessórios para Banheiro em Inox 304, 5 Peças, Toalheiro, Porta-Papel e Ganchos, Acabamento Cromado Prata",
+      "link": "https://www.amazon.com.br/dp/B0GWK7M8WF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fGEjdNCjL._SL400_.jpg",
+      "preco": 57,
+      "precoDe": 89,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T17:37:45.408Z"
+    },
+    {
+      "id": "66606",
+      "loja": "Mercado Livre",
+      "titulo": "Esmerilhadeira angular Makita MT M0901 - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/2tgWHjs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942031-MLA100014287821_122025-O.webp",
+      "preco": 261.9,
+      "precoDe": 499.9,
+      "desconto": 42,
+      "cupom": "BASEFORTE",
+      "enviadoEm": "2026-12-10T17:31:35.844Z"
+    },
+    {
+      "id": "66604",
+      "loja": "Mercado Livre",
+      "titulo": "Carro Elétrico Infantil Maxi Toys Maxi Rover - todas as opções de Cor",
+      "link": "https://meli.la/2FfU5Rj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_887229-MLA110014977515_042026-O.webp",
+      "preco": 421.99,
+      "precoDe": 799.9,
+      "desconto": 41,
+      "cupom": "HORADABRINCADEIRA",
+      "enviadoEm": "2026-12-10T17:29:15.529Z"
+    },
     {
       "id": "66599",
       "loja": "Shopee",
@@ -25,18 +73,6 @@
       "desconto": null,
       "cupom": "OFERTASAPP",
       "enviadoEm": "2026-12-10T17:11:58.211Z"
-    },
-    {
-      "id": "66590",
-      "loja": "Mercado Livre",
-      "titulo": "Mini Carro Elétrico Infantil Marcha Frente/Ré 6V Controle Remoto Bluetooth Maxi Rover Maxi Toys - BRANCO - R$ 521,99",
-      "link": "https://meli.la/2FfU5Rj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_887229-MLA110014977515_042026-P.webp",
-      "preco": 471.99,
-      "precoDe": 799.9,
-      "desconto": 35,
-      "cupom": "HORADABRINCADEIRA",
-      "enviadoEm": "2026-12-10T17:06:53.184Z"
     },
     {
       "id": "66589",
@@ -5965,42 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:10:25.350Z"
-    },
-    {
-      "id": "64489",
-      "loja": "Shopee",
-      "titulo": "Smart TV 50\" Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
-      "link": "https://s.shopee.com.br/9KkEKFSNyt",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mqm84sdbqps037_tn",
-      "preco": 1875.2,
-      "precoDe": 2780.14,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:08:57.937Z"
-    },
-    {
-      "id": "64476",
-      "loja": "Amazon",
-      "titulo": "Kit de Viagem para Bebê Granado, 60ml, Kit com 4 Unidades | Cuidados do bebê para viajar",
-      "link": "https://www.amazon.com.br/dp/B0D8JVBSD7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51+FNSTvHFL._SL400_.jpg",
-      "preco": 47,
-      "precoDe": 69,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:02:53.796Z"
-    },
-    {
-      "id": "64475",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular Makita 5007N 185mm - todas as opções de cor e voltagem e potência",
-      "link": "https://meli.la/2pTUEpf",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_978016-MLA99450371308_112025-O.webp",
-      "preco": 624.32,
-      "precoDe": 1043.31,
-      "desconto": 37,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-08T13:02:28.940Z"
     }
   ]
 }
