@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-10T18:58:29.878Z",
+  "atualizadoEm": "2026-12-10T19:20:00.285Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66704",
+      "loja": "Amazon",
+      "titulo": "Micro-ondas Philco 20L Espelhado Pintura Limpa Fácil PMO24E 127v",
+      "link": "https://www.amazon.com.br/dp/B0H5MN9Z7M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31CK92y-BDL._SL400_.jpg",
+      "preco": 379.24,
+      "precoDe": 640,
+      "desconto": 26,
+      "cupom": "ELETRONATAL",
+      "enviadoEm": "2026-12-10T19:10:00.280Z"
+    },
+    {
+      "id": "66702",
+      "loja": "Shopee",
+      "titulo": "INOVA power bank 20000 mah turbo Carregador Portátil Universal Original Com cabo de dados 10000mAh",
+      "link": "https://s.shopee.com.br/4qHsYSH6uB",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf530vlsia6d2a_tn",
+      "preco": 116.97,
+      "precoDe": 212.67,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T19:07:23.829Z"
+    },
+    {
+      "id": "66700",
+      "loja": "Mercado Livre",
+      "titulo": "Cadeirinha Cosco Kids Progress 0 a 36kg - todas as opções de padrão e cor\n",
+      "link": "https://meli.la/1kJHgT5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_705101-MLA74780205119_022024-O.webp",
+      "preco": 424.9,
+      "precoDe": 709,
+      "desconto": 33,
+      "cupom": "HORADABRINCADEIRA",
+      "enviadoEm": "2026-12-10T19:00:50.782Z"
+    },
     {
       "id": "66695",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:33:35.086Z"
-    },
-    {
-      "id": "64518",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo De Chaves Sata-st09059g Com Catraca Quadbox X6 2 Peças Preto",
-      "link": "https://meli.la/172vvEM",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_607281-MLA99513913478_112025-O.webp",
-      "preco": 217.33999999999997,
-      "precoDe": 369,
-      "desconto": 33,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-08T13:31:58.465Z"
-    },
-    {
-      "id": "64516",
-      "loja": "Mercado Livre",
-      "titulo": "Ar Condicionado Split Philco Hi Wall Inverter 12.000 BTU/h Frio Monofásico Branco PAC12FC",
-      "link": "https://meli.la/1SYnjbE",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_869261-MLA100063207749_122025-O.webp",
-      "preco": 1635.9,
-      "precoDe": 2812.9,
-      "desconto": 37,
-      "cupom": "OFFPRATECHCASA",
-      "enviadoEm": "2026-12-08T13:31:21.880Z"
-    },
-    {
-      "id": "64513",
-      "loja": "Shopee",
-      "titulo": "Perfume Capilar Floral de Rosa (50ml) - Spoiler",
-      "link": "https://s.shopee.com.br/6L6cm4AGa9",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mus7ro7f87pc6f_tn",
-      "preco": 47.91,
-      "precoDe": 89.39,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:29:31.496Z"
     }
   ]
 }
