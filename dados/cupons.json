@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T16:17:52.510Z",
+  "atualizadoEm": "2026-12-10T16:58:39.131Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1875,18 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "FAVORITO15",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 19,
-      "maximo": null,
-      "limite": 15,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-10T16:53:40.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "VESTIDOSMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2016,18 +2004,6 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TOYSPLUS10",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-10T16:34:10.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
