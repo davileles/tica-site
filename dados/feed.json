@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-10T13:05:47.430Z",
+  "atualizadoEm": "2026-12-10T13:07:22.642Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66317",
+      "loja": "Amazon",
+      "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel | Brinquedo de super-herói, terno clássico vermelho e azul com capa de tecido, design detalhado",
+      "link": "https://www.amazon.com.br/dp/B0G43VVHFQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/314EUBXEPfL._SL400_.jpg",
+      "preco": 57.39,
+      "precoDe": 119.99,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T13:07:05.290Z"
+    },
     {
       "id": "66310",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "ACELERA45",
       "enviadoEm": "2026-12-07T21:29:29.496Z"
-    },
-    {
-      "id": "64183",
-      "loja": "Shopee",
-      "titulo": "suporte Ergonômico dobravel Portátil Celular/tablet - Ajustável Mesa/SUPORTE",
-      "link": "https://s.shopee.com.br/3qPGjhD8BL",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljpy92ri00p68b_tn",
-      "preco": 10.99,
-      "precoDe": 43.96,
-      "desconto": 75,
-      "cupom": null,
-      "enviadoEm": "2026-12-07T21:28:53.464Z"
     }
   ]
 }
