@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-10T19:20:00.285Z",
+  "atualizadoEm": "2026-12-10T19:28:37.138Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66707",
+      "loja": "Shopee",
+      "titulo": "Rejuvex Ultra Life In - Colágeno + Biotina + Retinol + Ácido Hialurônico | Pele Firme e Saudável",
+      "link": "https://s.shopee.com.br/7VIdkpeWhY",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mt8h0fvkos1tb3_tn",
+      "preco": 34.9,
+      "precoDe": 67.12,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T19:28:32.577Z"
+    },
+    {
+      "id": "66706",
+      "loja": "Amazon",
+      "titulo": "Crescent Conjunto de chaves SAE de 7 peças X6 com estrias de óxido preto - CX6RWS7",
+      "link": "https://www.amazon.com.br/dp/B009L86A7O?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31CSV70uSfS._SL400_.jpg",
+      "preco": 119.92000000000002,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ESPECIALAPP",
+      "enviadoEm": "2026-12-10T19:23:15.801Z"
+    },
+    {
+      "id": "66705",
+      "loja": "Mercado Livre",
+      "titulo": "Cuia Térmica Mate Stanley Hammertone Green 236ml - R$ 82,96",
+      "link": "https://meli.la/14hFjdG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904973-MLA119927968732_112026-P.webp",
+      "preco": 82.96,
+      "precoDe": 175,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T19:22:35.504Z"
+    },
     {
       "id": "66704",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:38:52.167Z"
-    },
-    {
-      "id": "64530",
-      "loja": "Mercado Livre",
-      "titulo": "Martelo manual unha Dexter Pro 450g com Cabo Fibra de Vidro 37cm Aço Forjado - todas as opções de peso do martelo",
-      "link": "https://meli.la/2QrPY4x",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715922-MLA99523343574_122025-O.webp",
-      "preco": 145.4,
-      "precoDe": 199.9,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:36:04.958Z"
-    },
-    {
-      "id": "64526",
-      "loja": "Shopee",
-      "titulo": "Lava Roupas Ola Bebê 3,8L",
-      "link": "https://s.shopee.com.br/9KkEM73azV",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvj-mc9la8x5nhaz06_tn",
-      "preco": 39.92,
-      "precoDe": 113.41,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:35:34.039Z"
-    },
-    {
-      "id": "64519",
-      "loja": "Shopee",
-      "titulo": "Corretivo Natura Una Cobertura Extrema 24h",
-      "link": "https://s.shopee.com.br/3VmRP7Afdm",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nd-mnkhyugbycqsec_tn",
-      "preco": 31.919999999999998,
-      "precoDe": 63.33,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:33:35.086Z"
     }
   ]
 }
