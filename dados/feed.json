@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-10T22:17:21.127Z",
+  "atualizadoEm": "2026-12-10T22:28:37.141Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66804",
+      "loja": "Amazon",
+      "titulo": "Southwire - 58281640 NÍVEL; DOBRAÇÃO DE 6 EM CONDUITO; Modelo: MCBLEVEL",
+      "link": "https://www.amazon.com.br/dp/B012H8U23C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41a+vrN2AEL._SL400_.jpg",
+      "preco": 139.39,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ACHADOSAPP",
+      "enviadoEm": "2026-12-10T22:21:55.649Z"
+    },
+    {
+      "id": "66803",
+      "loja": "Amazon",
+      "titulo": "Shampoo de Ginseng Tío Nacho, Com Geleia Real, 415ml | Lavagem capilar, versão ginseng",
+      "link": "https://www.amazon.com.br/dp/B06WPBHQT6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/416V5YON6ML._SL400_.jpg",
+      "preco": 22.71,
+      "precoDe": 45.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-10T22:21:16.830Z"
+    },
     {
       "id": "66796",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-08T15:44:24.476Z"
-    },
-    {
-      "id": "64670",
-      "loja": "Amazon",
-      "titulo": "Lattafa Khamrah Dukhan Eau de Parfum 100ml",
-      "link": "https://www.amazon.com.br/dp/B0F2N18FZ7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41aqXj8iY7L._SL400_.jpg",
-      "preco": 156.62,
-      "precoDe": 499,
-      "desconto": 69,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T15:41:31.411Z"
-    },
-    {
-      "id": "64667",
-      "loja": "Mercado Livre",
-      "titulo": "Camisa Polo Masculina Piquet Slim Manga Curta Off White G - R$ 39,50",
-      "link": "https://meli.la/16uiqqq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_601693-MLB117032849361_092026-P.webp",
-      "preco": 39.5,
-      "precoDe": 79,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T15:37:13.974Z"
     }
   ]
 }
