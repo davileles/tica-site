@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-10T19:28:37.138Z",
+  "atualizadoEm": "2026-12-10T19:43:54.879Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66711",
+      "loja": "Mercado Livre",
+      "titulo": "Piscina Redonda 1400l Azul Azul - R$ 139,90",
+      "link": "https://meli.la/2bFr6sr",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_923635-MLB119262801659_102026-P.webp",
+      "preco": 123.11000000000001,
+      "precoDe": 299.9,
+      "desconto": 53,
+      "cupom": "HORADABRINCADEIRA",
+      "enviadoEm": "2026-12-10T19:33:54.876Z"
+    },
+    {
+      "id": "66710",
+      "loja": "Amazon",
+      "titulo": "Baralho Dunga Naipe Convencional - Azul - Copag",
+      "link": "https://www.amazon.com.br/dp/B09JDVSK6H?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31OH5G5K3lL._SL400_.jpg",
+      "preco": 9.09,
+      "precoDe": 13.99,
+      "desconto": 19,
+      "cupom": "COLLECT20",
+      "enviadoEm": "2026-12-10T19:31:02.953Z"
+    },
+    {
+      "id": "66708",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Calças Feminina Legging Grossa Para Academia Cós Alto - R$ 59,98",
+      "link": "https://meli.la/2WzHUxG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_883331-MLB83550069065_042025-P.webp",
+      "preco": 41.989999999999995,
+      "precoDe": 69.99,
+      "desconto": 14,
+      "cupom": "CORREAQUINOML",
+      "enviadoEm": "2026-12-10T19:29:46.229Z"
+    },
     {
       "id": "66707",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-08T13:42:53.274Z"
-    },
-    {
-      "id": "64534",
-      "loja": "Amazon",
-      "titulo": "Balança Digital Cozinha, 1g à 10Kg | 1g à 10Kg",
-      "link": "https://www.amazon.com.br/dp/B07KW8CMR7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HwQsx-JuL._SL400_.jpg",
-      "preco": 8.08,
-      "precoDe": 17.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:41:34.781Z"
-    },
-    {
-      "id": "64533",
-      "loja": "Shopee",
-      "titulo": "Smart TV HQ QLED 55 Polegadas HQ-QLED55SM 4K Wi-Fi Bluetooth, Apps, Netflix, YouTube e Prime Vídeo",
-      "link": "https://s.shopee.com.br/40ii0hIbU8",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mo8ddxmj9csib1_tn",
-      "preco": 2122.9,
-      "precoDe": 2390.22,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:40:16.637Z"
-    },
-    {
-      "id": "64523",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Cafés Torrado E Moído Aromatizados - Todos os Aromas",
-      "link": "https://s.shopee.com.br/6q2tNPT0Bh",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msw5940yzax327_tn",
-      "preco": 86.4,
-      "precoDe": 120,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T13:38:52.167Z"
     }
   ]
 }
