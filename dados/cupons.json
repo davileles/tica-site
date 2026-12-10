@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T17:51:53.790Z",
+  "atualizadoEm": "2026-12-10T17:58:38.823Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,6 +300,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-11T11:52:18.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIGARANTE35",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 35,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-11T17:51:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
