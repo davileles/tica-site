@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T16:58:39.131Z",
+  "atualizadoEm": "2026-12-10T17:28:39.102Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -903,6 +903,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "SEUFAVORITO30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2026-12-11T17:00:49.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1596,6 +1608,18 @@
       "limite": 500,
       "observacao": "Válido para produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-10T19:21:26.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTAVIPML",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2026-12-11T17:00:49.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
