@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-11T10:36:39.838Z",
+  "atualizadoEm": "2026-12-11T11:06:41.516Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "LIMPEZA20",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 11/12/2026: citado no post e confirmado na pagina do produto B09XJL4B9H (so no app)",
+      "validadeAte": "2026-12-12T11:06:26.534Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BF100",
       "loja": "Brinox Shop",
@@ -1918,7 +1930,7 @@
       "minimo": 199,
       "maximo": null,
       "limite": 60,
-      "observacao": "Exclusivo Meli+",
+      "observacao": "A extensão falhou na página só com este cupom (abrir .input-code-modal__action-button @ https://www.mercadolivre.com.br/captcha/wall/logged?go_url=https%3A%2F%2Fwww.mercadolivre.com.br%2Fc «Segurança — Merca) — inserir à mão",
       "validadeAte": "2026-12-12T03:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -1992,6 +2004,30 @@
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "APROVEITAHJ",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-12T11:02:13.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "TECHMELIHJ",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 200,
+      "observacao": null,
+      "validadeAte": "2026-12-12T11:02:13.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
