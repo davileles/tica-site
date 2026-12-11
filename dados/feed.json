@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-11T22:23:14.228Z",
+  "atualizadoEm": "2026-12-11T22:36:39.875Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67637",
+      "loja": "Amazon",
+      "titulo": "Ventilador de Parede Oscilante Steel 50cm Ventisol | 3 velocidades, 3 Pás",
+      "link": "https://www.amazon.com.br/dp/B0779MFL2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31DwQDKNOfL._SL400_.jpg",
+      "preco": 179.15,
+      "precoDe": 260.29,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T22:30:52.743Z"
+    },
+    {
+      "id": "67634",
+      "loja": "Amazon",
+      "titulo": "Fórmula Infantil Aptamil Profutura Gold 1 800g - Kit 2 latas",
+      "link": "https://www.amazon.com.br/dp/B0H386VZBK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41WF0NU0d7L._SL400_.jpg",
+      "preco": 229,
+      "precoDe": 259.99,
+      "desconto": 12,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T22:24:52.957Z"
+    },
     {
       "id": "67631",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-12-09T15:21:37.391Z"
-    },
-    {
-      "id": "65511",
-      "loja": "Amazon",
-      "titulo": "PURDY 140624022 Pacote com 2 minirolos de substituição-4-1/2 capa 3/8, tamanho único, multi, 2 unidades",
-      "link": "https://www.amazon.com.br/dp/B0085MPLIQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31eZqe8ahsL._SL400_.jpg",
-      "preco": 11.68,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "CONSTRUAAPP",
-      "enviadoEm": "2026-12-09T15:11:27.245Z"
-    },
-    {
-      "id": "65508",
-      "loja": "Shopee",
-      "titulo": "Kit 10 Quebra Cabeça Infantil Mdf 9 Peças c/ Moldura Jogo Pedagógico Lúdico Educativo",
-      "link": "https://s.shopee.com.br/4qHqhD3pdA",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mr5krpxobw9107_tn",
-      "preco": 14.99,
-      "precoDe": 40.51,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:08:53.248Z"
     }
   ]
 }
