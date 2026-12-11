@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-11T17:36:39.492Z",
+  "atualizadoEm": "2026-12-11T18:06:39.492Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67395",
+      "loja": "Amazon",
+      "titulo": "Enxaguante Bucal Listerine Homem-Aranha, Menta Suave, Sem Álcool, 250ml | Proteção Contra Cáries, Infantil",
+      "link": "https://www.amazon.com.br/dp/B0H5D1R372?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41k47JAy4BL._SL400_.jpg",
+      "preco": 15.49,
+      "precoDe": 17.99,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T17:57:55.694Z"
+    },
+    {
+      "id": "67388",
+      "loja": "Mercado Livre",
+      "titulo": "100% Creatine Nutrify 120 Cápsulas",
+      "link": "https://meli.la/2MvbYBi",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_839136-MLA99497027220_112025-O.webp",
+      "preco": 47.97,
+      "precoDe": 74.88,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T17:56:05.391Z"
+    },
+    {
+      "id": "67382",
+      "loja": "Mercado Livre",
+      "titulo": "Lavadora Lava e Seca Philco Smart Invertplus - todas as opções de cor e voltagem",
+      "link": "https://meli.la/32kq9FZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_748162-MLU77349612177_062024-O.webp",
+      "preco": 2359.93,
+      "precoDe": 3999.9,
+      "desconto": 36,
+      "cupom": "TECHMELIHJ",
+      "enviadoEm": "2026-12-11T17:52:06.463Z"
+    },
+    {
+      "id": "67381",
+      "loja": "Shopee",
+      "titulo": "Fones de Ouvido X55 TWS Mini Sleep Sem Fio Bluetooth com Display LED, Som Estéreo HIFI, IPX5 à Prova d’Água e",
+      "link": "https://s.shopee.com.br/AAJQPsjKSx",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rp-mp7x1cv6r7da88_tn",
+      "preco": 40.47,
+      "precoDe": 48.76,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T17:50:15.624Z"
+    },
+    {
+      "id": "67380",
+      "loja": "Mercado Livre",
+      "titulo": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM Intel Core 5 210H 8GB RAM 512GB SSD RTX 5060 Linux 16\" WUXGA",
+      "link": "https://meli.la/2E5d2bh",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_660704-MLA122462448705_112026-O.webp",
+      "preco": 6539.05,
+      "precoDe": 9999,
+      "desconto": 32,
+      "cupom": "MELHORESPRECOS",
+      "enviadoEm": "2026-12-11T17:48:30.809Z"
+    },
+    {
+      "id": "67373",
+      "loja": "Mercado Livre",
+      "titulo": "Power Bank 30000mah Para Starlink Mini iPhone Notebook 100w",
+      "link": "https://meli.la/2jkdFGH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_823680-MLB107166835485_022026-O.webp",
+      "preco": 214.14999999999998,
+      "precoDe": 399.99,
+      "desconto": 41,
+      "cupom": "APROVEITAHJ",
+      "enviadoEm": "2026-12-11T17:43:29.284Z"
+    },
+    {
+      "id": "67370",
+      "loja": "Amazon",
+      "titulo": "Mesa ajustável dobrável, mesa de notebook lateral com ajuste de altura (Preto-Básico)",
+      "link": "https://www.amazon.com.br/dp/B0CSSN9M6V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41E5bcvh5gL._SL400_.jpg",
+      "preco": 73.7,
+      "precoDe": 150,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T17:42:10.757Z"
+    },
+    {
+      "id": "67369",
+      "loja": "Mercado Livre",
+      "titulo": "Escrivaninha Star Paris Maxi do Brasil - todas as opções de Cor e Dimensões",
+      "link": "https://meli.la/21XJ9wq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_951776-MLA96418883284_102025-O.webp",
+      "preco": 151.93,
+      "precoDe": 399.9,
+      "desconto": 53,
+      "cupom": "GAMESELLER11",
+      "enviadoEm": "2026-12-11T17:40:55.656Z"
+    },
     {
       "id": "67364",
       "loja": "Mercado Livre",
@@ -5905,102 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-12-09T12:32:43.784Z"
-    },
-    {
-      "id": "65234",
-      "loja": "Amazon",
-      "titulo": "Tênis Olympikus Corre Supra 2, Arenito/Olympian, 36",
-      "link": "https://www.amazon.com.br/dp/B0G1CBT553?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31TVlYZFegL._SL400_.jpg",
-      "preco": 594.99,
-      "precoDe": 1299.99,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:27:27.197Z"
-    },
-    {
-      "id": "65233",
-      "loja": "Mercado Livre",
-      "titulo": "Fechadura Elétrica De Sobrepor Fx 500 Intelbras FX500 - todas as opções de Cor e Direção da fechadura",
-      "link": "https://meli.la/2hovqW8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_977865-MLA99563575322_122025-O.webp",
-      "preco": 130.38,
-      "precoDe": 219.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:26:08.307Z"
-    },
-    {
-      "id": "65231",
-      "loja": "Mercado Livre",
-      "titulo": "Mala De Viagem 10kg Promoção Rodas 360° Miami Com Frasqueira Creme Listras - R$ 209,14",
-      "link": "https://meli.la/2EbaGWY",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_997365-MLB120021998021_102026-P.webp",
-      "preco": 189.14,
-      "precoDe": 339.99,
-      "desconto": 38,
-      "cupom": "MELI03",
-      "enviadoEm": "2026-12-09T12:24:37.515Z"
-    },
-    {
-      "id": "65230",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 3 Unidades de 100g | 3un de 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragr",
-      "link": "https://www.amazon.com.br/dp/B0GR1L2FTV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41WTzNt92iL._SL400_.jpg",
-      "preco": 81,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "BAYER20",
-      "enviadoEm": "2026-12-09T12:23:18.401Z"
-    },
-    {
-      "id": "65229",
-      "loja": "Amazon",
-      "titulo": "Panasonic Lavadora Top Load F190WA Branca 64 x 72 x 115 cm 19 kg Sistema Ciclone, Smartsense e JetWash Plus Cesto em Aço Inox 10 Programas de Lavagem 45 kg",
-      "link": "https://www.amazon.com.br/dp/B019HBG0QK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21XEp8RQlIL._SL400_.jpg",
-      "preco": 1910.83,
-      "precoDe": 2707.2,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:22:46.699Z"
-    },
-    {
-      "id": "65225",
-      "loja": "Amazon",
-      "titulo": "Apple iPhone 17 Pro Max (512 GB) - Azul Intenso",
-      "link": "https://www.amazon.com.br/dp/B0FQHCZ6K5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31yHemKV1VL._SL400_.jpg",
-      "preco": 10299,
-      "precoDe": 10932.25,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:21:29.711Z"
-    },
-    {
-      "id": "65218",
-      "loja": "Amazon",
-      "titulo": "Apple iPhone 17 Pro (512 GB) - Laranja Cósmico",
-      "link": "https://www.amazon.com.br/dp/B0FQHG7GHG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31birv75F1L._SL400_.jpg",
-      "preco": 8999,
-      "precoDe": 12999,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:20:13.196Z"
-    },
-    {
-      "id": "65206",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Masculina Bolsa Impermeável Faculdade Executiva Alça Reforçada Preto Liso - R$ 37,99",
-      "link": "https://meli.la/1Zc7NUb",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_892888-MLA107403836976_032026-P.webp",
-      "preco": 30.39,
-      "precoDe": 59.9,
-      "desconto": 37,
-      "cupom": "MELISUPERCLUB",
-      "enviadoEm": "2026-12-09T12:18:29.312Z"
     }
   ]
 }
