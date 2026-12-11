@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T12:36:41.726Z",
+  "atualizadoEm": "2026-12-11T13:06:41.129Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -288,6 +288,18 @@
       "limite": null,
       "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
       "validadeAte": "2026-12-12T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIMAIS",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 799,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T13:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1935,6 +1947,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "DARROW15",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": null,
+      "maximo": null,
+      "limite": 145,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-12T12:51:47.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "BASEFORTE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2065,6 +2089,18 @@
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "H0H0H035",
+      "loja": "não especificada",
+      "tipo": "pct",
+      "valor": 35,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Código de cupom genérico sem informações de loja, mínimo de compra ou restrições adicionais",
+      "validadeAte": "2026-12-12T13:00:35.000Z",
+      "url": null
     },
     {
       "codigo": "FUTEBOL30",
@@ -2691,18 +2727,6 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "B0R4T31N4R",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-11T13:00:19.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "CUP0M1212SH0PEE",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2712,6 +2736,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-11T19:30:22.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "H0H0H035",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T13:00:20.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
