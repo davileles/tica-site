@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T16:06:41.283Z",
+  "atualizadoEm": "2026-12-11T16:36:42.161Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2784,6 +2784,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-12T15:00:11.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "CH3G4ND01212",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T16:15:50.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
