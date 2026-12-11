@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T16:36:42.161Z",
+  "atualizadoEm": "2026-12-11T17:06:41.204Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -171,6 +171,18 @@
       "url": "https://www.awin1.com/awclick.php?mid=17858&id=1207116"
     },
     {
+      "codigo": "LACTA20",
+      "loja": "iFood",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T17:05:57.000Z",
+      "url": null
+    },
+    {
       "codigo": "ASROCK100",
       "loja": "Kabum",
       "tipo": "reais",
@@ -289,6 +301,18 @@
       "observacao": null,
       "validadeAte": "2026-12-11T21:39:44.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "MELHORESPRECOS",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 300,
+      "minimo": 2699,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em selecionados",
+      "validadeAte": "2026-12-12T17:00:07.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "F8MELI",
@@ -912,18 +936,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SEUFAVORITO30",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T17:00:49.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1620,18 +1632,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-06-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "OFERTAVIPML",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T17:00:49.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
