@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-11T21:29:03.631Z",
+  "atualizadoEm": "2026-12-11T21:36:39.875Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67599",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split HW LG AI Smart Inverter Voice 12000 BTUs Frio 220V S3-Q12JA31E",
+      "link": "https://www.amazon.com.br/dp/B0FY6RY66N?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31d9ge4lYEL._SL400_.jpg",
+      "preco": 1954.15,
+      "precoDe": 3367.49,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:29:54.517Z"
+    },
     {
       "id": "67596",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 53,
       "cupom": "AQUITEMPROMO",
       "enviadoEm": "2026-12-09T14:43:52.665Z"
-    },
-    {
-      "id": "65464",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Presente Natura Tododia: Body Splash Jambo Rosa 200ml + Geleia Corporal Iluminadora + Sacola P",
-      "link": "https://meli.la/1CU8qx5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_906973-MLB120188435086_112026-O.webp",
-      "preco": 68.89,
-      "precoDe": 97.25,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:33:08.799Z"
     }
   ]
 }
