@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T14:53:09.215Z",
+  "atualizadoEm": "2026-12-11T15:06:41.251Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,6 +300,18 @@
       "limite": null,
       "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
       "validadeAte": "2026-12-12T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "7KMELIMAIS",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 699,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T15:00:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1827,18 +1839,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "2OMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-11T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "53MELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1872,6 +1872,18 @@
       "limite": null,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-12T14:49:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "03MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 139,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-12-12T15:00:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2787,15 +2799,15 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "M3I4SLUP010OFF",
+      "codigo": "C0MPR4SDEN4T4L",
       "loja": "Shopee",
       "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
+      "valor": 20,
+      "minimo": 60,
       "maximo": null,
       "limite": null,
-      "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-11T15:00:46.000Z",
+      "observacao": null,
+      "validadeAte": "2026-12-12T15:00:11.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
