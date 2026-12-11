@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T13:36:39.469Z",
+  "atualizadoEm": "2026-12-11T13:54:29.808Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67085",
+      "loja": "Amazon",
+      "titulo": "Fraldas Descartáveis Babysec Ultrasec, Tamanho M, 72 Unidades | Proteção e conforto o dia todo – Descartáveis Ultrasec",
+      "link": "https://www.amazon.com.br/dp/B07Z9T391C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MDDM2pBSL._SL400_.jpg",
+      "preco": 47,
+      "precoDe": 101.58,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T13:44:29.806Z"
+    },
+    {
+      "id": "67081",
+      "loja": "Mercado Livre",
+      "titulo": "Cooktop 4 Bocas De Indução Even Pro Midea Cor Preto",
+      "link": "https://meli.la/1mhYZuL",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_641064-MLA99395512516_112025-O.webp",
+      "preco": 881.64,
+      "precoDe": 1899,
+      "desconto": 48,
+      "cupom": "TECHMELIHJ",
+      "enviadoEm": "2026-12-11T13:43:45.834Z"
+    },
+    {
+      "id": "67076",
+      "loja": "Mercado Livre",
+      "titulo": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina - R$ 29,60",
+      "link": "https://meli.la/1UjD5eq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_617250-MLB82961886889_032025-P.webp",
+      "preco": 23.68,
+      "precoDe": 49.99,
+      "desconto": 41,
+      "cupom": "MELISUPERCLUB",
+      "enviadoEm": "2026-12-11T13:42:31.587Z"
+    },
     {
       "id": "67062",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-12-08T18:49:08.538Z"
-    },
-    {
-      "id": "64846",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Conjunto de kit hexagonal JTH68MB, chave Allen com ponta esférica métrica e chave hexagonal com lâminas de 15 cm, suporte incluído, 8 peças",
-      "link": "https://www.amazon.com.br/dp/B004DB8GSK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zdXkKEejL._SL400_.jpg",
-      "preco": 208.39,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-08T18:41:42.375Z"
-    },
-    {
-      "id": "64844",
-      "loja": "Amazon",
-      "titulo": "Casal Garcia Vinho Branco Verde Aveleda 750Ml Trajadura",
-      "link": "https://www.amazon.com.br/dp/B08DPL6H9X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31JMWj6hWuL._SL400_.jpg",
-      "preco": 39.88,
-      "precoDe": 76.4,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T18:40:36.399Z"
-    },
-    {
-      "id": "64843",
-      "loja": "Shopee",
-      "titulo": "Kit Panos de Chão Microfibra 50x75cm Furo para Rodo Dupla Camada",
-      "link": "https://s.shopee.com.br/9zzvUJqDgY",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mscq6sidjqx07c_tn",
-      "preco": 24.99,
-      "precoDe": 32.04,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T18:40:06.785Z"
     }
   ]
 }
