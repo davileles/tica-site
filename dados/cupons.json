@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T18:31:27.577Z",
+  "atualizadoEm": "2026-12-11T18:36:41.554Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1659,18 +1659,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIKB",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-12T03:00:07.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "LEVEAGORA25",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1980,18 +1968,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELILCMAIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 60,
-      "observacao": "A extensão falhou na página só com este cupom (abrir .input-code-modal__action-button @ https://www.mercadolivre.com.br/captcha/wall/logged?go_url=https%3A%2F%2Fwww.mercadolivre.com.br%2Fc «Segurança — Merca) — inserir à mão",
-      "validadeAte": "2026-12-12T03:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
