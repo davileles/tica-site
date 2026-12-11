@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T18:06:41.363Z",
+  "atualizadoEm": "2026-12-11T18:31:27.577Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -228,6 +228,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-09-26T02:59:59.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
+    },
+    {
+      "codigo": "30NINTENDO",
+      "loja": "Kabum",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido para Jogos Nintendo",
+      "validadeAte": "2026-12-12T18:16:58.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
@@ -2713,6 +2725,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "LOVI1212",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 60,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "100% OFF até R$ 60 de desconto",
+      "validadeAte": "2026-12-12T18:28:44.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
       "codigo": "12124M4NHASH0",
