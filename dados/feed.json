@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T18:52:45.908Z",
+  "atualizadoEm": "2026-12-11T19:06:39.604Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67483",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker 18 Anos - 750ml",
+      "link": "https://www.amazon.com.br/dp/B07H6CF2P3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31HQIkYUQ0L._SL400_.jpg",
+      "preco": 455.99,
+      "precoDe": 637.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T19:00:13.831Z"
+    },
+    {
+      "id": "67477",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+      "link": "https://s.shopee.com.br/4Vf3jnOiWK",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39_tn",
+      "preco": 26.49,
+      "precoDe": 69.71,
+      "desconto": 62,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T18:54:14.888Z"
+    },
+    {
+      "id": "67475",
+      "loja": "Amazon",
+      "titulo": "MTX Chave para Mandril 13 mm – Chave de Ajuste para Furadeira Resistente",
+      "link": "https://www.amazon.com.br/dp/B0777RBJ2F?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31kYREYwjbL._SL400_.jpg",
+      "preco": 3.94,
+      "precoDe": 6.76,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T18:52:52.620Z"
+    },
     {
       "id": "67469",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 48,
       "cupom": "AQUITEMPROMO",
       "enviadoEm": "2026-12-09T12:54:02.434Z"
-    },
-    {
-      "id": "65270",
-      "loja": "Amazon",
-      "titulo": "(3/8\" Drive) - GEARWRENCH 1cm Drive 72 Tooth Gimbal Ratchet - 81270",
-      "link": "https://www.amazon.com.br/dp/B00HDSSJKU?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41IXWgiMa1L._SL400_.jpg",
-      "preco": 89.72,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "20FFNOV",
-      "enviadoEm": "2026-12-09T12:51:22.280Z"
-    },
-    {
-      "id": "65266",
-      "loja": "Mercado Livre",
-      "titulo": "Bola de Futebol de Campo Penalty Bravo XXIV Branco e Azul Ultra Fusion Alta Durabilidade - todas as opções de Cor e Tamanho da bola",
-      "link": "https://meli.la/1m3FgZr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_875898-MLA115358612634_082026-O.webp",
-      "preco": 71.98,
-      "precoDe": 119.99,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:50:47.330Z"
-    },
-    {
-      "id": "65264",
-      "loja": "Mercado Livre",
-      "titulo": "Caixa de Som JBL PartyBox 120 Com 160W RMS Bluetooth - todas as opções de Cor",
-      "link": "https://meli.la/29PbX74",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_756087-MLA96107733395_102025-O.webp",
-      "preco": 1346.4899999999998,
-      "precoDe": 2999.99,
-      "desconto": 50,
-      "cupom": "AQUITEMPROMO",
-      "enviadoEm": "2026-12-09T12:49:32.345Z"
     }
   ]
 }
