@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-10T22:51:47.352Z",
+  "atualizadoEm": "2026-12-11T11:06:39.468Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "66828",
+      "loja": "Amazon",
+      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
+      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
+      "preco": 34.99,
+      "precoDe": 37.24,
+      "desconto": 6,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T11:03:49.968Z"
+    },
+    {
+      "id": "66826",
+      "loja": "Amazon",
+      "titulo": "LEGO Set Technic 42170 Motocicleta Kawasaki Ninja H2R 643 peças",
+      "link": "https://www.amazon.com.br/dp/B0CGY4B3GB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/517Je3O3RcL._SL400_.jpg",
+      "preco": 379.12,
+      "precoDe": 799.99,
+      "desconto": 41,
+      "cupom": "20% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-11T11:02:34.779Z"
+    },
+    {
+      "id": "66827",
+      "loja": "Shopee",
+      "titulo": "05  Disco Corte Madeira 30 Dentes 110x22,23mm Serra Circular 4\" Esmerilhadeira Makita Profissional",
+      "link": "https://s.shopee.com.br/8KrlmVEkhm",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mv8a5l6nfnk1fc_tn",
+      "preco": 24.98,
+      "precoDe": 48.98,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T11:02:02.370Z"
+    },
+    {
+      "id": "66825",
+      "loja": "Shopee",
+      "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+      "link": "https://s.shopee.com.br/50bJoIu00V",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6_tn",
+      "preco": 39.9,
+      "precoDe": 57,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T11:01:23.116Z"
+    },
     {
       "id": "66810",
       "loja": "Mercado Livre",
@@ -1669,18 +1717,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-10T13:25:21.577Z"
-    },
-    {
-      "id": "66339",
-      "loja": "Amazon",
-      "titulo": "Bermuda Masculina, Speedo, Basic Tape, Tamanho P - Azul Celeste e Cinza | Faixa lateral contrastante, microfibra de secagem rápida, bolsos laterais e traseiro, sunga interna",
-      "link": "https://www.amazon.com.br/dp/B07VR2CB7X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41S2s3P2OVL._SL400_.jpg",
-      "preco": 34.99,
-      "precoDe": 37.24,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T13:24:46.311Z"
     },
     {
       "id": "66337",
@@ -5965,42 +6001,6 @@
       "desconto": 59,
       "cupom": null,
       "enviadoEm": "2026-12-08T15:57:20.949Z"
-    },
-    {
-      "id": "64679",
-      "loja": "Mercado Livre",
-      "titulo": "Ar Condicionado Hw G-classic Gree Inverter 12k Frio 220v R32",
-      "link": "https://meli.la/29DhwgZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_606460-MLB117343158806_102026-O.webp",
-      "preco": 1999,
-      "precoDe": 3412.17,
-      "desconto": 38,
-      "cupom": "5YMELI",
-      "enviadoEm": "2026-12-08T15:53:44.120Z"
-    },
-    {
-      "id": "64677",
-      "loja": "Shopee",
-      "titulo": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
-      "link": "https://s.shopee.com.br/9fN4u5eoso",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439_tn",
-      "preco": 21.47,
-      "precoDe": 55.05,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T15:50:57.217Z"
-    },
-    {
-      "id": "64674",
-      "loja": "Shopee",
-      "titulo": "Lizze Chapinha De Cabelo Profissional 480 Extreme",
-      "link": "https://s.shopee.com.br/8VB7VXBIFc",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcdv-m6hdjprto3v6e6_tn",
-      "preco": 380.99,
-      "precoDe": 595.3,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T15:45:43.323Z"
     }
   ]
 }
