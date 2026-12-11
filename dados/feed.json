@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2026-12-11T15:06:39.468Z",
+  "atualizadoEm": "2026-12-11T15:36:39.490Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67219",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 16 (128 GB) – Ultramarino",
+      "link": "https://www.amazon.com.br/dp/B0DJFRYWK8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gFqc+2OOL._SL400_.jpg",
+      "preco": 4541.92,
+      "precoDe": 6799,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T15:26:53.836Z"
+    },
+    {
+      "id": "67218",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Lattafa Al Noble Ameer 100ml Eau de Parfum Original",
+      "link": "https://meli.la/1Fqp7zG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_797782-MLA119882432534_112026-O.webp",
+      "preco": 152.91,
+      "precoDe": 300,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T15:23:39.059Z"
+    },
+    {
+      "id": "67216",
+      "loja": "Shopee",
+      "titulo": "Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem",
+      "link": "https://s.shopee.com.br/7pvVTG0ha1",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2_tn",
+      "preco": 119.96,
+      "precoDe": 299.9,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T15:20:31.193Z"
+    },
+    {
+      "id": "67215",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Arabe Philos Pura Unisex Eau de Parfum 100ml - R$ 151,45",
+      "link": "https://meli.la/183hpmS",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983234-MLA123479047043_122026-P.webp",
+      "preco": 121.44999999999999,
+      "precoDe": 258.9,
+      "desconto": 42,
+      "cupom": "03MELI",
+      "enviadoEm": "2026-12-11T15:19:20.903Z"
+    },
+    {
+      "id": "67211",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis adidas Jump Hook Low Leve Respirável Branco",
+      "link": "https://meli.la/1VDuC5f",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_773876-MLB113572444014_072026-O.webp",
+      "preco": 193.99,
+      "precoDe": 349.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T15:14:46.595Z"
+    },
+    {
+      "id": "67208",
+      "loja": "Mercado Livre",
+      "titulo": "Impressora Epson Ecotank L1250 - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/17DYS9a",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_706130-MLA99934869245_112025-O.webp",
+      "preco": 784.8,
+      "precoDe": 1470,
+      "desconto": 36,
+      "cupom": "7KMELIMAIS",
+      "enviadoEm": "2026-12-11T15:10:03.511Z"
+    },
     {
       "id": "67202",
       "loja": "Amazon",
@@ -5929,78 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-08T19:44:44.266Z"
-    },
-    {
-      "id": "64978",
-      "loja": "Amazon",
-      "titulo": "Wera Tool-Check Modular Micro 1 05049002001 Conjunto de 21 peças",
-      "link": "https://www.amazon.com.br/dp/B0F7HWXNV9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41AZJCcRqpL._SL400_.jpg",
-      "preco": 319.53,
-      "precoDe": 541.84,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:42:09.275Z"
-    },
-    {
-      "id": "64977",
-      "loja": "Mercado Livre",
-      "titulo": "4 Spray Limpa Estofado Sofá Espuma Remove Sujeira Gordura",
-      "link": "https://meli.la/2AowLce",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_633501-MLB89292223964_082025-O.webp",
-      "preco": 47.25,
-      "precoDe": 105,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:41:35.757Z"
-    },
-    {
-      "id": "64969",
-      "loja": "Shopee",
-      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
-      "link": "https://s.shopee.com.br/9AQo0fqk6P",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
-      "preco": 74.9,
-      "precoDe": 110.15,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:39:30.351Z"
-    },
-    {
-      "id": "64950",
-      "loja": "Amazon",
-      "titulo": "Camiseta Masculina Fila Comfort Classic, Marrom Claro, M",
-      "link": "https://www.amazon.com.br/dp/B0H6QQF9YL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31+uWN4dpkL._SL400_.jpg",
-      "preco": 55.92,
-      "precoDe": 109.99,
-      "desconto": 36,
-      "cupom": "MODAPRIME20",
-      "enviadoEm": "2026-12-08T19:35:16.674Z"
-    },
-    {
-      "id": "64949",
-      "loja": "Amazon",
-      "titulo": "Kit 2 Vinhos Argentino CORDERO Malbec com Bolsa Térmica Marraui | 2 Garrafas 750ml, Vinho Argentino, Bolsa Porta Vinho, Conjunto 3 Peças",
-      "link": "https://www.amazon.com.br/dp/B0H88C4WLQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41DTVkEiC6L._SL400_.jpg",
-      "preco": 414.67,
-      "precoDe": 484.98,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:33:47.003Z"
-    },
-    {
-      "id": "64948",
-      "loja": "Amazon",
-      "titulo": "Panela Elétrica de Arroz Oster Bordô, 1L, OPAN310, 127V",
-      "link": "https://www.amazon.com.br/dp/B0H34MKYBT?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Y2TcEGzzL._SL400_.jpg",
-      "preco": 135.28,
-      "precoDe": 199.9,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:33:16.923Z"
     }
   ]
 }
