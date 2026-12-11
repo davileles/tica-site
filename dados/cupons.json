@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T14:06:41.321Z",
+  "atualizadoEm": "2026-12-11T14:53:09.215Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1860,6 +1860,18 @@
       "limite": null,
       "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
       "validadeAte": "2026-12-12T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "KERASTASE20",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 229,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-12T14:49:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
