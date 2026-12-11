@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T11:36:41.242Z",
+  "atualizadoEm": "2026-12-11T12:06:41.347Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -279,27 +279,27 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
-      "codigo": "VALEAGORA35",
+      "codigo": "F8MELI",
       "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": null,
+      "tipo": "reais",
+      "valor": 180,
+      "minimo": 1199,
       "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T11:52:18.000Z",
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-12T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "POUPAAGORA35",
+      "codigo": "FRMELI",
       "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": null,
+      "tipo": "reais",
+      "valor": 60,
+      "minimo": 399,
       "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T11:52:18.000Z",
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-12T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -876,30 +876,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BENEFICIONOML",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T11:52:18.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "ECONOMIANOAPP",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-11T11:52:18.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1812,6 +1788,18 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-11T16:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "X0MELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 199,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-12T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
