@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T17:06:41.204Z",
+  "atualizadoEm": "2026-12-11T18:06:41.363Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -183,6 +183,18 @@
       "url": null
     },
     {
+      "codigo": "LACTA10",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T17:53:37.000Z",
+      "url": null
+    },
+    {
       "codigo": "ASROCK100",
       "loja": "Kabum",
       "tipo": "reais",
@@ -315,6 +327,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "GBMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 230,
+      "minimo": 1599,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-12T18:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "F8MELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -360,18 +384,6 @@
       "limite": null,
       "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
       "validadeAte": "2026-12-12T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIGARANTE35",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-11T17:51:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1959,30 +1971,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "TDMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 99,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
-      "validadeAte": "2026-12-11T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LYMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 160,
-      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
-      "validadeAte": "2026-12-11T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELILCMAIS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2027,19 +2015,7 @@
       "maximo": null,
       "limite": 50,
       "observacao": "Cupons em selecionados do Mercado Livre",
-      "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "12PETSHOP12",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 12,
-      "minimo": 99,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
-      "validadeAte": "2026-12-11T18:00:01.000Z",
+      "validadeAte": "2027-01-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
