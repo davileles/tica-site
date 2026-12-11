@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T21:36:39.875Z",
+  "atualizadoEm": "2026-12-11T22:04:32.876Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67621",
+      "loja": "Amazon",
+      "titulo": "Personal 'Fralda Baby Premium Protection M Com 34 Unidades | Alta absorção, versão personal",
+      "link": "https://www.amazon.com.br/dp/B0C3FK76V3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31S7mnvtkzL._SL400_.jpg",
+      "preco": 26.5,
+      "precoDe": 46.38,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:54:32.871Z"
+    },
+    {
+      "id": "67618",
+      "loja": "Amazon",
+      "titulo": "DEWALT Conjunto de brocas com índice de metal, 29 peças (DW1969)",
+      "link": "https://www.amazon.com.br/dp/B0000683DM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41qSL-gaH8S._SL400_.jpg",
+      "preco": 243.45,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ESPECIALAPP",
+      "enviadoEm": "2026-12-11T21:51:44.066Z"
+    },
+    {
+      "id": "67617",
+      "loja": "Amazon",
+      "titulo": "Café com Deus Pai Vol. 7 - 2027: Porções diárias de restauração. (Volume 7)",
+      "link": "https://www.amazon.com.br/dp/658593086X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/419ABGeH42L._SL400_.jpg",
+      "preco": 73.42,
+      "precoDe": 111.9,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:47:59.400Z"
+    },
     {
       "id": "67599",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-09T14:59:15.949Z"
-    },
-    {
-      "id": "65481",
-      "loja": "Shopee",
-      "titulo": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
-      "link": "https://s.shopee.com.br/2gDM5gJiXW",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa_tn",
-      "preco": 42.89,
-      "precoDe": 194.95,
-      "desconto": 78,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:47:38.972Z"
-    },
-    {
-      "id": "65478",
-      "loja": "Amazon",
-      "titulo": "Apple iPhone 15 (256 GB) — Rosa",
-      "link": "https://www.amazon.com.br/dp/B0CHXRDKQF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31+wvapysNL._SL400_.jpg",
-      "preco": 4433,
-      "precoDe": 8099,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:46:16.094Z"
-    },
-    {
-      "id": "65476",
-      "loja": "Mercado Livre",
-      "titulo": "Smart TVHisense FHD 40\" Polegadas 40A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa",
-      "link": "https://meli.la/1S4Cv4r",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-O.webp",
-      "preco": 1106.1,
-      "precoDe": 2599,
-      "desconto": 53,
-      "cupom": "AQUITEMPROMO",
-      "enviadoEm": "2026-12-09T14:43:52.665Z"
     }
   ]
 }
