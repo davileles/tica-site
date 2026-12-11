@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-11T22:36:39.875Z",
+  "atualizadoEm": "2026-12-11T22:52:31.584Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67645",
+      "loja": "Mercado Livre",
+      "titulo": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi - R$ 2.848",
+      "link": "https://meli.la/22wnetN",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_962142-MLA99874078267_112025-P.webp",
+      "preco": 2548,
+      "precoDe": 3881,
+      "desconto": 27,
+      "cupom": "MELHORESPRECOS",
+      "enviadoEm": "2026-12-11T22:42:31.579Z"
+    },
     {
       "id": "67637",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-09T15:25:32.217Z"
-    },
-    {
-      "id": "65525",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino",
-      "link": "https://meli.la/2HziVsj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-O.webp",
-      "preco": 159.17000000000002,
-      "precoDe": 352.99,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:21:37.391Z"
     }
   ]
 }
