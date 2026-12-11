@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T13:06:41.129Z",
+  "atualizadoEm": "2026-12-11T13:36:41.732Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 11/12/2026: citado no post e confirmado na pagina do produto B09XJL4B9H (so no app)",
       "validadeAte": "2026-12-12T11:06:26.534Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "SMICE20OFF",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 11/12/2026: citado no post e confirmado na pagina do produto B0FXCYZG92 (so no app)",
+      "validadeAte": "2026-12-12T13:23:05.904Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -2015,18 +2027,6 @@
       "maximo": null,
       "limite": 20,
       "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "VIDASAUDAVEL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
