@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T18:36:41.554Z",
+  "atualizadoEm": "2026-12-11T18:52:47.647Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -267,6 +267,18 @@
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
+      "codigo": "TIMESNEWROMAN",
+      "loja": "Kabum",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "15% OFF em Fontes",
+      "validadeAte": "2026-12-12T18:39:41.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
+    },
+    {
       "codigo": "PLAYNINJA10",
       "loja": "Kabum",
       "tipo": "pct",
@@ -288,6 +300,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-09-26T02:59:59.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
+    },
+    {
+      "codigo": "CINQUENTAO",
+      "loja": "KaBuM",
+      "tipo": "pct",
+      "valor": 50,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T18:51:09.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
@@ -333,9 +357,9 @@
       "valor": 300,
       "minimo": 2699,
       "maximo": null,
-      "limite": null,
+      "limite": 300,
       "observacao": "Válido em selecionados",
-      "validadeAte": "2026-12-12T17:00:07.000Z",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -351,15 +375,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "F8MELI",
+      "codigo": "TVSECELULARES",
       "loja": "Mercado Livre",
       "tipo": "reais",
-      "valor": 180,
-      "minimo": 1199,
+      "valor": 230,
+      "minimo": 1599,
       "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-12T12:00:02.000Z",
+      "limite": 230,
+      "observacao": null,
+      "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -381,21 +405,9 @@
       "valor": 100,
       "minimo": 799,
       "maximo": null,
-      "limite": null,
+      "limite": 100,
       "observacao": null,
-      "validadeAte": "2026-12-12T13:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "FRMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 60,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-12T12:00:02.000Z",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1851,18 +1863,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "X0MELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-12T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "KERASTASE20",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -1872,18 +1872,6 @@
       "limite": null,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-12T14:49:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "03MELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 139,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-12T15:00:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1990,7 +1978,7 @@
       "minimo": 199,
       "maximo": null,
       "limite": 30,
-      "observacao": "Cupons em selecionados do Mercado Livre",
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2027,7 +2015,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": null,
-      "validadeAte": "2026-12-12T11:02:13.000Z",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2039,7 +2027,7 @@
       "maximo": null,
       "limite": 200,
       "observacao": null,
-      "validadeAte": "2026-12-12T11:02:13.000Z",
+      "validadeAte": "2026-12-12T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2076,6 +2064,18 @@
       "limite": 20,
       "observacao": "Cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-12T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "ESPORTE1212",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 5,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 50,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-12T18:50:51.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
