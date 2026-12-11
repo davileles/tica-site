@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-11T18:36:39.505Z",
+  "atualizadoEm": "2026-12-11T18:52:45.908Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67469",
+      "loja": "Mercado Livre",
+      "titulo": "Cadeira Infantil para Carro 4Ever DLX Grad 5 em 1 com Sistema LATCH Graco, Harrison, Cinza Chumbo",
+      "link": "https://meli.la/29UvKrs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_913639-MLA120436539261_102026-O.webp",
+      "preco": 1793.99,
+      "precoDe": 2599.99,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T18:42:45.900Z"
+    },
     {
       "id": "67457",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": "AQUITEMPROMO",
       "enviadoEm": "2026-12-09T12:49:32.345Z"
-    },
-    {
-      "id": "65263",
-      "loja": "Mercado Livre",
-      "titulo": "Ar-condicionado Split 12.000 Btus Gree Gwc12atbxb-d6dna",
-      "link": "https://meli.la/1qnSAnr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_887382-MLB121309098186_122026-O.webp",
-      "preco": 2009,
-      "precoDe": 3006.73,
-      "desconto": 28,
-      "cupom": "AQUITEMPROMO",
-      "enviadoEm": "2026-12-09T12:48:10.585Z"
     }
   ]
 }
