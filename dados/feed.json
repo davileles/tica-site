@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T22:04:32.876Z",
+  "atualizadoEm": "2026-12-11T22:23:14.228Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67631",
+      "loja": "Amazon",
+      "titulo": "Vinho Tinto Português Arribas do Douro Colheita 2022, DOC Douro, 750ml | “Aromas de frutos vermelhos maduros e especiarias; ideal para harmonizar com carnes grelhadas e queijos cur",
+      "link": "https://www.amazon.com.br/dp/B0HJHHSTYS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gvV04VB+L._SL400_.jpg",
+      "preco": 83.25,
+      "precoDe": 127.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T22:13:14.225Z"
+    },
+    {
+      "id": "67629",
+      "loja": "Amazon",
+      "titulo": "Piscina Inflável Mor, 4.600 litros",
+      "link": "https://www.amazon.com.br/dp/B076X7LQV7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31crh-qQgmL._SL400_.jpg",
+      "preco": 217.45,
+      "precoDe": 489.15,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T22:11:48.452Z"
+    },
+    {
+      "id": "67627",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida",
+      "link": "https://meli.la/2jvYfAQ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-O-kit-3-shorts-2-em-1-duplo-bolso-para-academia-treino-corrida.webp",
+      "preco": 64.99,
+      "precoDe": 102,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T22:08:30.300Z"
+    },
     {
       "id": "67621",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 63,
       "cupom": null,
       "enviadoEm": "2026-12-09T15:08:53.248Z"
-    },
-    {
-      "id": "65504",
-      "loja": "Amazon",
-      "titulo": "Personal Papel Higiênico Vip Folha Tripla, 24 Rolos De 20M",
-      "link": "https://www.amazon.com.br/dp/B0C6R7MPBB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41oPwJ10-qL._SL400_.jpg",
-      "preco": 29.35,
-      "precoDe": 40.26,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:07:17.040Z"
-    },
-    {
-      "id": "65496",
-      "loja": "Amazon",
-      "titulo": "Ventilador Britânia BVT491, Maxx Force, 220 volts, 174W | Desempenho",
-      "link": "https://www.amazon.com.br/dp/B0CL5CN24Y?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51W5j9BAMpL._SL400_.jpg",
-      "preco": 124.99,
-      "precoDe": 278.28,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:00:44.471Z"
-    },
-    {
-      "id": "65494",
-      "loja": "Amazon",
-      "titulo": "Gel Higienizante 70% Classic 500Ml, GIOVANNA BABY, Rosa | Mãos higienizadas com álcool 70%",
-      "link": "https://www.amazon.com.br/dp/B07DTNP5GX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VuTU-BPBL._SL400_.jpg",
-      "preco": 13,
-      "precoDe": 19.9,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:59:15.949Z"
     }
   ]
 }
