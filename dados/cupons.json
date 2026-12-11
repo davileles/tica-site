@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T12:06:41.347Z",
+  "atualizadoEm": "2026-12-11T12:36:41.726Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1596,6 +1596,18 @@
       "limite": 40,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-12T03:00:07.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LEVEAGORA25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-12T12:35:10.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
