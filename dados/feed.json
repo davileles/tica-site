@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-11T20:47:56.189Z",
+  "atualizadoEm": "2026-12-11T21:06:39.874Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67585",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo de Panelas Black+Decker Ceramic Line com 10 Peças e Antiaderente Cerâmico para Indução - R$ 289,99",
+      "link": "https://meli.la/2ZW8r3s",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_728244-MLA114729674237_072026-P.webp",
+      "preco": 231.99,
+      "precoDe": 449,
+      "desconto": 35,
+      "cupom": "FXMELIMAIS",
+      "enviadoEm": "2026-12-11T21:01:25.166Z"
+    },
+    {
+      "id": "67584",
+      "loja": "Amazon",
+      "titulo": "Casio Relógio feminino vintage LA11WB-1 esporte preto pulseira de resina, Preto, Digitais",
+      "link": "https://www.amazon.com.br/dp/B000GB1RBY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41LW4lGgmuL._SL400_.jpg",
+      "preco": 98.96000000000001,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "SEUNATAL",
+      "enviadoEm": "2026-12-11T21:00:04.691Z"
+    },
+    {
+      "id": "67581",
+      "loja": "Shopee",
+      "titulo": "Shampoo Clorexidina ou Shampoo Antiparasitário 500mL ou Sabonete World para Cães e Gatos",
+      "link": "https://s.shopee.com.br/7pvVqXpVE1",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257v-msyqkx7dbmkof9_tn",
+      "preco": 9.99,
+      "precoDe": 19.21,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T20:58:50.066Z"
+    },
+    {
+      "id": "67571",
+      "loja": "Amazon",
+      "titulo": "Chave de Grifo RIDGID, 24\", Cabo de Alumínio | Americana, Modelo 31105",
+      "link": "https://www.amazon.com.br/dp/B0000224JG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31FjMjVQdoL._SL400_.jpg",
+      "preco": 797.94,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "DESCONTO40",
+      "enviadoEm": "2026-12-11T20:51:28.903Z"
+    },
     {
       "id": "67563",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-12-09T14:16:01.228Z"
-    },
-    {
-      "id": "65443",
-      "loja": "Amazon",
-      "titulo": "Brastoy Placa de Montessori Sensorial para Crianças Maleta Educativa Brinquedos (Rosa)",
-      "link": "https://www.amazon.com.br/dp/B0CYZK5XRR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51lgFTJSk4L._SL400_.jpg",
-      "preco": 48.78,
-      "precoDe": 57.06,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:12:14.756Z"
-    },
-    {
-      "id": "65442",
-      "loja": "Amazon",
-      "titulo": "Placa de Montessori Sensorial para Crianças Maleta Educativa Brinquedo | (Azul)",
-      "link": "https://www.amazon.com.br/dp/B0CZ3WTMCP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51vqkJsLvHL._SL400_.jpg",
-      "preco": 45.33,
-      "precoDe": 76,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:11:45.280Z"
-    },
-    {
-      "id": "65431",
-      "loja": "Amazon",
-      "titulo": "Jogo de Panelas 19 Peças Aço Cirurgico Inox Tampa de Vidro Para Fogão Gás e Indução Premium",
-      "link": "https://www.amazon.com.br/dp/B0FT58H2QP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51nhI7cm5PL._SL400_.jpg",
-      "preco": 242.1,
-      "precoDe": 315,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:07:14.440Z"
-    },
-    {
-      "id": "65430",
-      "loja": "Mercado Livre",
-      "titulo": "Proteína Dark Lab One Whey em pó Baunilha - todas as opções de Sabor e Conteúdo",
-      "link": "https://meli.la/2ZaUCSH",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_967211-MLA117715763495_092026-O.webp",
-      "preco": 59.59,
-      "precoDe": 78.9,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:05:49.538Z"
     }
   ]
 }
