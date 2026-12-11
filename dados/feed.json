@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T18:31:25.927Z",
+  "atualizadoEm": "2026-12-11T18:36:39.505Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67457",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Braé Stages Nutrition – Shampoo + Condicionador + Máscara + Leave-in",
+      "link": "https://meli.la/1qxQteh",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_707070-MLA111293414575_052026-O.webp",
+      "preco": 112.57000000000001,
+      "precoDe": 299.82,
+      "desconto": 53,
+      "cupom": "GAMESELLER11",
+      "enviadoEm": "2026-12-11T18:35:03.195Z"
+    },
+    {
+      "id": "67456",
+      "loja": "Mercado Livre",
+      "titulo": "Tenis Fila Sprint Leve Masculino Esportivo Academia Treino",
+      "link": "https://meli.la/1zjSDfQ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_931993-MLB119263198783_102026-O.webp",
+      "preco": 135.99,
+      "precoDe": 399.99,
+      "desconto": 58,
+      "cupom": "GAMESELLER11",
+      "enviadoEm": "2026-12-11T18:33:45.118Z"
+    },
+    {
+      "id": "67453",
+      "loja": "Shopee",
+      "titulo": "Kit 20 Itens Treino em Casa: Elásticos Extensor + Mini Band + Thera Band + Corda De Pular + Guia de Exercícios Exclusivo",
+      "link": "https://s.shopee.com.br/W8ux0EIda",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlytypzsrzes0e_tn",
+      "preco": 54.48,
+      "precoDe": 78.96,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T18:32:22.769Z"
+    },
     {
       "id": "67446",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 28,
       "cupom": "AQUITEMPROMO",
       "enviadoEm": "2026-12-09T12:48:10.585Z"
-    },
-    {
-      "id": "65258",
-      "loja": "Mercado Livre",
-      "titulo": "Ar Condicionado Electrolux Maxcomfort 9000 Btus Frio 220v",
-      "link": "https://meli.la/1XufrhV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_910892-MLB120019606345_102026-O.webp",
-      "preco": 1471,
-      "precoDe": 2089,
-      "desconto": 30,
-      "cupom": "AQUITEMPROMO",
-      "enviadoEm": "2026-12-09T12:46:19.782Z"
-    },
-    {
-      "id": "65255",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH Chave catraca gimbal de 6 mm, 72 dentes - 81027",
-      "link": "https://www.amazon.com.br/dp/B00EYTBVWO?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41nzjgwsfEL._SL400_.jpg",
-      "preco": 122.37,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-09T12:41:25.371Z"
-    },
-    {
-      "id": "65249",
-      "loja": "Amazon",
-      "titulo": "Sunny, Sasuke VS Itachi, Playmobil Naruto",
-      "link": "https://www.amazon.com.br/dp/B0CH1KCST5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51zjPMa8V7L._SL400_.jpg",
-      "preco": 95.33,
-      "precoDe": 329.99,
-      "desconto": 71,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T12:40:29.568Z"
     }
   ]
 }
