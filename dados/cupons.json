@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T18:52:47.647Z",
+  "atualizadoEm": "2026-12-11T19:06:41.286Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -363,18 +363,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "GBMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 230,
-      "minimo": 1599,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-12T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "TVSECELULARES",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -384,18 +372,6 @@
       "limite": 230,
       "observacao": null,
       "validadeAte": "2026-12-13T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "7KMELIMAIS",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 699,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T15:00:09.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1731,6 +1707,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 249,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-13T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "SHOWDEPROMO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1875,15 +1863,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "GAMESELLER11",
+      "codigo": "FXMELIMAIS",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 20,
-      "minimo": 79,
+      "minimo": 249,
       "maximo": null,
-      "limite": 150,
-      "observacao": "Válido em selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-12T16:00:02.000Z",
+      "limite": 80,
+      "observacao": "Exclusivo Meli+",
+      "validadeAte": "2026-12-12T19:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
