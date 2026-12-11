@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T01:36:39.761Z",
+  "atualizadoEm": "2026-12-11T03:06:39.759Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -147,18 +147,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17858&id=1207116"
     },
     {
-      "codigo": "BLACKPROMO",
-      "loja": "Fotoregistro",
-      "tipo": "pct",
-      "valor": 5,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-11T02:59:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=17835&id=1207116"
-    },
-    {
       "codigo": "ASROCK100",
       "loja": "Kabum",
       "tipo": "reais",
@@ -277,18 +265,6 @@
       "observacao": null,
       "validadeAte": "2026-12-11T21:39:44.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 110,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 110,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-11T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "VALEAGORA35",
@@ -1623,6 +1599,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIKB",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-12T03:00:07.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1791,18 +1779,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "ZFMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
-      "validadeAte": "2026-12-11T03:00:06.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "2OMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1932,6 +1908,18 @@
       "limite": 160,
       "observacao": "Três cupons em selecionados do Mercado Livre com valores mínimos de compra e limites de desconto",
       "validadeAte": "2026-12-11T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELILCMAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 60,
+      "observacao": "Exclusivo Meli+",
+      "validadeAte": "2026-12-12T03:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
