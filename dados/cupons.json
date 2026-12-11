@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T20:31:45.096Z",
+  "atualizadoEm": "2026-12-11T20:36:40.332Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -360,18 +360,6 @@
       "limite": 300,
       "observacao": "Válido em selecionados",
       "validadeAte": "2026-12-12T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "TVSECELULARES",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 230,
-      "minimo": 1599,
-      "maximo": null,
-      "limite": 230,
-      "observacao": null,
-      "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1978,7 +1966,7 @@
       "minimo": 129,
       "maximo": null,
       "limite": 50,
-      "observacao": "Cupons em selecionados do Mercado Livre",
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2027-01-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
