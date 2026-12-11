@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-11T21:06:39.874Z",
+  "atualizadoEm": "2026-12-11T21:29:03.631Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67596",
+      "loja": "Shopee",
+      "titulo": "Tapete de Atividades Musical com Piano Interativo Ginásio com Som e Luzes",
+      "link": "https://s.shopee.com.br/6VQ8HXOUAB",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu8-ml5enh4ks6it7e_tn",
+      "preco": 74.9,
+      "precoDe": 149.8,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:19:03.629Z"
+    },
+    {
+      "id": "67595",
+      "loja": "Mercado Livre",
+      "titulo": "Piscina Inflável Fun Redonda 1400l Com Kit Reparo - Mor - todas as opções de Cor e Padrão e Capacidade de água",
+      "link": "https://meli.la/2SgerTa",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_601668-MLA99513235078_112025-O.webp",
+      "preco": 79.78,
+      "precoDe": 279,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:15:48.427Z"
+    },
+    {
+      "id": "67593",
+      "loja": "Mercado Livre",
+      "titulo": "Smart TV PRO LG 65'' 4K Ultra HD AI 65UN85C",
+      "link": "https://meli.la/1gYoASb",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695281-MLA115403895560_082026-O.webp",
+      "preco": 3349,
+      "precoDe": 6299,
+      "desconto": 42,
+      "cupom": "MELHORESPRECOS",
+      "enviadoEm": "2026-12-11T21:14:19.353Z"
+    },
+    {
+      "id": "67590",
+      "loja": "Amazon",
+      "titulo": "Cachaça Weber Haus Prata 700 Ml",
+      "link": "https://www.amazon.com.br/dp/B07GXPLQXR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31jSxBEpozL._SL400_.jpg",
+      "preco": 35.99,
+      "precoDe": 99,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T21:08:53.756Z"
+    },
     {
       "id": "67585",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 29,
       "cupom": null,
       "enviadoEm": "2026-12-09T14:33:08.799Z"
-    },
-    {
-      "id": "65461",
-      "loja": "Amazon",
-      "titulo": "Exposis Bebe, Repelente Baby com Icaridina, Gel 117g",
-      "link": "https://www.amazon.com.br/dp/B08N8PWLM6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41XCcF6As9L._SL400_.jpg",
-      "preco": 44.57,
-      "precoDe": 73.9,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:29:28.167Z"
-    },
-    {
-      "id": "65455",
-      "loja": "Shopee",
-      "titulo": "Colágeno Hidrolisado Verisol Premium Original com Vitamina C - 60 Cápsulas - Envio Rápido",
-      "link": "https://s.shopee.com.br/1W1Og5yvVU",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkhm3wjpu0dj23_tn",
-      "preco": 26.9,
-      "precoDe": 122.27,
-      "desconto": 78,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:25:17.603Z"
-    },
-    {
-      "id": "65449",
-      "loja": "Amazon",
-      "titulo": "Mixer Power Inox 3 em 1 600W Elgin Lunar 220V - Mixer, triturador e batedor",
-      "link": "https://www.amazon.com.br/dp/B0DCKDXPV6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31X88PN9acL._SL400_.jpg",
-      "preco": 81.66,
-      "precoDe": 191.9,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:17:21.395Z"
-    },
-    {
-      "id": "65447",
-      "loja": "Amazon",
-      "titulo": "Protex Balance Sabonete Líquido Corporal Antibacteriano, 200ml | Equilíbrio antibacteriano tamanho compacto",
-      "link": "https://www.amazon.com.br/dp/B07DFYH7DX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/5143XP1CCIL._SL400_.jpg",
-      "preco": 4.99,
-      "precoDe": 9.5,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T14:16:01.228Z"
     }
   ]
 }
