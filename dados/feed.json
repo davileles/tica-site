@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-11T14:53:07.424Z",
+  "atualizadoEm": "2026-12-11T15:06:39.468Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67202",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 16 Plus (128 GB) – Rosa",
+      "link": "https://www.amazon.com.br/dp/B0DGMBY82G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31daapxblLL._SL400_.jpg",
+      "preco": 3599.4,
+      "precoDe": 8499,
+      "desconto": 29,
+      "cupom": "SEUNATAL",
+      "enviadoEm": "2026-12-11T15:06:20.852Z"
+    },
+    {
+      "id": "67191",
+      "loja": "Amazon",
+      "titulo": "Fritadeira Elétrica Air Fryer Pratica Fry Elgin - 3.7 Litros, 110V",
+      "link": "https://www.amazon.com.br/dp/B0DTVZYQQC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31jMbRRVOyL._SL400_.jpg",
+      "preco": 105.33,
+      "precoDe": 140.38,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T15:00:46.254Z"
+    },
+    {
+      "id": "67187",
+      "loja": "Shopee",
+      "titulo": "Caixa De Som Bluetooth Amplificada Potente LED RGB USB SD Radio Fm Mp3 Celular Note Tablet Conexão TWS",
+      "link": "https://s.shopee.com.br/3qPMgSm1U2",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratx-ma1h9d9oo1ape0_tn",
+      "preco": 79.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T14:58:46.919Z"
+    },
+    {
+      "id": "67185",
+      "loja": "Amazon",
+      "titulo": "Protetor Solar Corporal NeoStrata Antioxidante, FPS 99, 200ml | Para Corpo e Rosto, Sem Perfume, Resistente à Água, Ação Anti-Idade",
+      "link": "https://www.amazon.com.br/dp/B07TJ9CVXC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fMuTaDj7L._SL400_.jpg",
+      "preco": 80.55,
+      "precoDe": 207.99,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T14:53:52.784Z"
+    },
     {
       "id": "67173",
       "loja": "Amazon",
@@ -3903,18 +3951,6 @@
       "enviadoEm": "2026-12-09T18:30:22.682Z"
     },
     {
-      "id": "65827",
-      "loja": "Amazon",
-      "titulo": "Fritadeira Elétrica Air Fryer Pratica Fry Elgin - 3.7 Litros, 110V",
-      "link": "https://www.amazon.com.br/dp/B0DTVZYQQC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jMbRRVOyL._SL400_.jpg",
-      "preco": 110.87,
-      "precoDe": 140.38,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T18:25:29.977Z"
-    },
-    {
       "id": "65823",
       "loja": "Mercado Livre",
       "titulo": "Slide Lacoste Serve - Original - R$ 139,30",
@@ -5965,42 +6001,6 @@
       "desconto": 32,
       "cupom": null,
       "enviadoEm": "2026-12-08T19:33:16.923Z"
-    },
-    {
-      "id": "64937",
-      "loja": "Shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "link": "https://s.shopee.com.br/1gKncCpXim",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rash-mb5rcz7ytftub4_tn",
-      "preco": 25.88,
-      "precoDe": 30.09,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:26:40.643Z"
-    },
-    {
-      "id": "64932",
-      "loja": "Amazon",
-      "titulo": "ORFEU Café Em Grãos Intenso Orfeu 1Kg",
-      "link": "https://www.amazon.com.br/dp/B07HWWTY3K?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31EH93tJQKL._SL400_.jpg",
-      "preco": 104.04,
-      "precoDe": 169.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:24:02.813Z"
-    },
-    {
-      "id": "64922",
-      "loja": "Amazon",
-      "titulo": "Hidratante Corporal Neutrogena Hydro Boost Water Gel, 2 Unidades de 400ml",
-      "link": "https://www.amazon.com.br/dp/B0HFYP1X31?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+CaoCjuFL._SL400_.jpg",
-      "preco": 61.54,
-      "precoDe": 136.5,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-08T19:21:02.724Z"
     }
   ]
 }
