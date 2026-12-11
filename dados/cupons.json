@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T15:36:41.168Z",
+  "atualizadoEm": "2026-12-11T16:06:41.283Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1839,18 +1839,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "53MELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-11T16:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "X0MELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -1884,6 +1872,18 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-12-12T15:00:09.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GAMESELLER11",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 150,
+      "observacao": "Válido em selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-12T16:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1956,18 +1956,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIGO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 60,
-      "observacao": null,
-      "validadeAte": "2026-12-11T16:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
