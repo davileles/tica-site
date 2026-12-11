@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T23:28:37.430Z",
+  "atualizadoEm": "2026-12-11T01:36:39.761Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2701,6 +2701,18 @@
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-11T15:00:46.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "ZEROCOMCAROL",
+      "loja": "Zé Delivery",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 0,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido para Cervejas Zero",
+      "validadeAte": "2026-12-12T01:10:32.000Z",
+      "url": "https://ze.onelink.me/qZhP/p8z09c1x"
     }
   ]
 }
