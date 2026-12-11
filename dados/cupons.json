@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T22:04:34.646Z",
+  "atualizadoEm": "2026-12-11T22:52:33.598Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -325,6 +325,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "PELANDO100",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 800,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-12T22:42:02.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
       "codigo": "MELHORESPRECOS",
