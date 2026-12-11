@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-11T20:06:39.675Z",
+  "atualizadoEm": "2026-12-11T20:31:43.526Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67556",
+      "loja": "Shopee",
+      "titulo": "GN-Carregador de Bateria DCB112 12V 20V MAX Bivolt Compatível com Dewalt para Parafusadeira Furadeira Oficina e Obra",
+      "link": "https://s.shopee.com.br/1gKsShwG5a",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mt6ie3h07m6e8c_tn",
+      "preco": 159.95,
+      "precoDe": 380.83,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-11T20:21:43.524Z"
+    },
     {
       "id": "67541",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 61,
       "cupom": null,
       "enviadoEm": "2026-12-09T14:04:21.622Z"
-    },
-    {
-      "id": "65427",
-      "loja": "Mercado Livre",
-      "titulo": "Fogão Itatiaia Electra Glass Plus - todas as opções de Cor e Quantidade de bocas",
-      "link": "https://meli.la/1NpCxaK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_700280-MLA100454842794_122025-O.webp",
-      "preco": 724.97,
-      "precoDe": 1541.33,
-      "desconto": 48,
-      "cupom": "AQUITEMPROMO",
-      "enviadoEm": "2026-12-09T14:02:45.187Z"
     }
   ]
 }
