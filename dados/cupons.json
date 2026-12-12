@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T11:37:11.400Z",
+  "atualizadoEm": "2026-12-12T12:07:24.758Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -351,6 +351,18 @@
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
+      "codigo": "D4MELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 150,
+      "minimo": 1009,
+      "maximo": null,
+      "limite": null,
+      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-13T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "RBMELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -360,6 +372,30 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T10:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CCMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 90,
+      "minimo": 599,
+      "maximo": null,
+      "limite": null,
+      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-13T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "KSMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-13T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1851,6 +1887,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIWD",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 159,
+      "maximo": null,
+      "limite": null,
+      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
+      "validadeAte": "2026-12-13T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2676,6 +2724,18 @@
       "limite": null,
       "observacao": "100% OFF até R$ 60 de desconto",
       "validadeAte": "2026-12-12T18:28:44.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "C0M3C0U01212",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 35,
+      "minimo": 170,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T12:00:18.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
