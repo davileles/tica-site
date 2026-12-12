@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T14:37:25.435Z",
+  "atualizadoEm": "2026-12-12T15:07:24.483Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0BXV3STFF",
       "validadeAte": "2026-12-13T13:56:28.814Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "PRIMENATAL25",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 25,
+      "minimo": 80,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupom para clientes Amazon Prime",
+      "validadeAte": "2026-12-13T14:45:52.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1827,18 +1839,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "KERASTASE20",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 229,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-12T14:49:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "FXMELIMAIS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1848,6 +1848,30 @@
       "limite": 80,
       "observacao": "Exclusivo Meli+",
       "validadeAte": "2026-12-12T19:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIJO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-13T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GARANTENOML",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 129,
+      "maximo": null,
+      "limite": 60,
+      "observacao": null,
+      "validadeAte": "2026-12-13T15:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2727,18 +2751,6 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "C0MPR4SDEN4T4L",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T15:00:11.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "CH3G4ND01212",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2775,6 +2787,18 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
+      "codigo": "D0Z3D0Z3",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T15:00:06.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "L1NDTPANETT0N310OFF",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2808,6 +2832,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T13:41:17.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "SH0P3EXXB",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T14:46:38.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
