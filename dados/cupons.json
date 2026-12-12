@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T19:07:24.477Z",
+  "atualizadoEm": "2026-12-12T19:37:24.670Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1971,6 +1971,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MODAMELI15",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 59,
+      "maximo": null,
+      "limite": 15,
+      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-13T19:34:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2904,6 +2916,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T19:01:29.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "1212ESPECIALMODA20",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 89,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em Vendedores nacionais",
+      "validadeAte": "2026-12-13T19:33:27.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
