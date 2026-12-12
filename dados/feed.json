@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-12T15:26:45.505Z",
+  "atualizadoEm": "2026-12-12T15:37:22.893Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68121",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Furadeira Bosch Gsb 18v-65 Com 1 Bateria Gba 18v 2.0 Ah, Carregador Gal 18v-40 E Maleta L-case - R$ 799",
+      "link": "https://meli.la/2xL2thd",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_783591-MLA99372163192_112025-P.webp",
+      "preco": 799,
+      "precoDe": 1188,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T15:31:57.888Z"
+    },
+    {
+      "id": "68114",
+      "loja": "Shopee",
+      "titulo": "Corda Pular Aço Crossfit 3M Rolamento Speed Profissional Corda Crossfit Entrega Rápida",
+      "link": "https://s.shopee.com.br/9AQufM3ThP",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mqwxai001xj7a0_tn",
+      "preco": 22.99,
+      "precoDe": 69.67,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T15:31:09.379Z"
+    },
+    {
+      "id": "68109",
+      "loja": "Amazon",
+      "titulo": "Gillette Venus Pele Sensível Carga para Aparelho de Depilar, 16 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0H9NZD4QZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fS+QilHGL._SL400_.jpg",
+      "preco": 55.290000000000006,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CURTENATAL",
+      "enviadoEm": "2026-12-12T15:27:51.399Z"
+    },
     {
       "id": "68100",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-10T11:08:02.961Z"
-    },
-    {
-      "id": "66147",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Confort Sec Tamanho XXG 148 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0DDV1QKW7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51ZOgKES2KL._SL400_.jpg",
-      "preco": 214.9,
-      "precoDe": 235.87,
-      "desconto": 9,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T11:05:47.372Z"
-    },
-    {
-      "id": "66133",
-      "loja": "Shopee",
-      "titulo": "Máquina de Lavar Midea 13kg Wave Agitator com Timer Digital Branca Ma512w130a",
-      "link": "https://s.shopee.com.br/6VQ60E3krJ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mu27hwj4we86d5_tn",
-      "preco": 1402.17,
-      "precoDe": 2804.34,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T11:02:53.007Z"
-    },
-    {
-      "id": "66129",
-      "loja": "Shopee",
-      "titulo": "Kit 10 Panos De Limpeza Microfibra alta absorção Multiuso",
-      "link": "https://s.shopee.com.br/80EtmvZCVW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv7t7mbr17nl1d_tn",
-      "preco": 16.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T11:01:29.492Z"
     }
   ]
 }
