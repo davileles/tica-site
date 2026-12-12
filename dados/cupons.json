@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T17:07:25.294Z",
+  "atualizadoEm": "2026-12-12T17:37:24.808Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1733,11 +1733,11 @@
     {
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
-      "tipo": "reais",
+      "tipo": "pct",
       "valor": 20,
-      "minimo": 159,
+      "minimo": 249,
       "maximo": null,
-      "limite": 20,
+      "limite": 80,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
