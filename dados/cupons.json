@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T20:07:23.181Z",
+  "atualizadoEm": "2026-12-12T21:07:24.554Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1863,6 +1863,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BTMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-13T21:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2892,6 +2904,18 @@
       "limite": null,
       "observacao": "Válido em Vendedores nacionais",
       "validadeAte": "2026-12-13T19:33:27.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "VONIXX20",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 150,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T21:00:35.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
