@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-12T17:37:22.894Z",
+  "atualizadoEm": "2026-12-12T17:49:48.999Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68259",
+      "loja": "Mercado Livre",
+      "titulo": "Panela de Pressão Polida 4,5L Fechamento Interno - R$ 78,99",
+      "link": "https://meli.la/234G1u1",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_639886-MLA120811848598_112026-P.webp",
+      "preco": 78.99,
+      "precoDe": 130,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:39:48.996Z"
+    },
+    {
+      "id": "68256",
+      "loja": "Shopee",
+      "titulo": "Lencol Queen/Casal/King/Solteiro Jogo De Cama Casal 400 Fios Micropercal com Ponto Palito",
+      "link": "https://s.shopee.com.br/60Tt2JOZTZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjg19lbzg077f7_tn",
+      "preco": 36.9,
+      "precoDe": 69.62,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:38:32.587Z"
+    },
     {
       "id": "68252",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 65,
       "cupom": null,
       "enviadoEm": "2026-12-10T12:49:14.227Z"
-    },
-    {
-      "id": "66299",
-      "loja": "Amazon",
-      "titulo": "Balança Digital Até 50 Kg",
-      "link": "https://www.amazon.com.br/dp/B08M6G3CFG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31F9qwWEHoL._SL400_.jpg",
-      "preco": 6.98,
-      "precoDe": 20.81,
-      "desconto": 66,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:46:51.574Z"
-    },
-    {
-      "id": "66296",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 200g | 200g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
-      "link": "https://www.amazon.com.br/dp/B0GQ52NKY5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/311xySYtryL._SL400_.jpg",
-      "preco": 69,
-      "precoDe": 99.9,
-      "desconto": 31,
-      "cupom": "BAYER20",
-      "enviadoEm": "2026-12-10T12:41:49.277Z"
     }
   ]
 }
