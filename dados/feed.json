@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-12T19:37:22.894Z",
+  "atualizadoEm": "2026-12-12T20:01:19.401Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68366",
+      "loja": "Shopee",
+      "titulo": "Quebra-Cabeça de Dino 3D em Madeira - Brinquedo Educativo Montessori para Bebês e Crianças Pequenas",
+      "link": "https://s.shopee.com.br/BW6EjFNqh",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mvv3oolx1u6990_tn",
+      "preco": 22.49,
+      "precoDe": 77.55,
+      "desconto": 71,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T19:51:19.398Z"
+    },
+    {
+      "id": "68365",
+      "loja": "Shopee",
+      "titulo": "Principia Kit Duo Gel de Limpeza GL-02 - 350g",
+      "link": "https://s.shopee.com.br/907Uku5qrN",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8wnsk7a96p8f_tn",
+      "preco": 60.989999999999995,
+      "precoDe": 107.99,
+      "desconto": 25,
+      "cupom": "TANAHOR4AF",
+      "enviadoEm": "2026-12-12T19:50:49.836Z"
+    },
+    {
+      "id": "68360",
+      "loja": "Amazon",
+      "titulo": "Stels Jogo De Chave Combinada Aço Cromo Vanadio 8 Peças (8 9 10",
+      "link": "https://www.amazon.com.br/dp/B07WCP91JK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41QQA8VAdLL._SL400_.jpg",
+      "preco": 62.81999999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "FERR4MENTA10",
+      "enviadoEm": "2026-12-12T19:41:33.542Z"
+    },
+    {
+      "id": "68359",
+      "loja": "Shopee",
+      "titulo": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
+      "link": "https://s.shopee.com.br/4LLbSdrtPo",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mu9oqztovuh142_tn",
+      "preco": 899,
+      "precoDe": 1218.29,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T19:37:58.102Z"
+    },
     {
       "id": "68354",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 23,
       "cupom": null,
       "enviadoEm": "2026-12-10T14:36:00.742Z"
-    },
-    {
-      "id": "66412",
-      "loja": "Mercado Livre",
-      "titulo": "TESTO ESSENCIAL - Fórmula Exclusiva com Feno Grego + Boro + Arginina + ZMA + Vitamina B6 - 60 cápsulas",
-      "link": "https://meli.la/24ffcqN",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-O.webp",
-      "preco": 34.300000000000004,
-      "precoDe": 91.77,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T14:30:59.450Z"
-    },
-    {
-      "id": "66409",
-      "loja": "Amazon",
-      "titulo": "Campainha Sem Fio Com Bateria CIB 101S Preta Intelbras",
-      "link": "https://www.amazon.com.br/dp/B0G2MDY695?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31dY6DIE4vL._SL400_.jpg",
-      "preco": 55.9,
-      "precoDe": 109.9,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T14:25:26.996Z"
-    },
-    {
-      "id": "66403",
-      "loja": "Amazon",
-      "titulo": "Personal Fralda Protect E Sec M Hiper, 70 Unidades | Alta absorção, versão protect",
-      "link": "https://www.amazon.com.br/dp/B0B7K738RQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41VhQ4JSbGL._SL400_.jpg",
-      "preco": 44.96,
-      "precoDe": 64.64,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T14:19:14.519Z"
-    },
-    {
-      "id": "66398",
-      "loja": "Mercado Livre",
-      "titulo": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
-      "link": "https://meli.la/1pTfRPq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_822611-MLB120002567012_112026-O-vestido-longo-casual-festa-alca-grossa-fenda-moda-elegante.webp",
-      "preco": 31.44,
-      "precoDe": 78.99,
-      "desconto": 53,
-      "cupom": "FAVORITO15",
-      "enviadoEm": "2026-12-10T14:17:56.544Z"
     }
   ]
 }
