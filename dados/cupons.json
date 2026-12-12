@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T12:37:24.504Z",
+  "atualizadoEm": "2026-12-12T13:07:24.610Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -361,54 +361,6 @@
       "observacao": null,
       "validadeAte": "2026-12-13T10:03:59.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "D4MELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 150,
-      "minimo": 1009,
-      "maximo": null,
-      "limite": null,
-      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-13T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "RBMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 120,
-      "minimo": 599,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T10:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CCMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 90,
-      "minimo": 599,
-      "maximo": null,
-      "limite": null,
-      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-13T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "KSMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-13T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -996,18 +948,6 @@
       "limite": 500,
       "observacao": "Cupons válidos em produtos selecionados",
       "validadeAte": "2026-12-12T14:03:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "QKMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-13T03:00:12.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1911,18 +1851,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIWD",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 159,
-      "maximo": null,
-      "limite": null,
-      "observacao": "4 cupons de desconto em R$ para Mercado Livre com diferentes valores mínimos de compra",
-      "validadeAte": "2026-12-13T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1995,30 +1923,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "DARROW15",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": null,
-      "maximo": null,
-      "limite": 145,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-12T12:51:47.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SEMPREOFF",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-13T11:01:33.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2052,6 +1956,18 @@
       "limite": 25,
       "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
       "validadeAte": "2026-12-13T11:00:06.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFFAQUIHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 200,
+      "observacao": null,
+      "validadeAte": "2026-12-13T13:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2089,30 +2005,6 @@
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-12T18:50:51.000Z",
       "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "NINJA5",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 5,
-      "minimo": 399,
-      "maximo": null,
-      "limite": 70,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-12T20:21:32.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "H0H0H035",
-      "loja": "não especificada",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Código de cupom genérico sem informações de loja, mínimo de compra ou restrições adicionais",
-      "validadeAte": "2026-12-12T13:00:35.000Z",
-      "url": null
     },
     {
       "codigo": "FUTEBOL30",
@@ -2727,6 +2619,18 @@
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
     },
     {
+      "codigo": "NASH0COMPENSAF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 300,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T13:00:15.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "1212D4SH0",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2751,6 +2655,18 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
+      "codigo": "CH3G0U01212",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 120,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T13:00:39.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "C0M3C0U01212",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2760,18 +2676,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T12:00:18.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "H0H0H035",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T13:00:20.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
@@ -2796,6 +2700,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-12T16:15:50.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "PR3SENT31212SH0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T12:42:32.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
