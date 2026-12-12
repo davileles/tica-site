@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T21:37:24.730Z",
+  "atualizadoEm": "2026-12-12T22:07:25.024Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -360,30 +360,6 @@
       "limite": 300,
       "observacao": "Dois cupons em selecionados do Mercado Livre",
       "validadeAte": "2026-12-13T17:00:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "57MELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 250,
-      "minimo": 1599,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cupons válidos em produtos selecionados",
-      "validadeAte": "2026-12-13T20:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "QEMELI1",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 190,
-      "minimo": 899,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cupons válidos em produtos selecionados",
-      "validadeAte": "2026-12-13T20:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1683,6 +1659,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "EMMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 25,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-13T22:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1851,6 +1839,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "ENTREGASFULL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-14T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "GARANTENOML",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1971,18 +1971,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MODAMELI15",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 59,
-      "maximo": null,
-      "limite": 15,
-      "observacao": "Cupom válido em itens selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-13T19:34:41.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1995,15 +1983,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELHORESOFERTAS",
+      "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 12,
-      "minimo": 129,
+      "minimo": 79,
       "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-13T19:00:09.000Z",
+      "limite": 25,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2027-01-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2015,18 +2003,6 @@
       "maximo": null,
       "limite": 25,
       "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-13T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "OFFAQUIHOJE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 200,
-      "observacao": null,
       "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2100,6 +2076,18 @@
       "limite": 30,
       "observacao": null,
       "validadeAte": "2026-12-13T21:28:12.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CORREAGORA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 60,
+      "observacao": null,
+      "validadeAte": "2026-12-13T21:51:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
