@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T17:37:24.808Z",
+  "atualizadoEm": "2026-12-12T18:07:24.823Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -204,18 +204,6 @@
       "limite": null,
       "observacao": "Desconto aplicável em pedidos com peru. Válido no período natalino.",
       "validadeAte": "2026-12-13T12:10:39.000Z",
-      "url": null
-    },
-    {
-      "codigo": "LACTA10",
-      "loja": "iFood",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T17:53:37.000Z",
       "url": null
     },
     {
@@ -1935,6 +1923,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "TQMELI1",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 25,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-13T18:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2136,6 +2136,18 @@
       "limite": 20,
       "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
       "validadeAte": "2026-12-13T11:00:06.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-13T18:00:05.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2904,6 +2916,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T17:00:31.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "3C0N0M1Z4R20",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 99,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T18:00:28.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
