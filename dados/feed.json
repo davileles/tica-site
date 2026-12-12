@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-12T18:07:22.894Z",
+  "atualizadoEm": "2026-12-12T18:37:22.894Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68305",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein Preto Branco Liso Gg Lisa - R$ 134,92",
+      "link": "https://meli.la/1WAmu7d",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_679059-MLB86800651708_072025-P.webp",
+      "preco": 109.91999999999999,
+      "precoDe": 289,
+      "desconto": 53,
+      "cupom": "TQMELI1",
+      "enviadoEm": "2026-12-12T18:27:52.729Z"
+    },
+    {
+      "id": "68298",
+      "loja": "Amazon",
+      "titulo": "Limpeza Automotiva Completa Shampoo V-floc Revitalizador Intense Cera Tok Final Limpador Sintra Fast Pano Vonixx",
+      "link": "https://www.amazon.com.br/dp/B0C6N14MW2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51XrZjf-zBL._SL400_.jpg",
+      "preco": 75.93,
+      "precoDe": 109.92,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:25:58.616Z"
+    },
+    {
+      "id": "68295",
+      "loja": "Shopee",
+      "titulo": "DLI Kit 3 Brinquedo Sensorial para Bebê - Ventosa Adesiva Gira Spinner Atividade Educativa",
+      "link": "https://s.shopee.com.br/qlmvkjW8F",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mpannw5mh69sfc_tn",
+      "preco": 29.99,
+      "precoDe": 51.71,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:20:32.056Z"
+    },
+    {
+      "id": "68293",
+      "loja": "Mercado Livre",
+      "titulo": "iPhone Air de 1 TB - Dourado-claro - somente eSIM - Distribuidor Autorizado - R$ 5.849",
+      "link": "https://meli.la/1rKq6P2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_703481-MLA95832098981_102025-P.webp",
+      "preco": 5849.1,
+      "precoDe": 13499,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:19:15.430Z"
+    },
+    {
+      "id": "68290",
+      "loja": "Shopee",
+      "titulo": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+      "link": "https://s.shopee.com.br/4qHvgiiS7l",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd_tn",
+      "preco": 147.99,
+      "precoDe": 360.95,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:15:51.850Z"
+    },
+    {
+      "id": "68289",
+      "loja": "Amazon",
+      "titulo": "Chocolate Twix Variedades Minis 165g",
+      "link": "https://www.amazon.com.br/dp/B0GFG14Z7C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51ARxIGSsoL._SL400_.jpg",
+      "preco": 8.68,
+      "precoDe": 19.99,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:12:41.138Z"
+    },
+    {
+      "id": "68284",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Kappa Pulse Rx Unissex Corrida Conforto - R$ 92,95",
+      "link": "https://meli.la/1EBJSFq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_631409-MLB123703827667_122026-P.webp",
+      "preco": 101.99,
+      "precoDe": 259.99,
+      "desconto": 51,
+      "cupom": "TQMELI1",
+      "enviadoEm": "2026-12-12T18:08:40.942Z"
+    },
     {
       "id": "68273",
       "loja": "Shopee",
@@ -5917,90 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-10T13:29:54.441Z"
-    },
-    {
-      "id": "66340",
-      "loja": "Amazon",
-      "titulo": "Martini, Vermute Riserva Rubino, 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07D3NXCRM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31f3mpAfqtL._SL400_.jpg",
-      "preco": 119.88,
-      "precoDe": 187.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T13:25:21.577Z"
-    },
-    {
-      "id": "66337",
-      "loja": "Amazon",
-      "titulo": "Vinho Tinto Chileno Santa Rita 3 Medallas Merlot 750 Ml",
-      "link": "https://www.amazon.com.br/dp/B092CBZ9HH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31RdhXVjHkL._SL400_.jpg",
-      "preco": 24.98,
-      "precoDe": 38.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T13:19:45.069Z"
-    },
-    {
-      "id": "66332",
-      "loja": "Mercado Livre",
-      "titulo": "Seladora A Vácuo 6 Em 1 Com Cortador E 20 Sacos 30cm Sela Inclui Um Canudo A vácuo 127/220V Uso Portátil - R$ 90",
-      "link": "https://meli.la/1aVTvD8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695875-MLA120703456953_112026-P.webp",
-      "preco": 67.45,
-      "precoDe": 219,
-      "desconto": 56,
-      "cupom": "ECONOMIANOAPP",
-      "enviadoEm": "2026-12-10T13:18:24.934Z"
-    },
-    {
-      "id": "66322",
-      "loja": "Shopee",
-      "titulo": "Casinha De Cachorro N 4 ou 3 Para Cachorro Pequeno E Médio Porte Com Caminha De Cachorro",
-      "link": "https://s.shopee.com.br/30qDyaPiDk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mmc35w68b30k0e_tn",
-      "preco": 38.99,
-      "precoDe": 69.63,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T13:10:13.382Z"
-    },
-    {
-      "id": "66317",
-      "loja": "Amazon",
-      "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel | Brinquedo de super-herói, terno clássico vermelho e azul com capa de tecido, design detalhado",
-      "link": "https://www.amazon.com.br/dp/B0G43VVHFQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/314EUBXEPfL._SL400_.jpg",
-      "preco": 57.39,
-      "precoDe": 119.99,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T13:07:05.290Z"
-    },
-    {
-      "id": "66310",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Supersequinha Tamanho G 80 Unidades",
-      "link": "https://www.amazon.com.br/dp/B07X4GVF9H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51fmR+tg5ML._SL400_.jpg",
-      "preco": 79,
-      "precoDe": 109.78,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:55:47.427Z"
-    },
-    {
-      "id": "66308",
-      "loja": "Amazon",
-      "titulo": "Pote para comida FunTainer Thermos, 295 ml, roxo",
-      "link": "https://www.amazon.com.br/dp/B08NCG2YPF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31LNE8oeDaL._SL400_.jpg",
-      "preco": 100.4,
-      "precoDe": 177.25,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:55:18.189Z"
     }
   ]
 }
