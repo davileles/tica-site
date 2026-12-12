@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T16:37:24.620Z",
+  "atualizadoEm": "2026-12-12T17:07:25.294Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -36,6 +36,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0C7YJXYT5 (so no app)",
       "validadeAte": "2026-12-13T14:29:03.808Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "ACESSORIOS10",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0HF1FBXSL",
+      "validadeAte": "2026-12-13T17:06:26.216Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -192,18 +204,6 @@
       "limite": null,
       "observacao": "Desconto aplicável em pedidos com peru. Válido no período natalino.",
       "validadeAte": "2026-12-13T12:10:39.000Z",
-      "url": null
-    },
-    {
-      "codigo": "LACTA20",
-      "loja": "iFood",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T17:05:57.000Z",
       "url": null
     },
     {
@@ -397,6 +397,18 @@
       "observacao": null,
       "validadeAte": "2026-12-13T10:03:59.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "TECHPRACASA",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 300,
+      "minimo": 2799,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Dois cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-13T17:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -1911,6 +1923,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIMO1",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Dois cupons em selecionados do Mercado Livre",
+      "validadeAte": "2026-12-13T17:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2871,6 +2895,18 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
+      "codigo": "4L3GR14S3MF1M",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T17:00:31.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "L1NDTPANETT0N310OFF",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2928,6 +2964,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T15:47:24.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "LOV1T010OFF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:49:41.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
