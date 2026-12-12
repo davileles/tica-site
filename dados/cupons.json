@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T14:07:24.717Z",
+  "atualizadoEm": "2026-12-12T14:37:25.435Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0BXV3STFF",
       "validadeAte": "2026-12-13T13:56:28.814Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "VENTILAR10",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0C7YJXYT5 (so no app)",
+      "validadeAte": "2026-12-13T14:29:03.808Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1980,6 +1992,30 @@
       "limite": 200,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-13T14:00:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "NINJA10",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 389,
+      "maximo": null,
+      "limite": 139,
+      "observacao": "Dois cupons de desconto com limite máximo de economia",
+      "validadeAte": "2026-12-13T14:19:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SHARK10",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 100,
+      "maximo": null,
+      "limite": 250,
+      "observacao": "Dois cupons de desconto com limite máximo de economia",
+      "validadeAte": "2026-12-13T14:19:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
