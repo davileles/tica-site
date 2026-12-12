@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T16:07:24.748Z",
+  "atualizadoEm": "2026-12-12T16:37:24.620Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1899,6 +1899,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "DUCRAY20",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": 145,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:12:42.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2064,6 +2076,18 @@
       "limite": 250,
       "observacao": "Dois cupons de desconto com limite máximo de economia",
       "validadeAte": "2026-12-13T14:19:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "NATALCETAPHIL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 99,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:12:42.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2787,6 +2811,18 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
+      "codigo": "F1MD34NOSH0P33",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 120,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:12:52.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "C0M3C0U01212",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2796,18 +2832,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T12:00:18.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "CH3G4ND01212",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-12T16:15:50.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
