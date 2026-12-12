@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T15:41:58.163Z",
+  "atualizadoEm": "2026-12-12T16:07:24.748Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1671,6 +1671,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MEL10NK",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1851,18 +1863,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIJO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-13T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "GARANTENOML",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1872,6 +1872,30 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-13T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "XQMELIMAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 249,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Exclusivo para membros Meli+",
+      "validadeAte": "2026-12-13T16:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GAMESELLER12",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2715,6 +2739,18 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
+      "codigo": "70OFFN01212",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 70,
+      "minimo": 350,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:00:22.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
       "codigo": "LOVI1212",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2724,6 +2760,18 @@
       "limite": null,
       "observacao": "100% OFF até R$ 60 de desconto",
       "validadeAte": "2026-12-12T18:28:44.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "BORACOMPR4RAF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 60,
+      "minimo": 249,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T16:00:52.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
@@ -2844,6 +2892,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T14:46:38.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "SH0PROM0CS",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T15:47:24.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
