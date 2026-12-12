@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-12T13:37:24.770Z",
+  "atualizadoEm": "2026-12-12T14:07:24.717Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "OAZ40OFF",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0BXV3STFF",
+      "validadeAte": "2026-12-13T13:56:28.814Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BF100",
       "loja": "Brinox Shop",
@@ -939,18 +951,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "SELECAODEOFERTAS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Cupons válidos em produtos selecionados",
-      "validadeAte": "2026-12-12T14:03:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "OFERTAJA30",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1647,18 +1647,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "COMPREPORMENOS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Cupons válidos em produtos selecionados",
-      "validadeAte": "2026-12-12T14:03:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1692,6 +1680,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1943,7 +1943,7 @@
       "maximo": null,
       "limite": 30,
       "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-13T11:00:06.000Z",
+      "validadeAte": "2026-12-13T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1967,7 +1967,19 @@
       "maximo": null,
       "limite": 200,
       "observacao": null,
-      "validadeAte": "2026-12-13T13:00:02.000Z",
+      "validadeAte": "2026-12-13T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTAHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 200,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-13T14:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2748,6 +2760,30 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T13:14:01.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "YOPR010OFF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T13:41:17.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "5D3D3SC0NT0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 5,
+      "minimo": 25,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-13T14:00:11.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
