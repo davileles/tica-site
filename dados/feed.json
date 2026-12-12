@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-12T17:49:48.999Z",
+  "atualizadoEm": "2026-12-12T18:07:22.894Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68273",
+      "loja": "Shopee",
+      "titulo": "Kit Conjunto 19 Pçs De Utensílios Facas Silicone e Plástico Cozinha Jogo Completo Batedeira Colher Pegador",
+      "link": "https://s.shopee.com.br/W8wVe9Drg",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renk-m1xc44ie67goa3_tn",
+      "preco": 50.3,
+      "precoDe": 201.2,
+      "desconto": 75,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T18:00:25.770Z"
+    },
+    {
+      "id": "68272",
+      "loja": "Amazon",
+      "titulo": "Personal Papel Higiênico Kilométrico Folha Dupla, Com 20 Rolos 50M",
+      "link": "https://www.amazon.com.br/dp/B08YL8CJ97?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41prq0QMtZL._SL400_.jpg",
+      "preco": 49.3,
+      "precoDe": 64.36,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:59:11.538Z"
+    },
+    {
+      "id": "68266",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Club De Nuit Iconic Blue Armaf Eau De Parfum 105ml - R$ 290",
+      "link": "https://meli.la/1dyrQam",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_645801-MLB123102837423_122026-P.webp",
+      "preco": 232,
+      "precoDe": 549.9,
+      "desconto": 47,
+      "cupom": "XQMELIMAIS",
+      "enviadoEm": "2026-12-12T17:49:57.532Z"
+    },
     {
       "id": "68259",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-10T12:55:18.189Z"
-    },
-    {
-      "id": "66306",
-      "loja": "Mercado Livre",
-      "titulo": "Ventilador de Teto Sayonara POP Com Luz LED e Controle Remoto, 6 Pás Silencioso Bivolt - R$ 45,99",
-      "link": "https://meli.la/29dnxRn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_728528-MLA114856948353_072026-P.webp",
-      "preco": 45.99,
-      "precoDe": 89.9,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:54:03.442Z"
-    },
-    {
-      "id": "66304",
-      "loja": "Amazon",
-      "titulo": "Malco AVM7 Mini Corte de Aviação Offset, Corte Direito",
-      "link": "https://www.amazon.com.br/dp/B00QV2NOS6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ZuOFzF1PL._SL400_.jpg",
-      "preco": 77.94999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-10T12:51:31.017Z"
-    },
-    {
-      "id": "66300",
-      "loja": "Shopee",
-      "titulo": "Caneleira Tornozeleira de Peso UNIDADE de 500G 1KG 2KG 3KG 4KG 5KG Preta Rosa Exercício Musculação Fisioterapia Academia",
-      "link": "https://s.shopee.com.br/5fqz82lrLv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2kklpwdfk75c_tn",
-      "preco": 14.98,
-      "precoDe": 42.8,
-      "desconto": 65,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:49:14.227Z"
     }
   ]
 }
