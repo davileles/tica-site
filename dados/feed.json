@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-12T17:21:35.452Z",
+  "atualizadoEm": "2026-12-12T17:37:22.894Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68252",
+      "loja": "Shopee",
+      "titulo": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
+      "link": "https://s.shopee.com.br/1W1Tfdcff2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4_tn",
+      "preco": 65,
+      "precoDe": 134.92,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:32:42.920Z"
+    },
+    {
+      "id": "68250",
+      "loja": "Shopee",
+      "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
+      "link": "https://s.shopee.com.br/6fjZovkBOq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo9xlkk1v092b8_tn",
+      "preco": 59.9,
+      "precoDe": 199.67,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:29:46.200Z"
+    },
+    {
+      "id": "68245",
+      "loja": "Amazon",
+      "titulo": "Gin Seco BEG Gold Edition, Copa do Mundo, 750ml | Artesanal, Levemente Picante",
+      "link": "https://www.amazon.com.br/dp/B0H2JVZFX7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/312Ch1ho3GL._SL400_.jpg",
+      "preco": 71.94,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "CURTENATAL",
+      "enviadoEm": "2026-12-12T17:23:28.305Z"
+    },
+    {
+      "id": "68244",
+      "loja": "Amazon",
+      "titulo": "3 Corações Café Torrado E Moído Tradicional Pacote 250G",
+      "link": "https://www.amazon.com.br/dp/B086F6V6XT?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/4120XRRE7FL._SL400_.jpg",
+      "preco": 15.18,
+      "precoDe": 19.49,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T17:21:52.127Z"
+    },
     {
       "id": "68241",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 31,
       "cupom": "BAYER20",
       "enviadoEm": "2026-12-10T12:41:49.277Z"
-    },
-    {
-      "id": "66295",
-      "loja": "Mercado Livre",
-      "titulo": "Baba Eletrônica Baby Monitor Vb603 Visão Noturna Dual Audio Cor Branco Estary Shop - R$ 205,32",
-      "link": "https://meli.la/1XJxRjs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_982627-MLA120917152715_112026-P.webp",
-      "preco": 185.32,
-      "precoDe": 236,
-      "desconto": 13,
-      "cupom": "MELI2Z",
-      "enviadoEm": "2026-12-10T12:41:17.691Z"
-    },
-    {
-      "id": "66285",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone Samsung Galaxy A36 5G - todas as opções de cor e memória",
-      "link": "https://meli.la/1SmDXpx",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_925275-MLA99995733515_112025-O.webp",
-      "preco": 1147.91,
-      "precoDe": 2212.86,
-      "desconto": 43,
-      "cupom": "MELIXD",
-      "enviadoEm": "2026-12-10T12:36:30.638Z"
-    },
-    {
-      "id": "66273",
-      "loja": "Shopee",
-      "titulo": "Smart TV Semp 50\" LED Full HD Google TV HDR10",
-      "link": "https://s.shopee.com.br/1LhzwkIHkU",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mttprjzu6q68f2_tn",
-      "preco": 1844.8000000000002,
-      "precoDe": 2735.07,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:29:47.307Z"
-    },
-    {
-      "id": "66271",
-      "loja": "Shopee",
-      "titulo": "Boneca Bebê Reborn Unicórnio Menina Original Realista de Silicone Pode Dar Banho Com Bolsa Maternidade",
-      "link": "https://s.shopee.com.br/4LLbWCdLYe",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mlcg8xgpl1ja5c_tn",
-      "preco": 99.9,
-      "precoDe": 199.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T12:28:06.462Z"
     }
   ]
 }
