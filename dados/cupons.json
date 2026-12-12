@@ -1,19 +1,7 @@
 {
-  "atualizadoEm": "2026-12-12T10:37:23.158Z",
+  "atualizadoEm": "2026-12-12T11:07:24.799Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
-    {
-      "codigo": "LIMPEZA20",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 11/12/2026: citado no post e confirmado na pagina do produto B09XJL4B9H (so no app)",
-      "validadeAte": "2026-12-12T11:06:26.534Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
     {
       "codigo": "SMICE20OFF",
       "loja": "Amazon",
@@ -2007,6 +1995,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "SEMPREOFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-13T11:01:33.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2016,6 +2016,54 @@
       "limite": 50,
       "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2027-01-02T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MODANOMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-13T11:00:06.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "FERRAMENTAS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 25,
+      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-13T11:00:06.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LARDECORADO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-13T11:00:06.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PISTAEMDIA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
+      "validadeAte": "2026-12-13T11:00:06.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2724,6 +2772,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-12T16:15:50.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "L1NDTPANETT0N310OFF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-13T11:00:15.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
