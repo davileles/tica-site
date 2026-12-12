@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-11T23:06:39.963Z",
+  "atualizadoEm": "2026-12-12T11:07:22.888Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "67708",
+      "loja": "Amazon",
+      "titulo": "Vinho Rosé Chileno Santa Rita Heroes Rosé 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B0GK2DBZW7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31vk8aUNeGL._SL400_.jpg",
+      "preco": 27.99,
+      "precoDe": 39.99,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T11:06:09.930Z"
+    },
+    {
+      "id": "67699",
+      "loja": "Shopee",
+      "titulo": "Cerveja Coronita Extra 210ml - Caixa Com 24 Unidades",
+      "link": "https://s.shopee.com.br/4fyV0bdELs",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-may7cjm4bk3za0_tn",
+      "preco": 128.9,
+      "precoDe": 179.03,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T11:03:28.480Z"
+    },
+    {
+      "id": "67698",
+      "loja": "Shopee",
+      "titulo": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
+      "link": "https://s.shopee.com.br/6VQ9Bx6Fzq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d_tn",
+      "preco": 16.49,
+      "precoDe": 31.71,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-12T11:01:33.761Z"
+    },
     {
       "id": "67654",
       "loja": "Amazon",
@@ -1741,18 +1777,6 @@
       "desconto": null,
       "cupom": "SMICE20OFF",
       "enviadoEm": "2026-12-11T13:23:15.243Z"
-    },
-    {
-      "id": "67043",
-      "loja": "Amazon",
-      "titulo": "Vinho Rosé Chileno Santa Rita Heroes Rosé 750 Ml",
-      "link": "https://www.amazon.com.br/dp/B0GK2DBZW7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31vk8aUNeGL._SL400_.jpg",
-      "preco": 27.99,
-      "precoDe": 39.99,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T13:21:48.959Z"
     },
     {
       "id": "67040",
@@ -5977,30 +6001,6 @@
       "desconto": 26,
       "cupom": "CANTONOVO",
       "enviadoEm": "2026-12-09T15:37:23.882Z"
-    },
-    {
-      "id": "65537",
-      "loja": "Mercado Livre",
-      "titulo": "Ventilador de Mesa Arno Air Force Va46 40cm 6 Pás - todas as opções de Cor e Diâmetro",
-      "link": "https://meli.la/2tF5EHk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_846183-MLA120485030619_102026-O.webp",
-      "preco": 191.92,
-      "precoDe": 309.99,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:31:42.417Z"
-    },
-    {
-      "id": "65536",
-      "loja": "Shopee",
-      "titulo": "kit 2 Escova Dental Elétrica Sonic X-3 USB Carregando IPX7 Vibração Ultra-Sônica À Prova D'água Adulta 6 Modos",
-      "link": "https://s.shopee.com.br/7KzBhFK1n9",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnnbdi1v4x6qac_tn",
-      "preco": 20.7,
-      "precoDe": 20.91,
-      "desconto": 1,
-      "cupom": null,
-      "enviadoEm": "2026-12-09T15:29:48.319Z"
     }
   ]
 }
