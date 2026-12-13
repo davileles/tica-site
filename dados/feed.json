@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-13T22:37:10.025Z",
+  "atualizadoEm": "2026-12-13T23:02:12.700Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69020",
+      "loja": "Mercado Livre",
+      "titulo": "One Million 200ml Edt Paco Rabanne Original Selo Adipec 12x Sem Juros - R$ 530,41",
+      "link": "https://meli.la/2yPgCyc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_619276-MLB105597649264_012026-P.webp",
+      "preco": 465.40999999999997,
+      "precoDe": 1029,
+      "desconto": 48,
+      "cupom": "RNMELI",
+      "enviadoEm": "2026-12-13T22:52:12.697Z"
+    },
+    {
+      "id": "69018",
+      "loja": "Mercado Livre",
+      "titulo": "LEGO Speed Champions Hipercarro Esportivo Bugatti Vision Gran Turismo 77253; Carro de brinquedo para montar - R$ 184,20",
+      "link": "https://meli.la/2gxtGAJ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_671658-MLA100242894505_122025-P.webp",
+      "preco": 162.1,
+      "precoDe": 249.99,
+      "desconto": 26,
+      "cupom": "PARABABYS",
+      "enviadoEm": "2026-12-13T22:50:24.487Z"
+    },
+    {
+      "id": "69016",
+      "loja": "Amazon",
+      "titulo": "Whisky Single Malt Ardbeg 10 Anos, Glenmorangie, 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07H6FBVK1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31EY0K303gL._SL400_.jpg",
+      "preco": 474.9,
+      "precoDe": 590,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T22:47:24.080Z"
+    },
+    {
+      "id": "69015",
+      "loja": "Mercado Livre",
+      "titulo": "Fritadeira Air Fryer Oven 14l Mondial Afon-14l-tg Titanium Gray 220v - R$ 427,40",
+      "link": "https://meli.la/1q74amR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_862939-MLB115907554090_092026-P.webp",
+      "preco": 362.4,
+      "precoDe": 699,
+      "desconto": 39,
+      "cupom": "RNMELI",
+      "enviadoEm": "2026-12-13T22:46:57.087Z"
+    },
     {
       "id": "69012",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 46,
       "cupom": "CC15",
       "enviadoEm": "2026-12-11T13:34:45.775Z"
-    },
-    {
-      "id": "67054",
-      "loja": "Mercado Livre",
-      "titulo": "Geladeira Electrolux Frost Free 320L Duplex Inox Look TF38S - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1H4Nxuf",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942344-MLA94364765973_102025-O.webp",
-      "preco": 2269.05,
-      "precoDe": 3389,
-      "desconto": 27,
-      "cupom": "TECHMELIHJ",
-      "enviadoEm": "2026-12-11T13:28:12.718Z"
-    },
-    {
-      "id": "67047",
-      "loja": "Amazon",
-      "titulo": "Vodka Smirnoff Ice Tropical 269ml - Pack 6 unidades",
-      "link": "https://www.amazon.com.br/dp/B0FXD6HMT5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41UR-s0ESeL._SL400_.jpg",
-      "preco": 27.779999999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "SMICE20OFF",
-      "enviadoEm": "2026-12-11T13:24:15.105Z"
-    },
-    {
-      "id": "67046",
-      "loja": "Amazon",
-      "titulo": "Vodka Smirnoff Ice Raspberry 269ml - Pack 6 unidades",
-      "link": "https://www.amazon.com.br/dp/B0FY7B6VHC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/4110wH2+jJL._SL400_.jpg",
-      "preco": 27.790000000000003,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "SMICE20OFF",
-      "enviadoEm": "2026-12-11T13:23:42.762Z"
-    },
-    {
-      "id": "67045",
-      "loja": "Amazon",
-      "titulo": "Vodka Smirnoff Ice Green Apple 269ml - Pack 6 unidades",
-      "link": "https://www.amazon.com.br/dp/B0FXCYZG92?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/414qA-aY3zL._SL400_.jpg",
-      "preco": 27.790000000000003,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "SMICE20OFF",
-      "enviadoEm": "2026-12-11T13:23:15.243Z"
     }
   ]
 }
