@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T22:55:54.321Z",
+  "atualizadoEm": "2026-12-13T00:04:32.696Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1872,6 +1872,18 @@
       "limite": 30,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-13T21:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIRC",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Válido em selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-14T00:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
