@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T17:54:23.728Z",
+  "atualizadoEm": "2026-12-13T18:07:11.785Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -241,6 +241,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "MELIS0",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 200,
+      "minimo": 1599,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2026-12-14T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "MELI85",
@@ -1923,18 +1935,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIHOJE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-13T18:00:05.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "VANTAGEMHOJE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2580,18 +2580,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-14T02:02:31.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "3C0N0M1Z4R20",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 99,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T18:00:28.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
