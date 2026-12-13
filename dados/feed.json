@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-13T16:25:45.930Z",
+  "atualizadoEm": "2026-12-13T16:37:10.020Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68828",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+      "link": "https://s.shopee.com.br/3g5zmfuXM8",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23_tn",
+      "preco": 39.99,
+      "precoDe": 99.98,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:36:55.307Z"
+    },
+    {
+      "id": "68827",
+      "loja": "Mercado Livre",
+      "titulo": "Body Splash Natura Tododia Jambo Rosa E Flor De Caju 200ml - R$ 59,21",
+      "link": "https://meli.la/2h7a6nE",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_935379-MLA87779207566_072025-P.webp",
+      "preco": 59.21,
+      "precoDe": 96.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:34:11.822Z"
+    },
     {
       "id": "68818",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 53,
       "cupom": null,
       "enviadoEm": "2026-12-11T11:11:50.407Z"
-    },
-    {
-      "id": "66834",
-      "loja": "Amazon",
-      "titulo": "BLACK+DECKER Parafusadeira de Impacto à Bateria 20V, com 1 Bateria e 1 Carregador, BDCI20C",
-      "link": "https://www.amazon.com.br/dp/B0FPXQPBFQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Eazo5DUYL._SL400_.jpg",
-      "preco": 499,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T11:09:04.114Z"
-    },
-    {
-      "id": "66826",
-      "loja": "Amazon",
-      "titulo": "LEGO Set Technic 42170 Motocicleta Kawasaki Ninja H2R 643 peças",
-      "link": "https://www.amazon.com.br/dp/B0CGY4B3GB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/517Je3O3RcL._SL400_.jpg",
-      "preco": 379.12,
-      "precoDe": 799.99,
-      "desconto": 41,
-      "cupom": "20% DE DESCONTO NO CARRINHO",
-      "enviadoEm": "2026-12-11T11:02:34.779Z"
     }
   ]
 }
