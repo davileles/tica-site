@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T00:37:10.223Z",
+  "atualizadoEm": "2026-12-13T02:07:10.318Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2079,30 +2079,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "DATADUPLAMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-13T02:00:26.382Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CORREAGORA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 60,
-      "observacao": null,
-      "validadeAte": "2026-12-13T02:00:13.382Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "LARDECORADO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2832,6 +2808,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T19:00:06.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "NATALBR50",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 249,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-14T02:02:31.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
