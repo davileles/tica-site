@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T21:07:11.716Z",
+  "atualizadoEm": "2026-12-13T22:07:11.842Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -252,6 +252,30 @@
       "limite": null,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-14T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "NKMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 180,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-14T22:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "RNMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 65,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-14T22:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1551,18 +1575,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "EMMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 25,
-      "minimo": 119,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-13T22:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "SALVEIESSA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1728,6 +1740,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-28T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI21",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-14T22:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
