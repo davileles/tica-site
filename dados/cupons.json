@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T11:07:11.654Z",
+  "atualizadoEm": "2026-12-13T12:07:11.891Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1947,6 +1947,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELI8T",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-14T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2016,6 +2028,18 @@
       "limite": 500,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2026-12-13T18:26:16.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "W9MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-14T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2724,18 +2748,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-14T02:02:31.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "C0M3C0U01212",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 35,
-      "minimo": 170,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T12:00:18.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
