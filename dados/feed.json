@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-13T11:07:10.016Z",
+  "atualizadoEm": "2026-12-13T11:37:10.016Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68562",
+      "loja": "Amazon",
+      "titulo": "3 Corações Café Torrado E Moído Estrada Real Premium À Vácuo 250G",
+      "link": "https://www.amazon.com.br/dp/B00H301K6I?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZLrYTJRRL._SL400_.jpg",
+      "preco": 19.46,
+      "precoDe": 30.82,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:34:28.075Z"
+    },
+    {
+      "id": "68560",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila Curt Logo Fila - Mochila urbana Fila F23l00454 18L - cores e tecido liso",
+      "link": "https://meli.la/2HnAHea",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785641-MLA101418358186_122025-O.webp",
+      "preco": 82.79,
+      "precoDe": 169.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:32:04.208Z"
+    },
+    {
+      "id": "68559",
+      "loja": "Amazon",
+      "titulo": "Body Splashampoo Cherry, GIOVANNA BABY | Frescor prolongado, fragrância splash cherry",
+      "link": "https://www.amazon.com.br/dp/B09B2M9VSW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31HrbYQAk+L._SL400_.jpg",
+      "preco": 18.97,
+      "precoDe": 25.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:30:52.910Z"
+    },
+    {
+      "id": "68558",
+      "loja": "Amazon",
+      "titulo": "Vídeo Porteiro Residencial IVR 1070 HS Branco e Preto Intelbras",
+      "link": "https://www.amazon.com.br/dp/B08PC2XPT1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31HLGS7itoL._SL400_.jpg",
+      "preco": 479.92,
+      "precoDe": 749.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:30:25.515Z"
+    },
+    {
+      "id": "68557",
+      "loja": "Mercado Livre",
+      "titulo": "Caixa de Som Inova Caixinha TWS RGB Recarregável Subwoofer - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/1Ci5nR6",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-O.webp",
+      "preco": 76.34,
+      "precoDe": 143.62,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:29:06.081Z"
+    },
+    {
+      "id": "68554",
+      "loja": "Shopee",
+      "titulo": "Pistola de Massagem Muscular Portátil Elétrica Profissional Recarregável USB com Múltiplas Ponteiras para Relaxamento",
+      "link": "https://s.shopee.com.br/7VIi08F02N",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8225c-mhjox6ltdn9ef0_tn",
+      "preco": 33.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:22:28.986Z"
+    },
+    {
+      "id": "68551",
+      "loja": "Amazon",
+      "titulo": "Colgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g | Alívio Duradouro para Dentes Sensíveis a Temperaturas Extremas",
+      "link": "https://www.amazon.com.br/dp/B0DPGHBLMY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/519uKGoMEsL._SL400_.jpg",
+      "preco": 20.36,
+      "precoDe": 35.88,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:13:03.802Z"
+    },
+    {
+      "id": "68549",
+      "loja": "Amazon",
+      "titulo": "Truss Miracle Summer Mask | Máscara Capilar com Proteção UV, Hidratação e Reconstrução para Cabelos Expostos ao Sol, Mar e Piscina | 180g",
+      "link": "https://www.amazon.com.br/dp/B091FZYRF1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41nav9mlVrL._SL400_.jpg",
+      "preco": 89.9,
+      "precoDe": 131.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:10:38.568Z"
+    },
     {
       "id": "68547",
       "loja": "Amazon",
@@ -5905,102 +6001,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-10T17:37:45.408Z"
-    },
-    {
-      "id": "66606",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira angular Makita MT M0901 - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/2tgWHjs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942031-MLA100014287821_122025-O.webp",
-      "preco": 261.9,
-      "precoDe": 499.9,
-      "desconto": 42,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-10T17:31:35.844Z"
-    },
-    {
-      "id": "66604",
-      "loja": "Mercado Livre",
-      "titulo": "Carro Elétrico Infantil Maxi Toys Maxi Rover - todas as opções de Cor",
-      "link": "https://meli.la/2FfU5Rj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_887229-MLA110014977515_042026-O.webp",
-      "preco": 421.99,
-      "precoDe": 799.9,
-      "desconto": 41,
-      "cupom": "HORADABRINCADEIRA",
-      "enviadoEm": "2026-12-10T17:29:15.529Z"
-    },
-    {
-      "id": "66599",
-      "loja": "Shopee",
-      "titulo": "Kit Hidratação Pele de Porcelana + Olhos de Gueixa +  Pele Plena Kokeshi",
-      "link": "https://s.shopee.com.br/4B2Bdygxw2",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqbxypplxc0055_tn",
-      "preco": 59.9,
-      "precoDe": 85.57,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T17:21:29.203Z"
-    },
-    {
-      "id": "66592",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH Catraca de gota de cabeça flexível de liberação rápida de 45 dentes, 3/20.3 cm, 10-1/10.2 cm - 81219",
-      "link": "https://www.amazon.com.br/dp/B001M0O1AM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21ebieuUcZL._SL400_.jpg",
-      "preco": 52.910000000000004,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-10T17:11:58.211Z"
-    },
-    {
-      "id": "66589",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Esportiva Fitness Masculina Slim Fit Com Elastano St",
-      "link": "https://meli.la/1KXsn2V",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_932078-MLB84393151529_052025-O-calca-esportiva-fitness-masculina-slim-fit-com-elastano-st.webp",
-      "preco": 33.93,
-      "precoDe": 78,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T17:06:24.973Z"
-    },
-    {
-      "id": "66585",
-      "loja": "Shopee",
-      "titulo": "Kit Geleca Slime P/ Festa Lembrancinha Infantil Aniversario Prenda Criança Estilo Amoeba Colorida",
-      "link": "https://s.shopee.com.br/9V3hyO94cr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-looevd9mywrmba_tn",
-      "preco": 17.99,
-      "precoDe": 23.06,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T17:00:23.409Z"
-    },
-    {
-      "id": "66581",
-      "loja": "Amazon",
-      "titulo": "Berço Portátil Safety 1st Falcon, 0 a 20kg, Black Night",
-      "link": "https://www.amazon.com.br/dp/B0FFTLCTZD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417hoc30OoL._SL400_.jpg",
-      "preco": 634.58,
-      "precoDe": 1099,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T16:55:28.192Z"
-    },
-    {
-      "id": "66579",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Bosch 41./2\" 710W GWS 700W - azul, 127V/220V e 60 Hz - Kit de soquetes Catraca Reversível 46 peças The Black Tools",
-      "link": "https://meli.la/1Pm6XDN",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744175-MLA116497921326_092026-O.webp",
-      "preco": 349.9,
-      "precoDe": 618,
-      "desconto": 39,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-10T16:52:39.049Z"
     }
   ]
 }
