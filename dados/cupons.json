@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T00:04:32.696Z",
+  "atualizadoEm": "2026-12-13T00:37:10.223Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1635,6 +1635,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "ITENSPARACASA",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 25,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 25,
+      "observacao": null,
+      "validadeAte": "2026-12-15T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "SONOMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1827,18 +1839,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "ENTREGASFULL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 30,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-14T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "GARANTENOML",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1995,6 +1995,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MODANOMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 30,
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
+      "validadeAte": "2026-12-13T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "FERRAMENTAS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2075,7 +2087,7 @@
       "maximo": null,
       "limite": 30,
       "observacao": null,
-      "validadeAte": "2026-12-13T21:28:12.000Z",
+      "validadeAte": "2026-12-13T02:00:26.382Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2087,7 +2099,7 @@
       "maximo": null,
       "limite": 60,
       "observacao": null,
-      "validadeAte": "2026-12-13T21:51:03.000Z",
+      "validadeAte": "2026-12-13T02:00:13.382Z",
       "url": "https://meli.la/2xystLt"
     },
     {
