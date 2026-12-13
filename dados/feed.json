@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-13T18:07:10.022Z",
+  "atualizadoEm": "2026-12-13T18:37:10.022Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68897",
+      "loja": "Mercado Livre",
+      "titulo": "Sanduicheira Grill 2 Em 1 Kian Preta Elétrica 750w Cor Preto,Seu Mixto Quente Ultra Rápido, e Outros Petiscos - R$ 47,79",
+      "link": "https://meli.la/2vSrUGv",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_811189-MLA117367368715_092026-P.webp",
+      "preco": 47.79,
+      "precoDe": 78,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T18:33:59.401Z"
+    },
+    {
+      "id": "68896",
+      "loja": "Shopee",
+      "titulo": "Serra Circular De Bancada Dewalt Dwe7492 Com Extensão Deslizante Até 825mm Amarelo 220v 60 Hz",
+      "link": "https://s.shopee.com.br/8fUfrnJDVx",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mqi1r9bytvr78f_tn",
+      "preco": 2799.9,
+      "precoDe": 3414.51,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T18:31:37.161Z"
+    },
     {
       "id": "68885",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 56,
       "cupom": "X0MELI",
       "enviadoEm": "2026-12-11T12:12:20.877Z"
-    },
-    {
-      "id": "66898",
-      "loja": "Shopee",
-      "titulo": "Kit Completo Maca Power karseell  Máscara 500 g + condicionador 1L + Shampoo 1L + Óleo P 50ml",
-      "link": "https://s.shopee.com.br/1Li1W0tByQ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnb7dwwwmo748e_tn",
-      "preco": 350,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T12:06:07.170Z"
-    },
-    {
-      "id": "66894",
-      "loja": "Amazon",
-      "titulo": "Casa Perini Espumante Brut Rose 750 Ml",
-      "link": "https://www.amazon.com.br/dp/B07XLMGFG5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21eFK9bcchL._SL400_.jpg",
-      "preco": 42.12,
-      "precoDe": 76.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T12:04:41.830Z"
     }
   ]
 }
