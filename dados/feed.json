@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-13T18:37:10.022Z",
+  "atualizadoEm": "2026-12-13T18:52:25.280Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68907",
+      "loja": "Shopee",
+      "titulo": "Prateleira de Metal Adesiva Sem Furo para Banheiro e Cozinha, Organizador de Parede Porta Shampoo e Sabonete",
+      "link": "https://s.shopee.com.br/AAJTfF0bb7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1uzb42hx4yd8_tn",
+      "preco": 14.27,
+      "precoDe": 29.73,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T18:42:25.278Z"
+    },
     {
       "id": "68897",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-12-11T12:19:31.074Z"
-    },
-    {
-      "id": "66908",
-      "loja": "Mercado Livre",
-      "titulo": "Mixer Oster  Processador Versátil Black 3 Em 1 Preto 127v - R$ 219,99",
-      "link": "https://meli.la/1hvVrSq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_764376-MLB117481888999_092026-P.webp",
-      "preco": 199.99,
-      "precoDe": 499.99,
-      "desconto": 56,
-      "cupom": "X0MELI",
-      "enviadoEm": "2026-12-11T12:12:20.877Z"
     }
   ]
 }
