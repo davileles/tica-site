@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T16:25:47.485Z",
+  "atualizadoEm": "2026-12-13T16:50:57.463Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1291,7 +1291,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": null,
@@ -2652,18 +2652,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T21:00:35.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "LOV1T010OFF",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T16:49:41.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
