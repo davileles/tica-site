@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T10:07:10.293Z",
+  "atualizadoEm": "2026-12-13T11:07:11.654Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -334,7 +334,7 @@
       "minimo": 199,
       "maximo": null,
       "limite": null,
-      "observacao": null,
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-14T03:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -619,7 +619,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 30,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
@@ -631,7 +631,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 30,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
@@ -2019,30 +2019,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LARDECORADO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 20,
-      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-13T11:00:06.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "PISTAEMDIA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 20,
-      "observacao": "Múltiplos cupons em selecionados no Mercado Livre",
-      "validadeAte": "2026-12-13T11:00:06.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELIHOJE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2856,18 +2832,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T21:00:35.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "L1NDTPANETT0N310OFF",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-13T11:00:15.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
