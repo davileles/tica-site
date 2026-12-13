@@ -1,19 +1,7 @@
 {
-  "atualizadoEm": "2026-12-13T13:37:11.773Z",
+  "atualizadoEm": "2026-12-13T14:07:12.016Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
-    {
-      "codigo": "OAZ40OFF",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 40,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0BXV3STFF",
-      "validadeAte": "2026-12-13T13:56:28.814Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
     {
       "codigo": "PRIMENATAL25",
       "loja": "Amazon",
@@ -2763,18 +2751,6 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "YOPR010OFF",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T13:41:17.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "SH0P3EXXB",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2832,18 +2808,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T20:00:07.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "5D3D3SC0NT0",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 5,
-      "minimo": 25,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T14:00:11.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
