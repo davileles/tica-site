@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-13T20:57:37.604Z",
+  "atualizadoEm": "2026-12-13T21:07:10.024Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68970",
+      "loja": "Shopee",
+      "titulo": "Jogo 10x Bits Phillips 1/4 Pol, Comprimento 50 Mm, Ph2, Aco S2 GROSS 1133555",
+      "link": "https://s.shopee.com.br/2Vu2gl48zs",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk3tnfvpdou803_tn",
+      "preco": 24.9,
+      "precoDe": 42.93,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T21:02:19.195Z"
+    },
     {
       "id": "68966",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 26,
       "cupom": "BASEFORTE",
       "enviadoEm": "2026-12-11T12:59:19.435Z"
-    },
-    {
-      "id": "66984",
-      "loja": "Mercado Livre",
-      "titulo": "Serra Circular 7.1/4 1800w 220v Makita 5007n Profissional",
-      "link": "https://meli.la/1eTgurR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_962626-MLB118317213989_092026-O.webp",
-      "preco": 685,
-      "precoDe": 1043.31,
-      "desconto": 31,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-11T12:58:44.886Z"
     }
   ]
 }
