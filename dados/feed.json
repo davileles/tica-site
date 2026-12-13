@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-13T20:07:10.023Z",
+  "atualizadoEm": "2026-12-13T20:20:49.932Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68944",
+      "loja": "Mercado Livre",
+      "titulo": "Varal De Chão Grande De Roupas 3andares Dobrável Suporta80kg Prateado - R$ 139,50",
+      "link": "https://meli.la/15HC1GP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_953074-MLB117410980767_092026-P.webp",
+      "preco": 139.5,
+      "precoDe": 310,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T20:10:49.927Z"
+    },
+    {
+      "id": "68943",
+      "loja": "Amazon",
+      "titulo": "Mor - Caixa Térmica 34 Litros Azul",
+      "link": "https://www.amazon.com.br/dp/B076BCQ58V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41WcRYEEFQL._SL400_.jpg",
+      "preco": 74.99,
+      "precoDe": 169.9,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T20:09:30.350Z"
+    },
+    {
+      "id": "68942",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira  Presente - R$ 42,99",
+      "link": "https://meli.la/2cgDtrK",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_936396-MLB114579869470_082026-P.webp",
+      "preco": 42.99,
+      "precoDe": 89.99,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T20:08:15.420Z"
+    },
     {
       "id": "68940",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-11T12:52:04.215Z"
-    },
-    {
-      "id": "66965",
-      "loja": "Shopee",
-      "titulo": "Arranhador Para Gatos Poste Brinquedo Bolinha Interativo",
-      "link": "https://s.shopee.com.br/3LT5wZsOi3",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02_tn",
-      "preco": 31.6,
-      "precoDe": 40,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T12:47:24.287Z"
-    },
-    {
-      "id": "66962",
-      "loja": "Amazon",
-      "titulo": "Hisense Ar Condicionado Split Inverter 12000 BTUs, Frio, R32, Wi-Fi, Branco, 220V",
-      "link": "https://www.amazon.com.br/dp/B0G4R4QZM5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kQ5J9+3VL._SL400_.jpg",
-      "preco": 1598.75,
-      "precoDe": 2938.95,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T12:45:56.207Z"
-    },
-    {
-      "id": "66961",
-      "loja": "Amazon",
-      "titulo": "Vodka Smirnoff Ice 275ml - Pack 6 unidades",
-      "link": "https://www.amazon.com.br/dp/B08NH7X45Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41EQZJTVYXL._SL400_.jpg",
-      "preco": 33.98,
-      "precoDe": 46.74,
-      "desconto": 9,
-      "cupom": "SMICE20OFF",
-      "enviadoEm": "2026-12-11T12:43:12.168Z"
     }
   ]
 }
