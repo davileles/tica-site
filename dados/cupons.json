@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T17:07:11.742Z",
+  "atualizadoEm": "2026-12-13T17:54:23.728Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -907,10 +907,10 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": 0,
+      "minimo": null,
       "maximo": null,
       "limite": 500,
-      "observacao": "Múltiplos cupons ativos do Mercado Livre",
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
