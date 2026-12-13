@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-12T23:06:53.116Z",
+  "atualizadoEm": "2026-12-13T11:07:10.016Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68547",
+      "loja": "Amazon",
+      "titulo": "Soquete de impacto métrico padrão de 6 pontos Sunex 465M 3/4 polegadas, 65 mm",
+      "link": "https://www.amazon.com.br/dp/B000SOSFVE?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31bdJbEEtbL._SL400_.jpg",
+      "preco": 128.91,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:03:20.069Z"
+    },
+    {
+      "id": "68545",
+      "loja": "Shopee",
+      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
+      "link": "https://s.shopee.com.br/115EEj5hnX",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28_tn",
+      "preco": 209.9,
+      "precoDe": 308.68,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T11:01:21.543Z"
+    },
     {
       "id": "68525",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 39,
       "cupom": "BASEFORTE",
       "enviadoEm": "2026-12-10T16:52:39.049Z"
-    },
-    {
-      "id": "66575",
-      "loja": "Amazon",
-      "titulo": "Tênis de Corrida Masculino Mizuno Wave Falcon 5",
-      "link": "https://www.amazon.com.br/dp/B0CC6MTT9J?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41e1hlvvF1L._SL400_.jpg",
-      "preco": 188.99,
-      "precoDe": 379,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-10T16:52:05.086Z"
-    },
-    {
-      "id": "66574",
-      "loja": "Shopee",
-      "titulo": "Kit De 10 Pares De Meias Lupo Cano Médio Unissex Em Algodão Tamanho 37 ao 44",
-      "link": "https://s.shopee.com.br/70MMz4Ndce",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mv5zhrhmr6kj7d_tn",
-      "preco": 60.989999999999995,
-      "precoDe": 157.76,
-      "desconto": 55,
-      "cupom": "M3I4SLUP010OFF",
-      "enviadoEm": "2026-12-10T16:50:40.717Z"
     }
   ]
 }
