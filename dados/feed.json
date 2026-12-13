@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-13T20:37:10.023Z",
+  "atualizadoEm": "2026-12-13T20:57:37.604Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68966",
+      "loja": "Shopee",
+      "titulo": "Tapete Higiênico Blue Premium Cães 80x60cm 30 Unidades",
+      "link": "https://s.shopee.com.br/8KrpcTYGVr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpmie4xesirl6c_tn",
+      "preco": 74.9,
+      "precoDe": 110.15,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T20:47:37.601Z"
+    },
     {
       "id": "68959",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 31,
       "cupom": "BASEFORTE",
       "enviadoEm": "2026-12-11T12:58:44.886Z"
-    },
-    {
-      "id": "66982",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira 125mm Dewalt McLaren com 2 Baterias, Carregador e Maleta DCG45MP2T",
-      "link": "https://meli.la/14qenuZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_723899-MLA114029361976_072026-O.webp",
-      "preco": 2960,
-      "precoDe": 4000,
-      "desconto": 26,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-11T12:58:06.720Z"
     }
   ]
 }
