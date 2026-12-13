@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-13T16:37:10.020Z",
+  "atualizadoEm": "2026-12-13T16:50:55.650Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68830",
+      "loja": "Mercado Livre",
+      "titulo": "Prohibido Pré Treino 360g - Sabor: Strawberry Margarita (morango) - A Combinação Perfeita De 8 Ingredientes Que Proporcionam Energia Do Início Ao Fim Do Seu Treino - R$ 78,99",
+      "link": "https://meli.la/2nZKs7V",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993254-MLA115688090969_082026-P.webp",
+      "preco": 78.99,
+      "precoDe": 125.99,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:40:55.645Z"
+    },
     {
       "id": "68828",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-12-11T11:12:17.828Z"
-    },
-    {
-      "id": "66837",
-      "loja": "Amazon",
-      "titulo": "Pampers Sabonete Liquido Refil Glicerina 350ml | Limpeza suave para bebês",
-      "link": "https://www.amazon.com.br/dp/B0CNQ9C8TC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hy9WSeTEL._SL400_.jpg",
-      "preco": 14,
-      "precoDe": 29.9,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T11:11:50.407Z"
     }
   ]
 }
