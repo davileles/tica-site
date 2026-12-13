@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-13T16:03:52.052Z",
+  "atualizadoEm": "2026-12-13T16:25:45.930Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "68818",
+      "loja": "Shopee",
+      "titulo": "Jogo de Palhetas Limpador de Parabrisa Palheta Silicone Fiat Palio Uno Mobi Siena Argo Punto Strada",
+      "link": "https://s.shopee.com.br/4Vf6khBo1a",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mn26bqurhh50c3_tn",
+      "preco": 19.55,
+      "precoDe": 65.17,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:15:45.926Z"
+    },
+    {
+      "id": "68817",
+      "loja": "Amazon",
+      "titulo": "Skin Aqua Protetor Solar Facial Super Moisture Milk FPS50 40g, FPS 50 UVA/UVB, Ácido Hialurônico, Sem Cor",
+      "link": "https://www.amazon.com.br/dp/B0C9L4ZNZ8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21GEOjeSdAL._SL400_.jpg",
+      "preco": 40.94,
+      "precoDe": 69,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:14:27.646Z"
+    },
+    {
+      "id": "68814",
+      "loja": "Amazon",
+      "titulo": "Heinz Pack Hamburguer Ketchup 397G + Maionese 215G + Mostarda 255gG",
+      "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41JOUr1WvJL._SL400_.jpg",
+      "preco": 23.57,
+      "precoDe": 38.89,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-13T16:12:01.171Z"
+    },
     {
       "id": "68807",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 41,
       "cupom": "20% DE DESCONTO NO CARRINHO",
       "enviadoEm": "2026-12-11T11:02:34.779Z"
-    },
-    {
-      "id": "66827",
-      "loja": "Shopee",
-      "titulo": "05  Disco Corte Madeira 30 Dentes 110x22,23mm Serra Circular 4\" Esmerilhadeira Makita Profissional",
-      "link": "https://s.shopee.com.br/8KrlmVEkhm",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mv8a5l6nfnk1fc_tn",
-      "preco": 24.98,
-      "precoDe": 48.98,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T11:02:02.370Z"
-    },
-    {
-      "id": "66825",
-      "loja": "Shopee",
-      "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-      "link": "https://s.shopee.com.br/50bJoIu00V",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6_tn",
-      "preco": 39.9,
-      "precoDe": 57,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T11:01:23.116Z"
-    },
-    {
-      "id": "66810",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira e Parafusadeira DEWALT DCD7771D2 Com Carregador Bivolt, 2 Baterias 2 Ah - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/2qDsUEq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_892629-MLA94807266518_102025-O.webp",
-      "preco": 920.73,
-      "precoDe": 1419,
-      "desconto": 33,
-      "cupom": "BASEFORTE",
-      "enviadoEm": "2026-12-10T22:41:47.346Z"
     }
   ]
 }
