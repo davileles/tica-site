@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T14:07:12.016Z",
+  "atualizadoEm": "2026-12-13T14:37:11.704Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,18 +12,6 @@
       "limite": null,
       "observacao": "Cupom para clientes Amazon Prime",
       "validadeAte": "2026-12-13T14:45:52.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "VENTILAR10",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 12/12/2026: citado no post e confirmado na pagina do produto B0C7YJXYT5 (so no app)",
-      "validadeAte": "2026-12-13T14:29:03.808Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -347,6 +335,18 @@
       "maximo": null,
       "limite": 500,
       "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GARANTIDO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": 29,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2027-01-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -1587,6 +1587,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "SALVEIESSA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1907,7 +1919,7 @@
       "maximo": null,
       "limite": 50,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-14T12:26:50.000Z",
+      "validadeAte": "2026-12-19T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1920,30 +1932,6 @@
       "limite": 40,
       "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
       "validadeAte": "2026-12-15T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "NINJA10",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 389,
-      "maximo": null,
-      "limite": 139,
-      "observacao": "Dois cupons de desconto com limite máximo de economia",
-      "validadeAte": "2026-12-13T14:19:16.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SHARK10",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 100,
-      "maximo": null,
-      "limite": 250,
-      "observacao": "Dois cupons de desconto com limite máximo de economia",
-      "validadeAte": "2026-12-13T14:19:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2003,7 +1991,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": "Válido em selecionados",
-      "validadeAte": "2026-12-14T12:10:21.000Z",
+      "validadeAte": "2026-12-14T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
