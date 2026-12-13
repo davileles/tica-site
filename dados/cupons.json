@@ -1,19 +1,7 @@
 {
-  "atualizadoEm": "2026-12-13T14:37:11.704Z",
+  "atualizadoEm": "2026-12-13T15:04:20.703Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
-    {
-      "codigo": "PRIMENATAL25",
-      "loja": "Amazon",
-      "tipo": "reais",
-      "valor": 25,
-      "minimo": 80,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cupom para clientes Amazon Prime",
-      "validadeAte": "2026-12-13T14:45:52.000Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
     {
       "codigo": "ACESSORIOS10",
       "loja": "Amazon",
@@ -1303,7 +1291,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": 0,
+      "minimo": null,
       "maximo": null,
       "limite": 500,
       "observacao": null,
@@ -1755,18 +1743,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "GARANTENOML",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 60,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2026-12-13T15:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "DUCRAY20",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1884,6 +1860,18 @@
       "limite": 80,
       "observacao": null,
       "validadeAte": "2026-12-14T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "JRMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-14T15:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2667,18 +2655,6 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "D0Z3D0Z3",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T15:00:06.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "4L3GR14S3MF1M",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2736,18 +2712,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-13T21:00:35.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "SH0P3EXXB",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-13T14:46:38.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
