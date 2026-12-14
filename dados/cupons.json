@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T14:03:54.715Z",
+  "atualizadoEm": "2026-12-14T14:55:19.624Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -121,6 +121,54 @@
       "observacao": "Cupom válido para selecionados. Produtos de até R$224 podem ser comprados por R$59.",
       "validadeAte": "2026-12-15T14:00:04.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17806&id=1207116"
+    },
+    {
+      "codigo": "PEGA70",
+      "loja": "Dafiti",
+      "tipo": "pct",
+      "valor": 70,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto progressivo conforme quantidade de itens levados",
+      "validadeAte": "2026-12-15T14:35:38.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17697&id=1207116"
+    },
+    {
+      "codigo": "PEGA60",
+      "loja": "Dafiti",
+      "tipo": "pct",
+      "valor": 60,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto progressivo conforme quantidade de itens levados",
+      "validadeAte": "2026-12-15T14:35:38.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17697&id=1207116"
+    },
+    {
+      "codigo": "PEGA50",
+      "loja": "Dafiti",
+      "tipo": "pct",
+      "valor": 50,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto progressivo conforme quantidade de itens levados",
+      "validadeAte": "2026-12-15T14:35:38.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17697&id=1207116"
+    },
+    {
+      "codigo": "PEGA40",
+      "loja": "Dafiti",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto progressivo conforme quantidade de itens levados",
+      "validadeAte": "2026-12-15T14:35:38.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17697&id=1207116"
     },
     {
       "codigo": "CUPOMDESCONTO70",
