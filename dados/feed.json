@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-14T18:33:52.280Z",
+  "atualizadoEm": "2026-12-14T18:49:43.093Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69658",
+      "loja": "Amazon",
+      "titulo": "Gin Rosé Vitória Régia, Orgânico, 750ml",
+      "link": "https://www.amazon.com.br/dp/B08CSFHWN3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41bWO8-u3DL._SL400_.jpg",
+      "preco": 59.18,
+      "precoDe": 89.9,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:39:43.089Z"
+    },
+    {
+      "id": "69655",
+      "loja": "Mercado Livre",
+      "titulo": "Siáge Nutri Acid.complex Sh + Cd + Óleo Em Creme 30ml",
+      "link": "https://meli.la/2dVqU7N",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_861029-MLA118748261786_102026-O.webp",
+      "preco": 59.410000000000004,
+      "precoDe": 149.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:39:07.056Z"
+    },
+    {
+      "id": "69654",
+      "loja": "Shopee",
+      "titulo": "Ring Light Anel de Luz LED 10 Polegadas com Tripé 2,1m Suporte Celular Iluminador TikTok YouTube",
+      "link": "https://s.shopee.com.br/W8zk3EaHL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-moy38cnzq0hv41_tn",
+      "preco": 48.99,
+      "precoDe": 80.31,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:37:50.577Z"
+    },
+    {
+      "id": "69653",
+      "loja": "Mercado Livre",
+      "titulo": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades",
+      "link": "https://meli.la/2QaCPjF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_962001-MLA122970180207_122026-O.webp",
+      "preco": 30,
+      "precoDe": 42.08,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:36:33.271Z"
+    },
     {
       "id": "69644",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 55,
       "cupom": null,
       "enviadoEm": "2026-12-11T19:48:54.822Z"
-    },
-    {
-      "id": "67520",
-      "loja": "Shopee",
-      "titulo": "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs  Cores Promoção",
-      "link": "https://s.shopee.com.br/5VXayacts0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxujjur9nus5e_tn",
-      "preco": 32.9,
-      "precoDe": 55.76,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T19:35:35.012Z"
-    },
-    {
-      "id": "67511",
-      "loja": "Mercado Livre",
-      "titulo": "Máquina De Lavar 9kg Efficient Care Led09 Branco Electrolux - R$ 1.224",
-      "link": "https://meli.la/15PgRXK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_959819-MLA99926588371_112025-P.webp",
-      "preco": 1102,
-      "precoDe": 1919,
-      "desconto": 43,
-      "cupom": "TECHMELIHJ",
-      "enviadoEm": "2026-12-11T19:34:49.697Z"
-    },
-    {
-      "id": "67504",
-      "loja": "Mercado Livre",
-      "titulo": "Notebook Acer Aspire Go 15 8gb Ram 256gb Ssd Linux Tela 15,6  Full Hd Intel Core I5-1334u - Ag15-51p-54ev",
-      "link": "https://meli.la/2t7zALu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_841838-MLA99932049263_112025-O.webp",
-      "preco": 2815.72,
-      "precoDe": 5355.71,
-      "desconto": 42,
-      "cupom": "MELHORESPRECOS",
-      "enviadoEm": "2026-12-11T19:20:18.155Z"
-    },
-    {
-      "id": "67503",
-      "loja": "Mercado Livre",
-      "titulo": "Armário de Cozinha Bela 140cm Suspenso Ripado 3D - todas as opções de Cor",
-      "link": "https://meli.la/216agzn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942697-MLA115542678832_082026-O.webp",
-      "preco": 404.9,
-      "precoDe": 799,
-      "desconto": 39,
-      "cupom": "FXMELIMAIS",
-      "enviadoEm": "2026-12-11T19:17:14.732Z"
     }
   ]
 }
