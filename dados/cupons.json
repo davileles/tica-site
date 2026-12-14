@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T02:07:10.333Z",
+  "atualizadoEm": "2026-12-14T03:07:10.334Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -279,15 +279,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI85",
+      "codigo": "4EMELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
       "minimo": 199,
       "maximo": null,
       "limite": null,
-      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
-      "validadeAte": "2026-12-14T03:00:03.000Z",
+      "observacao": null,
+      "validadeAte": "2026-12-15T03:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1920,18 +1920,6 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-14T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "VANTAGEMHOJE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Válido em selecionados",
-      "validadeAte": "2026-12-14T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
