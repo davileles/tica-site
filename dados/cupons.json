@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T12:33:53.962Z",
+  "atualizadoEm": "2026-12-14T13:33:53.962Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2521,6 +2521,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "PR3S3NT3D3Z3MBR0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 15,
+      "minimo": 75,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-15T13:22:53.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
 }
