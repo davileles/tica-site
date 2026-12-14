@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-14T14:33:52.090Z",
+  "atualizadoEm": "2026-12-14T14:55:17.966Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69449",
+      "loja": "Shopee",
+      "titulo": "[ Joelheiras De Compressão ] Estabilizadora Tensor Alívio De Dor No Joelho 360°",
+      "link": "https://s.shopee.com.br/4Vf8FQllAX",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhxit07uu2v59a_tn",
+      "preco": 24.99,
+      "precoDe": 47.15,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T14:45:17.962Z"
+    },
+    {
+      "id": "69447",
+      "loja": "Amazon",
+      "titulo": "Cachaça Libertas Seis Madeiras 750ml Lamas",
+      "link": "https://www.amazon.com.br/dp/B0D8RGWLS9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31K2DlSsowL._SL400_.jpg",
+      "preco": 84.56,
+      "precoDe": 109.9,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T14:41:33.460Z"
+    },
+    {
+      "id": "69446",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão - R$ 77,99",
+      "link": "https://meli.la/1MRCwYS",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.webp",
+      "preco": 77.99,
+      "precoDe": 163.3,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T14:40:58.048Z"
+    },
     {
       "id": "69435",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 19,
       "cupom": "GAMESELLER11",
       "enviadoEm": "2026-12-11T17:23:55.321Z"
-    },
-    {
-      "id": "67339",
-      "loja": "Mercado Livre",
-      "titulo": "Tapete De Atividades Para Bebes Almofada De Água Inflável Interativo Aquário Sensorial Fundo Do Mar Tsc Shop - todas as opções de Cor",
-      "link": "https://meli.la/191jFhr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_719541-MLA115890935045_082026-O.webp",
-      "preco": 23.48,
-      "precoDe": 29.9,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:21:52.467Z"
-    },
-    {
-      "id": "67332",
-      "loja": "Mercado Livre",
-      "titulo": "Escova Elétrica Philips Colgate SonicPro 35 Bipack - todas as opções de cor e voltagem\n",
-      "link": "https://meli.la/3351iH1",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_879902-MLA87796761216_072025-O.webp",
-      "preco": 169.41000000000003,
-      "precoDe": 563.85,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:18:33.509Z"
-    },
-    {
-      "id": "67331",
-      "loja": "Mercado Livre",
-      "titulo": "Notebook Positivo Vision N15M Intel N100 - 8GB RAM 128GB SSD - Windows 11 Home - Tela 15.6\" Full HD IPS Antirreflexo - Preto",
-      "link": "https://meli.la/1pmkUjz",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_846366-MLA120616012638_112026-O.webp",
-      "preco": 1899,
-      "precoDe": 3855.71,
-      "desconto": 46,
-      "cupom": "TECHMELIHJ",
-      "enviadoEm": "2026-12-11T17:17:20.000Z"
     }
   ]
 }
