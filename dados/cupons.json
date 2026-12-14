@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T11:03:53.488Z",
+  "atualizadoEm": "2026-12-14T12:03:53.926Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -243,6 +243,18 @@
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
     },
     {
+      "codigo": "LU350",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 350,
+      "minimo": 3500,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-15T11:33:37.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -288,6 +300,18 @@
       "limite": null,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-15T03:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIRO",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-15T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1851,18 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI8T",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-14T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "HORADABRINCADEIRA",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1911,15 +1923,39 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "W9MELI",
+      "codigo": "0HMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 10,
-      "minimo": 89,
+      "minimo": 99,
       "maximo": null,
-      "limite": 40,
+      "limite": 30,
       "observacao": null,
-      "validadeAte": "2026-12-14T12:00:01.000Z",
+      "validadeAte": "2026-12-15T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CORREAQUI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-15T12:00:10.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VALEHOJEMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-15T12:00:10.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
