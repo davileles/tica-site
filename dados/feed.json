@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-14T22:20:45.603Z",
+  "atualizadoEm": "2026-12-14T22:33:52.332Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69809",
+      "loja": "Shopee",
+      "titulo": "Dewalt Dcd7781d2  Furadeira / Parafusadeira 20 V Bivolt",
+      "link": "https://s.shopee.com.br/8AYR8FmlXv",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mqhldt3flwqp5b_tn",
+      "preco": 1051.93,
+      "precoDe": 1593.83,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T22:31:44.505Z"
+    },
+    {
+      "id": "69805",
+      "loja": "Amazon",
+      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS | 45H, com Cancelamento de Ruído Adaptativo, Graves Poderosos, Estojo 2-em-1 com Suporte para Celular, IP54, ",
+      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21bc+Yo-0UL._SL400_.jpg",
+      "preco": 151.2,
+      "precoDe": 369,
+      "desconto": 59,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-14T22:22:16.108Z"
+    },
     {
       "id": "69801",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 44,
       "cupom": "MODANOMELI",
       "enviadoEm": "2026-12-12T12:06:15.819Z"
-    },
-    {
-      "id": "67754",
-      "loja": "Mercado Livre",
-      "titulo": "Fralda Pampers Confort Sec Tamanho XXXG, 70 Un - R$ 91,21",
-      "link": "https://meli.la/2w5chFg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_803815-MLA111638446891_052026-P.webp",
-      "preco": 91.21,
-      "precoDe": 140.32,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:05:05.949Z"
-    },
-    {
-      "id": "67750",
-      "loja": "Amazon",
-      "titulo": "Conjunto de Construção LEGO Editions Capacete do Ayrton Senna | Número do conjunto 43024",
-      "link": "https://www.amazon.com.br/dp/B0G5QFZLS7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zHE3dsBfL._SL400_.jpg",
-      "preco": 495.88,
-      "precoDe": 799.99,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:01:47.075Z"
     }
   ]
 }
