@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-14T18:33:56.111Z",
+  "atualizadoEm": "2026-12-14T19:03:54.092Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "BR5OFF",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 5,
+      "minimo": null,
+      "maximo": null,
+      "limite": 60,
+      "observacao": "Válido a partir de 1 unidade. Desconto máximo limitado a R$60.",
+      "validadeAte": "2026-12-15T19:00:03.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "BF100",
       "loja": "Brinox Shop",
@@ -2701,6 +2713,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "CH0COT0N3SH0",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-15T19:01:11.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
       "codigo": "PR3S3NT3D3Z3MBR0",
