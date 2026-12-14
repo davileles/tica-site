@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T16:40:15.949Z",
+  "atualizadoEm": "2026-12-14T17:03:54.028Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -975,6 +975,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "CUPOMDISPONIVEL30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados",
+      "validadeAte": "2026-12-15T17:00:19.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1692,6 +1704,18 @@
       "limite": 500,
       "observacao": "Cupons válidos em produtos selecionados",
       "validadeAte": "2026-12-15T13:40:28.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTAEXCLUSIVAML25",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados",
+      "validadeAte": "2026-12-15T17:00:19.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
