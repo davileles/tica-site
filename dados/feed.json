@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-14T17:23:29.764Z",
+  "atualizadoEm": "2026-12-14T17:33:52.262Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69592",
+      "loja": "Amazon",
+      "titulo": "Lisle Alicate de grampo de bota 30500 CV",
+      "link": "https://www.amazon.com.br/dp/B0002SREB8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31hIKBX8AgL._SL400_.jpg",
+      "preco": 76.02,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "AUTOMOTIVOS",
+      "enviadoEm": "2026-12-14T17:32:31.380Z"
+    },
+    {
+      "id": "69590",
+      "loja": "Amazon",
+      "titulo": "OMO Roupas Finas E Delicadas - Sabão Líquido Coco 900Ml",
+      "link": "https://www.amazon.com.br/dp/B07QK7SBV9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31oFTWePx3L._SL400_.jpg",
+      "preco": 15.19,
+      "precoDe": 19.99,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T17:26:07.798Z"
+    },
     {
       "id": "69578",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 43,
       "cupom": "GAMESELLER11",
       "enviadoEm": "2026-12-11T18:20:05.719Z"
-    },
-    {
-      "id": "67440",
-      "loja": "Amazon",
-      "titulo": "Coleção Primeira Biblioteca Volume 01 - Box com 10 Livrinhos",
-      "link": "https://www.amazon.com.br/dp/6561262131?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41cck316eLL._SL400_.jpg",
-      "preco": 32.14,
-      "precoDe": 99.9,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T18:13:25.582Z"
-    },
-    {
-      "id": "67431",
-      "loja": "Shopee",
-      "titulo": "Jogo de Panelas 6 Peças Antiaderentes com Tampa de Vidro Temperada com 4 Utensílios de Cozinha",
-      "link": "https://s.shopee.com.br/1gKsJhk92w",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0_tn",
-      "preco": 349.9,
-      "precoDe": 699.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T18:11:20.723Z"
     }
   ]
 }
