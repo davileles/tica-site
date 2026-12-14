@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-14T16:33:52.260Z",
+  "atualizadoEm": "2026-12-14T17:03:52.261Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69565",
+      "loja": "Amazon",
+      "titulo": "Sanduicheira Elétrica Cadence Click - 220V",
+      "link": "https://www.amazon.com.br/dp/B0CDJ5DQ7M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31And7WK7aL._SL400_.jpg",
+      "preco": 62.98,
+      "precoDe": 159.9,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T16:58:00.334Z"
+    },
+    {
+      "id": "69557",
+      "loja": "Shopee",
+      "titulo": "Kit Golzinho Mini Trave Futebol Infantil Gol Brinquedo 60x40 Crianças Bola e Bomba de Ar",
+      "link": "https://s.shopee.com.br/9pgejtheaB",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gc-mpmnvtnq4r28c5_tn",
+      "preco": 33.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T16:50:36.156Z"
+    },
+    {
+      "id": "69555",
+      "loja": "Amazon",
+      "titulo": "Assento Redutor Infantil Vaso Sanitário Privada Com Escada Trono Troninho (Rosa)",
+      "link": "https://www.amazon.com.br/dp/B0C5S297LK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41mcfRzYkWL._SL400_.jpg",
+      "preco": 50.25,
+      "precoDe": 59.9,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T16:48:15.853Z"
+    },
+    {
+      "id": "69551",
+      "loja": "Mercado Livre",
+      "titulo": "Relógio Technos Militar Masculino Prata Fundo Preto Quartzo Aço Inoxidável - todas as opções de Cor e Cor da correia",
+      "link": "https://meli.la/1ube74k",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_758738-MLA99122923551_112025-O.webp",
+      "preco": 258,
+      "precoDe": 396.17,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T16:43:22.368Z"
+    },
     {
       "id": "69538",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 36,
       "cupom": "TECHMELIHJ",
       "enviadoEm": "2026-12-11T17:52:06.463Z"
-    },
-    {
-      "id": "67381",
-      "loja": "Shopee",
-      "titulo": "Fones de Ouvido X55 TWS Mini Sleep Sem Fio Bluetooth com Display LED, Som Estéreo HIFI, IPX5 à Prova d’Água e",
-      "link": "https://s.shopee.com.br/AAJQPsjKSx",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rp-mp7x1cv6r7da88_tn",
-      "preco": 40.47,
-      "precoDe": 48.76,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:50:15.624Z"
-    },
-    {
-      "id": "67380",
-      "loja": "Mercado Livre",
-      "titulo": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM Intel Core 5 210H 8GB RAM 512GB SSD RTX 5060 Linux 16\" WUXGA",
-      "link": "https://meli.la/2E5d2bh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_660704-MLA122462448705_112026-O.webp",
-      "preco": 6539.05,
-      "precoDe": 9999,
-      "desconto": 32,
-      "cupom": "MELHORESPRECOS",
-      "enviadoEm": "2026-12-11T17:48:30.809Z"
-    },
-    {
-      "id": "67373",
-      "loja": "Mercado Livre",
-      "titulo": "Power Bank 30000mah Para Starlink Mini iPhone Notebook 100w",
-      "link": "https://meli.la/2jkdFGH",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_823680-MLB107166835485_022026-O.webp",
-      "preco": 214.14999999999998,
-      "precoDe": 399.99,
-      "desconto": 41,
-      "cupom": "APROVEITAHJ",
-      "enviadoEm": "2026-12-11T17:43:29.284Z"
-    },
-    {
-      "id": "67370",
-      "loja": "Amazon",
-      "titulo": "Mesa ajustável dobrável, mesa de notebook lateral com ajuste de altura (Preto-Básico)",
-      "link": "https://www.amazon.com.br/dp/B0CSSN9M6V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41E5bcvh5gL._SL400_.jpg",
-      "preco": 73.7,
-      "precoDe": 150,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:42:10.757Z"
     }
   ]
 }
