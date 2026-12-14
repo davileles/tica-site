@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-14T11:21:26.394Z",
+  "atualizadoEm": "2026-12-14T11:33:51.908Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69101",
+      "loja": "Amazon",
+      "titulo": "Cortador Vertical para Aviação Malco AV8, Corte à Esquerda",
+      "link": "https://www.amazon.com.br/dp/B009FAZNOO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41yn3w0CamL._SL400_.jpg",
+      "preco": 160.43,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAPP",
+      "enviadoEm": "2026-12-14T11:31:34.378Z"
+    },
+    {
+      "id": "69094",
+      "loja": "Amazon",
+      "titulo": "Churrasqueira Elétrica De Mesa Bbq Show Elgin 110V Com controle de temperatura, bandeja anti-fumaça e grelha removível",
+      "link": "https://www.amazon.com.br/dp/B0BLSZW19L?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41cRKHi-hnL._SL400_.jpg",
+      "preco": 71.19,
+      "precoDe": 239,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T11:25:48.038Z"
+    },
+    {
+      "id": "69093",
+      "loja": "Shopee",
+      "titulo": "Cama Caminha Pet Cachorro Gato tamanho p,m,g confortável com zíper lavável + almofadinha",
+      "link": "https://s.shopee.com.br/5Auoorpkc8",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi00v0wrf5du53_tn",
+      "preco": 59.97,
+      "precoDe": 82.15,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T11:24:26.682Z"
+    },
     {
       "id": "69085",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-11T13:58:35.038Z"
-    },
-    {
-      "id": "67107",
-      "loja": "Shopee",
-      "titulo": "Cerveja Heineken Lager Lata 269ml - 8 Unid.",
-      "link": "https://s.shopee.com.br/1qeIEY3572",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht8p1kz6upy10_tn",
-      "preco": 32.54,
-      "precoDe": 54.23,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T13:57:17.774Z"
-    },
-    {
-      "id": "67106",
-      "loja": "Amazon",
-      "titulo": "Água Sanitária Ypê 5 Litros | Água Sanitária",
-      "link": "https://www.amazon.com.br/dp/B07HZNJJCD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bTJDrkeYL._SL400_.jpg",
-      "preco": 12.78,
-      "precoDe": 19.27,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T13:56:50.118Z"
-    },
-    {
-      "id": "67105",
-      "loja": "Shopee",
-      "titulo": "Brinquedo Blocos de Montar Infantil Educativo Animais De Brinquedo Anime Mini Brinquedos",
-      "link": "https://s.shopee.com.br/4B2D0nYrzq",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq3daclqclxc24_tn",
-      "preco": 3.9,
-      "precoDe": 8.86,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T13:55:40.099Z"
     }
   ]
 }
