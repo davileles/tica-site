@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-14T13:59:35.629Z",
+  "atualizadoEm": "2026-12-14T14:03:52.089Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69397",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Toalhas Buddemeyer Brisa Banho 5 Peças Cor 005 - 1720 Bege /1778 Marrom - R$ 169,90",
+      "link": "https://meli.la/2FMWPSo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_946263-MLA112362868256_062026-P.webp",
+      "preco": 152.91,
+      "precoDe": 259.9,
+      "desconto": 35,
+      "cupom": "0HMELI",
+      "enviadoEm": "2026-12-14T14:03:04.589Z"
+    },
     {
       "id": "69378",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-11T17:06:07.494Z"
-    },
-    {
-      "id": "67308",
-      "loja": "Amazon",
-      "titulo": "GARRAFA TÉRMICA KOUDA INOX 960ML BRANCA – LADAKH",
-      "link": "https://www.amazon.com.br/dp/B096912F2L?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21JlB9lum6L._SL400_.jpg",
-      "preco": 80.1,
-      "precoDe": 190,
-      "desconto": 30,
-      "cupom": "SEUNATAL",
-      "enviadoEm": "2026-12-11T17:05:21.257Z"
     }
   ]
 }
