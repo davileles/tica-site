@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T13:33:53.962Z",
+  "atualizadoEm": "2026-12-14T13:59:37.667Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -879,6 +879,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "CUPOMRELAMPAGO30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados",
+      "validadeAte": "2026-12-15T13:40:28.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CUPOMESPECIAL30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados",
+      "validadeAte": "2026-12-15T13:40:28.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1587,6 +1611,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "OFERTANAMAO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Cupons válidos em produtos selecionados",
+      "validadeAte": "2026-12-15T13:40:28.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1667,7 +1703,7 @@
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados",
-      "validadeAte": "2026-12-22T02:59:00.000Z",
+      "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1907,7 +1943,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": null,
-      "validadeAte": "2026-12-15T12:00:10.000Z",
+      "validadeAte": "2026-12-15T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
