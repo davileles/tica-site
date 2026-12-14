@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-14T20:53:21.306Z",
+  "atualizadoEm": "2026-12-14T21:03:52.331Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69761",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil Emborrachado Tatame de Atividades Dobrável Térmico Impermeável Confortável para Bebê",
+      "link": "https://s.shopee.com.br/6L6mqprAPL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8jmsqjqww1e5_tn",
+      "preco": 99.9,
+      "precoDe": 124.88,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T21:03:30.905Z"
+    },
+    {
+      "id": "69757",
+      "loja": "Mercado Livre",
+      "titulo": "Aparador De Pelos Multigroom 8 Em 1 Mg3917/15 Philips Preto 127/220v - R$ 119,90",
+      "link": "https://meli.la/2cTKpqf",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_871498-MLB89720767443_082025-P.webp",
+      "preco": 119.9,
+      "precoDe": 257.38,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T20:57:01.256Z"
+    },
     {
       "id": "69754",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-12-12T11:01:33.761Z"
-    },
-    {
-      "id": "67654",
-      "loja": "Amazon",
-      "titulo": "Ventilador de Coluna Mallory Air Timer TS+ Com Controle Remoto 126W, Silencioso, Com Hélice de 6 pás, Auto desligamento programável de até 7 horas - PR-GR - 220V",
-      "link": "https://www.amazon.com.br/dp/B07CDB81N1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31IowpGvQHL._SL400_.jpg",
-      "preco": 202.49,
-      "precoDe": 249.99,
-      "desconto": 10,
-      "cupom": "VENTILAR10",
-      "enviadoEm": "2026-12-11T22:58:41.137Z"
-    },
-    {
-      "id": "67653",
-      "loja": "Amazon",
-      "titulo": "Apple Watch Ultra 3 GPS + Cellular, Caixa em titânio natural de 49 mm com Loop Alpine azul‑claro ‑ M",
-      "link": "https://www.amazon.com.br/dp/B0FQHP7CDV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ScI-tTIPL._SL400_.jpg",
-      "preco": 4499.4,
-      "precoDe": 10499,
-      "desconto": 29,
-      "cupom": "CASANATAL40",
-      "enviadoEm": "2026-12-11T22:57:23.162Z"
     }
   ]
 }
