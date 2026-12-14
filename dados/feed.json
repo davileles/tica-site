@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-14T15:03:52.250Z",
+  "atualizadoEm": "2026-12-14T15:16:14.639Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69475",
+      "loja": "Shopee",
+      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "link": "https://s.shopee.com.br/2qWuHoUXJb",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c_tn",
+      "preco": 20.9,
+      "precoDe": 30.74,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T15:06:14.637Z"
+    },
     {
       "id": "69463",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 28,
       "cupom": "GAMESELLER11",
       "enviadoEm": "2026-12-11T17:26:46.703Z"
-    },
-    {
-      "id": "67346",
-      "loja": "Amazon",
-      "titulo": "Creme Preventivo de Assaduras para Bebês Hipoglós, Fragrância Suave, 120g | Barreira Branca de Longa Duração, Dermatologicamente Testado, Uso Diário",
-      "link": "https://www.amazon.com.br/dp/B0CHZCWLV6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ItOpTbhlL._SL400_.jpg",
-      "preco": 34.1,
-      "precoDe": 77.99,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:26:08.248Z"
     }
   ]
 }
