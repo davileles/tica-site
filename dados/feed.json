@@ -1,7 +1,67 @@
 {
-  "atualizadoEm": "2026-12-14T18:03:52.264Z",
+  "atualizadoEm": "2026-12-14T18:33:52.280Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69644",
+      "loja": "Amazon",
+      "titulo": "ESPUMANTE CHILENO UNDURRAGA U BRUT 750ML",
+      "link": "https://www.amazon.com.br/dp/B0CQPJ18N7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21BGHfvU05L._SL400_.jpg",
+      "preco": 37.6,
+      "precoDe": 47.85,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:29:51.014Z"
+    },
+    {
+      "id": "69643",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Blusas Feminina Ribana Canelado Básica Casual",
+      "link": "https://meli.la/1iDk5vr",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_637472-MLB118978305701_102026-O.webp",
+      "preco": 49.99,
+      "precoDe": 88.99,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:28:44.793Z"
+    },
+    {
+      "id": "69641",
+      "loja": "Mercado Livre",
+      "titulo": "Polo Masculina Lacoste  - Original",
+      "link": "https://meli.la/2ZdLj81",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_765079-MLB87929969346_072025-O-polo-masculina-lacoste-original.webp",
+      "preco": 161.59,
+      "precoDe": 487.9,
+      "desconto": 57,
+      "cupom": "MELIASC12",
+      "enviadoEm": "2026-12-14T18:26:20.522Z"
+    },
+    {
+      "id": "69636",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Blusas Feminina Ribana Canelado Estilosa Básica Casual",
+      "link": "https://meli.la/2Jkm1ye",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636461-MLB118014565043_092026-O.webp",
+      "preco": 41.34,
+      "precoDe": 116.65,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:19:39.900Z"
+    },
+    {
+      "id": "69626",
+      "loja": "Mercado Livre",
+      "titulo": "Protetor Solar Facial Antioleosidade FPS60, Controle de Oleosidade por 12h, Efeito Matte Sem Cor, Solar Expertise L'Oreal Paris, 40g",
+      "link": "https://meli.la/2DjW3ne",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_825430-MLA99420366638_112025-O.webp",
+      "preco": 33.06,
+      "precoDe": 60.29,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T18:10:02.326Z"
+    },
     {
       "id": "69617",
       "loja": "Amazon",
@@ -5941,66 +6001,6 @@
       "desconto": 39,
       "cupom": "FXMELIMAIS",
       "enviadoEm": "2026-12-11T19:17:14.732Z"
-    },
-    {
-      "id": "67501",
-      "loja": "Shopee",
-      "titulo": "Kit de Elásticos para Treino Mini Band com 5 Faixas Elásticas",
-      "link": "https://s.shopee.com.br/3g5wlm72Iy",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnx236x1h13g0e_tn",
-      "preco": 11.99,
-      "precoDe": 22.2,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T19:15:19.513Z"
-    },
-    {
-      "id": "67497",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Starlink Minix Internet Via Satélite Antena Mini E Rotea - R$ 448",
-      "link": "https://meli.la/2hju7BJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.webp",
-      "preco": 368,
-      "precoDe": 899.99,
-      "desconto": 50,
-      "cupom": "FXMELIMAIS",
-      "enviadoEm": "2026-12-11T19:11:22.013Z"
-    },
-    {
-      "id": "67496",
-      "loja": "Amazon",
-      "titulo": "Chuteira Mizuno Morelia Club As Society Masculino Adulto, Preto/Branco/Vermelho, 40",
-      "link": "https://www.amazon.com.br/dp/B0CDSHGDDB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41vF7djaqvL._SL400_.jpg",
-      "preco": 133.75,
-      "precoDe": 399.99,
-      "desconto": 58,
-      "cupom": "20% DE DESCONTO NO CARRINHO",
-      "enviadoEm": "2026-12-11T19:08:49.990Z"
-    },
-    {
-      "id": "67483",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker 18 Anos - 750ml",
-      "link": "https://www.amazon.com.br/dp/B07H6CF2P3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31HQIkYUQ0L._SL400_.jpg",
-      "preco": 455.99,
-      "precoDe": 637.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T19:00:13.831Z"
-    },
-    {
-      "id": "67477",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "link": "https://s.shopee.com.br/4Vf3jnOiWK",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39_tn",
-      "preco": 26.49,
-      "precoDe": 69.71,
-      "desconto": 62,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T18:54:14.888Z"
     }
   ]
 }
