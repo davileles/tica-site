@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-14T17:33:52.262Z",
+  "atualizadoEm": "2026-12-14T17:54:56.911Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69605",
+      "loja": "Amazon",
+      "titulo": "Creme Facial em Cápsulas K-SECRET Seul 1988, 5% de Niacinamida | Com Yuja e Vitamina C, Para manchas escuras e tom de pele irregular",
+      "link": "https://www.amazon.com.br/dp/B0FH1MF2ZZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41XG0o0Q0GL._SL400_.jpg",
+      "preco": 88.49,
+      "precoDe": 309.83,
+      "desconto": 71,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T17:44:56.908Z"
+    },
+    {
+      "id": "69596",
+      "loja": "Shopee",
+      "titulo": "1/3/4  Pcs 4 lED À Prova D'água Para Jardim Muro e Varanda Luminária Solar De Parede Promoção",
+      "link": "https://s.shopee.com.br/2Ladr4X4ma",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-m4tyl8iemdmtb5_tn",
+      "preco": 35.99,
+      "precoDe": 51.41,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T17:35:46.621Z"
+    },
+    {
+      "id": "69595",
+      "loja": "Amazon",
+      "titulo": "La Roche-Posay Cicaplast Baume B5+, Creme Multirreparador Calmante | Com Pantenol 5%, Madecassoside e Tribioma, Tripla Ação Repara, Acalma e Protege a pele sensibilizada, 40ml",
+      "link": "https://www.amazon.com.br/dp/B072MK7BN2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21dNVQaS3AL._SL400_.jpg",
+      "preco": 47.39,
+      "precoDe": 89.9,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T17:34:29.062Z"
+    },
     {
       "id": "69592",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 53,
       "cupom": "GAMESELLER11",
       "enviadoEm": "2026-12-11T18:35:03.195Z"
-    },
-    {
-      "id": "67456",
-      "loja": "Mercado Livre",
-      "titulo": "Tenis Fila Sprint Leve Masculino Esportivo Academia Treino",
-      "link": "https://meli.la/1zjSDfQ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_931993-MLB119263198783_102026-O.webp",
-      "preco": 135.99,
-      "precoDe": 399.99,
-      "desconto": 58,
-      "cupom": "GAMESELLER11",
-      "enviadoEm": "2026-12-11T18:33:45.118Z"
-    },
-    {
-      "id": "67453",
-      "loja": "Shopee",
-      "titulo": "Kit 20 Itens Treino em Casa: Elásticos Extensor + Mini Band + Thera Band + Corda De Pular + Guia de Exercícios Exclusivo",
-      "link": "https://s.shopee.com.br/W8ux0EIda",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlytypzsrzes0e_tn",
-      "preco": 54.48,
-      "precoDe": 78.96,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T18:32:22.769Z"
-    },
-    {
-      "id": "67445",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Fila Masculino Rise Up Esportivo Treino Original Marinho/prata Liso 40 40 - R$ 169,99",
-      "link": "https://meli.la/2RqPo4s",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_865611-MLB116256992928_092026-P.webp",
-      "preco": 135.99,
-      "precoDe": 299.99,
-      "desconto": 43,
-      "cupom": "GAMESELLER11",
-      "enviadoEm": "2026-12-11T18:20:05.719Z"
     }
   ]
 }
