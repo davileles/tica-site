@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-14T22:03:52.332Z",
+  "atualizadoEm": "2026-12-14T22:20:45.603Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69801",
+      "loja": "Amazon",
+      "titulo": "KitKat Creme de Chocolate com Pedaços Crocantes de Wafer 330g",
+      "link": "https://www.amazon.com.br/dp/B0FMLBQ136?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41shRXXiQyL._SL400_.jpg",
+      "preco": 22.49,
+      "precoDe": 27.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T22:10:45.600Z"
+    },
+    {
+      "id": "69800",
+      "loja": "Amazon",
+      "titulo": "GIN NACIONAL ROCKS 1L TRADICIONAL",
+      "link": "https://www.amazon.com.br/dp/B07XLD3VVW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XMwxQ86RL._SL400_.jpg",
+      "preco": 25.62,
+      "precoDe": 43.23,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T22:08:16.924Z"
+    },
     {
       "id": "69797",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-12T12:01:47.075Z"
-    },
-    {
-      "id": "67749",
-      "loja": "Amazon",
-      "titulo": "Heineken Cerveja Lata 269ml Pack 8 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0CMXWJL44?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41yrUUo3v+L._SL400_.jpg",
-      "preco": 29.52,
-      "precoDe": 33.52,
-      "desconto": 12,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:00:03.887Z"
-    },
-    {
-      "id": "67747",
-      "loja": "Amazon",
-      "titulo": "Cerveja Budweiser, American Lager, Lata Sleek 350ml, Pack com 12 unidades",
-      "link": "https://www.amazon.com.br/dp/B0CH1DKT6N?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eod8JHQkL._SL400_.jpg",
-      "preco": 43.34,
-      "precoDe": 55.08,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T11:57:01.406Z"
     }
   ]
 }
