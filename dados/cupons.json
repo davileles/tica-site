@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T12:03:53.926Z",
+  "atualizadoEm": "2026-12-14T12:33:53.962Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -258,36 +258,12 @@
       "codigo": "TODOOSITE",
       "loja": "Mercado Livre",
       "tipo": "reais",
-      "valor": 180,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 180,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-15T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "NKMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 180,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-14T22:00:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "RNMELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 65,
+      "valor": 40,
       "minimo": 399,
       "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-14T22:00:03.000Z",
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-15T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1767,18 +1743,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELI21",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-14T22:00:03.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1911,18 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LOJASOFICIAIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-15T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "0HMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1943,7 +1895,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": null,
-      "validadeAte": "2026-12-15T12:00:10.000Z",
+      "validadeAte": "2026-12-15T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
