@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-14T13:33:51.908Z",
+  "atualizadoEm": "2026-12-14T13:59:35.629Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69378",
+      "loja": "Amazon",
+      "titulo": "Ração Pedigree Nutrição Essencial Carne Para Cães Adultos",
+      "link": "https://www.amazon.com.br/dp/B0BN6H79X6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZgR-UTAnL._SL400_.jpg",
+      "preco": 67.42,
+      "precoDe": 109.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T13:49:35.627Z"
+    },
+    {
+      "id": "69373",
+      "loja": "Amazon",
+      "titulo": "Panettone Visconti Gotas 400G",
+      "link": "https://www.amazon.com.br/dp/B017R7WUG0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51bc127EAiL._SL400_.jpg",
+      "preco": 16.8,
+      "precoDe": 18.99,
+      "desconto": 12,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T13:46:19.331Z"
+    },
+    {
+      "id": "69359",
+      "loja": "Shopee",
+      "titulo": "Creme Para Pentear 3 em 1 Hidra D-Pantenol 300ml",
+      "link": "https://s.shopee.com.br/5qAVlbvGev",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrc4glxu562t04_tn",
+      "preco": 10.5,
+      "precoDe": 12.65,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T13:43:04.551Z"
+    },
+    {
+      "id": "69358",
+      "loja": "Mercado Livre",
+      "titulo": "Travel System Cosco Kids, Toffy Trio, Rosa Listras - R$ 830,91",
+      "link": "https://meli.la/1UyUmSE",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_837490-MLA110942293123_042026-P.webp",
+      "preco": 785.91,
+      "precoDe": 1499,
+      "desconto": 48,
+      "cupom": "PARABABYS",
+      "enviadoEm": "2026-12-14T13:41:27.291Z"
+    },
+    {
+      "id": "69350",
+      "loja": "Amazon",
+      "titulo": "Protetor Solar Infantil NIVEA Sun, FPS 60, 150ml | Muito Resistente à Água, Alta Proteção UVA/UVB, Fórmula Biodegradável 76%",
+      "link": "https://www.amazon.com.br/dp/B07LF7C7YL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Tf5G7g+6L._SL400_.jpg",
+      "preco": 46.09,
+      "precoDe": 87.9,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T13:40:13.163Z"
+    },
+    {
+      "id": "69339",
+      "loja": "Mercado Livre",
+      "titulo": "Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto",
+      "link": "https://meli.la/1U9sn6r",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-O.webp",
+      "preco": 756.17,
+      "precoDe": 1699,
+      "desconto": 53,
+      "cupom": "MELIRO",
+      "enviadoEm": "2026-12-14T13:36:58.084Z"
+    },
+    {
+      "id": "69328",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila Masculina Reforçada Para Notebook 17 Polegadas Preta Escolar Viagem Executiva Impermeável Expansível Até 38 Litros",
+      "link": "https://meli.la/2Qry5F7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-O.webp",
+      "preco": 67.86,
+      "precoDe": 121.18,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T13:35:34.305Z"
+    },
+    {
+      "id": "69323",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume 212 Vip Black Ny Rodeo Edp 100ml Masculino Original",
+      "link": "https://meli.la/1qk4UTW",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_921026-MLB121008232126_112026-O.webp",
+      "preco": 407.66,
+      "precoDe": 719.89,
+      "desconto": 38,
+      "cupom": "MELIRO",
+      "enviadoEm": "2026-12-14T13:34:04.396Z"
+    },
     {
       "id": "69321",
       "loja": "Amazon",
@@ -4731,18 +4827,6 @@
       "enviadoEm": "2026-12-12T12:09:12.433Z"
     },
     {
-      "id": "67767",
-      "loja": "Amazon",
-      "titulo": "Protetor Solar Infantil NIVEA Sun, FPS 60, 150ml | Muito Resistente à Água, Alta Proteção UVA/UVB, Fórmula Biodegradável 76%",
-      "link": "https://www.amazon.com.br/dp/B07LF7C7YL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Tf5G7g+6L._SL400_.jpg",
-      "preco": 49.17,
-      "precoDe": 87.9,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:08:04.988Z"
-    },
-    {
       "id": "67761",
       "loja": "Shopee",
       "titulo": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
@@ -5475,18 +5559,6 @@
       "enviadoEm": "2026-12-11T18:32:22.769Z"
     },
     {
-      "id": "67446",
-      "loja": "Mercado Livre",
-      "titulo": "Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto",
-      "link": "https://meli.la/1U9sn6r",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-O.webp",
-      "preco": 809,
-      "precoDe": 1779.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T18:21:25.923Z"
-    },
-    {
       "id": "67445",
       "loja": "Mercado Livre",
       "titulo": "Tênis Fila Masculino Rise Up Esportivo Treino Original Marinho/prata Liso 40 40 - R$ 169,99",
@@ -5929,78 +6001,6 @@
       "desconto": 30,
       "cupom": "SEUNATAL",
       "enviadoEm": "2026-12-11T17:05:21.257Z"
-    },
-    {
-      "id": "67306",
-      "loja": "Amazon",
-      "titulo": "Panela de Pressão Elétrica Cuisinart 5,7 Litros Multicooker de Alta Pressão 1800W 127V",
-      "link": "https://www.amazon.com.br/dp/B0CRLSRK66?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31yywjPWY6L._SL400_.jpg",
-      "preco": 655.4,
-      "precoDe": 1899,
-      "desconto": 65,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T17:03:28.380Z"
-    },
-    {
-      "id": "67301",
-      "loja": "Mercado Livre",
-      "titulo": "Tech T-shirt Insider Heavy Slim Masculino",
-      "link": "https://meli.la/1wgGUQP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904573-MLB110313123632_052026-O-tech-t-shirt-insider-heavy-slim-masculino.webp",
-      "preco": 83.52000000000001,
-      "precoDe": 249,
-      "desconto": 58,
-      "cupom": "GAMESELLER11",
-      "enviadoEm": "2026-12-11T16:59:35.419Z"
-    },
-    {
-      "id": "67300",
-      "loja": "Amazon",
-      "titulo": "Combo Econômico Infantil com 3 Escovas Dentais, Kess, Multicor | Higiene bucal, versão clia",
-      "link": "https://www.amazon.com.br/dp/B07CSY9YNV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Wi9as7EqL._SL400_.jpg",
-      "preco": 6.38,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T16:56:46.330Z"
-    },
-    {
-      "id": "67296",
-      "loja": "Mercado Livre",
-      "titulo": "Martelete eletropneumático Makita HR2670 - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/2PtNPhC",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_640865-MLA99411818654_112025-O.webp",
-      "preco": 594.4,
-      "precoDe": 1099,
-      "desconto": 32,
-      "cupom": "GAMESELLER11",
-      "enviadoEm": "2026-12-11T16:54:05.818Z"
-    },
-    {
-      "id": "67294",
-      "loja": "Mercado Livre",
-      "titulo": "Bateria Bosch GBA 18V 2,0 Ah - todas as opções de Quantidade de baterias",
-      "link": "https://meli.la/1ejica4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_786240-MLA99561707368_122025-O.webp",
-      "preco": 193,
-      "precoDe": 329.9,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T16:53:36.289Z"
-    },
-    {
-      "id": "67293",
-      "loja": "Mercado Livre",
-      "titulo": "Alicate amperímetro digital fluke 302 plus 400A",
-      "link": "https://meli.la/2eTLfJv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749921-MLA99446585288_112025-O.webp",
-      "preco": 248.33000000000004,
-      "precoDe": 404.55,
-      "desconto": 23,
-      "cupom": "GAMESELLER11",
-      "enviadoEm": "2026-12-11T16:53:03.280Z"
     }
   ]
 }
