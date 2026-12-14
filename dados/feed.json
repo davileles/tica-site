@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-14T11:03:51.907Z",
+  "atualizadoEm": "2026-12-14T11:21:26.394Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69085",
+      "loja": "Mercado Livre",
+      "titulo": "Serra Circular 1400w 65mm 127v Com Disco E Acessorios Wesco",
+      "link": "https://meli.la/1MGyW2C",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_776282-MLA99935485161_112025-O.webp",
+      "preco": 500,
+      "precoDe": 746.94,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T11:11:26.391Z"
+    },
+    {
+      "id": "69077",
+      "loja": "Amazon",
+      "titulo": "Granado Repelente Longa Duração, 110ml",
+      "link": "https://www.amazon.com.br/dp/B07FFC2MGV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31pTScJLl6L._SL400_.jpg",
+      "preco": 36.69,
+      "precoDe": 48.55,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T11:06:24.436Z"
+    },
+    {
+      "id": "69074",
+      "loja": "Amazon",
+      "titulo": "Soquete de impacto métrico padrão de 6 pontos Sunex 465M 3/4 polegadas, 65 mm",
+      "link": "https://www.amazon.com.br/dp/B000SOSFVE?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31bdJbEEtbL._SL400_.jpg",
+      "preco": 128.91,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T11:04:52.139Z"
+    },
     {
       "id": "69058",
       "loja": "Shopee",
@@ -1225,18 +1261,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-13T13:27:40.206Z"
-    },
-    {
-      "id": "68700",
-      "loja": "Amazon",
-      "titulo": "Soquete de impacto métrico padrão de 6 pontos Sunex 465M 3/4 polegadas, 65 mm",
-      "link": "https://www.amazon.com.br/dp/B000SOSFVE?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bdJbEEtbL._SL400_.jpg",
-      "preco": 128.91,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T13:21:19.088Z"
     },
     {
       "id": "68699",
@@ -5977,30 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-11T13:55:40.099Z"
-    },
-    {
-      "id": "67085",
-      "loja": "Amazon",
-      "titulo": "Fraldas Descartáveis Babysec Ultrasec, Tamanho M, 72 Unidades | Proteção e conforto o dia todo – Descartáveis Ultrasec",
-      "link": "https://www.amazon.com.br/dp/B07Z9T391C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MDDM2pBSL._SL400_.jpg",
-      "preco": 47,
-      "precoDe": 101.58,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-11T13:44:29.806Z"
-    },
-    {
-      "id": "67081",
-      "loja": "Mercado Livre",
-      "titulo": "Cooktop 4 Bocas De Indução Even Pro Midea Cor Preto",
-      "link": "https://meli.la/1mhYZuL",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_641064-MLA99395512516_112025-O.webp",
-      "preco": 881.64,
-      "precoDe": 1899,
-      "desconto": 48,
-      "cupom": "TECHMELIHJ",
-      "enviadoEm": "2026-12-11T13:43:45.834Z"
     }
   ]
 }
