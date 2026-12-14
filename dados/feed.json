@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-14T22:33:52.332Z",
+  "atualizadoEm": "2026-12-14T22:49:38.251Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69813",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Camisetas Canelada Americana Masculina Ribana Premium",
+      "link": "https://meli.la/1zp7rsU",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685472-MLB108815895721_032026-O.webp",
+      "preco": 78.9,
+      "precoDe": 131.5,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-14T22:39:38.246Z"
+    },
     {
       "id": "69809",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-12T12:07:33.559Z"
-    },
-    {
-      "id": "67756",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Flyer Runner Mesh Feminino Puma - R$ 167,99",
-      "link": "https://meli.la/34nuTmK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_939850-MLB85938483009_062025-P.webp",
-      "preco": 151.19,
-      "precoDe": 299.99,
-      "desconto": 44,
-      "cupom": "MODANOMELI",
-      "enviadoEm": "2026-12-12T12:06:15.819Z"
     }
   ]
 }
