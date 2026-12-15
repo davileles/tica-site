@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-15T12:07:08.055Z",
+  "atualizadoEm": "2026-12-15T12:23:13.049Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "69966",
+      "loja": "Mercado Livre",
+      "titulo": "Bicicleta Ergometrica Bike Spinning Academia Fitness Ginastica Roda Inercia 8kg Its Profissional Aparelho Cardio Treino Em Casa Vertical Residencial",
+      "link": "https://meli.la/1DudBof",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929072-MLB120611116594_112026-O.webp",
+      "preco": 454.37,
+      "precoDe": 1200,
+      "desconto": 55,
+      "cupom": "5RMELI",
+      "enviadoEm": "2026-12-15T12:21:13.075Z"
+    },
+    {
+      "id": "69965",
+      "loja": "Mercado Livre",
+      "titulo": "Smartphone iPhone 17 Pro Max 2TB Cor Azul-profundo - RAM 12 GB e memória interna 2 TB",
+      "link": "https://meli.la/21ffQxS",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_617500-MLA94699392298_102025-O.webp",
+      "preco": 11399.05,
+      "precoDe": 18499,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T12:19:54.729Z"
+    },
+    {
+      "id": "69962",
+      "loja": "Mercado Livre",
+      "titulo": "Sapateira Organizador De Calçados Com 9 Prateleiras Tnt Preto",
+      "link": "https://meli.la/1Ksrq6i",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_730250-MLA120797211503_112026-O.webp",
+      "preco": 15.29,
+      "precoDe": 78.99,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T12:14:45.805Z"
+    },
     {
       "id": "69943",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-12T12:54:36.251Z"
-    },
-    {
-      "id": "67860",
-      "loja": "Amazon",
-      "titulo": "WAP Panela de Pressão Touch WPPE6 6L, 20 Receitas, Timer 24h 220V | Design moderno e prático com o Painel Digital Touch e o revestimento em inox.",
-      "link": "https://www.amazon.com.br/dp/B0FWKSR3Q7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417-YT4PYML._SL400_.jpg",
-      "preco": 539.91,
-      "precoDe": 674.49,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:53:58.995Z"
-    },
-    {
-      "id": "67859",
-      "loja": "Mercado Livre",
-      "titulo": "Bolsa Casual Fundamental Medium Sports Puma - R$ 170,99",
-      "link": "https://meli.la/1xeDgL2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_738746-MLA95844530657_102025-P.webp",
-      "preco": 153.89000000000001,
-      "precoDe": 349.99,
-      "desconto": 51,
-      "cupom": "MODANOMELI",
-      "enviadoEm": "2026-12-12T12:52:38.818Z"
-    },
-    {
-      "id": "67858",
-      "loja": "Mercado Livre",
-      "titulo": "Electrolux Jogo de Panelas em Inox com 5 Peças Design com Fundo Triplo - R$ 384,65",
-      "link": "https://meli.la/1XfaWDP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_984707-MLA108586095125_032026-P.webp",
-      "preco": 384.65,
-      "precoDe": 799.9,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T12:51:15.761Z"
     }
   ]
 }
