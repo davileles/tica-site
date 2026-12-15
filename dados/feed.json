@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-15T15:22:13.874Z",
+  "atualizadoEm": "2026-12-15T15:38:23.835Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70333",
+      "loja": "Amazon",
+      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
+      "preco": 67.91000000000001,
+      "precoDe": 134.9,
+      "desconto": 41,
+      "cupom": "15% DE DESCONTO NO CARRINHO",
+      "enviadoEm": "2026-12-15T15:28:23.832Z"
+    },
+    {
+      "id": "70319",
+      "loja": "Shopee",
+      "titulo": "Creme para Pentear Multifuncional Hidra Multy Kids Salon Line 300ml",
+      "link": "https://s.shopee.com.br/60TxfTQMm9",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258u-msbwuxmc5dl2c9_tn",
+      "preco": 12.83,
+      "precoDe": 14.75,
+      "desconto": 13,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:23:06.123Z"
+    },
+    {
+      "id": "70323",
+      "loja": "Amazon",
+      "titulo": "Controle sem fio PlayStation DualSense™ – Midnight Black",
+      "link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21Yld9DgTlL._SL400_.jpg",
+      "preco": 359.11,
+      "precoDe": 499.9,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:22:33.075Z"
+    },
     {
       "id": "70318",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 56,
       "cupom": "MODA1212",
       "enviadoEm": "2026-12-12T14:58:30.998Z"
-    },
-    {
-      "id": "68073",
-      "loja": "Amazon",
-      "titulo": "Conjunto de Chaves de Fenda Wera Kraftform Micro 25 Peças para Eletrônica - Kit Profissional Precisão 5134000001",
-      "link": "https://www.amazon.com.br/dp/B07X7JSBHG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/414exFTzfIL._SL400_.jpg",
-      "preco": 439.14,
-      "precoDe": 910.79,
-      "desconto": 20,
-      "cupom": "CASANATAL40",
-      "enviadoEm": "2026-12-12T14:57:01.932Z"
-    },
-    {
-      "id": "68071",
-      "loja": "Amazon",
-      "titulo": "Apple iPhone 15 (128 GB) — Azul",
-      "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31TfLUEdUPL._SL400_.jpg",
-      "preco": 3498.99,
-      "precoDe": 5999,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T14:55:07.733Z"
-    },
-    {
-      "id": "68070",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Kappa Galaxy Masculino Feminino Academia Caminhada - R$ 87,99",
-      "link": "https://meli.la/1Uph9tX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_639773-MLB118845731453_102026-P.webp",
-      "preco": 74.78999999999999,
-      "precoDe": 169.99,
-      "desconto": 48,
-      "cupom": "MODA1212",
-      "enviadoEm": "2026-12-12T14:52:18.550Z"
     }
   ]
 }
