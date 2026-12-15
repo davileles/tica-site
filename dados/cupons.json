@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T11:37:09.795Z",
+  "atualizadoEm": "2026-12-15T12:07:09.780Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 14/12/2026: citado no post e confirmado na pagina do produto B0GXX88438",
       "validadeAte": "2026-12-15T19:20:10.708Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "OFERTASAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 15/12/2026: citado no post e confirmado na pagina do produto B00006JSPX (so no app)",
+      "validadeAte": "2026-12-16T11:51:13.318Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -327,7 +339,7 @@
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
     },
     {
-      "codigo": "MELIRO",
+      "codigo": "MELI8R",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
@@ -335,7 +347,7 @@
       "maximo": null,
       "limite": null,
       "observacao": null,
-      "validadeAte": "2026-12-15T12:00:01.000Z",
+      "validadeAte": "2026-12-16T12:00:03.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1887,6 +1899,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "5RMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-16T12:00:03.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2031,15 +2055,27 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "0HMELI",
+      "codigo": "VEMAGORA",
       "loja": "Mercado Livre",
       "tipo": "pct",
-      "valor": 10,
-      "minimo": 99,
+      "valor": 8,
+      "minimo": 199,
       "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-15T12:00:01.000Z",
+      "limite": 100,
+      "observacao": "Cupons em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-16T12:00:11.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VALEPROMOS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 8,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Cupons em produtos selecionados no Mercado Livre",
+      "validadeAte": "2026-12-16T12:00:11.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
