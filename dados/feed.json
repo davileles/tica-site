@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-15T12:52:13.048Z",
+  "atualizadoEm": "2026-12-15T13:18:15.873Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70089",
+      "loja": "Shopee",
+      "titulo": "Smart TV 65 4K Samsung UN65M75HAGXZD MiniLED Vision AI Cloud Gaming",
+      "link": "https://s.shopee.com.br/3g62k3HQke",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258d-mwjydudatwjm1f_tn",
+      "preco": 1789.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:08:15.868Z"
+    },
+    {
+      "id": "70081",
+      "loja": "Amazon",
+      "titulo": "Babysec Fralda Ultrasec Galinha Pintadinha Azul M 38 Unidades | Proteção e conforto o dia todo – Galinha Pintadinha Azul",
+      "link": "https://www.amazon.com.br/dp/B07C3JSRDX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41YtG7duzeL._SL400_.jpg",
+      "preco": 33,
+      "precoDe": 52.65,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:06:06.458Z"
+    },
+    {
+      "id": "70075",
+      "loja": "Amazon",
+      "titulo": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Total, Refratário para Forno e Freezer",
+      "link": "https://www.amazon.com.br/dp/B0GSH6DCCJ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51zEM84sDkL._SL400_.jpg",
+      "preco": 83.5,
+      "precoDe": 106.79,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:05:20.855Z"
+    },
+    {
+      "id": "70070",
+      "loja": "Amazon",
+      "titulo": "Gillette Mach3 Sensitive Carga para Aparelho de Barbear com Aloe 8 Unidades",
+      "link": "https://www.amazon.com.br/dp/B07F3CJZJW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51usjrBidcL._SL400_.jpg",
+      "preco": 39.99,
+      "precoDe": 69.99,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:04:05.860Z"
+    },
     {
       "id": "70028",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-12-12T13:30:56.364Z"
-    },
-    {
-      "id": "67918",
-      "loja": "Mercado Livre",
-      "titulo": "Amaciante Downy Concentrado Lirios Do Campo 3L Rende 12L - R$ 41,95",
-      "link": "https://meli.la/2E1m4tv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_693483-MLA99936176689_112025-P.webp",
-      "preco": 41.95,
-      "precoDe": 64.55,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T13:29:14.105Z"
-    },
-    {
-      "id": "67914",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Fila Sprint Masculino Academia Caminhada Treino Leve Cinza 40 Br - R$ 172,01",
-      "link": "https://meli.la/2Wyo6ni",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_752276-MLB116832162462_092026-P.webp",
-      "preco": 154.81,
-      "precoDe": 289.99,
-      "desconto": 41,
-      "cupom": "MODANOMELI",
-      "enviadoEm": "2026-12-12T13:27:51.557Z"
-    },
-    {
-      "id": "67913",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Leg Flare Zero Transparência Grossa Academia - R$ 33,90",
-      "link": "https://meli.la/2hVnG8v",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-P.webp",
-      "preco": 25.419999999999998,
-      "precoDe": 59.9,
-      "desconto": 43,
-      "cupom": "SUPERDESCONTO",
-      "enviadoEm": "2026-12-12T13:26:33.735Z"
-    },
-    {
-      "id": "67906",
-      "loja": "Shopee",
-      "titulo": "Smart TV 50\" Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
-      "link": "https://s.shopee.com.br/3B9hMi2kIq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mqm84sdbqps037_tn",
-      "preco": 1673.9,
-      "precoDe": 2780.14,
-      "desconto": 29,
-      "cupom": "NASH0COMPENSAF",
-      "enviadoEm": "2026-12-12T13:25:11.187Z"
     }
   ]
 }
