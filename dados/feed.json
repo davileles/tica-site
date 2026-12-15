@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-15T22:22:14.967Z",
+  "atualizadoEm": "2026-12-15T22:41:01.775Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70619",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila Esportiva Defender adidas",
+      "link": "https://meli.la/1GcPpGr",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_787504-MLB110805706567_042026-O.webp",
+      "preco": 125.99000000000001,
+      "precoDe": 349.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T22:31:01.771Z"
+    },
+    {
+      "id": "70616",
+      "loja": "Amazon",
+      "titulo": "Cachaça Sagatiba Pura 700 Ml",
+      "link": "https://www.amazon.com.br/dp/B07XS8H5SY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31UzMMVTWnL._SL400_.jpg",
+      "preco": 23.99,
+      "precoDe": 28.99,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T22:24:48.967Z"
+    },
     {
       "id": "70613",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 32,
       "cupom": "F1MD012124FF",
       "enviadoEm": "2026-12-12T21:33:53.182Z"
-    },
-    {
-      "id": "68446",
-      "loja": "Shopee",
-      "titulo": "Mini Geladeira de Brinquedo + 2 Cápsulas Minis | Colecionável Infantil",
-      "link": "https://s.shopee.com.br/7VIh564a4h",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mu55dtrccsn46e_tn",
-      "preco": 69,
-      "precoDe": 149.06,
-      "desconto": 47,
-      "cupom": "F1MD012124FF",
-      "enviadoEm": "2026-12-12T21:32:30.224Z"
-    },
-    {
-      "id": "68443",
-      "loja": "Mercado Livre",
-      "titulo": "Supercoffee 3.0 Em Pó Creme De Avelã Caffeine Army",
-      "link": "https://meli.la/2NbWBTs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_789045-MLA118415503260_102026-O.webp",
-      "preco": 150,
-      "precoDe": 216.9,
-      "desconto": 17,
-      "cupom": "BTMELI",
-      "enviadoEm": "2026-12-12T21:31:04.165Z"
     }
   ]
 }
