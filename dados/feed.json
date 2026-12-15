@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-15T20:52:14.965Z",
+  "atualizadoEm": "2026-12-15T21:13:21.748Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70573",
+      "loja": "Amazon",
+      "titulo": "Heineken Cerveja Lager, Sem Alcool Lata 269ml, Pack 8 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0CMXYD9JQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Ghuy+TbKL._SL400_.jpg",
+      "preco": 31.12,
+      "precoDe": 33.52,
+      "desconto": 7,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:03:21.744Z"
+    },
+    {
+      "id": "70572",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira E Furadeira 3/8 10mm Com Kit Ws2550k Wesco Cor Azul Frequência 60",
+      "link": "https://meli.la/1VqYzns",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_917743-MLA99573495586_122025-O.webp",
+      "preco": 194,
+      "precoDe": 299,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:02:42.745Z"
+    },
+    {
+      "id": "70569",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/4VfAG8ucp7",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m31syvxotyp390_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:01:15.421Z"
+    },
     {
       "id": "70568",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 11,
       "cupom": null,
       "enviadoEm": "2026-12-12T20:40:02.844Z"
-    },
-    {
-      "id": "68399",
-      "loja": "Mercado Livre",
-      "titulo": "Camisa Palmeiras 2026/27 Masculina Jogo Torcedor - R$ 105,76",
-      "link": "https://meli.la/1Ph8TBK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_760440-MLB121121335177_112026-P.webp",
-      "preco": 90.76,
-      "precoDe": 249.9,
-      "desconto": 58,
-      "cupom": "MODAMELI15",
-      "enviadoEm": "2026-12-12T20:36:12.565Z"
-    },
-    {
-      "id": "68397",
-      "loja": "Shopee",
-      "titulo": "Máquina De Lavar Electrolux 9kg Branco Efficient Care LED09- 127V",
-      "link": "https://s.shopee.com.br/2qWrSWyzxf",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6w-m7b8g1bvzoxcb8_tn",
-      "preco": 1268.48,
-      "precoDe": 1710.6,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T20:34:51.616Z"
-    },
-    {
-      "id": "68396",
-      "loja": "Shopee",
-      "titulo": "Saco de Lixo Aroma Lavanda e Citronela 10, 15, 30, 50 e 100 Litros - Qualysack",
-      "link": "https://s.shopee.com.br/2BHAfGxsNO",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh1z7v5992x3ed_tn",
-      "preco": 9.68,
-      "precoDe": 16.98,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T20:33:29.778Z"
     }
   ]
 }
