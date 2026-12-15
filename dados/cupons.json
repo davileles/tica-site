@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T16:38:27.441Z",
+  "atualizadoEm": "2026-12-15T16:52:15.576Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -984,6 +984,18 @@
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-16T16:35:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CUPOMCAMPEAO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-16T16:50:19.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2007,30 +2019,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "3WMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 60,
-      "observacao": null,
-      "validadeAte": "2026-12-16T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "XEMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 249,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-16T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2056,18 +2044,6 @@
     },
     {
       "codigo": "VEMAGORA",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 8,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 100,
-      "observacao": "Cupons em produtos selecionados no Mercado Livre",
-      "validadeAte": "2026-12-16T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "VALEPROMOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 8,
