@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-15T15:38:23.835Z",
+  "atualizadoEm": "2026-12-15T15:52:13.875Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70348",
+      "loja": "Amazon",
+      "titulo": "Fones Bluetooth 5.3 com 42H de Bateria, Graves Profundos e IPX5 Preto | Até 42H de Reprodução, Bluetooth 5.3, Graves Profundos e Proteção IPX5, Design Esportivo Compatível com iOS ",
+      "link": "https://www.amazon.com.br/dp/B0DQP41H2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EYdn4m72L._SL400_.jpg",
+      "preco": 44.2,
+      "precoDe": 69,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:50:11.440Z"
+    },
+    {
+      "id": "70345",
+      "loja": "Mercado Livre",
+      "titulo": "Forno Elétrico Black+Decker 9 Litros Preto - todas as opções de cor e voltagem",
+      "link": "https://meli.la/2Q1a6Pe",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_756394-MLA99447654260_112025-O.webp",
+      "preco": 180.20000000000002,
+      "precoDe": 299,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:45:43.131Z"
+    },
+    {
+      "id": "70343",
+      "loja": "Shopee",
+      "titulo": "Depilador Elétrico Feminino Recarregável, Navalha Dupla - Removedor de Pelos",
+      "link": "https://s.shopee.com.br/60Txh7p9yg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi5pey1oeyv6e1_tn",
+      "preco": 24.69,
+      "precoDe": 117.57,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:44:10.795Z"
+    },
+    {
+      "id": "70339",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Honey 375mL",
+      "link": "https://www.amazon.com.br/dp/B09MJFYXCK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31KcV3upjSL._SL400_.jpg",
+      "preco": 51.79,
+      "precoDe": 69.9,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:38:48.377Z"
+    },
     {
       "id": "70333",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-12T15:11:41.619Z"
-    },
-    {
-      "id": "68089",
-      "loja": "Shopee",
-      "titulo": "Coleira de Cachorro Peitoral Trela Para Cães Cão Cachorros e Gatos Pet Colete Com Guia Malha de Náilon",
-      "link": "https://s.shopee.com.br/7VIgeXVvLY",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g4-mfbjm2tucjka7d_tn",
-      "preco": 21.9,
-      "precoDe": 49.77,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T15:09:48.795Z"
-    },
-    {
-      "id": "68091",
-      "loja": "Shopee",
-      "titulo": "Cerveja Premium 5L Barril Heineken",
-      "link": "https://s.shopee.com.br/8VBCDt1bVD",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821fn-mh6nhxobu1vzc7_tn",
-      "preco": 80,
-      "precoDe": 166.67,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T15:08:32.329Z"
-    },
-    {
-      "id": "68075",
-      "loja": "Amazon",
-      "titulo": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-      "link": "https://www.amazon.com.br/dp/B0FLKL7DHZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hCiUoSTML._SL400_.jpg",
-      "preco": 596.5,
-      "precoDe": 899,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T14:59:52.203Z"
-    },
-    {
-      "id": "68074",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão - R$ 78,90",
-      "link": "https://meli.la/1EcuMiV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_764527-MLB72535399961_102023-P.webp",
-      "preco": 67.06,
-      "precoDe": 179.22,
-      "desconto": 56,
-      "cupom": "MODA1212",
-      "enviadoEm": "2026-12-12T14:58:30.998Z"
     }
   ]
 }
