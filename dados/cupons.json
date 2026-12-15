@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T12:23:14.776Z",
+  "atualizadoEm": "2026-12-15T13:18:17.504Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1011,6 +1011,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "ECONOMIANACOMPRA30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "5 cupons com descontos percentuais e limite de desconto de R$500 cada",
+      "validadeAte": "2026-12-16T13:05:43.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "OFERTACOMDESCONTO30",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "5 cupons com descontos percentuais e limite de desconto de R$500 cada",
+      "validadeAte": "2026-12-16T13:05:43.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "PEGUEISEU",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1755,6 +1779,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "CUPOMESPECIAL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "5 cupons com descontos percentuais e limite de desconto de R$500 cada",
+      "validadeAte": "2026-12-16T13:05:43.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1980,6 +2016,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-06-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VALEAGORA18",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 18,
+      "minimo": null,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "5 cupons com descontos percentuais e limite de desconto de R$500 cada",
+      "validadeAte": "2026-12-16T13:05:43.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2676,6 +2724,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-15T19:01:11.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "N4T4LM41SF3L1Z",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-16T13:00:31.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
