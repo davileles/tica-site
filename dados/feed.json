@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-15T21:52:14.966Z",
+  "atualizadoEm": "2026-12-15T22:06:34.036Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70607",
+      "loja": "Amazon",
+      "titulo": "Fórmula Infantil Aptamil Sensitive Active 800g - Kit 4 latas",
+      "link": "https://www.amazon.com.br/dp/B0DVDB8V5Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/415xsRWatIL._SL400_.jpg",
+      "preco": 479.94,
+      "precoDe": 549.79,
+      "desconto": 13,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:56:34.033Z"
+    },
+    {
+      "id": "70606",
+      "loja": "Amazon",
+      "titulo": "Colidis 10ml Lactobacillus Reuteri",
+      "link": "https://www.amazon.com.br/dp/B09H3DQ213?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51rK4zJF-+L._SL400_.jpg",
+      "preco": 124.35000000000001,
+      "precoDe": 153,
+      "desconto": 14,
+      "cupom": "BR5OFF",
+      "enviadoEm": "2026-12-15T21:55:43.477Z"
+    },
+    {
+      "id": "70605",
+      "loja": "Amazon",
+      "titulo": "Lactante 30 Cápsulas | Suplemento Alimentar com Vitaminas e Minerais para Mães na Fase de Amamentação",
+      "link": "https://www.amazon.com.br/dp/B06X1G66RZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41tb0YjUULL._SL400_.jpg",
+      "preco": 32.2,
+      "precoDe": 49.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:55:04.345Z"
+    },
+    {
+      "id": "70602",
+      "loja": "Amazon",
+      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
+      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31PoOjtIpvL._SL400_.jpg",
+      "preco": 284.22,
+      "precoDe": 549.9,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T21:52:49.859Z"
+    },
     {
       "id": "70601",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 58,
       "cupom": null,
       "enviadoEm": "2026-12-12T21:28:39.746Z"
-    },
-    {
-      "id": "68438",
-      "loja": "Mercado Livre",
-      "titulo": "Aparelho De Jantar 30 Peças July Biona Donna 24",
-      "link": "https://meli.la/1vTqn3L",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_757500-MLA95837334773_102025-O.webp",
-      "preco": 200.72,
-      "precoDe": 463.23,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T21:26:05.497Z"
-    },
-    {
-      "id": "68437",
-      "loja": "Shopee",
-      "titulo": "Vestido Longo Branco Ano Novo Gola Alta Cintura Marcada PMG",
-      "link": "https://s.shopee.com.br/5qAT5WAaIC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvapgxn3eigz69_tn",
-      "preco": 69,
-      "precoDe": 161.22,
-      "desconto": 51,
-      "cupom": "F1MD012124FF",
-      "enviadoEm": "2026-12-12T21:24:28.794Z"
-    },
-    {
-      "id": "68430",
-      "loja": "Shopee",
-      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
-      "link": "https://s.shopee.com.br/7VIh3vKSRb",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397_tn",
-      "preco": 39.8,
-      "precoDe": 147.41,
-      "desconto": 73,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T21:17:46.535Z"
-    },
-    {
-      "id": "68433",
-      "loja": "Shopee",
-      "titulo": "Vestido Verão Infantil Milon tamanhos 1 ao 3 2001724",
-      "link": "https://s.shopee.com.br/7KzGrhJYMx",
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lh-mvzeqtekxxj4c8_tn",
-      "preco": 119,
-      "precoDe": 161.25,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T21:16:27.280Z"
     }
   ]
 }
