@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T12:14:39.715Z",
+  "atualizadoEm": "2026-12-15T12:23:14.776Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -337,6 +337,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-17T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "MELI8R",
@@ -2051,7 +2063,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": "Cupons em produtos selecionados no Mercado Livre",
-      "validadeAte": "2026-12-16T12:00:11.000Z",
+      "validadeAte": "2026-12-16T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2063,7 +2075,7 @@
       "maximo": null,
       "limite": 100,
       "observacao": "Cupons em produtos selecionados no Mercado Livre",
-      "validadeAte": "2026-12-16T12:00:11.000Z",
+      "validadeAte": "2026-12-16T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
