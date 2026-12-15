@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-15T14:50:57.670Z",
+  "atualizadoEm": "2026-12-15T14:52:13.873Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70292",
+      "loja": "Mercado Livre",
+      "titulo": "Catraca Elétrica Hanabi 3/8  Sem Fio Profissional 2 Baterias",
+      "link": "https://meli.la/2KpdLuR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_839797-MLB118614169018_102026-O.webp",
+      "preco": 199.49,
+      "precoDe": 399.99,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T14:51:38.076Z"
+    },
     {
       "id": "70282",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-12T14:23:13.182Z"
-    },
-    {
-      "id": "68016",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Camisetas Masculina Dry Alpha Lobo Geométrico - R$ 70,21",
-      "link": "https://meli.la/2ptFq4g",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_619645-MLB103998556775_012026-P.webp",
-      "preco": 59.67999999999999,
-      "precoDe": 149.7,
-      "desconto": 53,
-      "cupom": "MODA1212",
-      "enviadoEm": "2026-12-12T14:22:03.208Z"
     }
   ]
 }
