@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-15T13:52:13.872Z",
+  "atualizadoEm": "2026-12-15T14:04:18.079Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70232",
+      "loja": "Amazon",
+      "titulo": "Gin Beefeater London Dry - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B0090CSENE?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31-tNwQgy8L._SL400_.jpg",
+      "preco": 71.65,
+      "precoDe": 119.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:54:18.076Z"
+    },
+    {
+      "id": "70230",
+      "loja": "Shopee",
+      "titulo": "Cama Pet Sherpa Redonda Antiestresse Caminha Super Macia Inverno Luxo Tamanhos P , M e G",
+      "link": "https://s.shopee.com.br/40itBnYerg",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mo02ljo808ox01_tn",
+      "preco": 27.9,
+      "precoDe": 39.86,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T13:53:09.234Z"
+    },
     {
       "id": "70229",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-12T13:46:12.825Z"
-    },
-    {
-      "id": "67949",
-      "loja": "Amazon",
-      "titulo": "Marvel's Spider-Man: Miles Morales Edição Padrão - PlayStation 5",
-      "link": "https://www.amazon.com.br/dp/B08QV3XK76?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41gUFzAJYSL._SL400_.jpg",
-      "preco": 90.12,
-      "precoDe": 279.9,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T13:44:36.236Z"
-    },
-    {
-      "id": "67947",
-      "loja": "Mercado Livre",
-      "titulo": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml - R$ 663,14",
-      "link": "https://meli.la/11mbtXr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685506-MLA99749900880_122025-P.webp",
-      "preco": 663.14,
-      "precoDe": 1129,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T13:41:49.575Z"
     }
   ]
 }
