@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-15T15:52:13.875Z",
+  "atualizadoEm": "2026-12-15T16:02:21.983Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70351",
+      "loja": "Amazon",
+      "titulo": "Lâmpada Inteligente Alta Potência 20W Elgin Color RGB Wifi Compatível com Alexa e Google Home",
+      "link": "https://www.amazon.com.br/dp/B0B59X7JQB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ysRHW885L._SL400_.jpg",
+      "preco": 38.68,
+      "precoDe": 45.06,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T15:52:21.979Z"
+    },
     {
       "id": "70348",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-12T15:12:10.782Z"
-    },
-    {
-      "id": "68095",
-      "loja": "Amazon",
-      "titulo": "Vinho Rosé Chileno Santa Rita Heroes Rosé 750 Ml",
-      "link": "https://www.amazon.com.br/dp/B0GK2DBZW7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31vk8aUNeGL._SL400_.jpg",
-      "preco": 27.99,
-      "precoDe": 39.99,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T15:11:41.619Z"
     }
   ]
 }
