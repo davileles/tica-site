@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-15T16:22:13.874Z",
+  "atualizadoEm": "2026-12-15T16:38:25.075Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "70380",
+      "loja": "Amazon",
+      "titulo": "Camiseta Hering Feminina Gola Alta Em Ribana Canelada, Marrom, Tamanho G",
+      "link": "https://www.amazon.com.br/dp/B0H7FDLDCD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LKMQF-60L._SL400_.jpg",
+      "preco": 39.92,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "MODAPRIMEFEM",
+      "enviadoEm": "2026-12-15T16:28:24.274Z"
+    },
+    {
+      "id": "70379",
+      "loja": "Shopee",
+      "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
+      "link": "https://s.shopee.com.br/2qWvyDKlEF",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9_tn",
+      "preco": 78.9,
+      "precoDe": 161.02,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-15T16:26:33.395Z"
+    },
     {
       "id": "70376",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 31,
       "cupom": null,
       "enviadoEm": "2026-12-12T15:55:12.379Z"
-    },
-    {
-      "id": "68151",
-      "loja": "Shopee",
-      "titulo": "GL&DD Depilador Eletrico Feminino Recarregável Removedor De Pelos Navalha Dupla- Envio rápido",
-      "link": "https://s.shopee.com.br/qlmlWBJ5w",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mt96n3tald6rd5_tn",
-      "preco": 29.99,
-      "precoDe": 99.97,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T15:52:32.758Z"
-    },
-    {
-      "id": "68143",
-      "loja": "Mercado Livre",
-      "titulo": "iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado - R$ 5.509",
-      "link": "https://meli.la/1s5TxKW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.webp",
-      "preco": 5509,
-      "precoDe": 10499,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-12T15:46:58.645Z"
     }
   ]
 }
