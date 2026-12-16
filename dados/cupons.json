@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T13:11:10.974Z",
+  "atualizadoEm": "2026-12-16T15:19:27.926Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -910,7 +910,7 @@
       "minimo": 0,
       "maximo": null,
       "limite": 500,
-      "observacao": "Válido para produtos selecionados conforme lista fornecida",
+      "observacao": "Indisponível para a conta TSP segundo o ML: INVALID_3: O cupom não está disponível.",
       "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -1827,6 +1827,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BSJMEL1",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-17T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SUPERMERCADO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-18T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1899,6 +1923,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "NBKP10",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-17T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1918,7 +1954,7 @@
       "minimo": 129,
       "maximo": null,
       "limite": 50,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-19T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
@@ -2533,6 +2569,18 @@
       "observacao": null,
       "validadeAte": "2028-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
+    },
+    {
+      "codigo": "BR1ND3F3L1Z",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 60,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-17T15:00:21.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
 }
