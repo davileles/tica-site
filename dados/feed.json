@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-16T17:49:26.344Z",
+  "atualizadoEm": "2026-12-16T18:19:26.345Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71165",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário",
+      "link": "https://meli.la/28e38EQ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_682397-MLU75559572232_042024-O.webp",
+      "preco": 154.71,
+      "precoDe": 229.9,
+      "desconto": 25,
+      "cupom": "MELIVO",
+      "enviadoEm": "2026-12-16T18:18:36.343Z"
+    },
+    {
+      "id": "71164",
+      "loja": "Amazon",
+      "titulo": "Fritadeira Air Fryer Britânia 9,5L Painel Digital 1800W BAF95A 220V",
+      "link": "https://www.amazon.com.br/dp/B0HB62P7CR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Uoc3NYm5L._SL400_.jpg",
+      "preco": 339,
+      "precoDe": 395.69,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T18:17:21.628Z"
+    },
+    {
+      "id": "71163",
+      "loja": "Mercado Livre",
+      "titulo": "Panela de Pressão Elétrica Midea Nutripro - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/2gDtfMZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_850138-MLA99979797595_112025-O.webp",
+      "preco": 359.91,
+      "precoDe": 599,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T18:16:08.938Z"
+    },
+    {
+      "id": "71155",
+      "loja": "Mercado Livre",
+      "titulo": "Buba, Tapete Para Banho Safari",
+      "link": "https://meli.la/1b6ZrTV",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_802095-MLA99351157364_112025-O.webp",
+      "preco": 35.81,
+      "precoDe": 76.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T18:12:39.686Z"
+    },
+    {
+      "id": "71153",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Feminino Club Ii Puma Preto Liso 38 Br - R$ 183,59",
+      "link": "https://meli.la/27jSvfc",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_759613-MLB121074785636_122026-P.webp",
+      "preco": 183.59,
+      "precoDe": 449.99,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T18:11:40.291Z"
+    },
+    {
+      "id": "71147",
+      "loja": "Amazon",
+      "titulo": "Galápagos, Everdell, Jogo de Tabuleiro para 1 a 4 Jogadores | A Partir de 14 Anos, Partidas de 40 a 80 Minutos, Jogo de Gestão de Recursos Imersivo, Ideal para Família e Galera",
+      "link": "https://www.amazon.com.br/dp/B094BJYTZL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/415dloN3D4L._SL400_.jpg",
+      "preco": 359.99,
+      "precoDe": 499.99,
+      "desconto": 10,
+      "cupom": "COLLECT20",
+      "enviadoEm": "2026-12-16T18:06:38.143Z"
+    },
+    {
+      "id": "71145",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+      "link": "https://s.shopee.com.br/6q34ObbxvT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
+      "preco": 74.9,
+      "precoDe": 110.15,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T18:03:06.323Z"
+    },
+    {
+      "id": "71140",
+      "loja": "Amazon",
+      "titulo": "Pack Ketchup Hellmann's Squeeze 2 Unidades 380g",
+      "link": "https://www.amazon.com.br/dp/B0DFZWQ2JM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51daOYrTYXL._SL400_.jpg",
+      "preco": 8.75,
+      "precoDe": 20.25,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T17:57:28.196Z"
+    },
+    {
+      "id": "71133",
+      "loja": "Mercado Livre",
+      "titulo": "Espelho Orgânico 70cm Decoração Lapidado Design Moderno Luxo",
+      "link": "https://meli.la/2EdJDzn",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_647206-MLB94350924297_102025-O.webp",
+      "preco": 59.99,
+      "precoDe": 139.99,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T17:50:27.087Z"
+    },
     {
       "id": "71132",
       "loja": "Mercado Livre",
@@ -3267,18 +3375,6 @@
       "enviadoEm": "2026-12-15T11:21:50.450Z"
     },
     {
-      "id": "69890",
-      "loja": "Shopee",
-      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
-      "link": "https://s.shopee.com.br/6q34ObbxvT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
-      "preco": 74.9,
-      "precoDe": 110.15,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T11:21:21.775Z"
-    },
-    {
       "id": "69886",
       "loja": "Amazon",
       "titulo": "Protex Baby Delicate Care Sabonete Líquido Infantil, 200ml | Delicadeza infantil tamanho prático",
@@ -5905,102 +6001,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-12-13T17:06:29.222Z"
-    },
-    {
-      "id": "68832",
-      "loja": "Shopee",
-      "titulo": "Serra Mármore STANLEY SPT115W 115mm 1200W Com 5 Discos 110V",
-      "link": "https://s.shopee.com.br/3g5znilsYr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mq248tdisveq24_tn",
-      "preco": 395,
-      "precoDe": 434.07,
-      "desconto": 9,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T17:04:55.703Z"
-    },
-    {
-      "id": "68819",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Whiskey McLaren F1 Racing Edition 700mL 86 Proof",
-      "link": "https://www.amazon.com.br/dp/B0F2MMLDYK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31on6aFPMcL._SL400_.jpg",
-      "preco": 122.55,
-      "precoDe": 149.9,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T17:04:18.107Z"
-    },
-    {
-      "id": "68834",
-      "loja": "Amazon",
-      "titulo": "Stanley Copo Quencher Frost 887ml",
-      "link": "https://www.amazon.com.br/dp/B0DY2NSYX6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31DOs6Hg3aL._SL400_.jpg",
-      "preco": 135.94,
-      "precoDe": 319,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T17:02:19.146Z"
-    },
-    {
-      "id": "68836",
-      "loja": "Shopee",
-      "titulo": "Kit Sobrancelha Henna makiaj+Palito+Navalha+Paquímetro+Tesoura+Pincel+Dappen+ 2 Lápis Dermatográfico",
-      "link": "https://s.shopee.com.br/BW7dgXVQA",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbqumjd4g5ehb9_tn",
-      "preco": 35.91,
-      "precoDe": 39.9,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T16:57:53.840Z"
-    },
-    {
-      "id": "68835",
-      "loja": "Amazon",
-      "titulo": "Café em Cápsula NESCAFÉ DOLCE GUSTO Mochaccino Canela 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B08KSVQ62G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Wc6rlOaKL._SL400_.jpg",
-      "preco": 15.9,
-      "precoDe": 21.99,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T16:56:06.385Z"
-    },
-    {
-      "id": "68830",
-      "loja": "Mercado Livre",
-      "titulo": "Prohibido Pré Treino 360g - Sabor: Strawberry Margarita (morango) - A Combinação Perfeita De 8 Ingredientes Que Proporcionam Energia Do Início Ao Fim Do Seu Treino - R$ 78,99",
-      "link": "https://meli.la/2nZKs7V",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993254-MLA115688090969_082026-P.webp",
-      "preco": 78.99,
-      "precoDe": 125.99,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T16:40:55.645Z"
-    },
-    {
-      "id": "68828",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
-      "link": "https://s.shopee.com.br/3g5zmfuXM8",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23_tn",
-      "preco": 39.99,
-      "precoDe": 99.98,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T16:36:55.307Z"
-    },
-    {
-      "id": "68827",
-      "loja": "Mercado Livre",
-      "titulo": "Body Splash Natura Tododia Jambo Rosa E Flor De Caju 200ml - R$ 59,21",
-      "link": "https://meli.la/2h7a6nE",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_935379-MLA87779207566_072025-P.webp",
-      "preco": 59.21,
-      "precoDe": 96.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T16:34:11.822Z"
     }
   ]
 }
