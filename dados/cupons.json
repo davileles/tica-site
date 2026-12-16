@@ -1,19 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T15:47:05.320Z",
+  "atualizadoEm": "2026-12-16T16:36:17.070Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
-    {
-      "codigo": "AUTOMOTIVOS",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 60,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 15/12/2026: citado no post e confirmado na pagina do produto B0075GNCFM (so no app)",
-      "validadeAte": "2026-12-16T16:21:25.778Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
     {
       "codigo": "OFERTASAPP",
       "loja": "Amazon",
@@ -24,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B078Z2NLFC (so no app)",
       "validadeAte": "2026-12-17T11:51:15.646Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "LIMPA15",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B095ZPVBH1",
+      "validadeAte": "2026-12-17T16:23:41.882Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -912,18 +912,6 @@
       "limite": 500,
       "observacao": "Indisponível para a conta TSP segundo o ML: INVALID_3: O cupom não está disponível.",
       "validadeAte": "2027-06-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "LEVEAGORA30",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-16T16:35:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
