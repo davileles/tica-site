@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T17:14:43.022Z",
+  "atualizadoEm": "2026-12-16T18:19:28.237Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B078Z2NLFC (so no app)",
       "validadeAte": "2026-12-17T11:51:15.646Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "COLLECT20",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B094BJYTZL (so no app)",
+      "validadeAte": "2026-12-17T18:06:31.778Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -289,30 +301,6 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
-    },
-    {
-      "codigo": "SHJDMEL17",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 999,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
-      "validadeAte": "2026-12-17T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "M26ELI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
-      "validadeAte": "2026-12-17T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -1659,18 +1647,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "TODOOSITE",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": 20,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-18T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "SHOWDEPROMO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1791,42 +1767,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "JMELIL18",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 119,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
-      "validadeAte": "2026-12-17T12:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BSJMEL1",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-17T15:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SUPERMERCADO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 149,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-18T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1899,15 +1839,39 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "NBKP10",
+      "codigo": "LIVROSEJOGOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 15,
-      "minimo": 159,
+      "minimo": 200,
       "maximo": null,
-      "limite": 40,
+      "limite": 80,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-18T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "JMLH18",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
       "observacao": null,
-      "validadeAte": "2026-12-17T15:00:02.000Z",
+      "validadeAte": "2026-12-17T18:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "BDMEL18",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-17T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1944,6 +1908,18 @@
       "limite": 100,
       "observacao": "Desconto de 10% limitado a R$100 de economia em compras acima de R$199",
       "validadeAte": "2026-12-17T12:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIVO",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-17T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
