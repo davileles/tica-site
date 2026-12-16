@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T19:19:28.111Z",
+  "atualizadoEm": "2026-12-16T19:49:28.518Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -157,6 +157,18 @@
       "observacao": null,
       "validadeAte": "9999-02-23T03:00:00.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
+    },
+    {
+      "codigo": "QUEROPROMO",
+      "loja": "C&A",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": null,
+      "observacao": "25% OFF sem mínimo em selecionados; 35% OFF ao comprar 3 peças",
+      "validadeAte": "2026-12-17T19:23:20.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
     },
     {
       "codigo": "AFILIADOS10",
@@ -935,7 +947,7 @@
       "maximo": null,
       "limite": 500,
       "observacao": "Válido apenas em produtos selecionados conforme a lista fornecida",
-      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1851,18 +1863,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "JMLH18",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-17T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "BDMEL18",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1883,7 +1883,7 @@
       "maximo": null,
       "limite": 50,
       "observacao": null,
-      "validadeAte": "2026-12-17T19:14:12.000Z",
+      "validadeAte": "2027-01-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1932,6 +1932,18 @@
       "limite": 50,
       "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-19T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-18T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
