@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-16T15:47:03.570Z",
+  "atualizadoEm": "2026-12-16T16:15:47.641Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71014",
+      "loja": "Amazon",
+      "titulo": "LEGO Classic ─ 10713 Maleta da Criatividade ─ Kit de construção (213 peças)",
+      "link": "https://www.amazon.com.br/dp/B075QRWRYP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51xcTinPFkL._SL400_.jpg",
+      "preco": 93,
+      "precoDe": 199.99,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T16:05:47.639Z"
+    },
+    {
+      "id": "71001",
+      "loja": "Shopee",
+      "titulo": "Mala American Tourister Linex Grande Laranja",
+      "link": "https://s.shopee.com.br/60TzJDCR0o",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbl9-m5kj9e3yq3jfca_tn",
+      "preco": 489,
+      "precoDe": 958.82,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T16:01:31.339Z"
+    },
+    {
+      "id": "71000",
+      "loja": "Amazon",
+      "titulo": "NIVEA Água Micelar Solução de Limpeza 7 em 1 Efeito Matte 200ml, Demaquila, Limpa Profundamente, Controla Oleosidade, Cuidado Facial, Pele Mista e Oleosa",
+      "link": "https://www.amazon.com.br/dp/B07YNFRH33?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41wrB7j5STL._SL400_.jpg",
+      "preco": 19.04,
+      "precoDe": 28.9,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T15:59:42.167Z"
+    },
+    {
+      "id": "70998",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW",
+      "link": "https://s.shopee.com.br/907Y37z8mb",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9xdvlpne2ue8_tn",
+      "preco": 65,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T15:58:02.012Z"
+    },
     {
       "id": "70986",
       "loja": "Shopee",
@@ -3315,18 +3363,6 @@
       "enviadoEm": "2026-12-14T21:28:53.756Z"
     },
     {
-      "id": "69772",
-      "loja": "Shopee",
-      "titulo": "Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW",
-      "link": "https://s.shopee.com.br/907Y37z8mb",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9xdvlpne2ue8_tn",
-      "preco": 65,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T21:24:39.272Z"
-    },
-    {
       "id": "69768",
       "loja": "Mercado Livre",
       "titulo": "Ar Condicionado Hw Electrolux Maxcomfort Inverter 9k F Branco - R$ 1.673",
@@ -5965,42 +6001,6 @@
       "desconto": 59,
       "cupom": null,
       "enviadoEm": "2026-12-13T14:32:28.722Z"
-    },
-    {
-      "id": "68767",
-      "loja": "Amazon",
-      "titulo": "Lacta Bis Laka - Chocolate Branco Kit 3 Unidades 100,8g",
-      "link": "https://www.amazon.com.br/dp/B0CDCMT8FY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41H3LmGKxlL._SL400_.jpg",
-      "preco": 14.39,
-      "precoDe": 23.29,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T14:31:10.197Z"
-    },
-    {
-      "id": "68766",
-      "loja": "Shopee",
-      "titulo": "Saída De Maternidade Menina Tricô Menina - 3 Peças Kit Maternidade",
-      "link": "https://s.shopee.com.br/1W1V41mAyZ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m090lwsc1tgn85_tn",
-      "preco": 193.6,
-      "precoDe": 240,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-12-13T14:29:53.683Z"
-    },
-    {
-      "id": "68765",
-      "loja": "Mercado Livre",
-      "titulo": "Cuide-se Bem Kit Splashes O Boticário 3 Itens",
-      "link": "https://meli.la/2vpmdEC",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_766477-MLB118801103145_102026-O.webp",
-      "preco": 107.91000000000001,
-      "precoDe": 164.7,
-      "desconto": 27,
-      "cupom": "W9MELI",
-      "enviadoEm": "2026-12-13T14:29:00.007Z"
     }
   ]
 }
