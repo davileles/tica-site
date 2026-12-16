@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T18:19:28.237Z",
+  "atualizadoEm": "2026-12-16T19:05:30.516Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2520,6 +2520,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-17T15:00:21.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "4JUD4EXTRA",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-17T19:01:16.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
