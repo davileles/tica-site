@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T11:53:50.900Z",
+  "atualizadoEm": "2026-12-16T12:23:50.917Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -291,15 +291,27 @@
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
     },
     {
-      "codigo": "MELI8R",
+      "codigo": "SHJDMEL17",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
+      "validadeAte": "2026-12-17T12:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "M26ELI",
       "loja": "Mercado Livre",
       "tipo": "reais",
       "valor": 40,
       "minimo": 399,
       "maximo": null,
       "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-16T12:00:03.000Z",
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
+      "validadeAte": "2026-12-17T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1671,18 +1683,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "Z2MELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-16T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1716,6 +1716,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "TODOOSITE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 20,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-18T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1839,15 +1851,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "5RMELI",
+      "codigo": "JMELIL18",
       "loja": "Mercado Livre",
-      "tipo": "pct",
+      "tipo": "reais",
       "valor": 20,
-      "minimo": 299,
+      "minimo": 119,
       "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-16T12:00:03.000Z",
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra respectivos",
+      "validadeAte": "2026-12-17T12:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1935,18 +1947,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIRH",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 20,
-      "observacao": null,
-      "validadeAte": "2026-12-16T18:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1968,6 +1968,18 @@
       "limite": 50,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2026-12-19T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIMAISTECH",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": "Desconto de 10% limitado a R$100 de economia em compras acima de R$199",
+      "validadeAte": "2026-12-17T12:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
