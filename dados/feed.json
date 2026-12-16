@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-16T21:19:26.355Z",
+  "atualizadoEm": "2026-12-16T21:31:11.148Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71321",
+      "loja": "Amazon",
+      "titulo": "CACHAÇA GERMANA 1L CARVALHO",
+      "link": "https://www.amazon.com.br/dp/B07ZJWDKZF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31kQujtsBpL._SL400_.jpg",
+      "preco": 76.49,
+      "precoDe": 123.3,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-16T21:21:11.144Z"
+    },
     {
       "id": "71317",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-13T22:37:00.502Z"
-    },
-    {
-      "id": "69010",
-      "loja": "Mercado Livre",
-      "titulo": "Caixa de Som LG XBOOM GO XG2T-BK Bluetooth, 10W, Som Compacto e Potente, à prova d'água (IP67), Bateria de Longa Duração, Ideal para Uso ao Ar Livre - R$ 129",
-      "link": "https://meli.la/2V8XZAK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_815477-MLA99984689331_112025-P.webp",
-      "preco": 109,
-      "precoDe": 289,
-      "desconto": 55,
-      "cupom": "MELI21",
-      "enviadoEm": "2026-12-13T22:34:19.147Z"
     }
   ]
 }
