@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-17T13:36:56.800Z",
+  "atualizadoEm": "2026-12-17T13:47:12.809Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71619",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Masculino Response Runner 2 adidas",
+      "link": "https://meli.la/1N5rLwX",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-O.webp",
+      "preco": 201.67,
+      "precoDe": 399.99,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T13:37:12.806Z"
+    },
     {
       "id": "71618",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 80,
       "cupom": null,
       "enviadoEm": "2026-12-14T14:33:12.941Z"
-    },
-    {
-      "id": "69431",
-      "loja": "Amazon",
-      "titulo": "Baby Alive, Boneca, Princesa Bailarina - Cabelos Loiros, Tiara Removível, 26 cm - A partir de 3 Anos",
-      "link": "https://www.amazon.com.br/dp/B0CPXJZ5NY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31PUfiloUcL._SL400_.jpg",
-      "preco": 40.47,
-      "precoDe": 79.99,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T14:30:18.116Z"
     }
   ]
 }
