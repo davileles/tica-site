@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-17T17:06:56.983Z",
+  "atualizadoEm": "2026-12-17T17:36:56.983Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71871",
+      "loja": "Mercado Livre",
+      "titulo": "Macacão Longo Sofisticado Básico C Bolso Ajustável Pantalona",
+      "link": "https://meli.la/1xM243Q",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_634361-MLB111870570567_052026-O-macaco-longo-sofisticado-basico-c-bolso-ajustavel-pantalona.webp",
+      "preco": 75.98,
+      "precoDe": 131,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T17:32:05.611Z"
+    },
+    {
+      "id": "71870",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
+      "link": "https://meli.la/33xk7tv",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_633001-MLB79675473627_092024-O-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.webp",
+      "preco": 44.07,
+      "precoDe": 82.5,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T17:30:44.255Z"
+    },
+    {
+      "id": "71866",
+      "loja": "Shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "link": "https://s.shopee.com.br/2BHIQrippj",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397_tn",
+      "preco": 39.9,
+      "precoDe": 147.78,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T17:26:16.579Z"
+    },
     {
       "id": "71859",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 14,
       "cupom": null,
       "enviadoEm": "2026-12-14T19:18:10.338Z"
-    },
-    {
-      "id": "69686",
-      "loja": "Mercado Livre",
-      "titulo": "Piscina Inflável Redonda Maxi Toys Wiki - 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem\n\n",
-      "link": "https://meli.la/2UtrNnn",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-O.webp",
-      "preco": 123.11000000000001,
-      "precoDe": 199.9,
-      "desconto": 30,
-      "cupom": "PARABABYS",
-      "enviadoEm": "2026-12-14T19:17:38.149Z"
-    },
-    {
-      "id": "69683",
-      "loja": "Amazon",
-      "titulo": "Brilhante Lava-Roupas em Pó Perfume e Cuidado Extraordinário 2,2kg",
-      "link": "https://www.amazon.com.br/dp/B0FNQQCV92?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41tlZMZd4QL._SL400_.jpg",
-      "preco": 18.04,
-      "precoDe": 25.7,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T19:08:21.634Z"
-    },
-    {
-      "id": "69679",
-      "loja": "Amazon",
-      "titulo": "MARVEL Tōkon: Fighting Souls - PS5",
-      "link": "https://www.amazon.com.br/dp/B0GP8M96YY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51pLnwvraNL._SL400_.jpg",
-      "preco": 149.9,
-      "precoDe": 339.9,
-      "desconto": 48,
-      "cupom": "15MARVEL",
-      "enviadoEm": "2026-12-14T19:03:50.381Z"
     }
   ]
 }
