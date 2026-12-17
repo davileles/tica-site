@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-17T18:36:57.014Z",
+  "atualizadoEm": "2026-12-17T18:48:34.401Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71937",
+      "loja": "Mercado Livre",
+      "titulo": "Rabanne Phantom Elixir - Perfume Masculino 100ml - R$ 517",
+      "link": "https://meli.la/2fzXRCk",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_878837-MLA82771455843_022025-P.webp",
+      "preco": 517,
+      "precoDe": 889,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T18:38:34.398Z"
+    },
     {
       "id": "71935",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-14T21:03:30.905Z"
-    },
-    {
-      "id": "69757",
-      "loja": "Mercado Livre",
-      "titulo": "Aparador De Pelos Multigroom 8 Em 1 Mg3917/15 Philips Preto 127/220v - R$ 119,90",
-      "link": "https://meli.la/2cTKpqf",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_871498-MLB89720767443_082025-P.webp",
-      "preco": 119.9,
-      "precoDe": 257.38,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T20:57:01.256Z"
     }
   ]
 }
