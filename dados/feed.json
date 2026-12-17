@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-16T22:19:27.615Z",
+  "atualizadoEm": "2026-12-17T11:06:56.798Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71364",
+      "loja": "Amazon",
+      "titulo": "Red Devil Faca de massa dobrada 4243 de 3,8 cm | Série profissional, lâmina laqueada com acabamento espelhado, cabo de nylon preto, cabeça de fixação de unhas banhada a latão",
+      "link": "https://www.amazon.com.br/dp/B00004YNLW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21sfEIJvnIL._SL400_.jpg",
+      "preco": 35.97,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ACHADOSAPP",
+      "enviadoEm": "2026-12-17T11:06:15.577Z"
+    },
+    {
+      "id": "71362",
+      "loja": "Amazon",
+      "titulo": "Vinho Tinto Português Encosta Do Sobral Grande Reserva Tinto 2019",
+      "link": "https://www.amazon.com.br/dp/B0FQFPX3D9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31m+fkvdexL._SL400_.jpg",
+      "preco": 207.31,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T11:03:49.985Z"
+    },
+    {
+      "id": "71361",
+      "loja": "Amazon",
+      "titulo": "Vinho Argentino Bodega Argento Minimalista Pinot Grigio 750ml",
+      "link": "https://www.amazon.com.br/dp/B0CGPYNVN2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21euzMXYelL._SL400_.jpg",
+      "preco": 37.9,
+      "precoDe": 49,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T11:02:13.585Z"
+    },
+    {
+      "id": "71360",
+      "loja": "Shopee",
+      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
+      "link": "https://s.shopee.com.br/8KrvLlnwI3",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38_tn",
+      "preco": 209.9,
+      "precoDe": 308.68,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T11:01:34.906Z"
+    },
     {
       "id": "71345",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-14T11:45:23.394Z"
-    },
-    {
-      "id": "69113",
-      "loja": "Shopee",
-      "titulo": "Scooter Bicicleta Elétrica Dobrável Preto 48V 6Ah Motor 400W Até 25km/h",
-      "link": "https://s.shopee.com.br/2LadSuHUAi",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtk0pjoatcsi55_tn",
-      "preco": 2049,
-      "precoDe": 2686.25,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T11:42:38.242Z"
-    },
-    {
-      "id": "69111",
-      "loja": "Amazon",
-      "titulo": "Estojo para Personalização Bosch CCSCL, Grande | Somente estojo",
-      "link": "https://www.amazon.com.br/dp/B073HP1JG6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41R8umeHhXL._SL400_.jpg",
-      "preco": 56.9,
-      "precoDe": 60.86,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T11:41:25.648Z"
-    },
-    {
-      "id": "69101",
-      "loja": "Amazon",
-      "titulo": "Cortador Vertical para Aviação Malco AV8, Corte à Esquerda",
-      "link": "https://www.amazon.com.br/dp/B009FAZNOO?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41yn3w0CamL._SL400_.jpg",
-      "preco": 160.43,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-14T11:31:34.378Z"
-    },
-    {
-      "id": "69094",
-      "loja": "Amazon",
-      "titulo": "Churrasqueira Elétrica De Mesa Bbq Show Elgin 110V Com controle de temperatura, bandeja anti-fumaça e grelha removível",
-      "link": "https://www.amazon.com.br/dp/B0BLSZW19L?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41cRKHi-hnL._SL400_.jpg",
-      "preco": 71.19,
-      "precoDe": 239,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T11:25:48.038Z"
     }
   ]
 }
