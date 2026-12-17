@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T18:06:58.964Z",
+  "atualizadoEm": "2026-12-17T18:36:59.168Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1803,18 +1803,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIBY",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 60,
-      "observacao": null,
-      "validadeAte": "2026-12-18T15:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "PRESENTEBR80",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1980,18 +1968,6 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2026-12-18T12:00:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIAF",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 999,
-      "maximo": null,
-      "limite": 150,
-      "observacao": null,
-      "validadeAte": "2026-12-18T15:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
