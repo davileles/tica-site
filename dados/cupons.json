@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T19:06:58.778Z",
+  "atualizadoEm": "2026-12-17T19:20:09.046Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -216,6 +216,18 @@
       "limite": null,
       "observacao": "Necessário adicionar algum produto Lacta no carrinho",
       "validadeAte": "2026-12-18T18:55:03.000Z",
+      "url": null
+    },
+    {
+      "codigo": "THEO10",
+      "loja": "iFood",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Desconto válido para produtos Lacta",
+      "validadeAte": "2026-12-18T19:07:25.000Z",
       "url": null
     },
     {
@@ -1911,30 +1923,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "NATAL15MERCADO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-17T19:14:12.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BLOCOSML",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-17T19:14:12.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2029,18 +2017,6 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17634&id=1207116"
-    },
-    {
-      "codigo": "KIDS",
-      "loja": "Riachuelo",
-      "tipo": "pct",
-      "valor": 40,
-      "minimo": 229,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Válido para Infantil e Carter's",
-      "validadeAte": "2026-12-17T19:15:47.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=86587&id=1207116"
     },
     {
       "codigo": "GANHE10",
