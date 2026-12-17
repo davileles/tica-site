@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T16:36:58.739Z",
+  "atualizadoEm": "2026-12-17T18:06:58.964Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,18 +12,6 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 17/12/2026: citado no post e confirmado na pagina do produto B00004YNLW (so no app)",
       "validadeAte": "2026-12-18T11:06:01.015Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "COLLECT20",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B094BJYTZL (so no app)",
-      "validadeAte": "2026-12-17T18:06:31.778Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1635,6 +1623,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BKMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 79,
+      "maximo": null,
+      "limite": 50,
+      "observacao": null,
+      "validadeAte": "2026-12-18T18:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1899,18 +1899,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "BDMEL18",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 200,
-      "maximo": null,
-      "limite": 80,
-      "observacao": null,
-      "validadeAte": "2026-12-17T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "HITNOMELI",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1983,18 +1971,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIVO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-17T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "TECHMELIMAIS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2016,6 +1992,18 @@
       "limite": 150,
       "observacao": null,
       "validadeAte": "2026-12-18T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GSBMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-18T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
