@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-17T20:06:57.045Z",
+  "atualizadoEm": "2026-12-17T20:25:41.711Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72052",
+      "loja": "Amazon",
+      "titulo": "Smart TV Hisense 75\" 4K QLED Sistema Vidaa U9-75Q6QVV | Dolby Vision e Atmos",
+      "link": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41LJJm5BBVL._SL400_.jpg",
+      "preco": 3704.04,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T20:15:41.707Z"
+    },
+    {
+      "id": "72049",
+      "loja": "Shopee",
+      "titulo": "Arranhador Para Gatos Poste Brinquedo Bolinha Interativo",
+      "link": "https://s.shopee.com.br/4B2Mzxso5l",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02_tn",
+      "preco": 31.6,
+      "precoDe": 40,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T20:11:49.298Z"
+    },
+    {
+      "id": "72048",
+      "loja": "Shopee",
+      "titulo": "Bico Esguicho De Alta Pressão Para Torneira Mangueira Lavagem De Carros Moto Rega Jardim",
+      "link": "https://s.shopee.com.br/4LLnCATmky",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ukvk3phd6m14_tn",
+      "preco": 14.9,
+      "precoDe": 34.65,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T20:11:22.651Z"
+    },
     {
       "id": "72016",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-14T22:55:47.294Z"
-    },
-    {
-      "id": "69817",
-      "loja": "Amazon",
-      "titulo": "Regata Feminina New Balance Infinity Propel, Off White Angora, P",
-      "link": "https://www.amazon.com.br/dp/B0H6QQ7RLY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31voSJ020BL._SL400_.jpg",
-      "preco": 89.9,
-      "precoDe": 129.99,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T22:54:33.269Z"
-    },
-    {
-      "id": "69813",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 4 Camisetas Canelada Americana Masculina Ribana Premium",
-      "link": "https://meli.la/1zp7rsU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685472-MLB108815895721_032026-O.webp",
-      "preco": 78.9,
-      "precoDe": 131.5,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T22:39:38.246Z"
-    },
-    {
-      "id": "69809",
-      "loja": "Shopee",
-      "titulo": "Dewalt Dcd7781d2  Furadeira / Parafusadeira 20 V Bivolt",
-      "link": "https://s.shopee.com.br/8AYR8FmlXv",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mqhldt3flwqp5b_tn",
-      "preco": 1051.93,
-      "precoDe": 1593.83,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T22:31:44.505Z"
     }
   ]
 }
