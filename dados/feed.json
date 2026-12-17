@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-17T13:34:45.959Z",
+  "atualizadoEm": "2026-12-17T13:36:56.800Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71618",
+      "loja": "Shopee",
+      "titulo": "WHISKY JACK DANIELS 1000ML",
+      "link": "https://s.shopee.com.br/gSUOHtAsW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mtgz5d2gq51db3_tn",
+      "preco": 199.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T13:35:57.771Z"
+    },
     {
       "id": "71610",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-14T14:30:18.116Z"
-    },
-    {
-      "id": "69424",
-      "loja": "Shopee",
-      "titulo": "Fones de Ouvido X55 TWS Mini Sleep Sem Fio Bluetooth com Display LED, Som Estéreo HIFI, IPX5 à Prova d’Água e",
-      "link": "https://s.shopee.com.br/115G3YLpOA",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mvmvrqcel98hb2_tn",
-      "preco": 25.25,
-      "precoDe": 26.86,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T14:24:08.610Z"
     }
   ]
 }
