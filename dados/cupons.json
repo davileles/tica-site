@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T15:36:58.822Z",
+  "atualizadoEm": "2026-12-17T16:06:58.974Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1824,6 +1824,18 @@
       "limite": 60,
       "observacao": null,
       "validadeAte": "2026-12-18T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "PRESENTEBR80",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Cupom para primeira compra",
+      "validadeAte": "2026-12-18T16:00:28.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
