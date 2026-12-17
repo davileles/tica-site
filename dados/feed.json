@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-17T14:36:56.800Z",
+  "atualizadoEm": "2026-12-17T14:52:27.041Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71694",
+      "loja": "Shopee",
+      "titulo": "Ventilador de Coluna Prime Air Silencioso 160W AVCE02",
+      "link": "https://s.shopee.com.br/1qeRqzxkHo",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudirnz0hekn8e_tn",
+      "preco": 126.9,
+      "precoDe": 309.51,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:42:27.038Z"
+    },
+    {
+      "id": "71692",
+      "loja": "Shopee",
+      "titulo": "Cadeira de Escritório Diretor Giratória Preta",
+      "link": "https://s.shopee.com.br/8AYVOMkQB1",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-mts1oxrj81dsac_tn",
+      "preco": 253.98,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:38:22.875Z"
+    },
     {
       "id": "71691",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 52,
       "cupom": "A9MELI",
       "enviadoEm": "2026-12-14T15:54:23.821Z"
-    },
-    {
-      "id": "69502",
-      "loja": "Shopee",
-      "titulo": "Kit 10 Organizadores Acrílico Cristal Modular Para Geladeiras Maquiagens Gavetas Armarios",
-      "link": "https://s.shopee.com.br/6VQChSnSaB",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8227k-mhvhuh6oiyo18c_tn",
-      "preco": 59.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:48:44.163Z"
-    },
-    {
-      "id": "69493",
-      "loja": "Shopee",
-      "titulo": "Karaokê Bluetooth com 2 Microfones Sem Fio Caixa de Som Portátil 5W Recarregável",
-      "link": "https://s.shopee.com.br/8VBH3fzQ3N",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jl-mpido8umydqje7_tn",
-      "preco": 36.99,
-      "precoDe": 80.41,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:27:31.081Z"
     }
   ]
 }
