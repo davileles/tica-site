@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-17T12:36:56.800Z",
+  "atualizadoEm": "2026-12-17T12:52:08.536Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71548",
+      "loja": "Amazon",
+      "titulo": "Performance Tool Soquete de sensor de oxigênio W1267",
+      "link": "https://www.amazon.com.br/dp/B0002KNZUU?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315BnOmDZ9L._SL400_.jpg",
+      "preco": 37.370000000000005,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "AUTOMOTIVOS",
+      "enviadoEm": "2026-12-17T12:42:08.533Z"
+    },
+    {
+      "id": "71543",
+      "loja": "Amazon",
+      "titulo": "Martelo Antirrebote GEARWRENCH, Cabeça de 1077g | Padrão de Uma Peça",
+      "link": "https://www.amazon.com.br/dp/B078Z2JDW2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21R2QEGchBL._SL400_.jpg",
+      "preco": 223.41,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T12:37:41.145Z"
+    },
     {
       "id": "71535",
       "loja": "Mercado Livre",
@@ -157,18 +181,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-17T11:56:39.105Z"
-    },
-    {
-      "id": "71466",
-      "loja": "Amazon",
-      "titulo": "Martelo Antirrebote GEARWRENCH, Cabeça de 1077g | Padrão de Uma Peça",
-      "link": "https://www.amazon.com.br/dp/B078Z2JDW2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21R2QEGchBL._SL400_.jpg",
-      "preco": 223.41,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T11:50:41.297Z"
     },
     {
       "id": "71456",
@@ -5989,18 +6001,6 @@
       "desconto": 38,
       "cupom": "MELIRO",
       "enviadoEm": "2026-12-14T13:34:04.396Z"
-    },
-    {
-      "id": "69321",
-      "loja": "Amazon",
-      "titulo": "Descascador de fios de aço inoxidável Greenlee Hand Tools (1917-SS), 16-26AWG",
-      "link": "https://www.amazon.com.br/dp/B00GFXD1TI?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31GD-TCmGTL._SL400_.jpg",
-      "preco": 57.37,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ESPECIALAPP",
-      "enviadoEm": "2026-12-14T13:32:44.470Z"
     }
   ]
 }
