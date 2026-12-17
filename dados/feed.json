@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-17T14:27:13.209Z",
+  "atualizadoEm": "2026-12-17T14:36:56.800Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71691",
+      "loja": "Amazon",
+      "titulo": "Árvore De Natal Pinheiro Canadense Luxo 1,80m 800 Galhos Tradicional Verde Imperial Premium Grande Cheia Luvinco",
+      "link": "https://www.amazon.com.br/dp/B0FLRBGFNJ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51z4NAyoy6L._SL400_.jpg",
+      "preco": 132.9,
+      "precoDe": 399.9,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:33:55.320Z"
+    },
+    {
+      "id": "71690",
+      "loja": "Amazon",
+      "titulo": "Jogo de Panelas de Alumínio Revestimento Cerâmico com Antiaderente Ecoglide Tuut Vanilla 8 peças",
+      "link": "https://www.amazon.com.br/dp/B0FC82PDXC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31XNBs0BsBL._SL400_.jpg",
+      "preco": 198.54,
+      "precoDe": 289,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:32:31.798Z"
+    },
     {
       "id": "71670",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-14T15:27:31.081Z"
-    },
-    {
-      "id": "69475",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "link": "https://s.shopee.com.br/2qWuHoUXJb",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c_tn",
-      "preco": 20.9,
-      "precoDe": 30.74,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:06:14.637Z"
-    },
-    {
-      "id": "69463",
-      "loja": "Amazon",
-      "titulo": "Tenis Tide Osklen, Masculino, Marinho, 40",
-      "link": "https://www.amazon.com.br/dp/B0H37R4241?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21ObO8ZGDwL._SL400_.jpg",
-      "preco": 175.4,
-      "precoDe": 397,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:03:09.874Z"
     }
   ]
 }
