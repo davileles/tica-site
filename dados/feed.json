@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-17T14:06:56.799Z",
+  "atualizadoEm": "2026-12-17T14:27:13.209Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "71670",
+      "loja": "Shopee",
+      "titulo": "Vestido Infantil Natal Rodado Verão Brandili 1 a 10  anos Malha Confortável Original 37114",
+      "link": "https://s.shopee.com.br/AAJZ1IHbf4?sub_id1=22595171500",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms68p5ouqzgnd0_tn",
+      "preco": 99.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:17:13.206Z"
+    },
+    {
+      "id": "71663",
+      "loja": "Amazon",
+      "titulo": "OXO Tot Tampa de bico para banheira",
+      "link": "https://www.amazon.com.br/dp/B084DW56BH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31d4p7SNqcL._SL400_.jpg",
+      "preco": 36.42,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T14:11:37.541Z"
+    },
     {
       "id": "71561",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-14T15:03:09.874Z"
-    },
-    {
-      "id": "69467",
-      "loja": "Amazon",
-      "titulo": "Carrinho de Bebê Maxi-Cosi, Eva³, Essential Black | Fecha sozinho com uma mão, cabe como bagagem de mão, desde o nascimento, suspensão nas 4 rodas",
-      "link": "https://www.amazon.com.br/dp/B0DB8VPR8H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Hrvhe3mwL._SL400_.jpg",
-      "preco": 1322.64,
-      "precoDe": 2299,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:01:49.441Z"
-    },
-    {
-      "id": "69465",
-      "loja": "Amazon",
-      "titulo": "Creme Preventivo de Assaduras para Bebês Desitin, 57g | Máxima Proteção",
-      "link": "https://www.amazon.com.br/dp/B0DW9L8BFD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VeGOKMVtL._SL400_.jpg",
-      "preco": 45.78,
-      "precoDe": 83.99,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T15:00:01.779Z"
     }
   ]
 }
