@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T15:06:58.564Z",
+  "atualizadoEm": "2026-12-17T15:36:58.822Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -325,18 +325,6 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
-    },
-    {
-      "codigo": "MNIFLI",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 220,
-      "minimo": 1599,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-18T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -1647,6 +1635,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "CUPOMDEHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-06-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1992,18 +1992,6 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-17T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELI12",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 80,
-      "maximo": null,
-      "limite": 30,
-      "observacao": null,
-      "validadeAte": "2026-12-18T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
