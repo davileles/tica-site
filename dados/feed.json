@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-17T21:06:57.046Z",
+  "atualizadoEm": "2026-12-17T21:27:18.570Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72102",
+      "loja": "Amazon",
+      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 134.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T21:17:18.565Z"
+    },
+    {
+      "id": "72101",
+      "loja": "Amazon",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51OyxZnEHHL._SL400_.jpg",
+      "preco": 67.15,
+      "precoDe": 140.45,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T21:13:32.580Z"
+    },
+    {
+      "id": "72099",
+      "loja": "Amazon",
+      "titulo": "Carro de Corrida de F1 LEGO, Oracle Red Bull Racing RB20 | Speed Champions",
+      "link": "https://www.amazon.com.br/dp/B0DHLFGNMM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51LT7ZhC18L._SL400_.jpg",
+      "preco": 112.49,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T21:11:38.190Z"
+    },
     {
       "id": "72087",
       "loja": "Amazon",
@@ -2127,18 +2163,6 @@
       "enviadoEm": "2026-12-16T21:16:04.569Z"
     },
     {
-      "id": "71313",
-      "loja": "Amazon",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51OyxZnEHHL._SL400_.jpg",
-      "preco": 67.15,
-      "precoDe": 140.45,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:12:58.456Z"
-    },
-    {
       "id": "71315",
       "loja": "Mercado Livre",
       "titulo": "Jogo Chave Allen Longa De 2 A 8mm 7 Peças Gedore 42L-7m",
@@ -2293,18 +2317,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-16T20:31:26.576Z"
-    },
-    {
-      "id": "71287",
-      "loja": "Amazon",
-      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
-      "preco": 79.9,
-      "precoDe": 134.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T20:30:21.681Z"
     },
     {
       "id": "71285",
@@ -5989,18 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-15T11:27:57.182Z"
-    },
-    {
-      "id": "69891",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Lixadeira Angular Profissional Bosch Gws700 710w + Jogo De Soquetes 40 Peças Discos E Acessórios",
-      "link": "https://meli.la/2bf39wi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_602774-MLA112200234240_062026-O.webp",
-      "preco": 358,
-      "precoDe": 619.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T11:21:50.450Z"
     }
   ]
 }
