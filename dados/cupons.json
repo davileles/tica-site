@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T19:49:28.518Z",
+  "atualizadoEm": "2026-12-17T03:06:55.723Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1776,6 +1776,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-28T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SJLUME",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados com entrega Full",
+      "validadeAte": "2026-12-18T03:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
