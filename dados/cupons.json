@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T16:06:58.974Z",
+  "atualizadoEm": "2026-12-17T16:36:58.739Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -24,18 +24,6 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B094BJYTZL (so no app)",
       "validadeAte": "2026-12-17T18:06:31.778Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "LIMPA15",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B095ZPVBH1",
-      "validadeAte": "2026-12-17T16:23:41.882Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1834,7 +1822,7 @@
       "minimo": null,
       "maximo": null,
       "limite": 80,
-      "observacao": "Cupom para primeira compra",
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-18T16:00:28.000Z",
       "url": "https://meli.la/2xystLt"
     },
