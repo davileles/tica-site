@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-17T19:20:07.210Z",
+  "atualizadoEm": "2026-12-17T19:36:57.045Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72023",
+      "loja": "Amazon",
+      "titulo": "Sabão Líquido OMO Lavagem Perfeita, Refil, 900ml",
+      "link": "https://www.amazon.com.br/dp/B07QCVG94Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41tjxqk7MEL._SL400_.jpg",
+      "preco": 12.34,
+      "precoDe": 16.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T19:30:55.983Z"
+    },
+    {
+      "id": "72013",
+      "loja": "Mercado Livre",
+      "titulo": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+      "link": "https://meli.la/122eyAP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715684-MLB121520504880_122026-O-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.webp",
+      "preco": 47.9,
+      "precoDe": 109.99,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T19:24:44.905Z"
+    },
+    {
+      "id": "72008",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo Ferramentas Soquetes 346 Peças Com Maleta + Bolsa Bosch",
+      "link": "https://meli.la/2SFgHor",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_849040-MLB115644972235_082026-O.webp",
+      "preco": 139.9,
+      "precoDe": 221.49,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-17T19:21:39.863Z"
+    },
     {
       "id": "71976",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-14T21:45:19.541Z"
-    },
-    {
-      "id": "69787",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Bermuda Masculina Tactel Com Elastano Academia Treino",
-      "link": "https://meli.la/1mJMNsu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_820138-MLB112270336505_052026-O.webp",
-      "preco": 77.94,
-      "precoDe": 129.9,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T21:44:04.125Z"
-    },
-    {
-      "id": "69782",
-      "loja": "Amazon",
-      "titulo": "Cif Multiuso - Limpador +Antibac Squeeze 500ml",
-      "link": "https://www.amazon.com.br/dp/B08BJNQ9MZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ZPll+pO4L._SL400_.jpg",
-      "preco": 5.6,
-      "precoDe": 7.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T21:41:37.798Z"
-    },
-    {
-      "id": "69776",
-      "loja": "Mercado Livre",
-      "titulo": "Protetor solar facial EUCERIN Sun Protetor Solar Facial Hydro Fluid Cor Médio FPS 70 50mL - todas as opções de Fator e Tono",
-      "link": "https://meli.la/1j8v68R",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_892028-MLA112808669792_072026-O.webp",
-      "preco": 54.33,
-      "precoDe": 114.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-14T21:34:18.558Z"
     }
   ]
 }
