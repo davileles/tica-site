@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T14:27:14.906Z",
+  "atualizadoEm": "2026-12-17T15:06:58.564Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1815,6 +1815,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIBY",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 60,
+      "observacao": null,
+      "validadeAte": "2026-12-18T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2004,6 +2016,18 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2026-12-18T12:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIAF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 999,
+      "maximo": null,
+      "limite": 150,
+      "observacao": null,
+      "validadeAte": "2026-12-18T15:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2607,18 +2631,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17668&id=1207116"
     },
     {
-      "codigo": "BR1ND3F3L1Z",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 20,
-      "minimo": 60,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-17T15:00:21.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
       "codigo": "4JUD4EXTRA",
       "loja": "Shopee",
       "tipo": "reais",
@@ -2628,6 +2640,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-17T19:01:16.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "M4L4D3B0RD010OFF",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 10,
+      "minimo": 40,
+      "maximo": null,
+      "limite": null,
+      "observacao": "R$ 10,00 OFF em produtos selecionados com compra mínima de R$ 40,00",
+      "validadeAte": "2026-12-18T15:00:16.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
