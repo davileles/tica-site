@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T03:06:55.723Z",
+  "atualizadoEm": "2026-12-17T11:06:58.732Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 16/12/2026: citado no post e confirmado na pagina do produto B078Z2NLFC (so no app)",
       "validadeAte": "2026-12-17T11:51:15.646Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "ACHADOSAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 17/12/2026: citado no post e confirmado na pagina do produto B00004YNLW (so no app)",
+      "validadeAte": "2026-12-18T11:06:01.015Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1786,7 +1798,7 @@
       "minimo": 119,
       "maximo": null,
       "limite": 40,
-      "observacao": "Válido em produtos selecionados com entrega Full",
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-18T03:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
