@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T19:36:59.818Z",
+  "atualizadoEm": "2026-12-17T20:25:43.520Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1635,18 +1635,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "BKMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-18T18:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1911,6 +1899,42 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "VICHY15OFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 300,
+      "observacao": "Cupons válidos em produtos selecionados de cosméticos",
+      "validadeAte": "2026-12-18T20:09:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LAROCHE15OFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 300,
+      "observacao": "Cupons válidos em produtos selecionados de cosméticos",
+      "validadeAte": "2026-12-18T20:09:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "CERAVE15OFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 300,
+      "observacao": "Cupons válidos em produtos selecionados de cosméticos",
+      "validadeAte": "2026-12-18T20:09:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1956,18 +1980,6 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2026-12-18T12:00:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "GSBMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": null,
-      "validadeAte": "2026-12-18T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
