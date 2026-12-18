@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T16:06:52.740Z",
+  "atualizadoEm": "2026-12-18T16:32:08.692Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2077,6 +2077,18 @@
       "observacao": "Válido em produtos selecionados - Projeto Verão",
       "validadeAte": "2026-12-19T15:00:09.000Z",
       "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "GANHE50",
+      "loja": "Nike",
+      "tipo": "reais",
+      "valor": 50,
+      "minimo": 250,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-22T02:59:59.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17652&id=1207116"
     },
     {
       "codigo": "NIKE20",
