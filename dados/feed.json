@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T15:57:53.969Z",
+  "atualizadoEm": "2026-12-18T16:06:51.139Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72506",
+      "loja": "Mercado Livre",
+      "titulo": "Carrinho Passeio Quadriciclo Maral Jip Jip Capitão America",
+      "link": "https://meli.la/1aXKB8b",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785770-MLB108033301667_032026-O.webp",
+      "preco": 234,
+      "precoDe": 430.31,
+      "desconto": 40,
+      "cupom": "MELIMAISTEMTEC",
+      "enviadoEm": "2026-12-18T16:01:39.451Z"
+    },
+    {
+      "id": "72504",
+      "loja": "Shopee",
+      "titulo": "iPhone 17 5G 256GB Tela 6,3\" 120Hz 48MP iOS Original Novo Lacrado com Nota FIscal",
+      "link": "https://s.shopee.com.br/6AnSh6zWT0",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk46pndmbguab3_tn",
+      "preco": 6770,
+      "precoDe": 9026.67,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T15:58:52.886Z"
+    },
     {
       "id": "72502",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-15T17:26:29.709Z"
-    },
-    {
-      "id": "70408",
-      "loja": "Amazon",
-      "titulo": "Sabão Líquido Brilhante Alta Performance 7L | Lava roupas líquido profissional em galão de 7L",
-      "link": "https://www.amazon.com.br/dp/B0C1F5KBXC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41bZNfVuZJL._SL400_.jpg",
-      "preco": 90.15,
-      "precoDe": 124.9,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:19:16.320Z"
-    },
-    {
-      "id": "70402",
-      "loja": "Amazon",
-      "titulo": "Balde Didático Vaquinha Joly Mercotoys com 10 Formas Geométricas",
-      "link": "https://www.amazon.com.br/dp/B07FK1QP1G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41nOTirKZYL._SL400_.jpg",
-      "preco": 19.28,
-      "precoDe": 32.99,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:08:19.944Z"
     }
   ]
 }
