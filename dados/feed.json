@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T21:48:59.402Z",
+  "atualizadoEm": "2026-12-18T22:08:33.173Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72725",
+      "loja": "Amazon",
+      "titulo": "Gin Tanqueray Sevilla 700ml",
+      "link": "https://www.amazon.com.br/dp/B07C8NJV9P?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ertY0HFaL._SL400_.jpg",
+      "preco": 74,
+      "precoDe": 124.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T22:02:14.443Z"
+    },
+    {
+      "id": "72719",
+      "loja": "Amazon",
+      "titulo": "Whisky Buchanan's Special Reserve 18 anos 750ml",
+      "link": "https://www.amazon.com.br/dp/B00L28I1MI?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Nafie5o6L._SL400_.jpg",
+      "preco": 536.38,
+      "precoDe": 584.9,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T21:52:23.818Z"
+    },
     {
       "id": "72717",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 55,
       "cupom": null,
       "enviadoEm": "2026-12-15T22:31:01.771Z"
-    },
-    {
-      "id": "70612",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis New Balance Masculino Fresh Foam Arishiv4 Marishiv4",
-      "link": "https://meli.la/2W3KTjR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_784402-MLB107368592449_022026-O.webp",
-      "preco": 187.91,
-      "precoDe": 549.99,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T22:16:35.798Z"
-    },
-    {
-      "id": "70607",
-      "loja": "Amazon",
-      "titulo": "Fórmula Infantil Aptamil Sensitive Active 800g - Kit 4 latas",
-      "link": "https://www.amazon.com.br/dp/B0DVDB8V5Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/415xsRWatIL._SL400_.jpg",
-      "preco": 479.94,
-      "precoDe": 549.79,
-      "desconto": 13,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T21:56:34.033Z"
     }
   ]
 }
