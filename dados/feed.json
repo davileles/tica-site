@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T11:22:02.039Z",
+  "atualizadoEm": "2026-12-18T11:33:23.377Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72186",
+      "loja": "Amazon",
+      "titulo": "Parafusadeira e Furadeira a Bateria Tramontina, 7,2V, 20 Peças",
+      "link": "https://www.amazon.com.br/dp/B088PPH4VK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41DxIso+eYL._SL400_.jpg",
+      "preco": 170.87,
+      "precoDe": 189.86,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T11:23:23.373Z"
+    },
+    {
+      "id": "72184",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/115MEfDqhb",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m31syvxotyp390_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T11:22:47.693Z"
+    },
     {
       "id": "72181",
       "loja": "Amazon",
@@ -337,18 +361,6 @@
       "desconto": 60,
       "cupom": null,
       "enviadoEm": "2026-12-17T20:34:16.790Z"
-    },
-    {
-      "id": "72065",
-      "loja": "Amazon",
-      "titulo": "Parafusadeira e Furadeira a Bateria Tramontina, 7,2V, 20 Peças",
-      "link": "https://www.amazon.com.br/dp/B088PPH4VK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41DxIso+eYL._SL400_.jpg",
-      "preco": 170.87,
-      "precoDe": 189.86,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T20:33:00.487Z"
     },
     {
       "id": "72063",
@@ -5989,18 +6001,6 @@
       "desconto": 55,
       "cupom": "5RMELI",
       "enviadoEm": "2026-12-15T12:21:13.075Z"
-    },
-    {
-      "id": "69965",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone iPhone 17 Pro Max 2TB Cor Azul-profundo - RAM 12 GB e memória interna 2 TB",
-      "link": "https://meli.la/21ffQxS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_617500-MLA94699392298_102025-O.webp",
-      "preco": 11399.05,
-      "precoDe": 18499,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T12:19:54.729Z"
     }
   ]
 }
