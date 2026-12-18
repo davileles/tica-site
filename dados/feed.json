@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-18T21:08:33.169Z",
+  "atualizadoEm": "2026-12-18T21:36:30.946Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72713",
+      "loja": "Amazon",
+      "titulo": "GEARWRENCH Alicate de anel de pressão externo com ponta fixa reta de 22,86 cm - 82142, preto",
+      "link": "https://www.amazon.com.br/dp/B00NQIPNIC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Y0Y7P+k7L._SL400_.jpg",
+      "preco": 63.94,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T21:26:30.944Z"
+    },
+    {
+      "id": "72711",
+      "loja": "Amazon",
+      "titulo": "Smartwatch Aurafit Relógio inteligente para Homens, Tela Full Touch 1.43\"AMOLED, IP68, Compatível com iOS e Android, 110+ Modos Esportivos, Assistente de Voz, Faz e Recebe Ligações",
+      "link": "https://www.amazon.com.br/dp/B0F9NG1H8K?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41oD1gEPHtL._SL400_.jpg",
+      "preco": 148.78,
+      "precoDe": 195,
+      "desconto": 10,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-18T21:22:41.544Z"
+    },
+    {
+      "id": "72710",
+      "loja": "Shopee",
+      "titulo": "Colágeno Hidrolisado Verisol Premium Original com Vitamina C - 60 Cápsulas - Envio Rápido",
+      "link": "https://s.shopee.com.br/60U2qRUQWT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkhm3wjpu0dj23_tn",
+      "preco": 24.9,
+      "precoDe": 118.57,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T21:13:52.380Z"
+    },
     {
       "id": "72707",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-15T21:55:04.345Z"
-    },
-    {
-      "id": "70602",
-      "loja": "Amazon",
-      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
-      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31PoOjtIpvL._SL400_.jpg",
-      "preco": 284.22,
-      "precoDe": 549.9,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T21:52:49.859Z"
-    },
-    {
-      "id": "70601",
-      "loja": "Amazon",
-      "titulo": "General Tools Torno de pino 4 em 1 75801",
-      "link": "https://www.amazon.com.br/dp/B000OR0TIC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/310QoiLFbsL._SL400_.jpg",
-      "preco": 45.260000000000005,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-15T21:51:25.014Z"
-    },
-    {
-      "id": "70599",
-      "loja": "Shopee",
-      "titulo": "Termômetro De Testa Infravermelha Digital",
-      "link": "https://s.shopee.com.br/3Vmd78gcAC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571_tn",
-      "preco": 24.89,
-      "precoDe": 118.52,
-      "desconto": 79,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T21:43:28.158Z"
     }
   ]
 }
