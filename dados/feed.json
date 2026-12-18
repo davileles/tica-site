@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-18T21:36:30.946Z",
+  "atualizadoEm": "2026-12-18T21:38:33.172Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72716",
+      "loja": "Amazon",
+      "titulo": "Apple iPhone 16 Plus (256 GB) – Branco",
+      "link": "https://www.amazon.com.br/dp/B0DGMFW4VB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31OzhlTScaL._SL400_.jpg",
+      "preco": 5699.05,
+      "precoDe": 9299,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T21:36:57.326Z"
+    },
     {
       "id": "72713",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 14,
       "cupom": "BR5OFF",
       "enviadoEm": "2026-12-15T21:55:43.477Z"
-    },
-    {
-      "id": "70605",
-      "loja": "Amazon",
-      "titulo": "Lactante 30 Cápsulas | Suplemento Alimentar com Vitaminas e Minerais para Mães na Fase de Amamentação",
-      "link": "https://www.amazon.com.br/dp/B06X1G66RZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41tb0YjUULL._SL400_.jpg",
-      "preco": 32.2,
-      "precoDe": 49.9,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T21:55:04.345Z"
     }
   ]
 }
