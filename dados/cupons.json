@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T17:19:31.627Z",
+  "atualizadoEm": "2026-12-18T18:01:56.304Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1887,6 +1887,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "OFERTANATAL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 1000,
+      "observacao": null,
+      "validadeAte": "2026-12-19T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2031,6 +2043,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "VSUIKEN",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-19T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -2088,6 +2112,18 @@
       "limite": 40,
       "observacao": "Válido em produtos selecionados - Projeto Verão",
       "validadeAte": "2026-12-19T15:00:09.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI427",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-19T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
