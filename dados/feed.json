@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T19:08:51.329Z",
+  "atualizadoEm": "2026-12-18T19:21:47.353Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72649",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Jada Feminino Puma",
+      "link": "https://meli.la/2NFC5QE",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_950280-MLB122364557427_112026-O-tnis-jada-feminino-puma.webp",
+      "preco": 185.72,
+      "precoDe": 279.99,
+      "desconto": 22,
+      "cupom": "VSUIKEN",
+      "enviadoEm": "2026-12-18T19:18:39.495Z"
+    },
+    {
+      "id": "72645",
+      "loja": "Shopee",
+      "titulo": "Saco Plástico PP Transparente Incolor Brilhante Embalagem Kit 50 Celofane Unidades Diversas Medidas",
+      "link": "https://s.shopee.com.br/3LTHWxvQHw",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg0ecfh7hyiv98_tn",
+      "preco": 9.5,
+      "precoDe": 14.84,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T19:09:11.539Z"
+    },
     {
       "id": "72641",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-15T20:21:36.631Z"
-    },
-    {
-      "id": "70552",
-      "loja": "Shopee",
-      "titulo": "Lançamento De Smartwatch Relógio Inteligente Com Tela Infinita E Duas Alças , Estilo Tecnologia Para Homens Mulheres",
-      "link": "https://s.shopee.com.br/30qMQUcKTi",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mg5y351q9r7z3c_tn",
-      "preco": 47.99,
-      "precoDe": 129.7,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T20:19:03.271Z"
-    },
-    {
-      "id": "70550",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Alicate 2038RINS, feito nos EUA, alicate de corte lateral de nariz longo isolado de eletricista, classificação de 1000 V, facas endurecidas por indução, 20 cm",
-      "link": "https://www.amazon.com.br/dp/B0CJD8V7MS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31FoMvLyJgL._SL400_.jpg",
-      "preco": 158.68,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-15T20:12:06.735Z"
     }
   ]
 }
