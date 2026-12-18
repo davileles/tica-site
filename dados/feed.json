@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-18T16:32:06.521Z",
+  "atualizadoEm": "2026-12-18T16:36:51.140Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72528",
+      "loja": "Amazon",
+      "titulo": "Shampoo de Glicerina Johnson's Baby, 400ml | Glicerina pura para bebês",
+      "link": "https://www.amazon.com.br/dp/B07DHRPTPB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ih8p5jAHL._SL400_.jpg",
+      "preco": 17.08,
+      "precoDe": 34.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T16:33:54.316Z"
+    },
     {
       "id": "72521",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-15T17:49:31.431Z"
-    },
-    {
-      "id": "70421",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Slip On Feminino Moleca Texturizado Conforto",
-      "link": "https://meli.la/2JE31G9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662526-MLB117022596163_092026-O.webp",
-      "preco": 67.15,
-      "precoDe": 149.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:44:51.988Z"
     }
   ]
 }
