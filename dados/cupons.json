@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T12:21:47.924Z",
+  "atualizadoEm": "2026-12-18T13:44:31.336Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2064,6 +2064,18 @@
       "limite": 50,
       "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
       "validadeAte": "2026-12-19T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SAMSUNG10OFF",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 900,
+      "maximo": null,
+      "limite": 533,
+      "observacao": "Cupom válido em itens selecionados",
+      "validadeAte": "2026-12-19T13:44:15.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
