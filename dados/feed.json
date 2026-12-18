@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-18T12:00:29.985Z",
+  "atualizadoEm": "2026-12-18T12:06:51.080Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72245",
+      "loja": "Shopee",
+      "titulo": "Organizador de Geladeira Multiuso Plasutil Para Armario Dispensa Cozinha",
+      "link": "https://s.shopee.com.br/4B2O3NDUgI",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuk-mkxr03l1t53609_tn",
+      "preco": 39.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T12:04:59.944Z"
+    },
     {
       "id": "72234",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 36,
       "cupom": "MELI8R",
       "enviadoEm": "2026-12-15T12:40:25.394Z"
-    },
-    {
-      "id": "70002",
-      "loja": "Mercado Livre",
-      "titulo": "Geladeira Panasonic 446L Black Inox Look Inverter No Frost",
-      "link": "https://meli.la/1AqJLyh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_778485-MLA105653290014_012026-O.webp",
-      "preco": 3039,
-      "precoDe": 3949,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T12:39:49.645Z"
     }
   ]
 }
