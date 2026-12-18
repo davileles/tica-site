@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-18T23:08:33.172Z",
+  "atualizadoEm": "2026-12-18T23:54:58.803Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72746",
+      "loja": "Amazon",
+      "titulo": "Assento Redutor Infantil Vaso Sanitário Privada Com Escada Trono Troninho (Cinza)",
+      "link": "https://www.amazon.com.br/dp/B0CH3ZLGZK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31zOJxsrisL._SL400_.jpg",
+      "preco": 47.4,
+      "precoDe": 79.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T23:44:58.800Z"
+    },
     {
       "id": "72744",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 17,
       "cupom": null,
       "enviadoEm": "2026-12-16T11:12:30.909Z"
-    },
-    {
-      "id": "70636",
-      "loja": "Shopee",
-      "titulo": "Ar Condicionado 9000 BTUs Split Hi Wall Inverter Midea Frio Lite R-32 42EBVCB09M5 220V",
-      "link": "https://s.shopee.com.br/80F3MG6dOt",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mtil039vswsne3_tn",
-      "preco": 1909,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T11:01:32.096Z"
     }
   ]
 }
