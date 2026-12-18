@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-18T21:38:33.172Z",
+  "atualizadoEm": "2026-12-18T21:48:59.402Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72717",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Banderas The Secret Absolu Eau de Parfum 100 ml",
+      "link": "https://meli.la/2563wGi",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636125-MLA103227116340_012026-O.webp",
+      "preco": 146,
+      "precoDe": 272.85,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T21:38:59.397Z"
+    },
     {
       "id": "72716",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 13,
       "cupom": null,
       "enviadoEm": "2026-12-15T21:56:34.033Z"
-    },
-    {
-      "id": "70606",
-      "loja": "Amazon",
-      "titulo": "Colidis 10ml Lactobacillus Reuteri",
-      "link": "https://www.amazon.com.br/dp/B09H3DQ213?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51rK4zJF-+L._SL400_.jpg",
-      "preco": 124.35000000000001,
-      "precoDe": 153,
-      "desconto": 14,
-      "cupom": "BR5OFF",
-      "enviadoEm": "2026-12-15T21:55:43.477Z"
     }
   ]
 }
