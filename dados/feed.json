@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T11:33:23.377Z",
+  "atualizadoEm": "2026-12-18T11:36:51.079Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72212",
+      "loja": "Amazon",
+      "titulo": "Fraldas Babysec Ultrasec Galinha Pintadinha, P, 42 Unidades | Proteção e conforto o dia todo – Galinha Pintadinha Babysec",
+      "link": "https://www.amazon.com.br/dp/B07QVTFKL6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51itse07rNL._SL400_.jpg",
+      "preco": 30,
+      "precoDe": 52.65,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T11:35:35.092Z"
+    },
+    {
+      "id": "72207",
+      "loja": "Amazon",
+      "titulo": "Amaciante de Roupa Concentrado Downy Frescor da Primavera, 3l | Rende 12L",
+      "link": "https://www.amazon.com.br/dp/B07MLQ34YP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ZM88b1OfL._SL400_.jpg",
+      "preco": 37.19,
+      "precoDe": 71.82,
+      "desconto": 35,
+      "cupom": "TAVALENDO20",
+      "enviadoEm": "2026-12-18T11:35:06.710Z"
+    },
     {
       "id": "72186",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 26,
       "cupom": null,
       "enviadoEm": "2026-12-15T12:27:01.845Z"
-    },
-    {
-      "id": "69968",
-      "loja": "Shopee",
-      "titulo": "Bastão Caminhada Trekking Bengala Trilha Retrátil Alumínio",
-      "link": "https://s.shopee.com.br/2Vu5J3j2jB",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65g4xp2j8aa6c_tn",
-      "preco": 34.96,
-      "precoDe": 109.25,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T12:25:46.283Z"
-    },
-    {
-      "id": "69966",
-      "loja": "Mercado Livre",
-      "titulo": "Bicicleta Ergometrica Bike Spinning Academia Fitness Ginastica Roda Inercia 8kg Its Profissional Aparelho Cardio Treino Em Casa Vertical Residencial",
-      "link": "https://meli.la/1DudBof",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929072-MLB120611116594_112026-O.webp",
-      "preco": 454.37,
-      "precoDe": 1200,
-      "desconto": 55,
-      "cupom": "5RMELI",
-      "enviadoEm": "2026-12-15T12:21:13.075Z"
     }
   ]
 }
