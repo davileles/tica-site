@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-18T12:06:51.080Z",
+  "atualizadoEm": "2026-12-18T12:21:46.379Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72253",
+      "loja": "Mercado Livre",
+      "titulo": "Chave Philips 1/4x12 Gedore 036284",
+      "link": "https://meli.la/2kZLT3F",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749048-MLA100068459169_122025-O.webp",
+      "preco": 4.5,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T12:11:46.376Z"
+    },
+    {
+      "id": "72252",
+      "loja": "Mercado Livre",
+      "titulo": "Batedeira/air fryer Philco PAF11B 11 L 8 Funções 1800W - todas as opções de voltagem e cor\n",
+      "link": "https://meli.la/2P3Cqeq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_660936-MLA92716452059_092025-O.webp",
+      "preco": 299.23,
+      "precoDe": 530.34,
+      "desconto": 40,
+      "cupom": "MELIJAB",
+      "enviadoEm": "2026-12-18T12:11:12.056Z"
+    },
+    {
+      "id": "72250",
+      "loja": "Amazon",
+      "titulo": "Beefeater Botanics Limão e Gengibre - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B094X1ZPZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TtLuuhamL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 97.9,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T12:08:07.104Z"
+    },
+    {
+      "id": "72249",
+      "loja": "Amazon",
+      "titulo": "Electrolux Kit 16 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
+      "link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41SiEw9EtyL._SL400_.jpg",
+      "preco": 108.72999999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "LIMPEZA20",
+      "enviadoEm": "2026-12-18T12:07:16.184Z"
+    },
     {
       "id": "72245",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 18,
       "cupom": null,
       "enviadoEm": "2026-12-15T12:47:18.995Z"
-    },
-    {
-      "id": "70022",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira Bosch 220V 400W GSR 7-14 - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1DZ5Rpv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_994008-MLA99558097980_122025-O.webp",
-      "preco": 320.9,
-      "precoDe": 539.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T12:45:58.906Z"
-    },
-    {
-      "id": "70007",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira elétrica Makita HP333DWYX3 - todas as opções de cor e voltagem",
-      "link": "https://meli.la/2YvfqYh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_740407-MLA96384749878_102025-O.webp",
-      "preco": 471.98,
-      "precoDe": 744.8,
-      "desconto": 31,
-      "cupom": "MELI8R",
-      "enviadoEm": "2026-12-15T12:41:37.394Z"
-    },
-    {
-      "id": "70006",
-      "loja": "Mercado Livre",
-      "titulo": "Maquina Inversora De Solda Mig Sem Gás 130a 3 Em 1 Tig Lift Com Acessórios Amarelo The Black Tools",
-      "link": "https://meli.la/2uxqm58",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_757497-MLA102161920445_122025-O.webp",
-      "preco": 512.8,
-      "precoDe": 879,
-      "desconto": 37,
-      "cupom": "MELI8R",
-      "enviadoEm": "2026-12-15T12:41:08.062Z"
-    },
-    {
-      "id": "70003",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira angular DeWalt DWE491 - 2200W, para serralherias, Amarelo 127V/220V, 50 Hz/60 Hz",
-      "link": "https://meli.la/1XxEAPQ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_679352-MLA92305120342_092025-O.webp",
-      "preco": 659.99,
-      "precoDe": 1099.9,
-      "desconto": 36,
-      "cupom": "MELI8R",
-      "enviadoEm": "2026-12-15T12:40:25.394Z"
     }
   ]
 }
