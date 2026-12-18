@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-18T16:36:51.140Z",
+  "atualizadoEm": "2026-12-18T16:52:08.013Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72536",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Single Barrel Select Tennessee Whiskey 750 mL",
+      "link": "https://www.amazon.com.br/dp/B000NDYQDG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41g4Fmw9vBL._SL400_.jpg",
+      "preco": 233.75,
+      "precoDe": 329.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T16:42:08.010Z"
+    },
+    {
+      "id": "72534",
+      "loja": "Shopee",
+      "titulo": "Torre Aprendizagem Escorregador 4em1 Montessori Brinquedo Cadeirão Verde Chá",
+      "link": "https://s.shopee.com.br/4LLoYcvrQr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnvrbbepnpxc3a_tn",
+      "preco": 369.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T16:40:49.958Z"
+    },
+    {
+      "id": "72533",
+      "loja": "Amazon",
+      "titulo": "Huggies Rápida Absorção Fralda Descartável, Absorção Em Segundos M - 92 UN | Absorção em segundos",
+      "link": "https://www.amazon.com.br/dp/B07FN7VP6M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/411jHSxBiiL._SL400_.jpg",
+      "preco": 80,
+      "precoDe": 109.03,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T16:40:23.759Z"
+    },
+    {
+      "id": "72532",
+      "loja": "Mercado Livre",
+      "titulo": "Camisa Polo Ralph Lauren Masculina Algodão Preto Original",
+      "link": "https://meli.la/2KSuzzv",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_701076-MLB114206918743_072026-O-camisa-polo-ralph-lauren-masculina-algodo-preto-original.webp",
+      "preco": 181,
+      "precoDe": 292.78,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T16:39:53.863Z"
+    },
     {
       "id": "72528",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 59,
       "cupom": "ATENTU12",
       "enviadoEm": "2026-12-15T17:53:26.070Z"
-    },
-    {
-      "id": "70427",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Conjunto de chaves de soquete de 9,5 mm (3/8\"), 12 peças",
-      "link": "https://www.amazon.com.br/dp/B0002RI7DI?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/411fblM2ETL._SL400_.jpg",
-      "preco": 220.14,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-15T17:52:53.016Z"
-    },
-    {
-      "id": "70426",
-      "loja": "Amazon",
-      "titulo": "Ketchup Heinz Tabasco 397g | Ketchup Picante",
-      "link": "https://www.amazon.com.br/dp/B0HGCBK4F8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51Xq-Ack2hL._SL400_.jpg",
-      "preco": 10.79,
-      "precoDe": 15.99,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:52:12.918Z"
-    },
-    {
-      "id": "70425",
-      "loja": "Amazon",
-      "titulo": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
-      "link": "https://www.amazon.com.br/dp/B0B94SLNXK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41cgFYSi6TL._SL400_.jpg",
-      "preco": 18.04,
-      "precoDe": 25.49,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:50:50.773Z"
-    },
-    {
-      "id": "70424",
-      "loja": "Shopee",
-      "titulo": "Kit 2 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos - 500 mL",
-      "link": "https://s.shopee.com.br/115HsXynBk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d_tn",
-      "preco": 31.57,
-      "precoDe": 45.1,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T17:49:31.431Z"
     }
   ]
 }
