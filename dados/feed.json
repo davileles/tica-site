@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T19:21:47.353Z",
+  "atualizadoEm": "2026-12-18T19:39:32.984Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72659",
+      "loja": "Mercado Livre",
+      "titulo": "Escova de Dente Eletrica Infantil Oral-B Disney Princess 1 Unidade",
+      "link": "https://meli.la/1qbATH2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_623721-MLA90120874255_082025-O.webp",
+      "preco": 88.9,
+      "precoDe": 133.25,
+      "desconto": 11,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T19:30:12.362Z"
+    },
+    {
+      "id": "72653",
+      "loja": "Amazon",
+      "titulo": "Café Orfeu Japy em Grãos 250g",
+      "link": "https://www.amazon.com.br/dp/B0CPQZ2H47?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31go3aCOcdL._SL400_.jpg",
+      "preco": 34.99,
+      "precoDe": 48.7,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-18T19:26:37.466Z"
+    },
     {
       "id": "72649",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-15T20:28:56.290Z"
-    },
-    {
-      "id": "70556",
-      "loja": "Amazon",
-      "titulo": "Southwire - 58281640 NÍVEL; DOBRAÇÃO DE 6 EM CONDUITO; Modelo: MCBLEVEL",
-      "link": "https://www.amazon.com.br/dp/B012H8U23C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41a+vrN2AEL._SL400_.jpg",
-      "preco": 105.31,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T20:28:22.426Z"
-    },
-    {
-      "id": "70553",
-      "loja": "Mercado Livre",
-      "titulo": "Pistola de pintura The Black Tools TPP150 - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1bTe2AA",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_987172-MLA115958176971_082026-O.webp",
-      "preco": 192,
-      "precoDe": 299.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-15T20:21:36.631Z"
     }
   ]
 }
