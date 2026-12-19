@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T11:08:34.851Z",
+  "atualizadoEm": "2026-12-19T12:08:34.840Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1875,6 +1875,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "WHJEURB",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 60,
+      "observacao": null,
+      "validadeAte": "2026-12-20T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "SJBFJGK",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 20,
+      "observacao": null,
+      "validadeAte": "2026-12-20T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1908,6 +1932,18 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-19T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "DHIEBAK",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-20T12:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
