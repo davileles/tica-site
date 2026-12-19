@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T13:08:34.735Z",
+  "atualizadoEm": "2026-12-19T13:38:34.806Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1851,30 +1851,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "WHJEURB",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 299,
-      "maximo": null,
-      "limite": 60,
-      "observacao": null,
-      "validadeAte": "2026-12-20T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SJBFJGK",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 20,
-      "observacao": null,
-      "validadeAte": "2026-12-20T12:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "POUPAAGORA15",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1896,6 +1872,18 @@
       "limite": 25,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
       "validadeAte": "2027-01-02T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LOJASOFICIAIS",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
+      "validadeAte": "2026-12-19T15:00:32.462Z",
       "url": "https://meli.la/2xystLt"
     },
     {
