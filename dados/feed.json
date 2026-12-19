@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-19T21:18:58.893Z",
+  "atualizadoEm": "2026-12-19T21:38:33.225Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73156",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Ferramentas 26pç Catraca 3/8 + Soquetes - Gedore Red - R$ 302,99",
+      "link": "https://meli.la/2FMFpAg",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_871926-MLA95706535998_102025-P.webp",
+      "preco": 302.99,
+      "precoDe": 499,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T21:34:15.046Z"
+    },
+    {
+      "id": "73151",
+      "loja": "Mercado Livre",
+      "titulo": "Serra Circular Profissional Stanley Sem Fio Corte 90° 6,5cm Bateria 20V SBC551M1T-BR - R$ 1.139",
+      "link": "https://meli.la/2fYyEnG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_903269-MLA122136792242_122026-P.webp",
+      "preco": 1139,
+      "precoDe": 1400,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T21:33:18.336Z"
+    },
     {
       "id": "73142",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-16T19:28:28.131Z"
-    },
-    {
-      "id": "71234",
-      "loja": "Amazon",
-      "titulo": "Escova Rotativa Gold Brush Seca Alisa E Modela - 220V - Lizz",
-      "link": "https://www.amazon.com.br/dp/B0CJ35C15Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KXbaZudvL._SL400_.jpg",
-      "preco": 271.56,
-      "precoDe": 429.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T19:22:35.504Z"
-    },
-    {
-      "id": "71230",
-      "loja": "Amazon",
-      "titulo": "Astro Pneumatic Tool 94222 Alicate grande de anel interno/externo, 33 cm, preto",
-      "link": "https://www.amazon.com.br/dp/B01JBIM2CU?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ujP0nvc1L._SL400_.jpg",
-      "preco": 125.35,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-16T19:19:38.744Z"
     }
   ]
 }
