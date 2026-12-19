@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-19T20:38:33.226Z",
+  "atualizadoEm": "2026-12-19T20:57:42.032Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73137",
+      "loja": "Shopee",
+      "titulo": "10 metros Borracha Protetora para Porta de Carro e Bordas Veiculo Universal Carro Preto Fosco",
+      "link": "https://s.shopee.com.br/2gDcROinjD",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsxtf5ubcdu512_tn",
+      "preco": 23.49,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:47:42.029Z"
+    },
+    {
+      "id": "73135",
+      "loja": "Amazon",
+      "titulo": "Glenlivet Caribbean Reserve, 750 ml",
+      "link": "https://www.amazon.com.br/dp/B09851FR7R?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RccdJkGgL._SL400_.jpg",
+      "preco": 246.98,
+      "precoDe": 349.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:45:45.874Z"
+    },
+    {
+      "id": "73134",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Chave Combinada 8 A 22 Mm Aço Vanádio Com 11 Pç Sata - R$ 163,83",
+      "link": "https://meli.la/1zUnvie",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_748885-MLA99471988114_112025-P.webp",
+      "preco": 163.83,
+      "precoDe": 227,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:41:33.786Z"
+    },
+    {
+      "id": "73132",
+      "loja": "Amazon",
+      "titulo": "O Pequeno Príncipe - Edição de Luxo Almofadada",
+      "link": "https://www.amazon.com.br/dp/6584956245?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/414FngJu5SL._SL400_.jpg",
+      "preco": 11.18,
+      "precoDe": 59.9,
+      "desconto": 81,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:40:25.567Z"
+    },
     {
       "id": "73130",
       "loja": "Mercado Livre",
@@ -5953,54 +6001,6 @@
       "desconto": 22,
       "cupom": null,
       "enviadoEm": "2026-12-16T19:18:18.457Z"
-    },
-    {
-      "id": "71223",
-      "loja": "Amazon",
-      "titulo": "Blocos de Montar LEGO Classic, Caixa Média",
-      "link": "https://www.amazon.com.br/dp/B00NHQFA1I?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51ooqeyUaeL._SL400_.jpg",
-      "preco": 168.99,
-      "precoDe": 349.99,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T19:15:21.134Z"
-    },
-    {
-      "id": "71217",
-      "loja": "Shopee",
-      "titulo": "Massageador muscular elétrico profissional de alta frequência, emparelhado com um relógio eletrônico",
-      "link": "https://s.shopee.com.br/LpclUAwxW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mrkjn04g53bad3_tn",
-      "preco": 120,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T19:06:21.259Z"
-    },
-    {
-      "id": "71208",
-      "loja": "Mercado Livre",
-      "titulo": "O Boticário Malbec Signature Eau De Parfum Masculino 90ml",
-      "link": "https://meli.la/2BoKnni",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_974797-MLU76015438355_042024-O.webp",
-      "preco": 278.38,
-      "precoDe": 379.9,
-      "desconto": 19,
-      "cupom": "MELIVO",
-      "enviadoEm": "2026-12-16T18:55:28.766Z"
-    },
-    {
-      "id": "71206",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Com Bolsos Laterais Fitness Feminino Atletyca",
-      "link": "https://meli.la/184HQMB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662065-MLB95616478106_102025-O-calca-legging-com-bolsos-laterais-fitness-feminino-atletyca.webp",
-      "preco": 44.01,
-      "precoDe": 78.9,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:54:02.849Z"
     }
   ]
 }
