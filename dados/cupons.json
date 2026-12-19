@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T03:08:33.507Z",
+  "atualizadoEm": "2026-12-19T03:38:35.620Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -288,6 +288,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-19T19:58:45.000Z",
+      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "SAUDADE30",
+      "loja": "Magazine Luiza",
+      "tipo": "reais",
+      "valor": 30,
+      "minimo": 99,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-20T03:25:16.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
     },
     {
