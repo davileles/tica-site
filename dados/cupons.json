@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T14:21:17.328Z",
+  "atualizadoEm": "2026-12-19T15:08:34.760Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -313,6 +313,18 @@
       "observacao": null,
       "validadeAte": "2026-12-20T03:25:16.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "BDNUJEN",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 220,
+      "minimo": 1599,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons para categorias diferentes no Mercado Livre",
+      "validadeAte": "2026-12-20T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -1875,6 +1887,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "EDJKF88",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 200,
+      "maximo": null,
+      "limite": 80,
+      "observacao": "Três cupons para categorias diferentes no Mercado Livre",
+      "validadeAte": "2026-12-20T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1887,18 +1911,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "LOJASOFICIAIS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 89,
-      "maximo": null,
-      "limite": 40,
-      "observacao": "Reverificado pela extensão: O cupom não está mais disponível.",
-      "validadeAte": "2026-12-19T15:00:32.462Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "DHIEBAK",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1908,6 +1920,18 @@
       "limite": 40,
       "observacao": null,
       "validadeAte": "2026-12-20T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "IDMELI357",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Três cupons para categorias diferentes no Mercado Livre",
+      "validadeAte": "2026-12-20T15:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
