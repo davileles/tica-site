@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T22:38:34.653Z",
+  "atualizadoEm": "2026-12-19T03:08:33.507Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -588,30 +588,6 @@
       "limite": 500,
       "observacao": "Lista com múltiplos cupons do Mercado Livre com diferentes percentuais e limites de desconto",
       "validadeAte": "2027-06-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SUPERVALEMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-19T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "BOAESCOLHAMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-19T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1215,18 +1191,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "ACHADOINCRIVEL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Múltiplos cupons em produtos selecionados do Mercado Livre",
-      "validadeAte": "2026-12-19T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "APROVEITAESSE",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1308,18 +1272,6 @@
       "limite": 500,
       "observacao": "Válido em produtos selecionados",
       "validadeAte": "2027-06-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "PEGAESSEDESCONTO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-19T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1791,6 +1743,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "BHDJEBU",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "20% OFF em produtos selecionados com entrega Full, mínimo R$119, desconto máximo de R$40",
+      "validadeAte": "2026-12-20T03:00:11.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1911,18 +1875,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "PARABABYS",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 12,
-      "minimo": 129,
-      "maximo": null,
-      "limite": 50,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2026-12-19T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "SAMSUNG10OFF",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1932,18 +1884,6 @@
       "limite": 533,
       "observacao": "Cupom válido em itens selecionados",
       "validadeAte": "2026-12-19T13:44:15.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELIMAISTEMTEC",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 10,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 100,
-      "observacao": null,
-      "validadeAte": "2026-12-19T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
