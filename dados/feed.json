@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-19T14:08:33.218Z",
+  "atualizadoEm": "2026-12-19T14:21:15.246Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72867",
+      "loja": "Shopee",
+      "titulo": "Cápsula Nespresso Chocolate Cappuccino Cacau Café Italle 30 Capsulas",
+      "link": "https://s.shopee.com.br/3LTInOKEwJ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m18gyik2bp7k43_tn",
+      "preco": 55.93,
+      "precoDe": 79.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T14:11:15.244Z"
+    },
     {
       "id": "72865",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 73,
       "cupom": null,
       "enviadoEm": "2026-12-16T13:49:51.365Z"
-    },
-    {
-      "id": "70858",
-      "loja": "Mercado Livre",
-      "titulo": "Chaleira elétrica Mundilar Inox Aquecimento Rápido - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/2RuJG48",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_778090-MLA117076735697_092026-O.webp",
-      "preco": 32.19,
-      "precoDe": 59.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T13:43:56.183Z"
     }
   ]
 }
