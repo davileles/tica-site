@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T12:34:43.478Z",
+  "atualizadoEm": "2026-12-19T13:08:34.735Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1872,6 +1872,18 @@
       "limite": 20,
       "observacao": null,
       "validadeAte": "2026-12-20T12:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "POUPAAGORA15",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 1,
+      "maximo": null,
+      "limite": 500,
+      "observacao": "Válido em produtos selecionados conforme lista fornecida",
+      "validadeAte": "2026-12-20T13:03:45.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
