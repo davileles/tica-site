@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-19T20:08:33.225Z",
+  "atualizadoEm": "2026-12-19T20:38:33.226Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73130",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Chave De Fenda Dewalt Flexdrive Sem Fio Dwht6 Amarelo 4v - R$ 699",
+      "link": "https://meli.la/16L4JHF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_961636-MLB105353901089_012026-P.webp",
+      "preco": 699,
+      "precoDe": 859,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:31:49.102Z"
+    },
+    {
+      "id": "73128",
+      "loja": "Shopee",
+      "titulo": "Kit Colmeia Organizadora de gavetas/Guarda Roupa P, M, G e GG - Maison Plus",
+      "link": "https://s.shopee.com.br/4qI6zw6VYG",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvhv2o7wtfk77_tn",
+      "preco": 19.9,
+      "precoDe": 39.8,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:26:33.424Z"
+    },
+    {
+      "id": "73121",
+      "loja": "Amazon",
+      "titulo": "Whisky The Glenlivet Founder's Reserve Single Malt Escocês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07FPZQZK4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41VYHHhkcCL._SL400_.jpg",
+      "preco": 242.99,
+      "precoDe": 368.9,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T20:20:42.999Z"
+    },
     {
       "id": "73116",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-16T18:54:02.849Z"
-    },
-    {
-      "id": "71204",
-      "loja": "Mercado Livre",
-      "titulo": "Cadeira Divertida Vaquinha Galzerano Cor ROSA",
-      "link": "https://meli.la/1Yu1m7C",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_821926-MLA99502701600_112025-O.webp",
-      "preco": 76.16,
-      "precoDe": 199,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:52:30.495Z"
-    },
-    {
-      "id": "71200",
-      "loja": "Mercado Livre",
-      "titulo": "Principia Kit Primeira Rotina Avançada C/ Gl-02 + Nc-10 + Ah-2 + Ps-01",
-      "link": "https://meli.la/2nGxEjw",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_784220-MLA110469972943_042026-O.webp",
-      "preco": 155.14,
-      "precoDe": 221,
-      "desconto": 22,
-      "cupom": "MELIVO",
-      "enviadoEm": "2026-12-16T18:47:21.639Z"
-    },
-    {
-      "id": "71199",
-      "loja": "Shopee",
-      "titulo": "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAX",
-      "link": "https://s.shopee.com.br/7KzLbu34mA",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-lxrzfhio6fhl9d_tn",
-      "preco": 43.99,
-      "precoDe": 157.11,
-      "desconto": 72,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:45:16.024Z"
     }
   ]
 }
