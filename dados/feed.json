@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-19T19:38:33.224Z",
+  "atualizadoEm": "2026-12-19T20:05:28.625Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73110",
+      "loja": "Mercado Livre",
+      "titulo": "Vaso Sanitário Monobloco Tubrax VAB0002 - R$ 539,60",
+      "link": "https://meli.la/2twgoWB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_632053-MLA96114658485_102025-P.webp",
+      "preco": 485.64000000000004,
+      "precoDe": 1014,
+      "desconto": 47,
+      "cupom": "MELIGARANTEHOJE",
+      "enviadoEm": "2026-12-19T19:55:28.620Z"
+    },
+    {
+      "id": "73108",
+      "loja": "Amazon",
+      "titulo": "Casa Dona Pillow Top 400 Fios Toque de Plumas, Solteiro",
+      "link": "https://www.amazon.com.br/dp/B0D98PPZH9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51L1UwegyML._SL400_.jpg",
+      "preco": 110.02,
+      "precoDe": 199.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T19:52:32.382Z"
+    },
+    {
+      "id": "73105",
+      "loja": "Shopee",
+      "titulo": "Suporte Veicular Com Imã Magnético Painel Carro Discreto Gps",
+      "link": "https://s.shopee.com.br/7pviWcDJgP",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reqg-m84xsugqx25107_tn",
+      "preco": 13.14,
+      "precoDe": 37.54,
+      "desconto": 65,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T19:45:13.780Z"
+    },
+    {
+      "id": "73104",
+      "loja": "Amazon",
+      "titulo": "Heinz Molho de Tomate Rústico Tradicional em vidro, 320G",
+      "link": "https://www.amazon.com.br/dp/B0DD8NFTHM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41YR+AQBB7L._SL400_.jpg",
+      "preco": 11.69,
+      "precoDe": 15.79,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T19:43:38.720Z"
+    },
     {
       "id": "73101",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 41,
       "cupom": null,
       "enviadoEm": "2026-12-16T18:39:03.760Z"
-    },
-    {
-      "id": "71188",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Potes Armazenar Leite Materno Buba 180ml 6 Unidades",
-      "link": "https://meli.la/18cK7tq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_849826-MLA80890647698_122024-O.webp",
-      "preco": 44.98,
-      "precoDe": 77.9,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:33:13.114Z"
-    },
-    {
-      "id": "71182",
-      "loja": "Mercado Livre",
-      "titulo": "Cama Box Baú E Colchão Airtech Molas Ensacadas Casal Ortobom",
-      "link": "https://meli.la/1sQ1fVz",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_698378-MLB81009923684_122024-O.webp",
-      "preco": 1209.99,
-      "precoDe": 2358.99,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:29:21.406Z"
-    },
-    {
-      "id": "71172",
-      "loja": "Mercado Livre",
-      "titulo": "Cadeira de escritório Marqs Home ArcanisPresidente - todas as opções de Cor e Material do estofamento",
-      "link": "https://meli.la/2uB8m3W",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-O.webp",
-      "preco": 373.99,
-      "precoDe": 799.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:25:19.978Z"
-    },
-    {
-      "id": "71171",
-      "loja": "Shopee",
-      "titulo": "Kit 2 Organizador Multiuso Para Armazenamento Organizador de Mesa Banheiro Cozinha Area",
-      "link": "https://s.shopee.com.br/9pgi233QeV",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7uu9hpq7ic4bc_tn",
-      "preco": 35.99,
-      "precoDe": 44.99,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T18:24:08.409Z"
     }
   ]
 }
