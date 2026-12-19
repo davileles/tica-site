@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-19T22:07:48.127Z",
+  "atualizadoEm": "2026-12-19T22:24:57.982Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73188",
+      "loja": "Mercado Livre",
+      "titulo": "Filtro De Linha Extensão Régua Elétrica Bivolt Usb Tipo C Branco 127/220v - R$ 32,89",
+      "link": "https://meli.la/2QAoKQB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983182-MLB121289954557_112026-P.webp",
+      "preco": 32.89,
+      "precoDe": 59.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T22:14:57.978Z"
+    },
+    {
+      "id": "73187",
+      "loja": "Amazon",
+      "titulo": "Geladeira LG Duplex 395L Frost Free Inox Gaveta Fresh Zone Multi Air Flow Compressor Smart Inverter 2 Portas",
+      "link": "https://www.amazon.com.br/dp/B0CJMWC77S?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/11P4TRdjXgL._SL400_.jpg",
+      "preco": 2574.65,
+      "precoDe": 3299,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T22:12:50.411Z"
+    },
+    {
+      "id": "73185",
+      "loja": "Amazon",
+      "titulo": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 127V",
+      "link": "https://www.amazon.com.br/dp/B0D9YQNT3Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31wwLjHfkRL._SL400_.jpg",
+      "preco": 2474.09,
+      "precoDe": 3577.89,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T22:11:30.847Z"
+    },
     {
       "id": "73182",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-16T20:06:19.413Z"
-    },
-    {
-      "id": "71262",
-      "loja": "Amazon",
-      "titulo": "Cerveja Corona, Lata 269ml, Pack com 8 unidades",
-      "link": "https://www.amazon.com.br/dp/B0F3XRNDMK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ETw4fyieL._SL400_.jpg",
-      "preco": 27.29,
-      "precoDe": 39.9,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T20:02:38.294Z"
-    },
-    {
-      "id": "71254",
-      "loja": "Shopee",
-      "titulo": "Chaleira Elétrica Inox 2l Com Desligamento Automático Full",
-      "link": "https://s.shopee.com.br/1LiA09AlZl",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nf-mnfpx6z1slc5e1_tn",
-      "preco": 59.99,
-      "precoDe": 199.97,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T19:47:33.422Z"
-    },
-    {
-      "id": "71251",
-      "loja": "Mercado Livre",
-      "titulo": "Mixer Turbo 3 Em 1 Mondial 350W M-14 - R$ 159",
-      "link": "https://meli.la/141yDwF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_762465-MLA100071339751_122025-P.webp",
-      "preco": 159,
-      "precoDe": 276.9,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T19:42:37.878Z"
     }
   ]
 }
