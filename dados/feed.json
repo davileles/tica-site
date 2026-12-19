@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-19T14:38:33.218Z",
+  "atualizadoEm": "2026-12-19T15:08:33.218Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72898",
+      "loja": "Mercado Livre",
+      "titulo": "Kit C/2 Travesseiros Antialérgico Impermeável 50x70 Lavável Branco - R$ 59,99",
+      "link": "https://meli.la/2Ley6io",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_900342-MLA103153097096_012026-P.webp",
+      "preco": 59.99,
+      "precoDe": 99.99,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T15:07:09.997Z"
+    },
+    {
+      "id": "72897",
+      "loja": "Amazon",
+      "titulo": "Aperitivo Bitter Campari 748ml",
+      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31blnJEXZ8L._SL400_.jpg",
+      "preco": 44.9,
+      "precoDe": 59.9,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T15:05:55.653Z"
+    },
+    {
+      "id": "72895",
+      "loja": "Mercado Livre",
+      "titulo": "Polo Masculina Lacoste  - Original - R$ 229,99",
+      "link": "https://meli.la/2sXEVi3",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_916086-MLB98134820201_112025-P.webp",
+      "preco": 228.48000000000002,
+      "precoDe": 488.73,
+      "desconto": 45,
+      "cupom": "EDJKF88",
+      "enviadoEm": "2026-12-19T15:03:05.668Z"
+    },
+    {
+      "id": "72891",
+      "loja": "Amazon",
+      "titulo": "Mateus Rose Vinho 750Ml",
+      "link": "https://www.amazon.com.br/dp/B001TP8O4E?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31b8B+ow-GL._SL400_.jpg",
+      "preco": 46.9,
+      "precoDe": 65.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T14:54:17.955Z"
+    },
+    {
+      "id": "72890",
+      "loja": "Shopee",
+      "titulo": "Creme para Pentear Cachos Ostentação 1kg",
+      "link": "https://s.shopee.com.br/1gL4rB7Oy3",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-muxr1hl9yk9162_tn",
+      "preco": 37.5,
+      "precoDe": 42.13,
+      "desconto": 11,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T14:53:01.342Z"
+    },
+    {
+      "id": "72885",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 48 Carrinho Miniatura Fricção Caixa Pista Sortidos 1:64 - R$ 63,99",
+      "link": "https://meli.la/1GZqMV4",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882224-MLB111347350366_052026-P.webp",
+      "preco": 63.99,
+      "precoDe": 139.98,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T14:40:53.634Z"
+    },
+    {
+      "id": "72884",
+      "loja": "Mercado Livre",
+      "titulo": "Kaiak Sonar Deo Colônia Natura Feminino 100 ml - R$ 75,96",
+      "link": "https://meli.la/13SSEJ7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945038-MLA87441059249_072025-P.webp",
+      "preco": 53.169999999999995,
+      "precoDe": 189.9,
+      "desconto": 60,
+      "cupom": "PECHINCHA",
+      "enviadoEm": "2026-12-19T14:39:29.042Z"
+    },
     {
       "id": "72881",
       "loja": "Shopee",
@@ -4923,18 +5007,6 @@
       "enviadoEm": "2026-12-16T20:49:47.618Z"
     },
     {
-      "id": "71295",
-      "loja": "Amazon",
-      "titulo": "Mateus Rose Vinho 750Ml",
-      "link": "https://www.amazon.com.br/dp/B001TP8O4E?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31b8B+ow-GL._SL400_.jpg",
-      "preco": 49.9,
-      "precoDe": 65.9,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T20:41:07.452Z"
-    },
-    {
       "id": "71294",
       "loja": "Mercado Livre",
       "titulo": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braçadeira Pulso Manguito Ajustável Memória Leitura Adultos Cria",
@@ -5929,78 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-16T14:11:56.748Z"
-    },
-    {
-      "id": "70899",
-      "loja": "Shopee",
-      "titulo": "Pillow Top 400 Fios Super Macio Matelado – Solteiro, Casal, Queen e King | Ajuste Perfeito",
-      "link": "https://s.shopee.com.br/3VmeD19ktI",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmvop81nlama8e_tn",
-      "preco": 122.2,
-      "precoDe": 130,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T14:11:13.706Z"
-    },
-    {
-      "id": "70897",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Vault The North Face - todas as opções de cor de design para Vault 26L",
-      "link": "https://meli.la/1wBJ1Yj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_991158-MLA108910027178_032026-O.webp",
-      "preco": 319.09,
-      "precoDe": 799,
-      "desconto": 58,
-      "cupom": "JMELIL18",
-      "enviadoEm": "2026-12-16T14:09:44.099Z"
-    },
-    {
-      "id": "70896",
-      "loja": "Amazon",
-      "titulo": "Lutron Claro 5 Gang Decoraator/Placa de parede Rocker, Brilhante, Branco (1 Pacote) | CW-5-WH",
-      "link": "https://www.amazon.com.br/dp/B0041IE8SW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21RF6U6rhbL._SL400_.jpg",
-      "preco": 96.67,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T14:08:26.768Z"
-    },
-    {
-      "id": "70891",
-      "loja": "Shopee",
-      "titulo": "Biquíni Hot Pants Feminino Elegante Cintura Alta Com Bojo Removivel Top Alça Cintura Alta Amarrações",
-      "link": "https://s.shopee.com.br/7pvdMdSXmH",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-morarssxp1c6c6_tn",
-      "preco": 58,
-      "precoDe": 100,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T14:06:02.477Z"
-    },
-    {
-      "id": "70887",
-      "loja": "Amazon",
-      "titulo": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 220V - CL-03",
-      "link": "https://www.amazon.com.br/dp/B07XQR5LR6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41TqUI5MqiL._SL400_.jpg",
-      "preco": 259.9,
-      "precoDe": 599.9,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T14:02:28.087Z"
-    },
-    {
-      "id": "70873",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Chave de fenda/chave de fenda multibits 32500HD, ferramenta 11 em 1 com pontas Phillips, ranhuradas, quadradas e Torx",
-      "link": "https://www.amazon.com.br/dp/B0C9V6NYZ4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41k-iRdBv6L._SL400_.jpg",
-      "preco": 104.96,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-16T13:51:51.605Z"
     }
   ]
 }
