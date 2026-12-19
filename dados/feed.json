@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-19T17:38:33.220Z",
+  "atualizadoEm": "2026-12-19T17:52:48.109Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "72993",
+      "loja": "Amazon",
+      "titulo": "Eudora Siàge Promopack Liso Intenso Shampoo 250ml + Condicionador 125ml",
+      "link": "https://www.amazon.com.br/dp/B0CBDGMHPD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/416GedULiWL._SL400_.jpg",
+      "preco": 49.9,
+      "precoDe": 89.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T17:42:48.104Z"
+    },
+    {
+      "id": "72989",
+      "loja": "Mercado Livre",
+      "titulo": "Óculos De Sol Masculino Feminino Quadrado Com Proteção Uv400 - R$ 29,94",
+      "link": "https://meli.la/1UzLqwJ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_708617-MLB119580391182_112026-P.webp",
+      "preco": 29.94,
+      "precoDe": 49.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T17:41:30.955Z"
+    },
+    {
+      "id": "72986",
+      "loja": "Shopee",
+      "titulo": "Bosch GBH 2-28D Martelete Furadeira de Impacto Rotativo 5kg Rompedor Demolidor Perfurador 1600w Com Acessorios",
+      "link": "https://s.shopee.com.br/4B2Q1GaCFs",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mo9636jk0740b1_tn",
+      "preco": 598.08,
+      "precoDe": 1246,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T17:39:48.020Z"
+    },
     {
       "id": "72982",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-16T16:53:55.754Z"
-    },
-    {
-      "id": "71071",
-      "loja": "Mercado Livre",
-      "titulo": "Blusa De Frio Masculina Trico Suéter Lã Gola Careca Xadrez",
-      "link": "https://meli.la/1SCL9Cv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687290-MLB106482189195_022026-O-blusa-de-frio-masculina-trico-sueter-l-gola-careca-xadrez.webp",
-      "preco": 74.8,
-      "precoDe": 149.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T16:46:12.887Z"
-    },
-    {
-      "id": "71063",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 10 Potes Transparentes 500ml Bpa Free Microondas Freezer",
-      "link": "https://meli.la/15hX8tV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785819-MLB113343848157_062026-O.webp",
-      "preco": 21.99,
-      "precoDe": 49.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T16:40:34.119Z"
-    },
-    {
-      "id": "71060",
-      "loja": "Shopee",
-      "titulo": "LINHO - 2 Cadeiras para Sala Madrid Madeira Maciça",
-      "link": "https://s.shopee.com.br/2qWxZy3mpJ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mr21rrbu55ac94_tn",
-      "preco": 755.23,
-      "precoDe": 993.72,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T16:39:16.602Z"
     }
   ]
 }
