@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-19T19:02:06.045Z",
+  "atualizadoEm": "2026-12-19T19:08:33.225Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73068",
+      "loja": "Shopee",
+      "titulo": "Rádio Caixa de Som Bluetooth Recarregável  Lanterna Retro Portátil FM AM USB SD Pilha",
+      "link": "https://s.shopee.com.br/2qX2WabWEX",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e_tn",
+      "preco": 74.9,
+      "precoDe": 141.32,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-19T19:03:55.499Z"
+    },
     {
       "id": "73064",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 59,
       "cupom": null,
       "enviadoEm": "2026-12-16T18:11:40.291Z"
-    },
-    {
-      "id": "71147",
-      "loja": "Amazon",
-      "titulo": "Galápagos, Everdell, Jogo de Tabuleiro para 1 a 4 Jogadores | A Partir de 14 Anos, Partidas de 40 a 80 Minutos, Jogo de Gestão de Recursos Imersivo, Ideal para Família e Galera",
-      "link": "https://www.amazon.com.br/dp/B094BJYTZL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/415dloN3D4L._SL400_.jpg",
-      "preco": 359.99,
-      "precoDe": 499.99,
-      "desconto": 10,
-      "cupom": "COLLECT20",
-      "enviadoEm": "2026-12-16T18:06:38.143Z"
     }
   ]
 }
