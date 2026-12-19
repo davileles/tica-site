@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T15:08:34.760Z",
+  "atualizadoEm": "2026-12-19T15:24:03.094Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1932,6 +1932,18 @@
       "limite": 40,
       "observacao": "Três cupons para categorias diferentes no Mercado Livre",
       "validadeAte": "2026-12-20T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIGARANTEHOJE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 199,
+      "maximo": null,
+      "limite": 100,
+      "observacao": null,
+      "validadeAte": "2026-12-20T15:16:20.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
