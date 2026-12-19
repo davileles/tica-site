@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T15:24:03.094Z",
+  "atualizadoEm": "2026-12-19T18:08:34.775Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -324,6 +324,30 @@
       "limite": null,
       "observacao": "Três cupons para categorias diferentes no Mercado Livre",
       "validadeAte": "2026-12-20T15:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "JSDNFIR",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com mínimos de compra específicos",
+      "validadeAte": "2026-12-20T18:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MEL1POK",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com mínimos de compra específicos",
+      "validadeAte": "2026-12-20T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1776,6 +1800,18 @@
       "limite": 40,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-20T03:00:11.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI63N",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para Mercado Livre com mínimos de compra específicos",
+      "validadeAte": "2026-12-20T18:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
