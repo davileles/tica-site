@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T12:02:22.564Z",
+  "atualizadoEm": "2026-12-20T12:08:33.228Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73237",
+      "loja": "Amazon",
+      "titulo": "Mor - Caixa Térmica 34 Litros Azul",
+      "link": "https://www.amazon.com.br/dp/B076BCQ58V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41WcRYEEFQL._SL400_.jpg",
+      "preco": 74.99,
+      "precoDe": 169.9,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:07:03.770Z"
+    },
+    {
+      "id": "73235",
+      "loja": "Amazon",
+      "titulo": "Cerveja Spaten, Puro Malte, Lata 350ml, Pack com 12 unidades",
+      "link": "https://www.amazon.com.br/dp/B0CN9NGTXK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31sVZJEZS0L._SL400_.jpg",
+      "preco": 49.78,
+      "precoDe": 53.88,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:04:26.643Z"
+    },
+    {
+      "id": "73234",
+      "loja": "Shopee",
+      "titulo": "Vestido Gola Alta Frente Unica Longo Festa Casamento Formatura",
+      "link": "https://s.shopee.com.br/AAJeO6SKsD",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mpi9ttmme22pde_tn",
+      "preco": 49.53,
+      "precoDe": 79.89,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:03:44.693Z"
+    },
     {
       "id": "73229",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 31,
       "cupom": null,
       "enviadoEm": "2026-12-16T21:11:53.608Z"
-    },
-    {
-      "id": "71312",
-      "loja": "Amazon",
-      "titulo": "Nescafé Dolce Gusto Moça Pistacchio Latte 10 Capsulas",
-      "link": "https://www.amazon.com.br/dp/B0H1L64HMZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Q4l6OzloL._SL400_.jpg",
-      "preco": 19.99,
-      "precoDe": 26.39,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:11:22.891Z"
-    },
-    {
-      "id": "71311",
-      "loja": "Shopee",
-      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova ",
-      "link": "https://s.shopee.com.br/9pgiDUKCLd",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4_tn",
-      "preco": 20.37,
-      "precoDe": 30.4,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:10:53.837Z"
-    },
-    {
-      "id": "71309",
-      "loja": "Amazon",
-      "titulo": "BIC, Caneta Esferográfica Escrita Fina, Cristal Fina, Azul, 50 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0778SPXYL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/517mO7-pNhL._SL400_.jpg",
-      "preco": 33.55,
-      "precoDe": 73.8,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:06:59.137Z"
     }
   ]
 }
