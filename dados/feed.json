@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T15:01:39.721Z",
+  "atualizadoEm": "2026-12-20T15:08:33.229Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73342",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Apple 1L",
+      "link": "https://www.amazon.com.br/dp/B085P94ML6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31iea8JxMdL._SL400_.jpg",
+      "preco": 109.99,
+      "precoDe": 174.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T15:06:59.347Z"
+    },
+    {
+      "id": "73333",
+      "loja": "Amazon",
+      "titulo": "Vodka Absolut Tabasco 750ml",
+      "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31NnJstSriL._SL400_.jpg",
+      "preco": 69.9,
+      "precoDe": 117.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T15:03:44.719Z"
+    },
+    {
+      "id": "73338",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Apple 700mL",
+      "link": "https://www.amazon.com.br/dp/B07T9LP2C3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31DL5U0pBXL._SL400_.jpg",
+      "preco": 79.89,
+      "precoDe": 144.9,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T15:02:32.377Z"
+    },
     {
       "id": "73332",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-17T11:15:40.284Z"
-    },
-    {
-      "id": "71393",
-      "loja": "Amazon",
-      "titulo": "Esquadro de Caibro Johnson, Magnético, Alumínio, Preto, 1 Unidade | 17,78 cm, Profissional, Easy-Read",
-      "link": "https://www.amazon.com.br/dp/B07BFRV3LX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41uZY5m+1QL._SL400_.jpg",
-      "preco": 143.26,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:14:56.726Z"
-    },
-    {
-      "id": "71392",
-      "loja": "Amazon",
-      "titulo": "Makita Conjunto de brocas de impacto E-01650 Impact XPS 45 peças",
-      "link": "https://www.amazon.com.br/dp/B085DVVW29?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51sy61eDRKL._SL400_.jpg",
-      "preco": 331.14,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:14:18.930Z"
-    },
-    {
-      "id": "71389",
-      "loja": "Amazon",
-      "titulo": "Klein Tools 6924INS — Chave de fenda isolada com ponta fina de 1000 V, haste redonda de 10 cm, ponta de armário de 0,6 cm, alça de encaixe almofadado",
-      "link": "https://www.amazon.com.br/dp/B088NRM4CC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21noM1PUrrL._SL400_.jpg",
-      "preco": 98.63999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:13:45.265Z"
     }
   ]
 }
