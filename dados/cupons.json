@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T11:08:34.967Z",
+  "atualizadoEm": "2026-12-20T11:38:35.000Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -300,18 +300,6 @@
       "limite": null,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-21T03:00:01.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CORREE",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 40,
-      "minimo": null,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-21T11:04:16.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1776,18 +1764,6 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "HITNOMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 199,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2027-01-02T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
