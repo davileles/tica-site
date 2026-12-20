@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-20T19:19:23.467Z",
+  "atualizadoEm": "2026-12-20T19:34:34.054Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73469",
+      "loja": "Mercado Livre",
+      "titulo": "Mesa De Atividades Infantil Patrulha Canina Para Colorir",
+      "link": "https://meli.la/1234i6u",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_678265-MLB119793100503_102026-O.webp",
+      "preco": 78.9,
+      "precoDe": 139.9,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:24:34.048Z"
+    },
+    {
+      "id": "73468",
+      "loja": "Shopee",
+      "titulo": "Mini Mixer Elétrico Portátil Batedor de Ovos e Leite Espumador Café – Utensílio de Cozinha a Pilha",
+      "link": "https://s.shopee.com.br/5frFVqBM5m",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcch-lt6uk55nl3vc80_tn",
+      "preco": 11.49,
+      "precoDe": 49.96,
+      "desconto": 77,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:20:51.342Z"
+    },
     {
       "id": "73465",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-17T13:37:12.806Z"
-    },
-    {
-      "id": "71618",
-      "loja": "Shopee",
-      "titulo": "WHISKY JACK DANIELS 1000ML",
-      "link": "https://s.shopee.com.br/gSUOHtAsW",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mtgz5d2gq51db3_tn",
-      "preco": 199.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:35:57.771Z"
-    },
-    {
-      "id": "71610",
-      "loja": "Amazon",
-      "titulo": "Martelo Antirrebote GEARWRENCH, Cabeça de 1077g | Padrão de Uma Peça",
-      "link": "https://www.amazon.com.br/dp/B078Z2JDW2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21R2QEGchBL._SL400_.jpg",
-      "preco": 223.41,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:24:45.957Z"
     }
   ]
 }
