@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-20T17:08:16.817Z",
+  "atualizadoEm": "2026-12-20T17:32:54.730Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73412",
+      "loja": "Amazon",
+      "titulo": "Salton Espumante Brut 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B00RGKPDT0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31oaptMSSqL._SL400_.jpg",
+      "preco": 24.99,
+      "precoDe": 54,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T17:22:54.726Z"
+    },
+    {
+      "id": "73408",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml",
+      "link": "https://meli.la/23jeezM",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-O.webp",
+      "preco": 177.21,
+      "precoDe": 249.9,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T17:18:58.787Z"
+    },
+    {
+      "id": "73407",
+      "loja": "Mercado Livre",
+      "titulo": "Panela De Pressão Elétrica Philco PPP01P 6L - todas as opções de cor e voltagem",
+      "link": "https://meli.la/22QBV3X",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_835498-MLA99535706272_122025-O.webp",
+      "preco": 327,
+      "precoDe": 549.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T17:17:39.491Z"
+    },
+    {
+      "id": "73406",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo de Toalhas Banho Velvet 4 Peças Barra Aveludada Toque Macio Alta Absorção Antipiling Altenburg - todas as opções de Cor e Padrão e Nome do desenho",
+      "link": "https://meli.la/26DKpRW",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_889679-MLA119512477812_112026-O.webp",
+      "preco": 97.42,
+      "precoDe": 199.9,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T17:14:10.505Z"
+    },
     {
       "id": "73397",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 2,
       "cupom": null,
       "enviadoEm": "2026-12-17T12:30:12.825Z"
-    },
-    {
-      "id": "71531",
-      "loja": "Mercado Livre",
-      "titulo": "Cuide-se Bem Deleite Kit Presente Natal O Boticário 4 Itens",
-      "link": "https://meli.la/1exeEPc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_661294-MLB117197721826_102026-O.webp",
-      "preco": 125.91000000000001,
-      "precoDe": 184.6,
-      "desconto": 24,
-      "cupom": "MELI12",
-      "enviadoEm": "2026-12-17T12:28:42.334Z"
-    },
-    {
-      "id": "71526",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira Bosch GSB 120-LI Azul Lítio - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1ozX8FU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_851811-MLA99509713050_112025-O.webp",
-      "preco": 482.3,
-      "precoDe": 689,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:25:15.744Z"
-    },
-    {
-      "id": "71519",
-      "loja": "Mercado Livre",
-      "titulo": "Serra circular DeWalt DWE560-B2 7.1/4\" 1400W 220V para Madeira - Serra circular Dewalt DWE560",
-      "link": "https://meli.la/2YfDdaY",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_995500-MLA99989588275_112025-O.webp",
-      "preco": 625.09,
-      "precoDe": 829.99,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:23:42.015Z"
-    },
-    {
-      "id": "71516",
-      "loja": "Amazon",
-      "titulo": "NIVEA Creme Facial Antissinais Q10 Power Dia FPS 30 47g, Reduz Rugas, Hidratação Intensa, Ácido Hialurônico, Cuidado Facial Diário",
-      "link": "https://www.amazon.com.br/dp/B0006NZJ66?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31+jcLIwsfL._SL400_.jpg",
-      "preco": 32.35,
-      "precoDe": 51.65,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:20:59.231Z"
     }
   ]
 }
