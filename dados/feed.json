@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-20T16:38:33.229Z",
+  "atualizadoEm": "2026-12-20T16:52:04.524Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73393",
+      "loja": "Amazon",
+      "titulo": "Boneco Marvel Olympus Homem Aranha - E6358 - Hasbro, Vermelho e azul",
+      "link": "https://www.amazon.com.br/dp/B08H6V6XRH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41kQJRdgF8L._SL400_.jpg",
+      "preco": 41.56,
+      "precoDe": 79.99,
+      "desconto": 39,
+      "cupom": "15MARVEL",
+      "enviadoEm": "2026-12-20T16:42:04.520Z"
+    },
+    {
+      "id": "73392",
+      "loja": "Amazon",
+      "titulo": "Candide, Carrinho de Controle Remoto com três funções, Homem-Aranha Autoracing",
+      "link": "https://www.amazon.com.br/dp/B0CV1T6ZB9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fpAOl6VXL._SL400_.jpg",
+      "preco": 54.39,
+      "precoDe": 89.99,
+      "desconto": 29,
+      "cupom": "15MARVEL",
+      "enviadoEm": "2026-12-20T16:40:47.247Z"
+    },
     {
       "id": "73389",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 67,
       "cupom": null,
       "enviadoEm": "2026-12-17T12:16:20.642Z"
-    },
-    {
-      "id": "71494",
-      "loja": "Shopee",
-      "titulo": "Kit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-      "link": "https://s.shopee.com.br/gSUI0rZow",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muwkd1k7db0j17_tn",
-      "preco": 110.96,
-      "precoDe": 149.95,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:08:03.701Z"
-    },
-    {
-      "id": "71496",
-      "loja": "Mercado Livre",
-      "titulo": "Playset Barbie Dream Land: Pizzeria da Barbie c/ Boneca e +25 Acessórios",
-      "link": "https://meli.la/1zTnky4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636730-MLA108638769090_032026-O.webp",
-      "preco": 117.98,
-      "precoDe": 269.99,
-      "desconto": 51,
-      "cupom": "MELI12",
-      "enviadoEm": "2026-12-17T12:06:30.900Z"
     }
   ]
 }
