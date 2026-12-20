@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-19T22:59:58.090Z",
+  "atualizadoEm": "2026-12-20T11:08:33.228Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73212",
+      "loja": "Amazon",
+      "titulo": "Papi Textil Fralda Papi 65 Estampada 65Cm X 65Cm Contem 15 Un",
+      "link": "https://www.amazon.com.br/dp/B07WHTT4RF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fYEh8uwaL._SL400_.jpg",
+      "preco": 25.42,
+      "precoDe": 51.55,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T11:03:41.110Z"
+    },
+    {
+      "id": "73211",
+      "loja": "Amazon",
+      "titulo": "BLACK+DECKER Esmerilhadeira Angular 115m G650K5 650W Acompanha Disco de Corte e Desbaste 220V",
+      "link": "https://www.amazon.com.br/dp/B07HYGKNVT?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mK3WwgkxL._SL400_.jpg",
+      "preco": 168.34,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T11:02:07.983Z"
+    },
+    {
+      "id": "73210",
+      "loja": "Shopee",
+      "titulo": "Caixa de Som Aiwa Boombox Light Plus AWS-BBS-01-LBL Bluetooth Ativa Portátil 200W USB",
+      "link": "https://s.shopee.com.br/9V3xWaNvmd",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mts1pex5yl1j51_tn",
+      "preco": 1732.98,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T11:01:29.820Z"
+    },
     {
       "id": "73203",
       "loja": "Amazon",
@@ -1033,18 +1069,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-19T14:11:15.244Z"
-    },
-    {
-      "id": "72865",
-      "loja": "Amazon",
-      "titulo": "Papi Textil Fralda Papi 65 Estampada 65Cm X 65Cm Contem 15 Un",
-      "link": "https://www.amazon.com.br/dp/B07WHTT4RF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41fYEh8uwaL._SL400_.jpg",
-      "preco": 25.42,
-      "precoDe": 51.55,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:08:20.075Z"
     },
     {
       "id": "72863",
@@ -5977,30 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-16T20:27:21.817Z"
-    },
-    {
-      "id": "71276",
-      "loja": "Amazon",
-      "titulo": "Mixer Multifuncional 3 em 1 Oster Black, OMIX500, 127V",
-      "link": "https://www.amazon.com.br/dp/B0H34RKBWQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31dNqmCcc+L._SL400_.jpg",
-      "preco": 135.28,
-      "precoDe": 249,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T20:13:04.808Z"
-    },
-    {
-      "id": "71274",
-      "loja": "Mercado Livre",
-      "titulo": "Patinete Dobrável Infantil Juvenil 2 Rodas 2fly Replay Kids",
-      "link": "https://meli.la/1ufRgqa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_823919-MLA99978299471_112025-O.webp",
-      "preco": 179.99,
-      "precoDe": 279.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T20:11:29.097Z"
     }
   ]
 }
