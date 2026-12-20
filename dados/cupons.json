@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T14:08:34.788Z",
+  "atualizadoEm": "2026-12-20T14:24:15.242Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1271,7 +1271,7 @@
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2027-01-01T02:59:00.000Z",
+      "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1556,6 +1556,30 @@
       "tipo": "pct",
       "valor": 25,
       "minimo": 29,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-06-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VEMPROMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
+      "maximo": null,
+      "limite": 500,
+      "observacao": null,
+      "validadeAte": "2027-06-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VEMDECUPOM",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 25,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": null,
@@ -1909,42 +1933,6 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17634&id=1207116"
-    },
-    {
-      "codigo": "RENNERDAY",
-      "loja": "Renner",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-20T14:11:31.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=70694&id=1207116"
-    },
-    {
-      "codigo": "BELEZADAY",
-      "loja": "Renner",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-20T14:11:31.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=70694&id=1207116"
-    },
-    {
-      "codigo": "FLASHPROMO",
-      "loja": "Riachuelo",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-20T14:13:58.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=86587&id=1207116"
     },
     {
       "codigo": "GANHE10",
