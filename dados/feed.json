@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-20T16:52:04.524Z",
+  "atualizadoEm": "2026-12-20T17:08:16.817Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73397",
+      "loja": "Amazon",
+      "titulo": "Marvel, Action Figure, Homem de Ferro, Mighty Hero Series - Brinquedo de Herói com 24 cm, Articulado - A partir de 4 Anos",
+      "link": "https://www.amazon.com.br/dp/B08H788QYD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Y7R7CQvjL._SL400_.jpg",
+      "preco": 41.1,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "15MARVEL",
+      "enviadoEm": "2026-12-20T16:58:16.814Z"
+    },
     {
       "id": "73393",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-17T12:20:59.231Z"
-    },
-    {
-      "id": "71513",
-      "loja": "Amazon",
-      "titulo": "KIT FRAN CHOCOEYES MÁSCARA CILIOS MARROM E LÁPIS MULTIFUNCIONAL BY FRANCINY EHLKE",
-      "link": "https://www.amazon.com.br/dp/B0FBSWH5SQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Ufo0jgIeL._SL400_.jpg",
-      "preco": 29.99,
-      "precoDe": 89.9,
-      "desconto": 67,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:16:20.642Z"
     }
   ]
 }
