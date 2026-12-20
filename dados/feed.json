@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T14:08:33.229Z",
+  "atualizadoEm": "2026-12-20T14:24:13.707Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73301",
+      "loja": "Amazon",
+      "titulo": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07YNYMP5B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31R07Elzk5L._SL400_.jpg",
+      "preco": 54.9,
+      "precoDe": 84.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:14:13.704Z"
+    },
+    {
+      "id": "73303",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Árabe Maison Alhambra Yeah! Parfum Masculino 100ml Aromático Amadeirado",
+      "link": "https://meli.la/1gWF5RB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_813618-MLA104907720812_012026-O.webp",
+      "preco": 129.6,
+      "precoDe": 272.55,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:13:34.970Z"
+    },
+    {
+      "id": "73300",
+      "loja": "Amazon",
+      "titulo": "Papi Textil Fralda Papi 65 Estampada 65Cm X 65Cm Contem 15 Un",
+      "link": "https://www.amazon.com.br/dp/B07WHTT4RF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fYEh8uwaL._SL400_.jpg",
+      "preco": 25.42,
+      "precoDe": 51.55,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:09:40.681Z"
+    },
     {
       "id": "73299",
       "loja": "Shopee",
@@ -37,18 +73,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-12-20T13:27:19.300Z"
-    },
-    {
-      "id": "73288",
-      "loja": "Amazon",
-      "titulo": "Papi Textil Fralda Papi 65 Estampada 65Cm X 65Cm Contem 15 Un",
-      "link": "https://www.amazon.com.br/dp/B07WHTT4RF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41fYEh8uwaL._SL400_.jpg",
-      "preco": 25.42,
-      "precoDe": 51.55,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T13:23:32.405Z"
     },
     {
       "id": "73287",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-17T11:09:27.728Z"
-    },
-    {
-      "id": "71374",
-      "loja": "Amazon",
-      "titulo": "Knipex - Alicate TwinGrip (8201250)",
-      "link": "https://www.amazon.com.br/dp/B0DJ9TDG7H?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21w-RG5i0LL._SL400_.jpg",
-      "preco": 258.45000000000005,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:08:47.839Z"
-    },
-    {
-      "id": "71370",
-      "loja": "Amazon",
-      "titulo": "Greenlee Ferramentas manuais de aço inoxidável decapante de fio (1916-SS), 10-20AWG",
-      "link": "https://www.amazon.com.br/dp/B00GFXD1W0?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31FsYTaOEHL._SL400_.jpg",
-      "preco": 105.74000000000001,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:08:17.097Z"
     }
   ]
 }
