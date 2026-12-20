@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T18:27:48.879Z",
+  "atualizadoEm": "2026-12-20T22:08:34.947Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -241,6 +241,30 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "MELIZV",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 160,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-21T22:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "ZUMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 60,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-21T22:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "CAVSHCJ",
@@ -1692,6 +1716,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2026-12-28T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIZN",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-21T22:00:02.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
