@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-20T19:08:33.231Z",
+  "atualizadoEm": "2026-12-20T19:19:23.467Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73465",
+      "loja": "Mercado Livre",
+      "titulo": "Manta decorativa Karsten Denver - todas as opções de cor e dimensões",
+      "link": "https://meli.la/2RF443P",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_929243-MLA106669484498_022026-O.webp",
+      "preco": 116.25,
+      "precoDe": 209.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:09:23.464Z"
+    },
     {
       "id": "73462",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-17T13:24:45.957Z"
-    },
-    {
-      "id": "71606",
-      "loja": "Shopee",
-      "titulo": "Caixa De Ferramentas Plástica C/ Rodas Dwst17820 Dewalt Cor Preto",
-      "link": "https://s.shopee.com.br/1qeRlVGdBL",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwukwufw67cv7e_tn",
-      "preco": 599.4,
-      "precoDe": 999,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:21:32.579Z"
     }
   ]
 }
