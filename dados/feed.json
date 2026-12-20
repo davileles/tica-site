@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-20T18:38:33.231Z",
+  "atualizadoEm": "2026-12-20T19:08:33.231Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73462",
+      "loja": "Amazon",
+      "titulo": "Vinho Italiano Burdizzo Primitivo Puglia Tinto 750ML",
+      "link": "https://www.amazon.com.br/dp/B0DQXLYTZK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31On7ULfUyL._SL400_.jpg",
+      "preco": 61.65,
+      "precoDe": 89.9,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:03:51.465Z"
+    },
+    {
+      "id": "73460",
+      "loja": "Shopee",
+      "titulo": "forma pudim banho maria n 18 panela 2 em 1",
+      "link": "https://s.shopee.com.br/4LLrtwhVQR",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mox9kud7btadec_tn",
+      "preco": 42.5,
+      "precoDe": 53.8,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:59:42.249Z"
+    },
+    {
+      "id": "73459",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila God Talent Notebook 40l Masculina Escolar Passeio",
+      "link": "https://meli.la/1UBZkzC",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_607057-MLB105263866913_012026-O-mochila-god-talent-notebook-40l-masculina-escolar-passeio.webp",
+      "preco": 37.9,
+      "precoDe": 59.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:55:56.510Z"
+    },
+    {
+      "id": "73456",
+      "loja": "Shopee",
+      "titulo": "Tupia para Laminados STANLEY ST55 Potência 550W 110V",
+      "link": "https://s.shopee.com.br/qlzizhlrF",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd53-m7kulru1a51w40_tn",
+      "preco": 368,
+      "precoDe": 404.4,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:53:46.432Z"
+    },
+    {
+      "id": "73455",
+      "loja": "Mercado Livre",
+      "titulo": "Mini Kart Infantil Carro Corrida Até 30kg Luz Led Acelerador",
+      "link": "https://meli.la/23Xb9Dq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_778836-MLB123635151649_122026-O.webp",
+      "preco": 341.1,
+      "precoDe": 672.52,
+      "desconto": 44,
+      "cupom": "TOYSPLUS10",
+      "enviadoEm": "2026-12-20T18:50:56.093Z"
+    },
+    {
+      "id": "73453",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 10 Pares Meias Mash Invisível Esportiva Algodão Original",
+      "link": "https://meli.la/1xSs8fW",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_789952-MLB83499685094_042025-O-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original.webp",
+      "preco": 51.68,
+      "precoDe": 121.83,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:44:00.734Z"
+    },
+    {
+      "id": "73451",
+      "loja": "Shopee",
+      "titulo": "Whisky Johnnie Walker Black Label - 1L",
+      "link": "https://s.shopee.com.br/A00B1XKv0I",
+      "imagem": "https://cf.shopee.com.br/file/br-11134275-820lx-mlw9z60nyb5ye3_tn",
+      "preco": 124.9,
+      "precoDe": 164.59,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:41:13.662Z"
+    },
+    {
+      "id": "73449",
+      "loja": "Shopee",
+      "titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
+      "link": "https://s.shopee.com.br/6L6wGB5qde",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3j-mblwmvx5pq1o34_tn",
+      "preco": 41.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:38:43.789Z"
+    },
     {
       "id": "73446",
       "loja": "Mercado Livre",
@@ -4299,18 +4395,6 @@
       "enviadoEm": "2026-12-18T12:27:21.051Z"
     },
     {
-      "id": "72256",
-      "loja": "Shopee",
-      "titulo": "Whisky Johnnie Walker Black Label - 1L",
-      "link": "https://s.shopee.com.br/A00B1XKv0I",
-      "imagem": "https://cf.shopee.com.br/file/br-11134275-820lx-mlw9z60nyb5ye3_tn",
-      "preco": 139.9,
-      "precoDe": 164.59,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:26:03.275Z"
-    },
-    {
       "id": "72253",
       "loja": "Mercado Livre",
       "titulo": "Chave Philips 1/4x12 Gedore 036284",
@@ -5917,90 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-17T13:21:32.579Z"
-    },
-    {
-      "id": "71605",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto 2 Peças Camisa Verde + Sunga Com Proteção Uv 50+",
-      "link": "https://meli.la/19b4LSt",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_847574-MLB116358361077_082026-O-conjunto-2-pecas-camisa-verde-sunga-com-proteco-uv-50.webp",
-      "preco": 35.77,
-      "precoDe": 92.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:20:30.302Z"
-    },
-    {
-      "id": "71604",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto Praia Bebe Infantil Proteção Uv 50+ Menina 3 Peças",
-      "link": "https://meli.la/2No2Yiv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_640452-MLB91912247470_092025-O.webp",
-      "preco": 62.26,
-      "precoDe": 78.99,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:19:57.944Z"
-    },
-    {
-      "id": "71597",
-      "loja": "Amazon",
-      "titulo": "Oral-B Escova de Dentes Eletrica Infantil Disney Princess, 1 Unidade",
-      "link": "https://www.amazon.com.br/dp/B08PFTHCGJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/4148YkYaDtL._SL400_.jpg",
-      "preco": 99.99,
-      "precoDe": 146.94,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:16:34.834Z"
-    },
-    {
-      "id": "71596",
-      "loja": "Mercado Livre",
-      "titulo": "Shoulder Bag Mini Bolsa Transversal Esportiva Resistente",
-      "link": "https://meli.la/1ZGzC5Q",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_655658-MLB52542727887_112022-O-shoulder-bag-mini-bolsa-transversal-esportiva-resistente.webp",
-      "preco": 67.45,
-      "precoDe": 149.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:16:06.829Z"
-    },
-    {
-      "id": "71586",
-      "loja": "Shopee",
-      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
-      "link": "https://s.shopee.com.br/1W1bM8ETST",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62_tn",
-      "preco": 31.99,
-      "precoDe": 58.16,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:14:36.354Z"
-    },
-    {
-      "id": "71588",
-      "loja": "Shopee",
-      "titulo": "Pinça Tupia Haste 6mm 6.35mm e 8mm Porca de Fixação - Adaptador Bosch Dewalt Makita Wesco Universal",
-      "link": "https://s.shopee.com.br/8poC5hosPV",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcuxv1li3ewi87_tn",
-      "preco": 19,
-      "precoDe": 50,
-      "desconto": 62,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:13:02.487Z"
-    },
-    {
-      "id": "71587",
-      "loja": "Mercado Livre",
-      "titulo": "Kit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo",
-      "link": "https://meli.la/23JP9ei",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_610282-MLB108041403060_032026-O.webp",
-      "preco": 26.990000000000002,
-      "precoDe": 79.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:12:30.424Z"
     }
   ]
 }
