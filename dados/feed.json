@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-20T19:34:34.054Z",
+  "atualizadoEm": "2026-12-20T19:55:12.837Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73474",
+      "loja": "Mercado Livre",
+      "titulo": "Jaqueta Corta Vento Unissex Com Capuz Leve Resistente Preta",
+      "link": "https://meli.la/15J6z1f",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_950771-MLB118065115847_092026-O.webp",
+      "preco": 46.99,
+      "precoDe": 99.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:45:12.832Z"
+    },
+    {
+      "id": "73472",
+      "loja": "Shopee",
+      "titulo": "Organizador de Mala Viagem, Nécessaire Feminina, Kit para viagem com 3 unidades",
+      "link": "https://s.shopee.com.br/50bYk4hXAe",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3j5nb4hr5fcb4_tn",
+      "preco": 32,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T19:42:01.302Z"
+    },
     {
       "id": "73469",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-17T13:51:00.806Z"
-    },
-    {
-      "id": "71635",
-      "loja": "Amazon",
-      "titulo": "Pote Térmico Dupla Camada Vácuo - Clingo - Luke Azul",
-      "link": "https://www.amazon.com.br/dp/B0C1HTJ2XJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/310cmp172AL._SL400_.jpg",
-      "preco": 48.08,
-      "precoDe": 149.9,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:49:20.488Z"
-    },
-    {
-      "id": "71619",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Masculino Response Runner 2 adidas",
-      "link": "https://meli.la/1N5rLwX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-O.webp",
-      "preco": 201.67,
-      "precoDe": 399.99,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:37:12.806Z"
     }
   ]
 }
