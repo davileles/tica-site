@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T14:38:33.228Z",
+  "atualizadoEm": "2026-12-20T15:01:39.721Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73332",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Texfine Cor Branco",
+      "link": "https://meli.la/1bQvkLR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_936250-MLA117711082621_092026-O.webp",
+      "preco": 28.99,
+      "precoDe": 63.2,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:51:39.715Z"
+    },
+    {
+      "id": "73325",
+      "loja": "Mercado Livre",
+      "titulo": "Lanterna Led Portátil Alcance Potente A Bateria Einhell 280LM TE-CL 18 Li H sem bateria 280lm até 33m longa duração 10h",
+      "link": "https://meli.la/14tg43x",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_822812-MLA99465412364_112025-O.webp",
+      "preco": 141,
+      "precoDe": 253.75,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:41:44.579Z"
+    },
+    {
+      "id": "73324",
+      "loja": "Amazon",
+      "titulo": "Caixa de Variedades Favoritos Lacta 250,6g",
+      "link": "https://www.amazon.com.br/dp/B07T3GX8TK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41YI7LLGofL._SL400_.jpg",
+      "preco": 10.99,
+      "precoDe": 18.49,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T14:38:33.612Z"
+    },
     {
       "id": "73323",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-17T11:13:45.265Z"
-    },
-    {
-      "id": "71387",
-      "loja": "Amazon",
-      "titulo": "Performance Tool M7032B 473 ml Martelo de porco com cabo de fibra de vidro",
-      "link": "https://www.amazon.com.br/dp/B000N321FG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31GGL3PsB3L._SL400_.jpg",
-      "preco": 68.38,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:13:07.190Z"
-    },
-    {
-      "id": "71385",
-      "loja": "Amazon",
-      "titulo": "Conjunto de 3 peças de cobra com bolsa para guardar",
-      "link": "https://www.amazon.com.br/dp/B015RWP11I?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/4149KbSC91L._SL400_.jpg",
-      "preco": 1013.6799999999998,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:12:31.724Z"
-    },
-    {
-      "id": "71383",
-      "loja": "Amazon",
-      "titulo": "Vanquish 3432 Cortador de Parafusos Resistente, Lâmina de Aço de Molibdênio Cromado, 61 cm",
-      "link": "https://www.amazon.com.br/dp/B01LZD09QR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ZzwtpsEXL._SL400_.jpg",
-      "preco": 83.8,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-17T11:11:56.951Z"
     }
   ]
 }
