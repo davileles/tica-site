@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-20T18:08:28.136Z",
+  "atualizadoEm": "2026-12-20T18:27:47.271Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73439",
+      "loja": "Shopee",
+      "titulo": "Kit 3 Calças Jeans Feminina Skinny Lycra Cintura Alta Modelo Empina Bumbum Lançamento Promoção",
+      "link": "https://s.shopee.com.br/3VmkrWqzOr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9keeu5abgopdd_tn",
+      "preco": 154.99,
+      "precoDe": 156.56,
+      "desconto": 1,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T18:17:47.267Z"
+    },
+    {
+      "id": "73437",
+      "loja": "Mercado Livre",
+      "titulo": "Micro-ondas Midea 20l Branco Mhp20b1",
+      "link": "https://meli.la/2BDiT7H",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_750768-MLB122589833855_112026-O.webp",
+      "preco": 311.8,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OPORTUNIDADE",
+      "enviadoEm": "2026-12-20T18:13:18.005Z"
+    },
     {
       "id": "73427",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-17T13:06:56.854Z"
-    },
-    {
-      "id": "71574",
-      "loja": "Mercado Livre",
-      "titulo": "5 Cabos Eletrico  P/ Serras E Furadeira Bosch Makita, Dewalt",
-      "link": "https://meli.la/2pNwKKQ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_618014-MLB71656719493_092023-O.webp",
-      "preco": 81,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:05:36.292Z"
-    },
-    {
-      "id": "71568",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Com 10 Discos Diamantados Cortag Porcelanato Turbo 110mm",
-      "link": "https://meli.la/1QViLZg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_805904-MLB112003636175_052026-O.webp",
-      "preco": 228.70999999999998,
-      "precoDe": 337.89,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T13:04:05.453Z"
     }
   ]
 }
