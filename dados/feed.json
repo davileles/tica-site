@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-20T12:08:33.228Z",
+  "atualizadoEm": "2026-12-20T12:38:33.228Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73255",
+      "loja": "Amazon",
+      "titulo": "hansgrohe 76010701 Finoris 100 com ralo pop-up, branco fosco 1,2 GPM torneira de banheiro com orifício único",
+      "link": "https://www.amazon.com.br/dp/B09SBXTZHD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/11lVueg751L._SL400_.jpg",
+      "preco": 770.08,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:37:30.872Z"
+    },
+    {
+      "id": "73254",
+      "loja": "Amazon",
+      "titulo": "Cotonetes de Algodão com Hastes Flexíveis, Pote com 150 Unidades",
+      "link": "https://www.amazon.com.br/dp/B00EIMPZ1A?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EdvGZCNUL._SL400_.jpg",
+      "preco": 10.49,
+      "precoDe": 16.99,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:34:41.940Z"
+    },
+    {
+      "id": "73250",
+      "loja": "Shopee",
+      "titulo": "Jogo de Panelas 6 Peças Antiaderentes com Tampa de Vidro Temperada com 4 Utensílios de Cozinha",
+      "link": "https://s.shopee.com.br/2BHMsqMuw2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lv-mqygt8lrf7r9a0_tn",
+      "preco": 349.9,
+      "precoDe": 699.8,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:24:46.520Z"
+    },
+    {
+      "id": "73244",
+      "loja": "Mercado Livre",
+      "titulo": "Copo Térmico Original Stanley Quencher Tumbler 1,18l",
+      "link": "https://meli.la/2Gcf7Nr",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_901477-MLB119225288971_102026-O-copo-termico-original-stanley-quencher-tumbler-118l.webp",
+      "preco": 169,
+      "precoDe": 359,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T12:14:48.251Z"
+    },
     {
       "id": "73237",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 7,
       "cupom": null,
       "enviadoEm": "2026-12-16T21:31:37.013Z"
-    },
-    {
-      "id": "71321",
-      "loja": "Amazon",
-      "titulo": "CACHAÇA GERMANA 1L CARVALHO",
-      "link": "https://www.amazon.com.br/dp/B07ZJWDKZF?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kQujtsBpL._SL400_.jpg",
-      "preco": 76.49,
-      "precoDe": 123.3,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:21:11.144Z"
-    },
-    {
-      "id": "71317",
-      "loja": "Amazon",
-      "titulo": "Saliníssima Cachaça 670 Ml",
-      "link": "https://www.amazon.com.br/dp/B07RYYYHLM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/314wSnKATzL._SL400_.jpg",
-      "preco": 28.33,
-      "precoDe": 43.15,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:16:04.569Z"
-    },
-    {
-      "id": "71315",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo Chave Allen Longa De 2 A 8mm 7 Peças Gedore 42L-7m",
-      "link": "https://meli.la/1ny26uv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_770211-MLA113879433157_062026-O.webp",
-      "preco": 37.52,
-      "precoDe": 64.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:12:26.109Z"
-    },
-    {
-      "id": "71314",
-      "loja": "Amazon",
-      "titulo": "Saliníssima Cachaça Salinissima Prata 670Ml",
-      "link": "https://www.amazon.com.br/dp/B07SHNYVT2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31pRmMaAAAL._SL400_.jpg",
-      "preco": 28.4,
-      "precoDe": 41.44,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-16T21:11:53.608Z"
     }
   ]
 }
