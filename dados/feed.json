@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-20T17:32:54.730Z",
+  "atualizadoEm": "2026-12-20T17:38:33.230Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "73416",
+      "loja": "Shopee",
+      "titulo": "Calça Legging Feminina Grossa Flanelada Suplex Térmica Peluciada –Leg Inverno Forrada Quentinha para Frio Básica Lisa",
+      "link": "https://s.shopee.com.br/80FAAtcW7s",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mnxayzevqhvo24_tn",
+      "preco": 36.99,
+      "precoDe": 73.98,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-20T17:35:29.060Z"
+    },
     {
       "id": "73412",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 59,
       "cupom": "TECHMELIMAIS",
       "enviadoEm": "2026-12-17T12:31:46.073Z"
-    },
-    {
-      "id": "71532",
-      "loja": "Shopee",
-      "titulo": "CeraVe, Creme Hidratante Corporal Pele Seca a Extra Seca 454g",
-      "link": "https://s.shopee.com.br/5LEJsI6foB",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mti5ca6mf1mo23_tn",
-      "preco": 130.99,
-      "precoDe": 133.66,
-      "desconto": 2,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T12:30:12.825Z"
     }
   ]
 }
