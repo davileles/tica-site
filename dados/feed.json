@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-21T20:04:21.723Z",
+  "atualizadoEm": "2026-12-21T20:23:21.620Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74340",
+      "loja": "Shopee",
+      "titulo": "Tapete de Banheiro Bolinha Macarrão Dedinho Antiderrapante Várias Cores",
+      "link": "https://s.shopee.com.br/60U7YnKOS6",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckrhbrs1nup9b_tn",
+      "preco": 17.59,
+      "precoDe": 36.65,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:13:21.609Z"
+    },
+    {
+      "id": "74343",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Chave de fenda multiuso 32613, chave de fenda de precisão HVAC 3 em 1 com brocas Phillips, ranhuradas e Schrader",
+      "link": "https://www.amazon.com.br/dp/B07PMDR8QG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21+2l5tk-eL._SL400_.jpg",
+      "preco": 110.55,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-21T20:12:01.968Z"
+    },
+    {
+      "id": "74341",
+      "loja": "Amazon",
+      "titulo": "Craftsman 30 Organizadores De Gavetas Pequenas",
+      "link": "https://www.amazon.com.br/dp/B09BDKWRS3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41VNog29o1L._SL400_.jpg",
+      "preco": 194.45,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-21T20:10:58.456Z"
+    },
+    {
+      "id": "74339",
+      "loja": "Amazon",
+      "titulo": "Martelo de Moldura Estwing Ultra Series, Face Suave, 425g | Garra Rip Claw, Aderência com Redução de Choque",
+      "link": "https://www.amazon.com.br/dp/B00FF2TIXS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31SgYN-+sRL._SL400_.jpg",
+      "preco": 331.53000000000003,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-21T20:10:27.514Z"
+    },
+    {
+      "id": "74333",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Chave de porca de 5 mm de 630 a 5 mm com eixo oco de 7 cm e alça de almofada com ponta de 5 mm",
+      "link": "https://www.amazon.com.br/dp/B0009OODG4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/216uJZ4zqzL._SL400_.jpg",
+      "preco": 57.08,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-21T20:08:42.433Z"
+    },
+    {
+      "id": "74330",
+      "loja": "Amazon",
+      "titulo": "3 Corações Café Torrado e Moído Premium Estrada Real, 500G vácuo",
+      "link": "https://www.amazon.com.br/dp/B07DRNS8G1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41rDbQLU8zL._SL400_.jpg",
+      "preco": 25.98,
+      "precoDe": 61.57,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:06:39.080Z"
+    },
+    {
+      "id": "74329",
+      "loja": "Amazon",
+      "titulo": "Head & Shoulders Shampoo Anticaspa Menta Ice 400 ml",
+      "link": "https://www.amazon.com.br/dp/B0042R36DK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41neB7zjqfL._SL400_.jpg",
+      "preco": 18.99,
+      "precoDe": 31.93,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:06:10.303Z"
+    },
+    {
+      "id": "74328",
+      "loja": "Mercado Livre",
+      "titulo": "Tapete Banheiro Antiderrapante Macio Absorvente 60x40",
+      "link": "https://meli.la/2Kmw3tm",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_897907-MLB111718335837_052026-O.webp",
+      "preco": 18.99,
+      "precoDe": 39.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:04:46.908Z"
+    },
     {
       "id": "74327",
       "loja": "Mercado Livre",
@@ -5905,102 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-18T14:55:15.647Z"
-    },
-    {
-      "id": "72453",
-      "loja": "Amazon",
-      "titulo": "Marcas Diversas Vinho The Grill Master Branco",
-      "link": "https://www.amazon.com.br/dp/B08PW33C3R?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/210btMXz0cL._SL400_.jpg",
-      "preco": 21.09,
-      "precoDe": 26.42,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:53:31.600Z"
-    },
-    {
-      "id": "72450",
-      "loja": "Mercado Livre",
-      "titulo": "Estação Musculação 45kg Completa Academia Treino Wct Fitness Preto Preto E Vermelho",
-      "link": "https://meli.la/2UausJB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_921183-MLA99990715977_112025-O.webp",
-      "preco": 1399,
-      "precoDe": 3000.9,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:45:17.154Z"
-    },
-    {
-      "id": "72424",
-      "loja": "Shopee",
-      "titulo": "The Perfect Top Insider",
-      "link": "https://s.shopee.com.br/qlwFU7KXP",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824he-mfo1di4agjd7d4_tn",
-      "preco": 125,
-      "precoDe": 138.89,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:34:07.108Z"
-    },
-    {
-      "id": "72418",
-      "loja": "Mercado Livre",
-      "titulo": "Brinox - Jogo De Panelas Antiaderente Ceramic Life 6 Peças Easy - Carbono Cinza-escuro",
-      "link": "https://meli.la/1gNZ2g2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_933859-MLB119916091925_102026-O.webp",
-      "preco": 224.1,
-      "precoDe": 349.9,
-      "desconto": 29,
-      "cupom": "MELIMAISTEMTEC",
-      "enviadoEm": "2026-12-18T14:31:44.683Z"
-    },
-    {
-      "id": "72408",
-      "loja": "Mercado Livre",
-      "titulo": "ILLEGAL PUMP Sabor Uva - Pré Treino Extra Forte Formula Para A Performance Através Da Vasodilatação Avançada - R$ 75,88",
-      "link": "https://meli.la/2PnQMtJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.webp",
-      "preco": 75.88,
-      "precoDe": 151.99,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:27:26.612Z"
-    },
-    {
-      "id": "72407",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone iPhone Air 256 GB - Branco-nuvem - somente eSIM - Distribuidor Autorizado - opções de cor e memória",
-      "link": "https://meli.la/2m1aUDa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-O.webp",
-      "preco": 4924.05,
-      "precoDe": 10499,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:26:09.414Z"
-    },
-    {
-      "id": "72404",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
-      "link": "https://meli.la/2XPQXn3",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_610931-MLA121520695252_122026-O.webp",
-      "preco": 99.88,
-      "precoDe": 219.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:24:46.587Z"
-    },
-    {
-      "id": "72402",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone Samsung Galaxy S25 5G - todas as opções de cor e memória",
-      "link": "https://meli.la/2SQj1uV",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_715921-MLA109035229828_032026-O.webp",
-      "preco": 3499.2,
-      "precoDe": 5999,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:23:30.084Z"
     }
   ]
 }
