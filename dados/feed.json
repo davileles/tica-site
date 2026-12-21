@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-21T16:34:21.710Z",
+  "atualizadoEm": "2026-12-21T16:51:46.177Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74110",
+      "loja": "Amazon",
+      "titulo": "Vonder, Raspador De Selante 3 Em 1, Com 6 Peças.",
+      "link": "https://www.amazon.com.br/dp/B0CQ3D2V1K?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ld3FrnMmL._SL400_.jpg",
+      "preco": 27.22,
+      "precoDe": 51.84,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T16:41:46.175Z"
+    },
+    {
+      "id": "74101",
+      "loja": "Shopee",
+      "titulo": "Casaco Masculino Impermeável Jaqueta Corta Vento Sarja",
+      "link": "https://s.shopee.com.br/5frGveTaOa",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9u9g2m7zoci98_tn",
+      "preco": 107.9,
+      "precoDe": 326.97,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T16:39:35.574Z"
+    },
     {
       "id": "74076",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 10,
       "cupom": null,
       "enviadoEm": "2026-12-18T11:23:23.373Z"
-    },
-    {
-      "id": "72184",
-      "loja": "Shopee",
-      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
-      "link": "https://s.shopee.com.br/115MEfDqhb",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m31syvxotyp390_tn",
-      "preco": 38.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T11:22:47.693Z"
-    },
-    {
-      "id": "72181",
-      "loja": "Amazon",
-      "titulo": "Suporte magnético Wiha Stubby 28103, para pontas de 1/4\", 57 mm",
-      "link": "https://www.amazon.com.br/dp/B004A910HO?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41egHKkSqHL._SL400_.jpg",
-      "preco": 92.9,
-      "precoDe": 110.52,
-      "desconto": 16,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T11:12:02.035Z"
     }
   ]
 }
