@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-21T21:49:10.947Z",
+  "atualizadoEm": "2026-12-21T22:21:29.158Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74407",
+      "loja": "Mercado Livre",
+      "titulo": "Lavadora de Alta Pressão Kärcher K2 Plus Turbo 1740 PSI 1400W 300L/h - R$ 486,64",
+      "link": "https://meli.la/1b3LAvo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_643947-MLA116996880915_082026-P.webp",
+      "preco": 486.64,
+      "precoDe": 599.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T22:11:29.155Z"
+    },
     {
       "id": "74400",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 19,
       "cupom": null,
       "enviadoEm": "2026-12-18T15:41:36.872Z"
-    },
-    {
-      "id": "72494",
-      "loja": "Shopee",
-      "titulo": "Ventilador de Teto Ventisol Fênix Inverter Controle Remoto Led Integrada - Bivolt",
-      "link": "https://s.shopee.com.br/70MZfBJUwR",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln0j14xgzke33a_tn",
-      "preco": 329.46,
-      "precoDe": 392.21,
-      "desconto": 16,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:37:42.686Z"
     }
   ]
 }
