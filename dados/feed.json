@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-21T19:34:21.724Z",
+  "atualizadoEm": "2026-12-21T20:01:23.120Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74323",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Feminino Natura Luna Absoluta Deo Colônia 75ml",
+      "link": "https://meli.la/32CQfwu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_772739-MLA111237178333_052026-O.webp",
+      "preco": 85.99,
+      "precoDe": 185.9,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T19:51:22.264Z"
+    },
+    {
+      "id": "74322",
+      "loja": "Shopee",
+      "titulo": "Mini Máquina Seladora De Embalagem 2 em 1 Recarregável 5v Bivolt",
+      "link": "https://s.shopee.com.br/5LEQk7xHpb",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82262-mhvlzshohmh275_tn",
+      "preco": 11.97,
+      "precoDe": 26.02,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T19:50:02.252Z"
+    },
+    {
+      "id": "74314",
+      "loja": "Mercado Livre",
+      "titulo": "L'Oréal Paris Elseve Liso dos Sonhos Kit Shampoo, Condicionador e Sérum, com Tecnologia Ativada por Calor para um Liso por 1 Semana, Efeito Antifrizz e Barreira Protetora Contra Um",
+      "link": "https://meli.la/1EWWvw7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_664595-MLA99452123854_112025-P.webp",
+      "preco": 74,
+      "precoDe": 146,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T19:43:27.182Z"
+    },
+    {
+      "id": "74311",
+      "loja": "Mercado Livre",
+      "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado",
+      "link": "https://meli.la/2SFnjGp",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_600475-MLA113038325206_072026-O.webp",
+      "preco": 1799.9,
+      "precoDe": 2799.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T19:36:16.148Z"
+    },
     {
       "id": "74306",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-18T14:21:44.304Z"
-    },
-    {
-      "id": "72392",
-      "loja": "Shopee",
-      "titulo": "Carrinho Passeio e Bebê Conforto Burigotto Rio 22 Preto Cobre (0 à 22Kg)",
-      "link": "https://s.shopee.com.br/2BHJoXkCJc",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mpm9hra1tk3k89_tn",
-      "preco": 1199,
-      "precoDe": 1737.68,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:12:56.164Z"
-    },
-    {
-      "id": "72387",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 200g | 200g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
-      "link": "https://www.amazon.com.br/dp/B0GQ52NKY5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/311xySYtryL._SL400_.jpg",
-      "preco": 73,
-      "precoDe": 99.9,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:06:10.106Z"
-    },
-    {
-      "id": "72386",
-      "loja": "Amazon",
-      "titulo": "Bourbon Whisky 1792 Small Batch - 750ml",
-      "link": "https://www.amazon.com.br/dp/B07DLCP25Y?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31p2nikBpSL._SL400_.jpg",
-      "preco": 199.92,
-      "precoDe": 249.9,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:01:24.343Z"
-    },
-    {
-      "id": "72383",
-      "loja": "Amazon",
-      "titulo": "Stanley Copo Térmico Stacking Dried Pine 354ml",
-      "link": "https://www.amazon.com.br/dp/B0G3RVSWLH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jB7JbdhjL._SL400_.jpg",
-      "preco": 68.75,
-      "precoDe": 109,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T13:58:54.961Z"
     }
   ]
 }
