@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-21T21:34:21.783Z",
+  "atualizadoEm": "2026-12-21T21:49:10.947Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74400",
+      "loja": "Mercado Livre",
+      "titulo": "Liquidificador Britânia 2.7l Linha Cozinha Blq1100 Preto",
+      "link": "https://meli.la/1Gs4yox",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_881304-MLA99641101713_112025-O.webp",
+      "preco": 89.91,
+      "precoDe": 170.95,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T21:39:10.944Z"
+    },
+    {
+      "id": "74399",
+      "loja": "Amazon",
+      "titulo": "Chinelo Unissex Polo London Club 2.0 Slide Masculino Nuvem Anatômico Confortável Leve Macio Moderno Original (Branco, BR, Adulto, Numérico, 39)",
+      "link": "https://www.amazon.com.br/dp/B0FD91Y6PX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31N65sbL4VL._SL400_.jpg",
+      "preco": 70.54,
+      "precoDe": 129.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T21:37:49.706Z"
+    },
     {
       "id": "74397",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 16,
       "cupom": null,
       "enviadoEm": "2026-12-18T15:37:42.686Z"
-    },
-    {
-      "id": "72492",
-      "loja": "Mercado Livre",
-      "titulo": "Potes para alimentos VYROX VRX 2.09L - todas as opções de Cor e Unidades por pack",
-      "link": "https://meli.la/2rGnH7R",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_628579-MLA108094951348_032026-O.webp",
-      "preco": 25.99,
-      "precoDe": 39.99,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:32:09.258Z"
-    },
-    {
-      "id": "72491",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Masculino Emporio Armani Stronger With You - opções de volume e recarregável",
-      "link": "https://meli.la/2XUQS9u",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_733398-MLA114453273457_072026-O.webp",
-      "preco": 379.68,
-      "precoDe": 789,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:30:45.888Z"
     }
   ]
 }
