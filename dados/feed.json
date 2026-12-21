@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-21T16:51:46.177Z",
+  "atualizadoEm": "2026-12-21T17:04:21.714Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74148",
+      "loja": "Shopee",
+      "titulo": "Shampoo Antiparasitário World Veterinária Dug's para Cães - 500ml",
+      "link": "https://s.shopee.com.br/gSazvGKUE",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mqddeln57gg1a1_tn",
+      "preco": 11.65,
+      "precoDe": 18.49,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:00:36.116Z"
+    },
+    {
+      "id": "74142",
+      "loja": "Mercado Livre",
+      "titulo": "Loção para corpo Nivea Milk Hidratação Profunda - todas as opções de Tipo de embalagem e Fragrância",
+      "link": "https://meli.la/1QwUFqs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_974841-MLA121137466497_112026-O.webp",
+      "preco": 13.69,
+      "precoDe": 26.99,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T16:59:13.547Z"
+    },
+    {
+      "id": "74131",
+      "loja": "Amazon",
+      "titulo": "WAP Climatizador de Ar AIR FRESH 4 em 1, com Reservatório para Essência e 3 Níveis de Velocidades, Baixo Ruído, 90W 127V",
+      "link": "https://www.amazon.com.br/dp/B0DCL4NW6J?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21UDXEEL1dL._SL400_.jpg",
+      "preco": 350,
+      "precoDe": 559.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T16:52:52.725Z"
+    },
     {
       "id": "74110",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-18T11:39:25.959Z"
-    },
-    {
-      "id": "72212",
-      "loja": "Amazon",
-      "titulo": "Fraldas Babysec Ultrasec Galinha Pintadinha, P, 42 Unidades | Proteção e conforto o dia todo – Galinha Pintadinha Babysec",
-      "link": "https://www.amazon.com.br/dp/B07QVTFKL6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51itse07rNL._SL400_.jpg",
-      "preco": 30,
-      "precoDe": 52.65,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T11:35:35.092Z"
-    },
-    {
-      "id": "72207",
-      "loja": "Amazon",
-      "titulo": "Amaciante de Roupa Concentrado Downy Frescor da Primavera, 3l | Rende 12L",
-      "link": "https://www.amazon.com.br/dp/B07MLQ34YP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ZM88b1OfL._SL400_.jpg",
-      "preco": 37.19,
-      "precoDe": 71.82,
-      "desconto": 35,
-      "cupom": "TAVALENDO20",
-      "enviadoEm": "2026-12-18T11:35:06.710Z"
-    },
-    {
-      "id": "72186",
-      "loja": "Amazon",
-      "titulo": "Parafusadeira e Furadeira a Bateria Tramontina, 7,2V, 20 Peças",
-      "link": "https://www.amazon.com.br/dp/B088PPH4VK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41DxIso+eYL._SL400_.jpg",
-      "preco": 170.87,
-      "precoDe": 189.86,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T11:23:23.373Z"
     }
   ]
 }
