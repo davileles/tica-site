@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-21T21:04:21.782Z",
+  "atualizadoEm": "2026-12-21T21:16:01.357Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74378",
+      "loja": "Amazon",
+      "titulo": "The Macallan Whisky Sherry Oak 12 Anos Single Malt 700ml",
+      "link": "https://www.amazon.com.br/dp/B001TZ3ZN4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41dxtY8ogRL._SL400_.jpg",
+      "preco": 698.75,
+      "precoDe": 1199.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T21:06:01.345Z"
+    },
+    {
+      "id": "74377",
+      "loja": "Amazon",
+      "titulo": "Kit Limpeza Automotiva Completa Vonixx Cera Carnauba Tok Final V-mol Revitalizador de Plasticos intense Sintra fast",
+      "link": "https://www.amazon.com.br/dp/B0CJJZWYS7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Ju2JKa5XL._SL400_.jpg",
+      "preco": 86.63,
+      "precoDe": 107.92,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T21:05:16.124Z"
+    },
     {
       "id": "74369",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 51,
       "cupom": "MELIMAISTEMTEC",
       "enviadoEm": "2026-12-18T15:17:52.611Z"
-    },
-    {
-      "id": "72483",
-      "loja": "Shopee",
-      "titulo": "Cerveja Heineken Barril 5L",
-      "link": "https://s.shopee.com.br/5frC3GvHEN",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mn66ily8y9du29_tn",
-      "preco": 127.9,
-      "precoDe": 140.55,
-      "desconto": 9,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:16:29.396Z"
-    },
-    {
-      "id": "72477",
-      "loja": "Amazon",
-      "titulo": "Laurent Perrier Brut La Cuvée Laurent Perrier",
-      "link": "https://www.amazon.com.br/dp/B003P3MR6E?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31kfLeS2tdL._SL400_.jpg",
-      "preco": 633.3,
-      "precoDe": 997.99,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:08:22.079Z"
     }
   ]
 }
