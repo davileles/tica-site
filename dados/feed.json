@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-21T22:21:29.158Z",
+  "atualizadoEm": "2026-12-21T22:34:21.785Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74413",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Feminino Lightblaze adidas",
+      "link": "https://meli.la/26wwmrL",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_767151-MLB110957935875_042026-O.webp",
+      "preco": 313.79,
+      "precoDe": 649.99,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T22:31:25.258Z"
+    },
+    {
+      "id": "74412",
+      "loja": "Amazon",
+      "titulo": "Veja Desengordurante Derrete Gordura Limão - 500ml | Spray limão contra gordura",
+      "link": "https://www.amazon.com.br/dp/B07DZ8VXQY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41LqjZeV2bL._SL400_.jpg",
+      "preco": 12.99,
+      "precoDe": 21.79,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T22:30:02.244Z"
+    },
     {
       "id": "74407",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 66,
       "cupom": null,
       "enviadoEm": "2026-12-18T15:46:10.017Z"
-    },
-    {
-      "id": "72500",
-      "loja": "Amazon",
-      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
-      "preco": 13.99,
-      "precoDe": 23.39,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:43:03.905Z"
-    },
-    {
-      "id": "72499",
-      "loja": "Mercado Livre",
-      "titulo": "Alicate amperímetro digital fluke 302 plus 400A",
-      "link": "https://meli.la/2eTLfJv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749921-MLA99446585288_112025-O.webp",
-      "preco": 329.9,
-      "precoDe": 405.65,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:41:36.872Z"
     }
   ]
 }
