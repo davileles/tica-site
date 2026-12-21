@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-21T20:45:50.185Z",
+  "atualizadoEm": "2026-12-21T21:04:21.782Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74369",
+      "loja": "Amazon",
+      "titulo": "VODKA BELVEDERE PURE 3 LITROS",
+      "link": "https://www.amazon.com.br/dp/B01DZN6B6U?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31NZW3IH6fL._SL400_.jpg",
+      "preco": 999.89,
+      "precoDe": 1235,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:55:26.748Z"
+    },
+    {
+      "id": "74368",
+      "loja": "Shopee",
+      "titulo": "Kit Organizador de Armário Aramado Cozinha Prateleira Estante",
+      "link": "https://s.shopee.com.br/9pgqAqNP7w",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me4e5qztdber8f_tn",
+      "preco": 54.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:54:45.846Z"
+    },
+    {
+      "id": "74365",
+      "loja": "Amazon",
+      "titulo": "Vodka Destilada Orloff Garrafa 1,75l",
+      "link": "https://www.amazon.com.br/dp/B0CGGTKFPH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31sS2f1iY9L._SL400_.jpg",
+      "preco": 54.49,
+      "precoDe": 65.9,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:50:51.454Z"
+    },
+    {
+      "id": "74364",
+      "loja": "Mercado Livre",
+      "titulo": "Mesa de Atividades Infantil Didática com Blocos de Montar Brinq Kids Azul-marinho - R$ 39,90",
+      "link": "https://meli.la/2uCNocj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_797318-MLA100663215085_122025-P.webp",
+      "preco": 39.9,
+      "precoDe": 78.99,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:47:18.218Z"
+    },
     {
       "id": "74359",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-18T15:08:22.079Z"
-    },
-    {
-      "id": "72471",
-      "loja": "Mercado Livre",
-      "titulo": "Panettone com Frutas Cristalizadas e Uvas-Passas Casa Suíça Caixa 400g",
-      "link": "https://meli.la/33ViPpg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_773808-MLA99338150630_112025-O.webp",
-      "preco": 4.949999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:05:30.213Z"
-    },
-    {
-      "id": "72469",
-      "loja": "Amazon",
-      "titulo": "ESPUMANTE CHILENO UNDURRAGA U BRUT 750ML",
-      "link": "https://www.amazon.com.br/dp/B0CQPJ18N7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21BGHfvU05L._SL400_.jpg",
-      "preco": 37.6,
-      "precoDe": 47.85,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T15:03:50.913Z"
-    },
-    {
-      "id": "72460",
-      "loja": "Amazon",
-      "titulo": "Top Puma 4Keeps Feminino",
-      "link": "https://www.amazon.com.br/dp/B0DMLLHD7N?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31p9GaqEJQL._SL400_.jpg",
-      "preco": 69.9,
-      "precoDe": 179.99,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:59:42.694Z"
-    },
-    {
-      "id": "72461",
-      "loja": "Mercado Livre",
-      "titulo": "Maleta Pintura Infantil 48 Peças Kit Escolar Atividades Azul",
-      "link": "https://meli.la/1tDEnod",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_628906-MLB108571752364_032026-O.webp",
-      "preco": 27.39,
-      "precoDe": 36.9,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:58:21.109Z"
     }
   ]
 }
