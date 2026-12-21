@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-21T20:34:21.724Z",
+  "atualizadoEm": "2026-12-21T20:45:50.185Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74359",
+      "loja": "Amazon",
+      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 134.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T20:35:50.182Z"
+    },
     {
       "id": "74358",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 26,
       "cupom": null,
       "enviadoEm": "2026-12-18T14:58:21.109Z"
-    },
-    {
-      "id": "72456",
-      "loja": "Amazon",
-      "titulo": "Panela Elétrica de Arroz Oster Grafite, 0,6L, OPAN306, 127V",
-      "link": "https://www.amazon.com.br/dp/B0GYK5WCG3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41puSpcbWDL._SL400_.jpg",
-      "preco": 129.86,
-      "precoDe": 209,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T14:57:49.661Z"
     }
   ]
 }
