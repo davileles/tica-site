@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-21T15:34:21.307Z",
+  "atualizadoEm": "2026-12-21T15:44:39.932Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74032",
+      "loja": "Mercado Livre",
+      "titulo": "Ração Dog Chow Extra Life Cães Adultos Médio/Grande 15Kg",
+      "link": "https://meli.la/1QB18QX",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_984933-MLA99441374072_112025-O.webp",
+      "preco": 140,
+      "precoDe": 174.77,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T15:34:39.928Z"
+    },
     {
       "id": "74028",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-17T21:42:31.959Z"
-    },
-    {
-      "id": "72110",
-      "loja": "Amazon",
-      "titulo": "Cachaça Sagatiba Pura 700 Ml",
-      "link": "https://www.amazon.com.br/dp/B07XS8H5SY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31UzMMVTWnL._SL400_.jpg",
-      "preco": 23.99,
-      "precoDe": 28.99,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-12-17T21:37:41.529Z"
     }
   ]
 }
