@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-21T19:04:25.597Z",
+  "atualizadoEm": "2026-12-21T20:23:23.194Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "PRESENTEAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 21/12/2026: citado no post e confirmado na pagina do produto B008XN7SM4 (so no app)",
+      "validadeAte": "2026-12-22T20:07:50.798Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "QUEROBT20",
       "loja": "BELEZA NA WEB",
