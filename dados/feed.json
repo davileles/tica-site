@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-21T23:04:21.787Z",
+  "atualizadoEm": "2026-12-21T23:52:32.901Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74425",
+      "loja": "Amazon",
+      "titulo": "Geladeira Electrolux Frost Free 400L AutoSense Inverter Duplex Inox Look (IF44S)",
+      "link": "https://www.amazon.com.br/dp/B0GXX6MXLL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21NRMIYQeWL._SL400_.jpg",
+      "preco": 2200,
+      "precoDe": 2817.86,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T23:42:32.897Z"
+    },
     {
       "id": "74421",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-18T16:19:50.392Z"
-    },
-    {
-      "id": "72517",
-      "loja": "Mercado Livre",
-      "titulo": "Serra circular elétrica Bosch Professional GKS 150 184mm 1500W azul - todas as opções de Cor e Voltagem\n\n",
-      "link": "https://meli.la/2aAiFzM",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_910891-MLU72677131817_112023-O.webp",
-      "preco": 659,
-      "precoDe": 1079,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:11:33.024Z"
     }
   ]
 }
