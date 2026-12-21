@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T00:34:21.780Z",
+  "atualizadoEm": "2026-12-21T03:04:21.546Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -13,66 +13,6 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=29407&id=1207116"
-    },
-    {
-      "codigo": "15AMEND",
-      "loja": "BELEZA NA WEB",
-      "tipo": "pct",
-      "valor": 15,
-      "minimo": 69,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:59.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=29407&id=1207116"
-    },
-    {
-      "codigo": "BF100",
-      "loja": "Brinox Shop",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 699,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
-    },
-    {
-      "codigo": "BF50",
-      "loja": "Brinox Shop",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": 399,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
-    },
-    {
-      "codigo": "BF50EXTRA",
-      "loja": "Brinox Shop",
-      "tipo": "reais",
-      "valor": 50,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
-    },
-    {
-      "codigo": "BF30",
-      "loja": "Brinox Shop",
-      "tipo": "reais",
-      "valor": 30,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:00.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
     },
     {
       "codigo": "JOGOSDEPANELASBRINOX",
@@ -276,18 +216,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-21T22:00:02.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "CAVSHCJ",
-      "loja": "Mercado Livre",
-      "tipo": "reais",
-      "valor": 40,
-      "minimo": 199,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
-      "validadeAte": "2026-12-21T03:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -588,18 +516,6 @@
       "limite": 500,
       "observacao": "Válido em selecionados conforme lista fornecida",
       "validadeAte": "2027-06-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "MELICUPOM",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 30,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1623,18 +1539,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "ECONOMIATOTAL",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Válido em produtos selecionados conforme lista fornecida",
-      "validadeAte": "2026-12-21T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MELISUPERCLUB",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1728,6 +1632,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-21T22:00:02.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIF8",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 119,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Válido em produtos selecionados com entrega Full",
+      "validadeAte": "2026-12-22T03:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1836,18 +1752,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-22T02:59:59.000Z",
-      "url": "https://www.awin1.com/awclick.php?mid=17652&id=1207116"
-    },
-    {
-      "codigo": "NIKE20",
-      "loja": "Nike",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-21T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17652&id=1207116"
     },
     {
