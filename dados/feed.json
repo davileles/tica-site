@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-21T17:34:21.715Z",
+  "atualizadoEm": "2026-12-21T18:04:21.724Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74231",
+      "loja": "Shopee",
+      "titulo": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
+      "link": "https://s.shopee.com.br/6fjoDIPgbp",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqgrksjkbym8bb_tn",
+      "preco": 34.9,
+      "precoDe": 99.71,
+      "desconto": 65,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T18:03:10.974Z"
+    },
+    {
+      "id": "74226",
+      "loja": "Mercado Livre",
+      "titulo": "Geladeira Midea Frost Free Duplex 463l Slim Branca 127v",
+      "link": "https://meli.la/1WQxmJ2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_777307-MLA100026525733_122025-O.webp",
+      "preco": 2611.14,
+      "precoDe": 4351.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T18:00:02.607Z"
+    },
+    {
+      "id": "74224",
+      "loja": "Amazon",
+      "titulo": "Fralda Turma da Mônica Baby Jumbo M 28 Unidades | Proteção e conforto o dia todo – Baby Jumbo Unidades",
+      "link": "https://www.amazon.com.br/dp/B099KXW911?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41QSw44yLeL._SL400_.jpg",
+      "preco": 16.92,
+      "precoDe": 28.68,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:56:41.544Z"
+    },
+    {
+      "id": "74221",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo Alicates Universal Corte Bico 03 Peças Knipex 00 20 11",
+      "link": "https://meli.la/2hE2uMR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_613909-MLB99519155107_112025-O.webp",
+      "preco": 1063,
+      "precoDe": 1399,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:52:56.687Z"
+    },
+    {
+      "id": "74220",
+      "loja": "Amazon",
+      "titulo": "Tênis Fila Racer Carbon 3 Feminino, Branco/Vermelho/Azul Roxeado, 36",
+      "link": "https://www.amazon.com.br/dp/B0F99ZTH8W?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mm1fTVGtL._SL400_.jpg",
+      "preco": 539.9,
+      "precoDe": 1199.9,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:52:21.660Z"
+    },
+    {
+      "id": "74217",
+      "loja": "Shopee",
+      "titulo": "Creme Para Pentear 3 em 1 Hidra D-Pantenol 300ml",
+      "link": "https://s.shopee.com.br/A00G9xjM77",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrc4glxu562t04_tn",
+      "preco": 10.5,
+      "precoDe": 12.65,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:42:50.905Z"
+    },
+    {
+      "id": "74216",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino",
+      "link": "https://meli.la/1eqrwqM",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-O-kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-treino.webp",
+      "preco": 69.99,
+      "precoDe": 128.91,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:41:23.643Z"
+    },
+    {
+      "id": "74215",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Double Black, 1L",
+      "link": "https://www.amazon.com.br/dp/B008X6TB08?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31+2jx8jqgL._SL400_.jpg",
+      "preco": 161.91,
+      "precoDe": 266.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:39:52.258Z"
+    },
+    {
+      "id": "74214",
+      "loja": "Amazon",
+      "titulo": "Loção Hidratante Corporal Refil CeraVe 3 Ceramidas Sem Perfume 237ml | Refil da loção com 3 ceramidas e ácido hialurônico que restaura a barreira da pele com hidratação por até 120",
+      "link": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41aDifdKQsL._SL400_.jpg",
+      "preco": 43,
+      "precoDe": 84.9,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-21T17:39:08.077Z"
+    },
     {
       "id": "74199",
       "loja": "Mercado Livre",
@@ -4875,18 +4983,6 @@
       "enviadoEm": "2026-12-18T17:44:32.900Z"
     },
     {
-      "id": "72575",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker Double Black, 1L",
-      "link": "https://www.amazon.com.br/dp/B008X6TB08?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31+2jx8jqgL._SL400_.jpg",
-      "preco": 161.91,
-      "precoDe": 266.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:37:16.816Z"
-    },
-    {
       "id": "72573",
       "loja": "Mercado Livre",
       "titulo": "Kit 4 Tops Alcinha Sem Bojo Academia Fitness Roupas Feminina",
@@ -5905,102 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-18T12:37:32.137Z"
-    },
-    {
-      "id": "72287",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone Apple iPhone 15 Dual SIM - tenha todas as opções de cor e memória\n\n",
-      "link": "https://meli.la/2vH6Sea",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_841858-MLA95934002967_102025-O.webp",
-      "preco": 4369.05,
-      "precoDe": 8095.5,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:36:14.890Z"
-    },
-    {
-      "id": "72282",
-      "loja": "Mercado Livre",
-      "titulo": "Climatizador De Ar Oster Portátil 4 Em 1 Cor Branco - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/231mHaT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_748383-MLA99546773322_122025-O.webp",
-      "preco": 395,
-      "precoDe": 899,
-      "desconto": 56,
-      "cupom": "MELIJAB",
-      "enviadoEm": "2026-12-18T12:34:48.341Z"
-    },
-    {
-      "id": "72264",
-      "loja": "Amazon",
-      "titulo": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premium",
-      "link": "https://www.amazon.com.br/dp/B095R9CKYR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41jdxYH6mkL._SL400_.jpg",
-      "preco": 30.78,
-      "precoDe": 43.59,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:28:14.184Z"
-    },
-    {
-      "id": "72257",
-      "loja": "Amazon",
-      "titulo": "GameSir G7 SE Controle com Fio para PC, Xbox One, Xbox Series X|S, Gamepad para Jogos Plug and Play (Cinza)",
-      "link": "https://www.amazon.com.br/dp/B0FB8SXVSM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/313s0h3zMNL._SL400_.jpg",
-      "preco": 203.3,
-      "precoDe": 399,
-      "desconto": 40,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-18T12:27:21.051Z"
-    },
-    {
-      "id": "72253",
-      "loja": "Mercado Livre",
-      "titulo": "Chave Philips 1/4x12 Gedore 036284",
-      "link": "https://meli.la/2kZLT3F",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749048-MLA100068459169_122025-O.webp",
-      "preco": 4.5,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:11:46.376Z"
-    },
-    {
-      "id": "72250",
-      "loja": "Amazon",
-      "titulo": "Beefeater Botanics Limão e Gengibre - 750 ml",
-      "link": "https://www.amazon.com.br/dp/B094X1ZPZB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41TtLuuhamL._SL400_.jpg",
-      "preco": 79.9,
-      "precoDe": 97.9,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:08:07.104Z"
-    },
-    {
-      "id": "72249",
-      "loja": "Amazon",
-      "titulo": "Electrolux Kit 16 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
-      "link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41SiEw9EtyL._SL400_.jpg",
-      "preco": 108.72999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "LIMPEZA20",
-      "enviadoEm": "2026-12-18T12:07:16.184Z"
-    },
-    {
-      "id": "72245",
-      "loja": "Shopee",
-      "titulo": "Organizador de Geladeira Multiuso Plasutil Para Armario Dispensa Cozinha",
-      "link": "https://s.shopee.com.br/4B2O3NDUgI",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuk-mkxr03l1t53609_tn",
-      "preco": 39.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T12:04:59.944Z"
     }
   ]
 }
