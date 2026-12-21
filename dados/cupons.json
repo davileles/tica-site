@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T03:04:21.546Z",
+  "atualizadoEm": "2026-12-21T11:04:23.155Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -768,18 +768,6 @@
       "limite": 500,
       "observacao": "Válido em selecionados conforme lista fornecida",
       "validadeAte": "2027-01-01T02:59:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "SEMPREML",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 0,
-      "maximo": null,
-      "limite": 500,
-      "observacao": "Reverificado pela extensão: O cupom esgotou. Há outros disponíveis na seção \"Cupons\".",
-      "validadeAte": "2027-06-01T02:59:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1642,7 +1630,7 @@
       "minimo": 119,
       "maximo": null,
       "limite": 40,
-      "observacao": "Válido em produtos selecionados com entrega Full",
+      "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-22T03:00:04.000Z",
       "url": "https://meli.la/2xystLt"
     },
