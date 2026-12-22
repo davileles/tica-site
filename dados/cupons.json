@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T14:04:21.845Z",
+  "atualizadoEm": "2026-12-22T15:04:21.949Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -219,42 +219,6 @@
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
     },
     {
-      "codigo": "300PRAVOCE",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 300,
-      "minimo": 3000,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-22T14:53:41.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "200OFFPRAVOCE",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 200,
-      "minimo": 2000,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-22T14:53:41.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
-      "codigo": "100OFFPRAVOCE",
-      "loja": "Magazine Luiza",
-      "tipo": "reais",
-      "valor": 100,
-      "minimo": 1000,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cupom válido no app Magalu",
-      "validadeAte": "2026-12-22T14:50:20.000Z",
-      "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
-    },
-    {
       "codigo": "MELI5L",
       "loja": "Mercado Livre",
       "tipo": "reais",
@@ -264,18 +228,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-23T12:00:00.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
-      "codigo": "NATALDIVERTIDO",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 35,
-      "minimo": 150,
-      "maximo": null,
-      "limite": 56,
-      "observacao": null,
-      "validadeAte": "2026-12-22T15:00:08.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -1563,18 +1515,6 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "HSMELI",
-      "loja": "Mercado Livre",
-      "tipo": "pct",
-      "valor": 25,
-      "minimo": 79,
-      "maximo": null,
-      "limite": 50,
-      "observacao": null,
-      "validadeAte": "2026-12-22T15:00:08.000Z",
-      "url": "https://meli.la/2xystLt"
-    },
-    {
       "codigo": "MAISPORMENOS",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1767,6 +1707,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELI11",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 80,
+      "maximo": null,
+      "limite": 30,
+      "observacao": null,
+      "validadeAte": "2026-12-23T15:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1788,6 +1740,18 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2027-01-02T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "41MELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 299,
+      "maximo": null,
+      "limite": 80,
+      "observacao": null,
+      "validadeAte": "2026-12-23T15:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2376,18 +2340,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-23T13:00:17.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "C4PRIC0RN10",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 10,
-      "minimo": 40,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-22T15:00:50.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     }
   ]
