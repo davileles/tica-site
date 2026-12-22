@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-22T16:49:57.452Z",
+  "atualizadoEm": "2026-12-22T17:06:43.131Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74799",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Sacos de Lixo Perfumados Lavanda  10 Litros 160 Saquinhos Pia e Banheiro Neutraliza Odores",
+      "link": "https://s.shopee.com.br/3B9xZ6RiHG",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muwrdyvbrvnn51_tn",
+      "preco": 48.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:56:43.127Z"
+    },
+    {
+      "id": "74794",
+      "loja": "Amazon",
+      "titulo": "C3Tech Mouse Pad MP-50 Com Apoio Ergonomico e descanso do Pulso",
+      "link": "https://www.amazon.com.br/dp/B0BH53Z32X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31FujJnZBVL._SL400_.jpg",
+      "preco": 17.02,
+      "precoDe": 29.9,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:55:24.491Z"
+    },
     {
       "id": "74783",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-18T22:46:56.115Z"
-    },
-    {
-      "id": "72736",
-      "loja": "Amazon",
-      "titulo": "Jim Beam Whisky Honey Bourbon 1L",
-      "link": "https://www.amazon.com.br/dp/B00C80O8AS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eQZh+GMBL._SL400_.jpg",
-      "preco": 74.74,
-      "precoDe": 86.59,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T22:37:56.000Z"
-    },
-    {
-      "id": "72735",
-      "loja": "Shopee",
-      "titulo": "Luminaria Leitura Abajur Livro Luz Led Noturna Light Panel Cor Da Estrutura Preto",
-      "link": "https://s.shopee.com.br/8KrxiSw7SF",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823oj-mor09icqud581c_tn",
-      "preco": 21.99,
-      "precoDe": 23.9,
-      "desconto": 8,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T22:37:22.343Z"
     }
   ]
 }
