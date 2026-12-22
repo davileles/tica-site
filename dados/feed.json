@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-22T23:19:57.891Z",
+  "atualizadoEm": "2026-12-22T23:40:22.660Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75203",
+      "loja": "Amazon",
+      "titulo": "MONDIAL Micro-Ondas, Preto, 1200W, 220V - MO-01-21-B | Elétrico",
+      "link": "https://www.amazon.com.br/dp/B09NHW7BMR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41bSByyQkpL._SL400_.jpg",
+      "preco": 379.9,
+      "precoDe": 647.79,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T23:30:22.657Z"
+    },
     {
       "id": "75190",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-19T17:07:58.179Z"
-    },
-    {
-      "id": "72961",
-      "loja": "Mercado Livre",
-      "titulo": "Capa De Chuva Motoqueiro Conjunto Impermeável Moto Sayonara Preta M - R$ 46,95",
-      "link": "https://meli.la/1d2p9u4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_627141-MLB117345736920_102026-P.webp",
-      "preco": 46.95,
-      "precoDe": 99.9,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T17:05:39.891Z"
     }
   ]
 }
