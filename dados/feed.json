@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-22T23:40:22.660Z",
+  "atualizadoEm": "2026-12-22T23:49:57.916Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75204",
+      "loja": "Amazon",
+      "titulo": "Geladeira Panasonic NR-BB65GV7BC Frost Free Inverter 467L Black Glass Bivolt",
+      "link": "https://www.amazon.com.br/dp/B0HCPNDK21?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/216BjfkBrsL._SL400_.jpg",
+      "preco": 4411.22,
+      "precoDe": 6199,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T23:45:32.482Z"
+    },
     {
       "id": "75203",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 19,
       "cupom": "MELIGARANTEHOJE",
       "enviadoEm": "2026-12-19T17:13:03.234Z"
-    },
-    {
-      "id": "72963",
-      "loja": "Mercado Livre",
-      "titulo": "Barra Whey Grego 40G Display Com 12 Unidades Banoffee Com Dulce De Leche Havanna Nutrata - R$ 63,44",
-      "link": "https://meli.la/2o9tjFM",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_961437-MLA95653631378_102025-P.webp",
-      "preco": 63.44,
-      "precoDe": 105,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T17:07:58.179Z"
     }
   ]
 }
