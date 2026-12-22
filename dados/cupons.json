@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T17:19:57.842Z",
+  "atualizadoEm": "2026-12-22T18:19:59.248Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1635,6 +1635,18 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "MELIJFT",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": 149,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons com categorias específicas e limite de desconto máximo de R$40 cada",
+      "validadeAte": "2026-12-23T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "MEGADESCONTO",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1707,6 +1719,30 @@
       "url": "https://meli.la/2xystLt"
     },
     {
+      "codigo": "1MELIW",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons com categorias específicas e limite de desconto máximo de R$40 cada",
+      "validadeAte": "2026-12-23T18:00:01.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "BELEZA",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 159,
+      "maximo": null,
+      "limite": 40,
+      "observacao": null,
+      "validadeAte": "2026-12-24T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
       "codigo": "ATENTU12",
       "loja": "Mercado Livre",
       "tipo": "pct",
@@ -1728,6 +1764,18 @@
       "limite": 100,
       "observacao": null,
       "validadeAte": "2027-01-02T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "LVMELI",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": 89,
+      "maximo": null,
+      "limite": 40,
+      "observacao": "Cupons com categorias específicas e limite de desconto máximo de R$40 cada",
+      "validadeAte": "2026-12-23T18:00:01.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
