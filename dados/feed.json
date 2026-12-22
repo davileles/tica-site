@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-22T23:11:57.310Z",
+  "atualizadoEm": "2026-12-22T23:19:57.891Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75190",
+      "loja": "Amazon",
+      "titulo": "Monopoly Jogo de tabuleiro para a família, jogos de estratégia, 2 a 6 jogadores, jogos para crianças",
+      "link": "https://www.amazon.com.br/dp/B0DXQ86JZG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51JOiLdg2UL._SL400_.jpg",
+      "preco": 67.49,
+      "precoDe": 149.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T23:15:04.849Z"
+    },
     {
       "id": "75189",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 53,
       "cupom": null,
       "enviadoEm": "2026-12-19T17:05:39.891Z"
-    },
-    {
-      "id": "72959",
-      "loja": "Mercado Livre",
-      "titulo": "Cafeteira Espresso Double Digital Oster Cor Prateado/Preto - R$ 539,91",
-      "link": "https://meli.la/1cxt3Ma",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_726381-MLA99496729398_112025-P.webp",
-      "preco": 377.93999999999994,
-      "precoDe": 1049,
-      "desconto": 49,
-      "cupom": "ESPECIAL",
-      "enviadoEm": "2026-12-19T17:04:16.283Z"
     }
   ]
 }
