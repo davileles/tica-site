@@ -1,7 +1,127 @@
 {
-  "atualizadoEm": "2026-12-22T11:34:19.915Z",
+  "atualizadoEm": "2026-12-22T12:04:19.915Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74522",
+      "loja": "Amazon",
+      "titulo": "Água Tônica Zero Antarctica, Lata 350ml, Pack com 12 unidades",
+      "link": "https://www.amazon.com.br/dp/B0CGXZS5TP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41srrYHurHL._SL400_.jpg",
+      "preco": 33.4,
+      "precoDe": 41.88,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T12:04:05.610Z"
+    },
+    {
+      "id": "74521",
+      "loja": "Shopee",
+      "titulo": "Kit 4 Peças 2 Conjunto Infantil Menino Verão Confortável 2 Camisas 2 Shorts Sortido Roupa Infantil Bebê 1 ao 12",
+      "link": "https://s.shopee.com.br/AKd7mDfNov",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mr0omth7lmh23d_tn",
+      "preco": 45.89,
+      "precoDe": 93.65,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T12:03:27.069Z"
+    },
+    {
+      "id": "74509",
+      "loja": "Shopee",
+      "titulo": "Smart TV SEMP 32\" Full HD Roku TV - 32S42R",
+      "link": "https://s.shopee.com.br/40j4DwJEsL",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-msq14n730ah16d_tn",
+      "preco": 885.9,
+      "precoDe": 1456.57,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:54:45.734Z"
+    },
+    {
+      "id": "74500",
+      "loja": "Amazon",
+      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
+      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
+      "preco": 92.11,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:49:28.841Z"
+    },
+    {
+      "id": "74499",
+      "loja": "Amazon",
+      "titulo": "Cerveja Budweiser, American Lager, Lata Sleek 350ml, Pack com 12 unidades",
+      "link": "https://www.amazon.com.br/dp/B0CH1DKT6N?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41eod8JHQkL._SL400_.jpg",
+      "preco": 43.34,
+      "precoDe": 55.08,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:47:42.421Z"
+    },
+    {
+      "id": "74497",
+      "loja": "Shopee",
+      "titulo": "Novo Smartwatch Watch S20 UltraMAX Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
+      "link": "https://s.shopee.com.br/AKd7khi9jy",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw9-lzabd7yd64ru41_tn",
+      "preco": 59.99,
+      "precoDe": 153.82,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:43:10.701Z"
+    },
+    {
+      "id": "74482",
+      "loja": "Amazon",
+      "titulo": "Kit 4 Pacotes Café Especial Torrado e Moído Coffee Mais Variedades: Cerrado Mineiro, Arara, Chapada de Minas e Clássico - 100% Arábica (4x250g)",
+      "link": "https://www.amazon.com.br/dp/B0CJT5FJ97?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41qmm2nsvqL._SL400_.jpg",
+      "preco": 84.98,
+      "precoDe": 89.46,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:41:32.317Z"
+    },
+    {
+      "id": "74495",
+      "loja": "Amazon",
+      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 200g | 200g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+      "link": "https://www.amazon.com.br/dp/B0GQ52NKY5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/311xySYtryL._SL400_.jpg",
+      "preco": 73.28,
+      "precoDe": 99.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:40:57.078Z"
+    },
+    {
+      "id": "74493",
+      "loja": "Amazon",
+      "titulo": "Nestlé Especialidades Caixa de Bombons Sortidos 220g",
+      "link": "https://www.amazon.com.br/dp/B0GFGBVRLK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41xUsrAPzFL._SL400_.jpg",
+      "preco": 11.99,
+      "precoDe": 18.89,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:40:24.942Z"
+    },
+    {
+      "id": "74492",
+      "loja": "Mercado Livre",
+      "titulo": "Macaco Para Carro Idraulico 1.5t Com Chave Para Carro",
+      "link": "https://meli.la/2g2Hjys",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_832642-MLB123385842607_122026-O.webp",
+      "preco": 63.99,
+      "precoDe": 135.41,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:39:00.285Z"
+    },
     {
       "id": "74477",
       "loja": "Amazon",
@@ -73,18 +193,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-22T11:07:04.718Z"
-    },
-    {
-      "id": "74455",
-      "loja": "Amazon",
-      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
-      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
-      "preco": 92.11,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T11:03:33.318Z"
     },
     {
       "id": "74454",
@@ -5893,114 +6001,6 @@
       "desconto": 23,
       "cupom": null,
       "enviadoEm": "2026-12-18T17:51:54.467Z"
-    },
-    {
-      "id": "72580",
-      "loja": "Amazon",
-      "titulo": "Liquidificador FORZA LQLF01 PR Leitoso 1,5L 850W 127V Agratto | 850W 127V",
-      "link": "https://www.amazon.com.br/dp/B07YDW9WDQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31vSjF9Q4bL._SL400_.jpg",
-      "preco": 62.24,
-      "precoDe": 110,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:45:44.771Z"
-    },
-    {
-      "id": "72578",
-      "loja": "Shopee",
-      "titulo": "Kit de Conjunto Facas Coloridas/Pretos Tesoura Descascador Cozinha Gourmet 6 Peças",
-      "link": "https://s.shopee.com.br/9AR4Ns4mlZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcel-m65hf8tzwkwu8a_tn",
-      "preco": 15.9,
-      "precoDe": 79.5,
-      "desconto": 80,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:44:32.900Z"
-    },
-    {
-      "id": "72573",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 4 Tops Alcinha Sem Bojo Academia Fitness Roupas Feminina",
-      "link": "https://meli.la/1gJqMMZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_988963-MLB115248654963_072026-O-kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina.webp",
-      "preco": 40.92,
-      "precoDe": 53.9,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:36:33.045Z"
-    },
-    {
-      "id": "72568",
-      "loja": "Amazon",
-      "titulo": "Creme Preventivo de Assaduras para Bebês Desitin, 57g | Máxima Proteção",
-      "link": "https://www.amazon.com.br/dp/B0DW9L8BFD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31VeGOKMVtL._SL400_.jpg",
-      "preco": 45.78,
-      "precoDe": 83.99,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:24:22.299Z"
-    },
-    {
-      "id": "72565",
-      "loja": "Shopee",
-      "titulo": "coleira e Guia para cachorro nome personalizado coleira peitoral conforto peiteira sistema amortecedor impacto regulagem",
-      "link": "https://s.shopee.com.br/5qAcOHnlYH",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md622mukljxu8b_tn",
-      "preco": 14.99,
-      "precoDe": 36.56,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:23:13.776Z"
-    },
-    {
-      "id": "72562",
-      "loja": "Amazon",
-      "titulo": "Milwaukee Bit Philips Ph2 X 89Mm C/05 Pçs 48-32-4564",
-      "link": "https://www.amazon.com.br/dp/B005HPVXYK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/11qC5t4uBUL._SL400_.jpg",
-      "preco": 57.56,
-      "precoDe": 74.69,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:20:28.586Z"
-    },
-    {
-      "id": "72554",
-      "loja": "Mercado Livre",
-      "titulo": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full Lamination - Preto",
-      "link": "https://meli.la/1vv3KmW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_748310-MLA119940540003_102026-O.webp",
-      "preco": 825.07,
-      "precoDe": 1475.71,
-      "desconto": 38,
-      "cupom": "MELIMAISTEMTEC",
-      "enviadoEm": "2026-12-18T17:09:29.861Z"
-    },
-    {
-      "id": "72551",
-      "loja": "Mercado Livre",
-      "titulo": "Conjunto Assadeiras 6 peças com Tampa Vermelha Marinex - todas as opções de Cor e Dimensões",
-      "link": "https://meli.la/1H5PFqM",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_820404-MLA99457486300_112025-O.webp",
-      "preco": 119,
-      "precoDe": 199,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T17:07:27.930Z"
-    },
-    {
-      "id": "72550",
-      "loja": "Mercado Livre",
-      "titulo": "Coffret Azzaro The Most Wanted Edp Intense Masculino Eau De Parfum 100 Ml Hair And 75ml Travel Size 10ml",
-      "link": "https://meli.la/2abaVfF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_783621-MLA110683881578_052026-O.webp",
-      "preco": 463.63,
-      "precoDe": 909,
-      "desconto": 43,
-      "cupom": "MELIMAISTEMTEC",
-      "enviadoEm": "2026-12-18T17:04:54.837Z"
     }
   ]
 }
