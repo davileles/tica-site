@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-22T15:04:19.918Z",
+  "atualizadoEm": "2026-12-22T15:22:40.098Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74721",
+      "loja": "Amazon",
+      "titulo": "Real Steel Martelo Esférico de 946 ml com Aderência de Almofada Antiderrapante Grafite Forjado 0,9 kg Martelo de Bola 0506",
+      "link": "https://www.amazon.com.br/dp/B01N1F66JM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31izVEdeMHL._SL400_.jpg",
+      "preco": 118.57,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "OFERTASAPP",
+      "enviadoEm": "2026-12-22T15:12:40.096Z"
+    },
+    {
+      "id": "74720",
+      "loja": "Shopee",
+      "titulo": "Kit 48 Carrinhos com Fricção de Lata Metálica Coloridos - Caixa Container que Vira Pista 8758",
+      "link": "https://s.shopee.com.br/2LaqSQTRhW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdd8fm7lqywie4_tn",
+      "preco": 65.99,
+      "precoDe": 77.64,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T15:12:09.821Z"
+    },
     {
       "id": "74713",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-18T20:52:55.336Z"
-    },
-    {
-      "id": "72698",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker 18 Anos - 750ml",
-      "link": "https://www.amazon.com.br/dp/B07H6CF2P3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31HQIkYUQ0L._SL400_.jpg",
-      "preco": 455.99,
-      "precoDe": 637.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T20:52:26.562Z"
-    },
-    {
-      "id": "72691",
-      "loja": "Amazon",
-      "titulo": "Aspirador de Pó Vertical WAP Power Speed Max CZ40, 127V, 1,3L | Reservatório de poeira com capacidade total de 1,3L.",
-      "link": "https://www.amazon.com.br/dp/B0HG3BRBPC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21TJ72iSkDL._SL400_.jpg",
-      "preco": 183.43,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T20:40:31.537Z"
     }
   ]
 }
