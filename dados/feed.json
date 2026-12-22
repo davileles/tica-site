@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-22T11:04:19.915Z",
+  "atualizadoEm": "2026-12-22T11:18:45.077Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74460",
+      "loja": "Amazon",
+      "titulo": "L'OR Café Torrado E Moído Intenso L'Or Torras Gourmet Sachê 250G",
+      "link": "https://www.amazon.com.br/dp/B0CF5WZGW2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31cISFqpcfL._SL400_.jpg",
+      "preco": 18.99,
+      "precoDe": 21.44,
+      "desconto": 11,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:08:45.074Z"
+    },
+    {
+      "id": "74458",
+      "loja": "Amazon",
+      "titulo": "Câmera de ação SJ4000 4K Ultra HD à prova d'água- Câmera esportiva WiFi de 20MP, estabilização eletrônica de imagem (EIS), suporte para microfone externo e zoom de 4x, ideal para v",
+      "link": "https://www.amazon.com.br/dp/B0H4R84B65?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ItgExcHRL._SL400_.jpg",
+      "preco": 227.82,
+      "precoDe": 380,
+      "desconto": 29,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-22T11:08:18.944Z"
+    },
+    {
+      "id": "74457",
+      "loja": "Amazon",
+      "titulo": "Whisky Old Parr 12 anos 750ml",
+      "link": "https://www.amazon.com.br/dp/B00E0EUP66?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41eOvfEQPhL._SL400_.jpg",
+      "preco": 69.99,
+      "precoDe": 126.9,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:07:04.718Z"
+    },
     {
       "id": "74455",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-12-18T16:56:27.798Z"
-    },
-    {
-      "id": "72536",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Single Barrel Select Tennessee Whiskey 750 mL",
-      "link": "https://www.amazon.com.br/dp/B000NDYQDG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41g4Fmw9vBL._SL400_.jpg",
-      "preco": 233.75,
-      "precoDe": 329.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:42:08.010Z"
-    },
-    {
-      "id": "72534",
-      "loja": "Shopee",
-      "titulo": "Torre Aprendizagem Escorregador 4em1 Montessori Brinquedo Cadeirão Verde Chá",
-      "link": "https://s.shopee.com.br/4LLoYcvrQr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnvrbbepnpxc3a_tn",
-      "preco": 369.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:40:49.958Z"
-    },
-    {
-      "id": "72533",
-      "loja": "Amazon",
-      "titulo": "Huggies Rápida Absorção Fralda Descartável, Absorção Em Segundos M - 92 UN | Absorção em segundos",
-      "link": "https://www.amazon.com.br/dp/B07FN7VP6M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/411jHSxBiiL._SL400_.jpg",
-      "preco": 80,
-      "precoDe": 109.03,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:40:23.759Z"
     }
   ]
 }
