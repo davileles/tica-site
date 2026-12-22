@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T11:18:47.021Z",
+  "atualizadoEm": "2026-12-22T12:04:21.884Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -253,6 +253,18 @@
       "observacao": "Cupom válido no app Magalu",
       "validadeAte": "2026-12-22T14:50:20.000Z",
       "url": "https://magazineluiza.onelink.me/589508454/3jdc7bbv"
+    },
+    {
+      "codigo": "MELI5L",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-23T12:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "NATALDIVERTIDO",
