@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T19:19:59.239Z",
+  "atualizadoEm": "2026-12-22T20:19:59.283Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,18 +12,6 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 22/12/2026: citado no post e confirmado na pagina do produto B0GMKBR3QH",
       "validadeAte": "2026-12-23T16:45:20.484Z",
-      "url": "https://link.amazon/B0aA3uVrC"
-    },
-    {
-      "codigo": "PRESENTEAPP",
-      "loja": "Amazon",
-      "tipo": "pct",
-      "valor": 20,
-      "minimo": null,
-      "maximo": null,
-      "limite": null,
-      "observacao": "Cadastrado sozinho em 21/12/2026: citado no post e confirmado na pagina do produto B008XN7SM4 (so no app)",
-      "validadeAte": "2026-12-22T20:07:50.798Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -61,6 +49,18 @@
       "observacao": null,
       "validadeAte": "9999-02-23T03:00:00.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=25279&id=1207116"
+    },
+    {
+      "codigo": "MAIS30",
+      "loja": "C&A",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-24T15:00:00.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
     },
     {
       "codigo": "AFILIADOS10",
