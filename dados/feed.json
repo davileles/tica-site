@@ -1,7 +1,127 @@
 {
-  "atualizadoEm": "2026-12-22T20:19:57.501Z",
+  "atualizadoEm": "2026-12-22T20:49:57.502Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75006",
+      "loja": "Amazon",
+      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 134.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:48:02.781Z"
+    },
+    {
+      "id": "75005",
+      "loja": "Shopee",
+      "titulo": "Caixa De Som Bluetooth Amplificada Potente LED RGB USB SD Radio Fm Mp3 Celular Note Tablet Conexão TWS",
+      "link": "https://s.shopee.com.br/9ARAy0q6PE",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratx-ma1h9d9oo1ape0_tn",
+      "preco": 79.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:47:30.581Z"
+    },
+    {
+      "id": "75004",
+      "loja": "Amazon",
+      "titulo": "Whisky Royal Salute 21 Anos The Desert Jewel Polo Edition Escocês 700ml",
+      "link": "https://www.amazon.com.br/dp/B0HGMNTD18?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PlAEKyM4L._SL400_.jpg",
+      "preco": 999.98,
+      "precoDe": 1277.9,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:45:30.831Z"
+    },
+    {
+      "id": "75002",
+      "loja": "Amazon",
+      "titulo": "Beefeater Botanics Limão e Gengibre - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B094X1ZPZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TtLuuhamL._SL400_.jpg",
+      "preco": 79.9,
+      "precoDe": 97.9,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:35:39.414Z"
+    },
+    {
+      "id": "74999",
+      "loja": "Amazon",
+      "titulo": "BEMMY Luminária de Teto, Lustre Redondo, Quarto, Cozinha, Sala de Estar, Decoração, Lustre Regulável, Luz de iluminação tricolor 85-265V(Preto)",
+      "link": "https://www.amazon.com.br/dp/B0DRVFGP1S?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Zli064+LL._SL400_.jpg",
+      "preco": 47.5,
+      "precoDe": 79,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:34:07.902Z"
+    },
+    {
+      "id": "74996",
+      "loja": "Amazon",
+      "titulo": "Licor Cointreau Sabor Licor fino de Laranja 700 ml",
+      "link": "https://www.amazon.com.br/dp/B002VPUPMA?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zBBr9zMdL._SL400_.jpg",
+      "preco": 111.7,
+      "precoDe": 159.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:27:24.135Z"
+    },
+    {
+      "id": "74994",
+      "loja": "Shopee",
+      "titulo": "Termômetro De Testa Infravermelha Digital",
+      "link": "https://s.shopee.com.br/1qeaD5WVvP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571_tn",
+      "preco": 24.89,
+      "precoDe": 118.52,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:26:28.021Z"
+    },
+    {
+      "id": "74992",
+      "loja": "Amazon",
+      "titulo": "L’Oréal Professionnel Shampoo Absolut Repair Molecular, Repara Danos e Restaura Todos os Tipos de Cabelos Danificados, Sem Sulfato, SERIE EXPERT, 300ml",
+      "link": "https://www.amazon.com.br/dp/B0CBV5QR1C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41yppY50y6L._SL400_.jpg",
+      "preco": 129.9,
+      "precoDe": 202,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:24:15.023Z"
+    },
+    {
+      "id": "74991",
+      "loja": "Amazon",
+      "titulo": "Cafeteira Oster com Jarra Inox 1,2L - 220V",
+      "link": "https://www.amazon.com.br/dp/B0941752F2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31KrkUudgTL._SL400_.jpg",
+      "preco": 129.59,
+      "precoDe": 329.9,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:22:14.121Z"
+    },
+    {
+      "id": "74989",
+      "loja": "Mercado Livre",
+      "titulo": "Cadeira De Descanso Infantil Musical Skyline Bege Maxi Baby",
+      "link": "https://meli.la/1rSa743",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_846708-MLB93401028597_092025-O.webp",
+      "preco": 135,
+      "precoDe": 278.35,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T20:21:47.392Z"
+    },
     {
       "id": "74981",
       "loja": "Mercado Livre",
@@ -1755,18 +1875,6 @@
       "enviadoEm": "2026-12-21T20:47:18.218Z"
     },
     {
-      "id": "74359",
-      "loja": "Amazon",
-      "titulo": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31y+GX1RnGL._SL400_.jpg",
-      "preco": 79.9,
-      "precoDe": 134.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T20:35:50.182Z"
-    },
-    {
       "id": "74358",
       "loja": "Shopee",
       "titulo": "Kit 10 Quebra Cabeça Infantil Mdf 9 Peças c/ Moldura Jogo Pedagógico Lúdico Educativo",
@@ -3001,18 +3109,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-12-21T13:47:48.527Z"
-    },
-    {
-      "id": "73915",
-      "loja": "Amazon",
-      "titulo": "Licor Cointreau Sabor Licor fino de Laranja 700 ml",
-      "link": "https://www.amazon.com.br/dp/B002VPUPMA?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zBBr9zMdL._SL400_.jpg",
-      "preco": 98,
-      "precoDe": 159.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T13:43:39.618Z"
     },
     {
       "id": "73914",
@@ -5905,102 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-12-19T15:05:55.653Z"
-    },
-    {
-      "id": "72895",
-      "loja": "Mercado Livre",
-      "titulo": "Polo Masculina Lacoste  - Original - R$ 229,99",
-      "link": "https://meli.la/2sXEVi3",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_916086-MLB98134820201_112025-P.webp",
-      "preco": 228.48000000000002,
-      "precoDe": 488.73,
-      "desconto": 45,
-      "cupom": "EDJKF88",
-      "enviadoEm": "2026-12-19T15:03:05.668Z"
-    },
-    {
-      "id": "72891",
-      "loja": "Amazon",
-      "titulo": "Mateus Rose Vinho 750Ml",
-      "link": "https://www.amazon.com.br/dp/B001TP8O4E?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31b8B+ow-GL._SL400_.jpg",
-      "preco": 46.9,
-      "precoDe": 65.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:54:17.955Z"
-    },
-    {
-      "id": "72890",
-      "loja": "Shopee",
-      "titulo": "Creme para Pentear Cachos Ostentação 1kg",
-      "link": "https://s.shopee.com.br/1gL4rB7Oy3",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-muxr1hl9yk9162_tn",
-      "preco": 37.5,
-      "precoDe": 42.13,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:53:01.342Z"
-    },
-    {
-      "id": "72885",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 48 Carrinho Miniatura Fricção Caixa Pista Sortidos 1:64 - R$ 63,99",
-      "link": "https://meli.la/1GZqMV4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882224-MLB111347350366_052026-P.webp",
-      "preco": 63.99,
-      "precoDe": 139.98,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:40:53.634Z"
-    },
-    {
-      "id": "72884",
-      "loja": "Mercado Livre",
-      "titulo": "Kaiak Sonar Deo Colônia Natura Feminino 100 ml - R$ 75,96",
-      "link": "https://meli.la/13SSEJ7",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945038-MLA87441059249_072025-P.webp",
-      "preco": 53.169999999999995,
-      "precoDe": 189.9,
-      "desconto": 60,
-      "cupom": "PECHINCHA",
-      "enviadoEm": "2026-12-19T14:39:29.042Z"
-    },
-    {
-      "id": "72881",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol Infantil 2 Peças Solteiro Estampado Menino Menina Crianças",
-      "link": "https://s.shopee.com.br/6q3AzHaUJ8",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mp0vp3i1n28322_tn",
-      "preco": 28.9,
-      "precoDe": 54.53,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:31:28.599Z"
-    },
-    {
-      "id": "72867",
-      "loja": "Shopee",
-      "titulo": "Cápsula Nespresso Chocolate Cappuccino Cacau Café Italle 30 Capsulas",
-      "link": "https://s.shopee.com.br/3LTInOKEwJ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m18gyik2bp7k43_tn",
-      "preco": 55.93,
-      "precoDe": 79.9,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:11:15.244Z"
-    },
-    {
-      "id": "72863",
-      "loja": "Mercado Livre",
-      "titulo": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c Viagens los E Android Compatível Com IPhone Samsung Motorola ",
-      "link": "https://meli.la/2NK88QT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_957533-MLA124063118235_122026-P.webp",
-      "preco": 78.99,
-      "precoDe": 129.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T14:05:11.765Z"
     }
   ]
 }
