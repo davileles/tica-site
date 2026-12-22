@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-22T18:19:57.454Z",
+  "atualizadoEm": "2026-12-22T18:49:57.491Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74918",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Regatas Masculinas Básicas Slim",
+      "link": "https://meli.la/1T9bt9t",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_798266-MLB113822514501_062026-O-kit-3-regatas-masculinas-basicas-slim.webp",
+      "preco": 67.58999999999999,
+      "precoDe": 109.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:44:09.559Z"
+    },
+    {
+      "id": "74916",
+      "loja": "Shopee",
+      "titulo": "Mandril Para Furadeira Adaptador Martelete Similar Makita Bosh Sds",
+      "link": "https://s.shopee.com.br/W9CVUIPih",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztl-ml3ng8r16g3l04_tn",
+      "preco": 29.9,
+      "precoDe": 99.67,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:41:36.527Z"
+    },
+    {
+      "id": "74913",
+      "loja": "Shopee",
+      "titulo": "Chaleira Elétrica Inox Jarra Térmica 1000W Ferve Água e Café Chá Desligamento Automático Rápida",
+      "link": "https://s.shopee.com.br/1BOtIawm1Q",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms49lbchdmh1a1_tn",
+      "preco": 44.99,
+      "precoDe": 99.98,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:40:38.564Z"
+    },
+    {
+      "id": "74906",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Conjunto de chaves de catraca 69408G, SAE, 5/40.6 cm a 3/4 polegadas, liga de aço de 90 dentes com bolsa de espuma, 8 peças",
+      "link": "https://www.amazon.com.br/dp/B0D721FTJ3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51W8l9tOgAL._SL400_.jpg",
+      "preco": 541.05,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-22T18:32:01.854Z"
+    },
+    {
+      "id": "74903",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Kappa Kontroll 2.0 Masculino Feminino Corrida Academia",
+      "link": "https://meli.la/2LZ1LnB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_865787-MLB116623176772_092026-O.webp",
+      "preco": 190.69,
+      "precoDe": 399.99,
+      "desconto": 47,
+      "cupom": "LVMELI",
+      "enviadoEm": "2026-12-22T18:29:56.744Z"
+    },
+    {
+      "id": "74901",
+      "loja": "Amazon",
+      "titulo": "Ventilador De Parede Ventisol New Azul 3 Velocidades (220, Volts)",
+      "link": "https://www.amazon.com.br/dp/B0GPF341XM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51F9t8l+mjL._SL400_.jpg",
+      "preco": 148.19,
+      "precoDe": 156,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:28:05.046Z"
+    },
+    {
+      "id": "74897",
+      "loja": "Mercado Livre",
+      "titulo": "Perfume Rabanne 1 Million Eau de Toilette - todas as opções de volume e recarga",
+      "link": "https://meli.la/1uoz61y",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_727987-MLA94570272613_102025-O.webp",
+      "preco": 617.4,
+      "precoDe": 1029,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:26:09.218Z"
+    },
+    {
+      "id": "74894",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Feminino Ramarim Fly High Branco - Original",
+      "link": "https://meli.la/11ecL4b",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_997676-MLB123065555661_122026-O-tnis-feminino-ramarim-fly-high-branco-original.webp",
+      "preco": 102.45,
+      "precoDe": 249.99,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T18:24:39.854Z"
+    },
     {
       "id": "74886",
       "loja": "Shopee",
@@ -5905,102 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-19T12:11:38.113Z"
-    },
-    {
-      "id": "72786",
-      "loja": "Mercado Livre",
-      "titulo": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1Ez3kUw",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_946039-MLA118811048666_102026-O.webp",
-      "preco": 359.9,
-      "precoDe": 599.9,
-      "desconto": 35,
-      "cupom": "LIVROSEJOGOS",
-      "enviadoEm": "2026-12-19T12:05:01.321Z"
-    },
-    {
-      "id": "72784",
-      "loja": "Shopee",
-      "titulo": "Parafusadeira Furadeira 48V Íon-Lítio Sem Fio, 2 Baterias, Maleta Resistente e Kit Completo de Acessórios",
-      "link": "https://s.shopee.com.br/40izRkt16F",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq4gc0bwb1flde_tn",
-      "preco": 99.99,
-      "precoDe": 108.68,
-      "desconto": 8,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T12:03:42.766Z"
-    },
-    {
-      "id": "72785",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Confort Sec Tamanho M, 108 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0GW3TH25S?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51QuZr5vS7L._SL400_.jpg",
-      "preco": 94.73,
-      "precoDe": 121.51,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T12:02:29.438Z"
-    },
-    {
-      "id": "72781",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Confort Sec Tamanho XG, 86 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0GW3XSY4W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/516Fvc3-vcL._SL400_.jpg",
-      "preco": 88.08,
-      "precoDe": 189.9,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T12:02:01.008Z"
-    },
-    {
-      "id": "72780",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Sem fragrâncias, corantes e conservantes",
-      "link": "https://www.amazon.com.br/dp/B096KDKNNQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41UQFKEIjZL._SL400_.jpg",
-      "preco": 33,
-      "precoDe": 55.97,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T12:00:08.463Z"
-    },
-    {
-      "id": "72776",
-      "loja": "Amazon",
-      "titulo": "Filtro de Café Melitta, 103/30, 30 Unidades",
-      "link": "https://www.amazon.com.br/dp/B098H4K3Y5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ga3KQ3NLL._SL400_.jpg",
-      "preco": 3.89,
-      "precoDe": 6.6,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T11:41:29.199Z"
-    },
-    {
-      "id": "72775",
-      "loja": "Shopee",
-      "titulo": "Mop Com Centrifuga Inox e Cabo em Inox Com Refil De Microfibra 8 Litros Mopi",
-      "link": "https://s.shopee.com.br/4LLpovS2CU",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvqg3fomv2f6ad_tn",
-      "preco": 25.89,
-      "precoDe": 34.52,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T11:41:02.454Z"
-    },
-    {
-      "id": "72774",
-      "loja": "Amazon",
-      "titulo": "Kit Aptanutri Premium 3 Fórmula Infantil em Pó para Crianças a partir de 1 Ano, Contém Leite – 800 g (Kit com 4 Unidades)",
-      "link": "https://www.amazon.com.br/dp/B0D4NN2W72?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Z2NHm7UHL._SL400_.jpg",
-      "preco": 208.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T11:38:11.653Z"
     }
   ]
 }
