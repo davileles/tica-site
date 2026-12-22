@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-22T00:05:19.901Z",
+  "atualizadoEm": "2026-12-22T11:04:19.915Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74455",
+      "loja": "Amazon",
+      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
+      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
+      "preco": 92.11,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:03:33.318Z"
+    },
+    {
+      "id": "74454",
+      "loja": "Amazon",
+      "titulo": "3 Corações Cápsulas de Café Regiões do Mundo Colômbia, Compatíveis com Nespresso, contém 10 cápsulas",
+      "link": "https://www.amazon.com.br/dp/B0DDR9S2SY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Nnuw4imKL._SL400_.jpg",
+      "preco": 14.9,
+      "precoDe": 23.9,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:02:14.241Z"
+    },
+    {
+      "id": "74453",
+      "loja": "Amazon",
+      "titulo": "Whisky Buchanan's Deluxe 12 anos 750ml",
+      "link": "https://www.amazon.com.br/dp/B001QZ5GUW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41FsIQ2bzmL._SL400_.jpg",
+      "preco": 104.45,
+      "precoDe": 189.9,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:01:48.048Z"
+    },
+    {
+      "id": "74452",
+      "loja": "Shopee",
+      "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
+      "link": "https://s.shopee.com.br/7fcMWzAGrT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo9xlkk1v092b8_tn",
+      "preco": 79.9,
+      "precoDe": 199.75,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T11:01:11.494Z"
+    },
     {
       "id": "74426",
       "loja": "Amazon",
@@ -1693,18 +1741,6 @@
       "desconto": 1,
       "cupom": null,
       "enviadoEm": "2026-12-21T13:26:56.291Z"
-    },
-    {
-      "id": "73883",
-      "loja": "Amazon",
-      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
-      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
-      "preco": 92.11,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T13:21:03.734Z"
     },
     {
       "id": "73875",
@@ -5965,42 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-18T16:40:23.759Z"
-    },
-    {
-      "id": "72532",
-      "loja": "Mercado Livre",
-      "titulo": "Camisa Polo Ralph Lauren Masculina Algodão Preto Original",
-      "link": "https://meli.la/2KSuzzv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_701076-MLB114206918743_072026-O-camisa-polo-ralph-lauren-masculina-algodo-preto-original.webp",
-      "preco": 181,
-      "precoDe": 292.78,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:39:53.863Z"
-    },
-    {
-      "id": "72528",
-      "loja": "Amazon",
-      "titulo": "Shampoo de Glicerina Johnson's Baby, 400ml | Glicerina pura para bebês",
-      "link": "https://www.amazon.com.br/dp/B07DHRPTPB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ih8p5jAHL._SL400_.jpg",
-      "preco": 17.08,
-      "precoDe": 34.99,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T16:33:54.316Z"
-    },
-    {
-      "id": "72521",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira De Impacto Potente Multiuso Profissional com Luz de Led Einhell Brushless Te-Ci 18 Li Bl sem bateria",
-      "link": "https://meli.la/1xFja5H",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_966156-MLA99983922143_112025-O.webp",
-      "preco": 418.63,
-      "precoDe": 669,
-      "desconto": 31,
-      "cupom": "MELIMAISTEMTEC",
-      "enviadoEm": "2026-12-18T16:22:06.517Z"
     }
   ]
 }
