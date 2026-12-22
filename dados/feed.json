@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-22T22:19:57.578Z",
+  "atualizadoEm": "2026-12-22T22:48:19.788Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75149",
+      "loja": "Amazon",
+      "titulo": "Palmolive Naturals Melancia e Lichia Sabonete Líquido, 250ml | Banho frutado com melancia, lichia",
+      "link": "https://www.amazon.com.br/dp/B0FGL1F9L4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41V9-D7j2xL._SL400_.jpg",
+      "preco": 6.29,
+      "precoDe": 9.73,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T22:38:19.783Z"
+    },
+    {
+      "id": "75137",
+      "loja": "Amazon",
+      "titulo": "Cotonetes de Algodão com Hastes Flexíveis, Retangular, 300 Unidades",
+      "link": "https://www.amazon.com.br/dp/B07DHR44KX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41M83Aob9TL._SL400_.jpg",
+      "preco": 13.77,
+      "precoDe": 23.79,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T22:33:19.848Z"
+    },
+    {
+      "id": "75135",
+      "loja": "Amazon",
+      "titulo": "Coffee Mais │Café Super Especial ARARA em Grãos │100% Arábica │ Torra Média │250g",
+      "link": "https://www.amazon.com.br/dp/B09MWN12GJ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zfB0b8qvL._SL400_.jpg",
+      "preco": 22.99,
+      "precoDe": 28.9,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T22:32:01.595Z"
+    },
     {
       "id": "75088",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-19T16:44:26.270Z"
-    },
-    {
-      "id": "72947",
-      "loja": "Shopee",
-      "titulo": "Conjunto Tal Mãe e Filha Baby Doll Preto Pijama Feminino Lua Cinza",
-      "link": "https://s.shopee.com.br/AKd3IGtSII",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mso1k48pgqo716_tn",
-      "preco": 52,
-      "precoDe": 65,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T16:36:56.320Z"
-    },
-    {
-      "id": "72946",
-      "loja": "Amazon",
-      "titulo": "Coffee Mais Kit Cápsulas de Café Especial Arara, Clássico, Chapada de Minas e Sul de Minas, Compatíveis com Nespresso, 100% Arábica, 40 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0C4Z4D8DD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Yqkam1bEL._SL400_.jpg",
-      "preco": 49.54,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T16:34:50.858Z"
-    },
-    {
-      "id": "72940",
-      "loja": "Amazon",
-      "titulo": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simples e Acesso Antecipado à Alexa+",
-      "link": "https://www.amazon.com.br/dp/B0DVK166SV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KfGeE0GJL._SL400_.jpg",
-      "preco": 242.1,
-      "precoDe": 479,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T16:26:47.504Z"
     }
   ]
 }
