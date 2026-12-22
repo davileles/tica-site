@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-22T16:03:13.993Z",
+  "atualizadoEm": "2026-12-22T16:20:57.428Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "74763",
+      "loja": "Shopee",
+      "titulo": "Peitoral e Guia para Cachorro Coleira Caes E Gatos Colete Regulavel Confortavel para Pet Pequeno",
+      "link": "https://s.shopee.com.br/60U8tQJBLO",
+      "imagem": "https://cf.shopee.com.br/file/61acc9ceab520f01c88143404e1ea3dd_tn",
+      "preco": 15.89,
+      "precoDe": 39.73,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:14:13.130Z"
+    },
+    {
+      "id": "74760",
+      "loja": "Mercado Livre",
+      "titulo": "Óculos De Sol Nike Zeus Rise Matte Sequoia Green Esportivo",
+      "link": "https://meli.la/2qbLeXo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_625949-MLA101196559279_122025-O.webp",
+      "preco": 585.6,
+      "precoDe": 976,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:11:14.233Z"
+    },
+    {
+      "id": "74759",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Cesta Presente Café Gourmet Baggio Com Doce Leite",
+      "link": "https://meli.la/22U4sJD",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_934181-MLA114029424986_072026-O.webp",
+      "preco": 178.48,
+      "precoDe": 299,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:09:28.838Z"
+    },
+    {
+      "id": "74758",
+      "loja": "Amazon",
+      "titulo": "Coffee Mais │Café Super Especial em DRIP│ Clássico │100% Arábica │Torra Média | Caixa com 10 Unidades",
+      "link": "https://www.amazon.com.br/dp/B092XHRW6B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MzHfa9Z5L._SL400_.jpg",
+      "preco": 19.9,
+      "precoDe": 27.9,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T16:06:40.701Z"
+    },
     {
       "id": "74750",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-18T21:36:57.326Z"
-    },
-    {
-      "id": "72713",
-      "loja": "Amazon",
-      "titulo": "GEARWRENCH Alicate de anel de pressão externo com ponta fixa reta de 22,86 cm - 82142, preto",
-      "link": "https://www.amazon.com.br/dp/B00NQIPNIC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Y0Y7P+k7L._SL400_.jpg",
-      "preco": 63.94,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T21:26:30.944Z"
-    },
-    {
-      "id": "72711",
-      "loja": "Amazon",
-      "titulo": "Smartwatch Aurafit Relógio inteligente para Homens, Tela Full Touch 1.43\"AMOLED, IP68, Compatível com iOS e Android, 110+ Modos Esportivos, Assistente de Voz, Faz e Recebe Ligações",
-      "link": "https://www.amazon.com.br/dp/B0F9NG1H8K?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41oD1gEPHtL._SL400_.jpg",
-      "preco": 148.78,
-      "precoDe": 195,
-      "desconto": 10,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-18T21:22:41.544Z"
-    },
-    {
-      "id": "72710",
-      "loja": "Shopee",
-      "titulo": "Colágeno Hidrolisado Verisol Premium Original com Vitamina C - 60 Cápsulas - Envio Rápido",
-      "link": "https://s.shopee.com.br/60U2qRUQWT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkhm3wjpu0dj23_tn",
-      "preco": 24.9,
-      "precoDe": 118.57,
-      "desconto": 79,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T21:13:52.380Z"
-    },
-    {
-      "id": "72707",
-      "loja": "Shopee",
-      "titulo": "Kit Gold Label Spritz",
-      "link": "https://s.shopee.com.br/A00BbHNeng",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-ms5sr1137z0ka7_tn",
-      "preco": 209.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-18T21:06:34.564Z"
     }
   ]
 }
