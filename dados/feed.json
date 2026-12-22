@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-22T21:19:57.501Z",
+  "atualizadoEm": "2026-12-22T21:49:57.500Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75048",
+      "loja": "Amazon",
+      "titulo": "LEGO Classic Placa de Construção 11023 Kit de Construção; Jogo Criativo Sem Limites para Construtores LEGO de 4 anos ou mais (1 peça), Modelo: 6384599, Cor: multicolor",
+      "link": "https://www.amazon.com.br/dp/B09JKVKC47?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51eu6sXVh6L._SL400_.jpg",
+      "preco": 47.99,
+      "precoDe": 79.99,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:49:51.134Z"
+    },
+    {
+      "id": "75047",
+      "loja": "Amazon",
+      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
+      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
+      "preco": 13.99,
+      "precoDe": 23.39,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:45:46.168Z"
+    },
+    {
+      "id": "75038",
+      "loja": "Mercado Livre",
+      "titulo": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen - R$ 352,45",
+      "link": "https://meli.la/2bngnfk",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_672837-MLA99932155007_112025-P.webp",
+      "preco": 352.45,
+      "precoDe": 749.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:38:29.244Z"
+    },
+    {
+      "id": "75037",
+      "loja": "Amazon",
+      "titulo": "Hidratante Corporal Infantil Bebê 300ml - Loção Hidratante com Óleos Vegetais, Hidratante Bebê Natural, Hipoalergênico, Vegano, Sem Parabenos e Sulfatos | Hidrata Neném - BioClub",
+      "link": "https://www.amazon.com.br/dp/B07TTT9WN4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31iaDj4xG2L._SL400_.jpg",
+      "preco": 25.55,
+      "precoDe": 34.05,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:37:15.506Z"
+    },
+    {
+      "id": "75032",
+      "loja": "Amazon",
+      "titulo": "Cafeteira Oster com Jarra Inox 1,2L - 220V",
+      "link": "https://www.amazon.com.br/dp/B0941752F2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31KrkUudgTL._SL400_.jpg",
+      "preco": 129.59,
+      "precoDe": 329.9,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:33:57.707Z"
+    },
+    {
+      "id": "75031",
+      "loja": "Amazon",
+      "titulo": "Pais E Filhos Pais & Filhos Mordedor Meu Controle Multi-Colored Tamanho Único",
+      "link": "https://www.amazon.com.br/dp/B08287SRQ9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31L1MNVntjL._SL400_.jpg",
+      "preco": 17.49,
+      "precoDe": 22.57,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:27:14.015Z"
+    },
+    {
+      "id": "75028",
+      "loja": "Amazon",
+      "titulo": "Pix Suporte Fixo Universal para Tv Led e Lcd PX-01C, 10 a 71 Polegadas",
+      "link": "https://www.amazon.com.br/dp/B07X43HTB5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41nx2CjTbDL._SL400_.jpg",
+      "preco": 8.55,
+      "precoDe": 17.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:22:43.243Z"
+    },
     {
       "id": "75020",
       "loja": "Amazon",
@@ -145,18 +229,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-22T20:24:15.023Z"
-    },
-    {
-      "id": "74991",
-      "loja": "Amazon",
-      "titulo": "Cafeteira Oster com Jarra Inox 1,2L - 220V",
-      "link": "https://www.amazon.com.br/dp/B0941752F2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KrkUudgTL._SL400_.jpg",
-      "preco": 129.59,
-      "precoDe": 329.9,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T20:22:14.121Z"
     },
     {
       "id": "74989",
@@ -5929,78 +6001,6 @@
       "desconto": 6,
       "cupom": null,
       "enviadoEm": "2026-12-19T15:55:53.057Z"
-    },
-    {
-      "id": "72924",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 2 Camisetas New Fluid Masculina Dry Alpha - R$ 62,07",
-      "link": "https://meli.la/2rnrzK6",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685971-MLB101655969279_122025-P.webp",
-      "preco": 62.07,
-      "precoDe": 99.8,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:49:05.094Z"
-    },
-    {
-      "id": "72921",
-      "loja": "Mercado Livre",
-      "titulo": "Martelete Perfurador e Rompedor Dewalt Modelo DCH263B - R$ 1.450",
-      "link": "https://meli.la/1xe18kR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_768274-MLA117668721212_102026-P.webp",
-      "preco": 1450,
-      "precoDe": 1940,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:41:50.273Z"
-    },
-    {
-      "id": "72918",
-      "loja": "Shopee",
-      "titulo": "Kit 5 Laços de Bebê Menina Recém-Nascida Faixinha Enxoval Saída Maternidade",
-      "link": "https://s.shopee.com.br/1qeV6PDKSu",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-muqbo73r7z0hd3_tn",
-      "preco": 25.53,
-      "precoDe": 39.89,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:34:45.524Z"
-    },
-    {
-      "id": "72917",
-      "loja": "Amazon",
-      "titulo": "Milwaukee Caixa Organizadora de Ferramentas Packout - 48-22-8424",
-      "link": "https://www.amazon.com.br/dp/B0776KX6LV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31tpn4gj8UL._SL400_.jpg",
-      "preco": 474.9,
-      "precoDe": 902.73,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:34:19.157Z"
-    },
-    {
-      "id": "72910",
-      "loja": "Mercado Livre",
-      "titulo": "Relógio Casio Masculino Original Barato Linha F-91 Garantia Preto Azul - R$ 99,90",
-      "link": "https://meli.la/1sUUtzq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_986603-MLB120526562180_112026-P.webp",
-      "preco": 99.9,
-      "precoDe": 184.07,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:29:22.087Z"
-    },
-    {
-      "id": "72909",
-      "loja": "Amazon",
-      "titulo": "Escova Secadora Cadence Uau 4 em 1 - Bivolt ESC800",
-      "link": "https://www.amazon.com.br/dp/B0D1GJJRFW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31WNqLXfWlL._SL400_.jpg",
-      "preco": 86.73,
-      "precoDe": 239.9,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:27:30.170Z"
     }
   ]
 }
