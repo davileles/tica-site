@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-22T21:01:51.001Z",
+  "atualizadoEm": "2026-12-22T21:19:57.501Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75020",
+      "loja": "Amazon",
+      "titulo": "L'Oréal Professionnel Serie Expert Inforcer Máscara de Tratamento, Fortificante Anti-Quebra que Estimula o Crescimento e Previne a Queda, com Biotina e Vitamina B6 para Cabelos Frá",
+      "link": "https://www.amazon.com.br/dp/B09GSRB2CM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31oz40vYkJL._SL400_.jpg",
+      "preco": 128.99,
+      "precoDe": 214.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:10:09.965Z"
+    },
+    {
+      "id": "75018",
+      "loja": "Amazon",
+      "titulo": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
+      "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31x5zA7qrnL._SL400_.jpg",
+      "preco": 93.9,
+      "precoDe": 141.84,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:08:28.235Z"
+    },
+    {
+      "id": "75017",
+      "loja": "Shopee",
+      "titulo": "Blocos De Montar Brinquedo Educativo 176 Peças Infantil  Didatico",
+      "link": "https://s.shopee.com.br/6VQPoYhdRk",
+      "imagem": "https://cf.shopee.com.br/file/4d1c4334f123e72169c0c63ad65fc22f_tn",
+      "preco": 51.32,
+      "precoDe": 52.91,
+      "desconto": 3,
+      "cupom": null,
+      "enviadoEm": "2026-12-22T21:07:48.309Z"
+    },
     {
       "id": "75008",
       "loja": "Mercado Livre",
@@ -1081,18 +1117,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-12-22T14:08:34.307Z"
-    },
-    {
-      "id": "74675",
-      "loja": "Amazon",
-      "titulo": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
-      "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31x5zA7qrnL._SL400_.jpg",
-      "preco": 93.9,
-      "precoDe": 141.84,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T14:07:02.581Z"
     },
     {
       "id": "74671",
@@ -5977,30 +6001,6 @@
       "desconto": 64,
       "cupom": null,
       "enviadoEm": "2026-12-19T15:27:30.170Z"
-    },
-    {
-      "id": "72903",
-      "loja": "Shopee",
-      "titulo": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
-      "link": "https://s.shopee.com.br/9AR5oRCpXV",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9_tn",
-      "preco": 302.44,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:14:01.440Z"
-    },
-    {
-      "id": "72898",
-      "loja": "Mercado Livre",
-      "titulo": "Kit C/2 Travesseiros Antialérgico Impermeável 50x70 Lavável Branco - R$ 59,99",
-      "link": "https://meli.la/2Ley6io",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_900342-MLA103153097096_012026-P.webp",
-      "preco": 59.99,
-      "precoDe": 99.99,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T15:07:09.997Z"
     }
   ]
 }
