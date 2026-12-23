@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-23T11:46:52.289Z",
+  "atualizadoEm": "2026-12-23T12:03:37.304Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75278",
+      "loja": "Amazon",
+      "titulo": "Whisky Jack Daniel’s Old No. 7 Tennessee Whiskey 700ml",
+      "link": "https://www.amazon.com.br/dp/B000TVHK26?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31xKe7q30bL._SL400_.jpg",
+      "preco": 78.9,
+      "precoDe": 144.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T11:53:37.294Z"
+    },
+    {
+      "id": "75274",
+      "loja": "Amazon",
+      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
+      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
+      "preco": 92.11,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T11:51:08.512Z"
+    },
     {
       "id": "75267",
       "loja": "Amazon",
@@ -193,18 +217,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-23T11:06:13.980Z"
-    },
-    {
-      "id": "75231",
-      "loja": "Amazon",
-      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
-      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
-      "preco": 92.11,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T11:04:31.288Z"
     },
     {
       "id": "75235",
@@ -5989,18 +6001,6 @@
       "desconto": 60,
       "cupom": null,
       "enviadoEm": "2026-12-19T18:42:55.355Z"
-    },
-    {
-      "id": "73055",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Jeans Wide Leg Feminina Empina Bumbum Cós Alto Azul 38 - R$ 57,49",
-      "link": "https://meli.la/26uJnac",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_637445-MLB107688967740_032026-P.webp",
-      "preco": 40.24,
-      "precoDe": 114.9,
-      "desconto": 50,
-      "cupom": "GARANTIDO",
-      "enviadoEm": "2026-12-19T18:39:21.984Z"
     }
   ]
 }
