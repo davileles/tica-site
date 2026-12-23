@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-23T22:52:33.472Z",
+  "atualizadoEm": "2026-12-23T23:07:08.420Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76079",
+      "loja": "Mercado Livre",
+      "titulo": "Mochila The North Face Pivoter - todas as opções de cor e tecido Liso",
+      "link": "https://meli.la/18tJaFH",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_795660-MLA113215871956_072026-O.webp",
+      "preco": 426.99,
+      "precoDe": 899,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T22:57:08.417Z"
+    },
+    {
+      "id": "76077",
+      "loja": "Amazon",
+      "titulo": "Basike Power Bank, Carregador Portátil Universal 20000mAh, Rápido 22,5W | 2 Cabos Integrados (USB-C, Lightning) Carregamento Rápido, USB-A(até 22.5W)+USB-C(até PD20W), Led Indicado",
+      "link": "https://www.amazon.com.br/dp/B0DP1VVFLP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41gp47JrcYL._SL400_.jpg",
+      "preco": 118.89999999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-23T22:53:18.728Z"
+    },
     {
       "id": "76075",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-21T11:18:55.700Z"
-    },
-    {
-      "id": "73674",
-      "loja": "Amazon",
-      "titulo": "Whisky Ballantine's Finest Blended Escocês - 1 Litro",
-      "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31i7hauZqVL._SL400_.jpg",
-      "preco": 64.9,
-      "precoDe": 105.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:09:37.894Z"
-    },
-    {
-      "id": "73683",
-      "loja": "Amazon",
-      "titulo": "Frigobar Philco 76L PFG95B Branco 220V",
-      "link": "https://www.amazon.com.br/dp/B09H3F2HRB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21KTbcEnKgL._SL400_.jpg",
-      "preco": 809.9,
-      "precoDe": 1151.3,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:08:39.653Z"
     }
   ]
 }
