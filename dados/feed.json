@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-23T00:06:40.636Z",
+  "atualizadoEm": "2026-12-23T01:10:34.107Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75207",
+      "loja": "Amazon",
+      "titulo": "Gel para Pele Seca Bio-Oil, Incolor, 50ml | Suaviza estrias e cicatrizes",
+      "link": "https://www.amazon.com.br/dp/B07VVB5NGC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41dDTsFkRbL._SL400_.jpg",
+      "preco": 14.58,
+      "precoDe": 35.99,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T01:00:34.106Z"
+    },
     {
       "id": "75205",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-19T17:18:55.153Z"
-    },
-    {
-      "id": "72968",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 6 Peças De Roupa Infantil Menino Masculino Verão Barato - R$ 49,99",
-      "link": "https://meli.la/1oweg3z",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_855218-MLB88122822071_072025-P.webp",
-      "preco": 49.99,
-      "precoDe": 81.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T17:17:16.719Z"
     }
   ]
 }
