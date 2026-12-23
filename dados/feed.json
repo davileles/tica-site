@@ -1,7 +1,127 @@
 {
-  "atualizadoEm": "2026-12-23T14:01:49.050Z",
+  "atualizadoEm": "2026-12-23T14:16:52.338Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75480",
+      "loja": "Shopee",
+      "titulo": "Pillow Top 400 Fios Super Macio Matelado – Solteiro, Casal, Queen e King | Ajuste Perfeito",
+      "link": "https://s.shopee.com.br/gSe0BAQsf",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmvop81nlama8e_tn",
+      "preco": 116.99,
+      "precoDe": 129.99,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:14:00.330Z"
+    },
+    {
+      "id": "75479",
+      "loja": "Amazon",
+      "titulo": "Alicate Klein Tools D248-9ST, Vermelho, 22,8 cm",
+      "link": "https://www.amazon.com.br/dp/B0009ZAT1G?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/213-2OY5xhL._SL400_.jpg",
+      "preco": 207.41999999999996,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-23T14:12:38.305Z"
+    },
+    {
+      "id": "75477",
+      "loja": "Amazon",
+      "titulo": "Licor Ballena Doce de Leite by Havanna 750ml | Edição Limitada, 16% Vol., Textura Aveludada, Validade 18 Meses, Serve Bem Gelado",
+      "link": "https://www.amazon.com.br/dp/B0BMFZB7J3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31dq7jFM+SL._SL400_.jpg",
+      "preco": 96.99,
+      "precoDe": 134.9,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:12:00.091Z"
+    },
+    {
+      "id": "75476",
+      "loja": "Amazon",
+      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
+      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
+      "preco": 92.11,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:11:16.684Z"
+    },
+    {
+      "id": "75470",
+      "loja": "Shopee",
+      "titulo": "Refrigerador Geladeira Duplex Sistema Cycle Defrost Compressor Inverter Esmaltec A++ RCD34 PRO Cor Branca 276L",
+      "link": "https://s.shopee.com.br/115UOYOVHo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-msfp7clwnshwaa_tn",
+      "preco": 1499.99,
+      "precoDe": 3199.98,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:09:18.783Z"
+    },
+    {
+      "id": "75468",
+      "loja": "Amazon",
+      "titulo": "Philco Panela de Arroz PH10P Visor Glass Inox 220V 2,4 litros",
+      "link": "https://www.amazon.com.br/dp/B0876THM1X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41lXdO6ZYpL._SL400_.jpg",
+      "preco": 148.71,
+      "precoDe": 292.55,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:07:44.672Z"
+    },
+    {
+      "id": "75322",
+      "loja": "Shopee",
+      "titulo": "Esmerilhadeira Angular Einhell TE-AG 125 CE 5 Pol 1100W Corte Desbaste Metal Oficina Serralheria",
+      "link": "https://s.shopee.com.br/9fNScURO0L",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msyhzs7b8l50e2_tn",
+      "preco": 420.07,
+      "precoDe": 600.1,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:05:56.243Z"
+    },
+    {
+      "id": "75349",
+      "loja": "Amazon",
+      "titulo": "Salton Espumante Prosecco Brut 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B07XTR3YQ6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31GcnF0vrlL._SL400_.jpg",
+      "preco": 29.99,
+      "precoDe": 41.45,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:05:25.786Z"
+    },
+    {
+      "id": "75462",
+      "loja": "Amazon",
+      "titulo": "Head & Shoulders Shampoo Anticaspa Menta Ice 400 ml",
+      "link": "https://www.amazon.com.br/dp/B0042R36DK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41neB7zjqfL._SL400_.jpg",
+      "preco": 18.04,
+      "precoDe": 31.93,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:03:09.468Z"
+    },
+    {
+      "id": "75461",
+      "loja": "Shopee",
+      "titulo": "Kit Mochila Rodinha Escolar Infantil Grande Menino com Alça Top Personagens Lancheira Estojo",
+      "link": "https://s.shopee.com.br/3VmpMc1mVm",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwxq41lq5szr35_tn",
+      "preco": 169.9,
+      "precoDe": 361.49,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T14:01:49.618Z"
+    },
     {
       "id": "75454",
       "loja": "Shopee",
@@ -229,18 +349,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-23T12:43:15.667Z"
-    },
-    {
-      "id": "75321",
-      "loja": "Amazon",
-      "titulo": "Freud Fresa reta de canal duplo 04-502 de 2 mm de diâmetro por 5/32 polegadas com haste de 1/4 polegada, multi, tamanho único",
-      "link": "https://www.amazon.com.br/dp/B000P18UJC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21whWyYAWRL._SL400_.jpg",
-      "preco": 92.11,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T12:38:23.986Z"
     },
     {
       "id": "75309",
@@ -2857,18 +2965,6 @@
       "desconto": 58,
       "cupom": null,
       "enviadoEm": "2026-12-21T20:06:39.080Z"
-    },
-    {
-      "id": "74329",
-      "loja": "Amazon",
-      "titulo": "Head & Shoulders Shampoo Anticaspa Menta Ice 400 ml",
-      "link": "https://www.amazon.com.br/dp/B0042R36DK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41neB7zjqfL._SL400_.jpg",
-      "preco": 18.99,
-      "precoDe": 31.93,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T20:06:10.303Z"
     },
     {
       "id": "74328",
@@ -5905,102 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-20T11:02:07.983Z"
-    },
-    {
-      "id": "73210",
-      "loja": "Shopee",
-      "titulo": "Caixa de Som Aiwa Boombox Light Plus AWS-BBS-01-LBL Bluetooth Ativa Portátil 200W USB",
-      "link": "https://s.shopee.com.br/9V3xWaNvmd",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mts1pex5yl1j51_tn",
-      "preco": 1732.98,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T11:01:29.820Z"
-    },
-    {
-      "id": "73203",
-      "loja": "Amazon",
-      "titulo": "Geladeira Frost Free Duplex 394L Inverter Cor Inox Midea",
-      "link": "https://www.amazon.com.br/dp/B0G3C5GVFT?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/211WUDYwsBL._SL400_.jpg",
-      "preco": 2214.94,
-      "precoDe": 3449,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:49:58.083Z"
-    },
-    {
-      "id": "73202",
-      "loja": "Amazon",
-      "titulo": "SMART TV NEO VIZZION 65'' UHD 4K GOOGLE TV | Eyecare, Google TV, Dolby",
-      "link": "https://www.amazon.com.br/dp/B0HK5XGDS2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41TJjGASTqL._SL400_.jpg",
-      "preco": 2649.55,
-      "precoDe": 3599,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:46:29.157Z"
-    },
-    {
-      "id": "73195",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Esmerilhadeira Lixadeira Angular Dewalt Disco Inox 800w 110v - R$ 443,88",
-      "link": "https://meli.la/2TfTnHk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_622734-MLA100035743573_122025-P.webp",
-      "preco": 443,
-      "precoDe": 739.8,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:31:32.038Z"
-    },
-    {
-      "id": "73188",
-      "loja": "Mercado Livre",
-      "titulo": "Filtro De Linha Extensão Régua Elétrica Bivolt Usb Tipo C Branco 127/220v - R$ 32,89",
-      "link": "https://meli.la/2QAoKQB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983182-MLB121289954557_112026-P.webp",
-      "preco": 32.89,
-      "precoDe": 59.99,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:14:57.978Z"
-    },
-    {
-      "id": "73187",
-      "loja": "Amazon",
-      "titulo": "Geladeira LG Duplex 395L Frost Free Inox Gaveta Fresh Zone Multi Air Flow Compressor Smart Inverter 2 Portas",
-      "link": "https://www.amazon.com.br/dp/B0CJMWC77S?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/11P4TRdjXgL._SL400_.jpg",
-      "preco": 2574.65,
-      "precoDe": 3299,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:12:50.411Z"
-    },
-    {
-      "id": "73185",
-      "loja": "Amazon",
-      "titulo": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 127V",
-      "link": "https://www.amazon.com.br/dp/B0D9YQNT3Y?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31wwLjHfkRL._SL400_.jpg",
-      "preco": 2474.09,
-      "precoDe": 3577.89,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T22:11:30.847Z"
-    },
-    {
-      "id": "73182",
-      "loja": "Mercado Livre",
-      "titulo": "Vitamina D3 7.000 Ui 60 Cápsulas - Recover Farma - R$ 36,90",
-      "link": "https://meli.la/17oPnPr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_751575-MLA100048718751_122025-P.webp",
-      "preco": 36.9,
-      "precoDe": 59.9,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-19T21:57:48.124Z"
     }
   ]
 }
