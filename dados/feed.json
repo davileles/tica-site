@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-23T16:48:05.621Z",
+  "atualizadoEm": "2026-12-23T17:00:29.795Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75690",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 2 Chinelos Estampados Polo Wear - R$ 58,19",
+      "link": "https://meli.la/151uxvu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
+      "preco": 58.19,
+      "precoDe": 99.99,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T16:50:29.787Z"
+    },
     {
       "id": "75678",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-20T14:37:18.035Z"
-    },
-    {
-      "id": "73322",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Camisetas Algodão Dia Dia Sandrini Básica Conforto",
-      "link": "https://meli.la/1JomJjX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_911690-MLB115344520879_072026-O.webp",
-      "preco": 59.99,
-      "precoDe": 95.72,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T14:36:00.473Z"
     }
   ]
 }
