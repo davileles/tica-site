@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T03:16:52.535Z",
+  "atualizadoEm": "2026-12-23T03:46:52.688Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -84,6 +84,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-01-12T13:00:00.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
+    },
+    {
+      "codigo": "PROGKIDS",
+      "loja": "C&A",
+      "tipo": "pct",
+      "valor": 35,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2027-01-12T15:00:00.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
     },
     {
