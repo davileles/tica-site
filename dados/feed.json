@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-22T23:49:57.916Z",
+  "atualizadoEm": "2026-12-23T00:06:40.636Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75205",
+      "loja": "Amazon",
+      "titulo": "O Chamado de Cthulhu",
+      "link": "https://www.amazon.com.br/dp/6580921943?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41g2NSQ5UwL._SL400_.jpg",
+      "preco": 13.01,
+      "precoDe": 29.9,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T00:00:14.769Z"
+    },
     {
       "id": "75204",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-19T17:17:16.719Z"
-    },
-    {
-      "id": "72967",
-      "loja": "Mercado Livre",
-      "titulo": "Smart Tv 43 Philco Led Roku Tv Dolby Audio Ptv43va4regb - R$ 1.599",
-      "link": "https://meli.la/2b3hgy5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904392-MLA99951959503_112025-P.webp",
-      "preco": 1499,
-      "precoDe": 1975,
-      "desconto": 19,
-      "cupom": "MELIGARANTEHOJE",
-      "enviadoEm": "2026-12-19T17:13:03.234Z"
     }
   ]
 }
