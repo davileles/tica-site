@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-23T22:22:33.472Z",
+  "atualizadoEm": "2026-12-23T22:32:39.167Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76056",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Regal XV 15 anos Escocês - 750ml",
+      "link": "https://www.amazon.com.br/dp/B07XQMDMMY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+J3+5wcfL._SL400_.jpg",
+      "preco": 315,
+      "precoDe": 387.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T22:22:39.164Z"
+    },
     {
       "id": "76050",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-20T22:41:34.693Z"
-    },
-    {
-      "id": "73637",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone iPhone Air 512 GB - Dourado-claro - apenas eSIM - Distribuidor Autorizado - todas as opções de cor e memória\n\n",
-      "link": "https://meli.la/2oUjjzG",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-O.webp",
-      "preco": 5669.1,
-      "precoDe": 11999,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T22:25:36.377Z"
     }
   ]
 }
