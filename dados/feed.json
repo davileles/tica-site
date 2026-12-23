@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-23T17:33:25.739Z",
+  "atualizadoEm": "2026-12-23T17:48:05.621Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "75734",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Feminino Fila Acd Classic Casual",
+      "link": "https://meli.la/2jowwDK",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_967361-MLB88508525445_072025-O-tnis-feminino-fila-acd-classic-casual.webp",
+      "preco": 224.82,
+      "precoDe": 417.99,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T17:46:17.510Z"
+    },
+    {
+      "id": "75732",
+      "loja": "Mercado Livre",
+      "titulo": "Bepantol Baby Kit 576 Lenços Umedecidos, 12 Pacotes",
+      "link": "https://meli.la/2nLi2CG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636674-MLA119457048309_102026-O.webp",
+      "preco": 69.27,
+      "precoDe": 116.87,
+      "desconto": 15,
+      "cupom": "PRECINHO",
+      "enviadoEm": "2026-12-23T17:43:05.824Z"
+    },
+    {
+      "id": "75726",
+      "loja": "Amazon",
+      "titulo": "GORDON'S Gin Gordon'S Pink 700Ml",
+      "link": "https://www.amazon.com.br/dp/B071RN67DQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31V2ARC3JTL._SL400_.jpg",
+      "preco": 54.99,
+      "precoDe": 78.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T17:40:01.221Z"
+    },
+    {
+      "id": "75724",
+      "loja": "Shopee",
+      "titulo": "Smart Tv Semp 32” 32S42R LED FULL HD Roku TV Dolby Áudio Wi-Fi",
+      "link": "https://s.shopee.com.br/4B2WOSK67c",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mv4kjoqz04xt10_tn",
+      "preco": 787.99,
+      "precoDe": 2219.98,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T17:34:35.092Z"
+    },
     {
       "id": "75718",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-20T15:30:51.271Z"
-    },
-    {
-      "id": "73355",
-      "loja": "Mercado Livre",
-      "titulo": "Mini Moto Infantil Bang Toys Verde 6V até 5 anos 30kg 5km/h",
-      "link": "https://meli.la/2naZCbr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_974591-MLA99517908670_112025-O.webp",
-      "preco": 339.59999999999997,
-      "precoDe": 709.25,
-      "desconto": 47,
-      "cupom": "TOYSPLUS10",
-      "enviadoEm": "2026-12-20T15:26:11.789Z"
-    },
-    {
-      "id": "73351",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Fire 1L",
-      "link": "https://www.amazon.com.br/dp/B01I1316QE?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31yu8CpLcsL._SL400_.jpg",
-      "preco": 109.99,
-      "precoDe": 174.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T15:16:56.368Z"
-    },
-    {
-      "id": "73346",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Fire 700mL",
-      "link": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31b84N8y+yL._SL400_.jpg",
-      "preco": 79.9,
-      "precoDe": 144.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T15:11:54.408Z"
-    },
-    {
-      "id": "73345",
-      "loja": "Shopee",
-      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
-      "link": "https://s.shopee.com.br/2BHN4ERd6m",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf41ipxjrwg70d_tn",
-      "preco": 32.99,
-      "precoDe": 57.88,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-20T15:10:33.325Z"
     }
   ]
 }
