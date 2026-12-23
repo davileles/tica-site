@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T14:46:54.324Z",
+  "atualizadoEm": "2026-12-23T15:18:07.508Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -289,6 +289,18 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "OXMELI",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-24T15:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
