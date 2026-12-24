@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-24T20:33:35.452Z",
+  "atualizadoEm": "2026-12-24T20:42:11.166Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76555",
+      "loja": "Amazon",
+      "titulo": "Carregador Portátil EV Tipo 2 16A 3,5kW, Corrente Ajustável 8A-16A, Cabo 6m | Wallbox EV 16A/13A/10A/8A, 3,5kW, Temporizador, para Carros Elétricos e Híbridos, Type N Ideal para Ca",
+      "link": "https://www.amazon.com.br/dp/B0HFWJM9ZR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41k9rIegggL._SL400_.jpg",
+      "preco": 617.5,
+      "precoDe": 759,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T20:34:21.836Z"
+    },
     {
       "id": "76552",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-21T18:35:16.360Z"
-    },
-    {
-      "id": "74248",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Lavagem Shampoo Cera Tok Final Intense Sintra Fast Vonixx - R$ 159,99",
-      "link": "https://meli.la/11b6A4u",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_659633-MLA117032776949_092026-P.webp",
-      "preco": 159.99,
-      "precoDe": 257.91,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:33:59.538Z"
     }
   ]
 }
