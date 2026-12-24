@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-23T23:07:08.420Z",
+  "atualizadoEm": "2026-12-24T00:05:36.286Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76085",
+      "loja": "Amazon",
+      "titulo": "Camiseta Masculina New Balance Athletics Logo, Cinza Claro Mescla, P",
+      "link": "https://www.amazon.com.br/dp/B0DSTG5Q8V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fU6qtJfrL._SL400_.jpg",
+      "preco": 64.86,
+      "precoDe": 189.99,
+      "desconto": 66,
+      "cupom": null,
+      "enviadoEm": "2026-12-23T23:55:36.282Z"
+    },
     {
       "id": "76079",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-21T11:21:44.872Z"
-    },
-    {
-      "id": "73686",
-      "loja": "Mercado Livre",
-      "titulo": "Saco à vácuo Magnow Embalagem Organizador Coberta Edredom Roupas Mala Viagem Casa Bolsa A Vacuo - opções de dimensões e sacos",
-      "link": "https://meli.la/1iiRsue",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_603221-MLB121206241505_112026-O.webp",
-      "preco": 47.58,
-      "precoDe": 109.99,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:18:55.700Z"
     }
   ]
 }
