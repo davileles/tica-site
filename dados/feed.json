@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-24T19:11:12.841Z",
+  "atualizadoEm": "2026-12-24T19:32:20.059Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76530",
+      "loja": "Amazon",
+      "titulo": "Bálsamo Lipid Fisiogel AI, 400g",
+      "link": "https://www.amazon.com.br/dp/B0BDWRCMCR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31YB1oSeBIL._SL400_.jpg",
+      "preco": 139.55,
+      "precoDe": 211.98,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T19:22:20.055Z"
+    },
+    {
+      "id": "76529",
+      "loja": "Mercado Livre",
+      "titulo": "Deo Parfum Natura Homem Neo 100ml",
+      "link": "https://meli.la/21fTirD",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_758483-MLA84842689659_052025-O.webp",
+      "preco": 118.75,
+      "precoDe": 239.9,
+      "desconto": 45,
+      "cupom": "MELIWE",
+      "enviadoEm": "2026-12-24T19:18:45.713Z"
+    },
     {
       "id": "76520",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-21T18:00:02.607Z"
-    },
-    {
-      "id": "74224",
-      "loja": "Amazon",
-      "titulo": "Fralda Turma da Mônica Baby Jumbo M 28 Unidades | Proteção e conforto o dia todo – Baby Jumbo Unidades",
-      "link": "https://www.amazon.com.br/dp/B099KXW911?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41QSw44yLeL._SL400_.jpg",
-      "preco": 16.92,
-      "precoDe": 28.68,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T17:56:41.544Z"
-    },
-    {
-      "id": "74221",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo Alicates Universal Corte Bico 03 Peças Knipex 00 20 11",
-      "link": "https://meli.la/2hE2uMR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_613909-MLB99519155107_112025-O.webp",
-      "preco": 1063,
-      "precoDe": 1399,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T17:52:56.687Z"
     }
   ]
 }
