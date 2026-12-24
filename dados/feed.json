@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-24T13:42:05.158Z",
+  "atualizadoEm": "2026-12-24T13:59:28.585Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76188",
+      "loja": "Shopee",
+      "titulo": "Mala De Viagem/Bordo 10KG,Nova Estilo Zíper Dupla Camada Anti-Roubo,Rodas Duplas 360Grau lançamento",
+      "link": "https://s.shopee.com.br/2gDjx8mX9l",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6kfam0o02sw54_tn",
+      "preco": 148.5,
+      "precoDe": 270,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T13:49:28.583Z"
+    },
+    {
+      "id": "76185",
+      "loja": "Mercado Livre",
+      "titulo": "Poltrona Puff Sofá Inflável Aveludado Portátil",
+      "link": "https://meli.la/1Jy1Wd2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983102-MLB116585376128_092026-O.webp",
+      "preco": 45.92,
+      "precoDe": 108,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T13:44:05.911Z"
+    },
+    {
+      "id": "76183",
+      "loja": "Amazon",
+      "titulo": "Tênis Oakley Granadier Unissex, Bege, Tamanho 36",
+      "link": "https://www.amazon.com.br/dp/B0HBFM47YL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Wr2r7bGYL._SL400_.jpg",
+      "preco": 319.91999999999996,
+      "precoDe": 749.9,
+      "desconto": 47,
+      "cupom": "MODAPRIME20",
+      "enviadoEm": "2026-12-24T13:42:49.936Z"
+    },
     {
       "id": "76178",
       "loja": "Amazon",
@@ -5799,18 +5835,6 @@
       "enviadoEm": "2026-12-21T14:29:41.303Z"
     },
     {
-      "id": "73959",
-      "loja": "Mercado Livre",
-      "titulo": "Poltrona Puff Sofá Inflável Aveludado Portátil",
-      "link": "https://meli.la/1Jy1Wd2",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_983102-MLB116585376128_092026-O.webp",
-      "preco": 56,
-      "precoDe": 108,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T14:28:25.565Z"
-    },
-    {
       "id": "73958",
       "loja": "Amazon",
       "titulo": "Calvin Klein Euphoria for Women EDP 50ml + Body Lotion 100ml",
@@ -5977,30 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-21T13:35:48.320Z"
-    },
-    {
-      "id": "73899",
-      "loja": "Mercado Livre",
-      "titulo": "O Boticário Egeo Dolce Kit Presente (2 Itens)",
-      "link": "https://meli.la/19SYnYh",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_772605-MLB117212105942_102026-O.webp",
-      "preco": 140.16,
-      "precoDe": 209.8,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T13:35:14.710Z"
-    },
-    {
-      "id": "73897",
-      "loja": "Amazon",
-      "titulo": "Fisher-Price - Kit Quando me sinto...",
-      "link": "https://www.amazon.com.br/dp/B0B7SJ997F?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51OgMaChA5L._SL400_.jpg",
-      "preco": 28.17,
-      "precoDe": 79.9,
-      "desconto": 65,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T13:33:47.491Z"
     }
   ]
 }
