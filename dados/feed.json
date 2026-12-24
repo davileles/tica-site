@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-24T20:54:59.743Z",
+  "atualizadoEm": "2026-12-24T21:10:16.714Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76564",
+      "loja": "Mercado Livre",
+      "titulo": "Óculos De Sol Masculino Feminino Quadrado Com Proteção Uv400",
+      "link": "https://meli.la/1UzLqwJ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_708617-MLB119580391182_112026-O-oculos-de-sol-masculino-feminino-quadrado-com-proteco-uv400.webp",
+      "preco": 20.96,
+      "precoDe": 49.9,
+      "desconto": 40,
+      "cupom": "PECHINCHA",
+      "enviadoEm": "2026-12-24T21:00:16.712Z"
+    },
     {
       "id": "76561",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-12-21T18:42:07.813Z"
-    },
-    {
-      "id": "74254",
-      "loja": "Mercado Livre",
-      "titulo": "NIVEA MEN Desodorante Antitranspirante Aerossol Black & White INVISIBLE Fresh 150ml, Proteção 72h, Contra Suor e Odor, Antibacteriano, Anti-manchas",
-      "link": "https://meli.la/2BN2tLf",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942949-MLA121745592533_112026-O.webp",
-      "preco": 9.41,
-      "precoDe": 17.99,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:38:06.463Z"
     }
   ]
 }
