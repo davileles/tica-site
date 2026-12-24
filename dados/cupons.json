@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T11:12:09.787Z",
+  "atualizadoEm": "2026-12-24T12:12:09.655Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -303,6 +303,18 @@
       "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
     },
     {
+      "codigo": "NATALZF12",
+      "loja": "KaBuM",
+      "tipo": "pct",
+      "valor": 12,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido apenas em Placas de Vídeo selecionadas",
+      "validadeAte": "2026-12-25T12:10:04.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17729&id=1207116"
+    },
+    {
       "codigo": "AWINMAC",
       "loja": "MAC Cosmeticos",
       "tipo": "pct",
@@ -336,6 +348,18 @@
       "limite": null,
       "observacao": "Indisponível para a conta TSP segundo o ML: NOT_IN_TARGET_AUDIENCE: Este cupom não se aplica a você.",
       "validadeAte": "2026-12-25T03:00:04.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELI8W",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 40,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2026-12-25T12:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
@@ -2460,18 +2484,6 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2026-12-24T21:15:33.000Z",
-      "url": "https://s.shopee.com.br/30kdYeLY0W"
-    },
-    {
-      "codigo": "4FFD3Z3MBR0",
-      "loja": "Shopee",
-      "tipo": "reais",
-      "valor": 5,
-      "minimo": 25,
-      "maximo": null,
-      "limite": null,
-      "observacao": null,
-      "validadeAte": "2026-12-24T12:01:26.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
