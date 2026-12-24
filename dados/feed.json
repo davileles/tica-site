@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-24T20:42:11.166Z",
+  "atualizadoEm": "2026-12-24T20:54:59.743Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76561",
+      "loja": "Shopee",
+      "titulo": "Kit 10 Marmitas 900ml com Travas Potes Herméticos - Livres de BPA para Alimentos organiza congelador",
+      "link": "https://s.shopee.com.br/9ARE9ar5KE",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms4svnxflfd31d_tn",
+      "preco": 36.9,
+      "precoDe": 80.22,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T20:44:59.739Z"
+    },
+    {
+      "id": "76560",
+      "loja": "Mercado Livre",
+      "titulo": "Air Fryer Britânia BAF65A - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/2TpBGyw",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_606677-MLA115733886141_082026-O.webp",
+      "preco": 229.67999999999998,
+      "precoDe": 456.18,
+      "desconto": 44,
+      "cupom": "MELIWE",
+      "enviadoEm": "2026-12-24T20:43:36.772Z"
+    },
     {
       "id": "76555",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-21T18:38:06.463Z"
-    },
-    {
-      "id": "74250",
-      "loja": "Amazon",
-      "titulo": "Mulheres com Deus - 365 Dias de Fé - Devocional 2026 | LEITURA",
-      "link": "https://www.amazon.com.br/dp/6583195054?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41uNdNRl7vL._SL400_.jpg",
-      "preco": 14.88,
-      "precoDe": 39.9,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:36:41.376Z"
-    },
-    {
-      "id": "74249",
-      "loja": "Amazon",
-      "titulo": "Tira Manchas Líquido Vanish White 1,2L Refil para Roupas Brancas. Sem Cloro, remove manchas sem danificar os tecidos e deixa o branco até 5 tons mais branco. Confie em Vanish.",
-      "link": "https://www.amazon.com.br/dp/B0CJ9QQ389?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41YgSpuXTYL._SL400_.jpg",
-      "preco": 17.89,
-      "precoDe": 24.79,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:35:16.360Z"
     }
   ]
 }
