@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-24T11:12:07.864Z",
+  "atualizadoEm": "2026-12-24T11:42:07.865Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76123",
+      "loja": "Amazon",
+      "titulo": "Arco de Serra Bahco, 319",
+      "link": "https://www.amazon.com.br/dp/B000U3PZM0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Sw4zPwz2L._SL400_.jpg",
+      "preco": 172,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-24T11:41:27.740Z"
+    },
+    {
+      "id": "76121",
+      "loja": "Mercado Livre",
+      "titulo": "Creatina Pura 1kg Sem Sabor + Coqueteleira Shaker 700ml Preto Dark Lab",
+      "link": "https://meli.la/1ipYSQJ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_992184-MLB115262312858_082026-O.webp",
+      "preco": 78.9,
+      "precoDe": 137.7,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:37:45.946Z"
+    },
+    {
+      "id": "76120",
+      "loja": "Amazon",
+      "titulo": "Cafeteira Espresso Oster PrimaLatte Touch Red - 127V",
+      "link": "https://www.amazon.com.br/dp/B0C7FBYDFP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41hwTven9yL._SL400_.jpg",
+      "preco": 713.69,
+      "precoDe": 1999,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:32:49.237Z"
+    },
+    {
+      "id": "76117",
+      "loja": "Amazon",
+      "titulo": "Red Bull Energético, Energy Drink, 250ml, 4 latas",
+      "link": "https://www.amazon.com.br/dp/B004HOEU4M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51X+QfSrVQL._SL400_.jpg",
+      "preco": 31.16,
+      "precoDe": 41.96,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:27:22.462Z"
+    },
+    {
+      "id": "76116",
+      "loja": "Shopee",
+      "titulo": "WHISKY BOURBON JIM BEAM WHITE 4 ANOS 1L",
+      "link": "https://s.shopee.com.br/3g6GyrY1Gf",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehimsrgwvlud3_tn",
+      "preco": 125.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:22:49.558Z"
+    },
+    {
+      "id": "76115",
+      "loja": "Mercado Livre",
+      "titulo": "Chave Axial Com Catraca 1/4  Silent Gear Gedore - 036.395",
+      "link": "https://meli.la/1Yo2kG5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_909989-MLB93647323024_102025-O.webp",
+      "preco": 138,
+      "precoDe": 176.34,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:21:21.182Z"
+    },
+    {
+      "id": "76114",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Elgin Eco Inverter II 18000 BTU/h Quente e Frio Monofásico 45HJQI18C2WC – 220 Volts",
+      "link": "https://www.amazon.com.br/dp/B0DJFTDVX6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31roKujaqAL._SL400_.jpg",
+      "preco": 2699.98,
+      "precoDe": 3199,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:19:30.457Z"
+    },
     {
       "id": "76110",
       "loja": "Amazon",
@@ -5917,90 +6001,6 @@
       "desconto": 37,
       "cupom": null,
       "enviadoEm": "2026-12-21T11:56:49.004Z"
-    },
-    {
-      "id": "73737",
-      "loja": "Amazon",
-      "titulo": "Tênis ASICS Raiden 5 Masculino, Branco/Cinza, Tamanho 42",
-      "link": "https://www.amazon.com.br/dp/B0HBT2G8GQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21IAo1X6deL._SL400_.jpg",
-      "preco": 219.9,
-      "precoDe": 379.99,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:55:53.019Z"
-    },
-    {
-      "id": "73727",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Old No. 7 Tennessee Whiskey 1L",
-      "link": "https://www.amazon.com.br/dp/B000PQECW6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ZhUwAjePL._SL400_.jpg",
-      "preco": 109.99,
-      "precoDe": 174.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:51:33.632Z"
-    },
-    {
-      "id": "73708",
-      "loja": "Shopee",
-      "titulo": "Kit 2 Camisetas Masculina Dry Alpha Co",
-      "link": "https://s.shopee.com.br/8fUsAnI7YP",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823r8-mpcypoz8dszwe8_tn",
-      "preco": 99.8,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:43:14.959Z"
-    },
-    {
-      "id": "73705",
-      "loja": "Amazon",
-      "titulo": "David Beckham Perfume Instinct Eau de Parfum Masculino 50ml",
-      "link": "https://www.amazon.com.br/dp/B0C9YT2MR4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31R3QRe7pbL._SL400_.jpg",
-      "preco": 59.88,
-      "precoDe": 179,
-      "desconto": 67,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:42:04.816Z"
-    },
-    {
-      "id": "73701",
-      "loja": "Amazon",
-      "titulo": "Neslac Comfor Zero Lactose - Composto Lácteo, Fórmula infantil, 700g",
-      "link": "https://www.amazon.com.br/dp/B08K3PF8Q7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51sIY-dwEiL._SL400_.jpg",
-      "preco": 51,
-      "precoDe": 76.69,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:32:11.199Z"
-    },
-    {
-      "id": "73700",
-      "loja": "Amazon",
-      "titulo": "Fralda Pampers Splashers Para Nadar Baby Shark Tamanho G 11 Unidades",
-      "link": "https://www.amazon.com.br/dp/B08HTFR2YJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51NwvMSuEiL._SL400_.jpg",
-      "preco": 34.99,
-      "precoDe": 39.32,
-      "desconto": 11,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:31:46.901Z"
-    },
-    {
-      "id": "73693",
-      "loja": "Amazon",
-      "titulo": "Whisky Buchanan's Deluxe 12 Anos 1L",
-      "link": "https://www.amazon.com.br/dp/B00MTFIL0U?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41NLYjmlnwL._SL400_.jpg",
-      "preco": 141.07,
-      "precoDe": 199.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:30:16.864Z"
     }
   ]
 }
