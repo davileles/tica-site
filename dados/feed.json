@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-24T17:09:17.078Z",
+  "atualizadoEm": "2026-12-24T17:27:44.154Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76465",
+      "loja": "Shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "link": "https://s.shopee.com.br/70MjLOzB4V",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397_tn",
+      "preco": 39.9,
+      "precoDe": 147.78,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T17:17:44.151Z"
+    },
+    {
+      "id": "76462",
+      "loja": "Amazon",
+      "titulo": "Coffee Mais Kit Cápsulas de Café Especial Arara, Clássico, Chapada de Minas e Sul de Minas, Compatíveis com Nespresso, 100% Arábica, 40 Cápsulas",
+      "link": "https://www.amazon.com.br/dp/B0C4Z4D8DD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Yqkam1bEL._SL400_.jpg",
+      "preco": 49.54,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T17:12:22.026Z"
+    },
     {
       "id": "76457",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 49,
       "cupom": "PRECINHO",
       "enviadoEm": "2026-12-21T16:23:38.203Z"
-    },
-    {
-      "id": "74067",
-      "loja": "Amazon",
-      "titulo": "WOLFF - Açucareiro de Cristal Imperatriz 8cm x 8cm x 11cm",
-      "link": "https://www.amazon.com.br/dp/B0D4THZ2B7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417NIiHGAeL._SL400_.jpg",
-      "preco": 15.28,
-      "precoDe": 21.4,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T16:20:08.192Z"
-    },
-    {
-      "id": "74065",
-      "loja": "Shopee",
-      "titulo": "Kit 2 Óleo Reparador de Pontas Amend Gold Black Nutritivo 30ml",
-      "link": "https://s.shopee.com.br/AAJgGSZffN",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b8-muex0k9sya6b37_tn",
-      "preco": 24.5,
-      "precoDe": 40.16,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T16:18:15.799Z"
     }
   ]
 }
