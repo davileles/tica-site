@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-24T00:05:36.286Z",
+  "atualizadoEm": "2026-12-24T11:12:07.864Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76110",
+      "loja": "Amazon",
+      "titulo": "Suplemento Pré-Treino Max Titanium Hórus, Citrus, 300g | Cafeína 150mg por porção",
+      "link": "https://www.amazon.com.br/dp/B09SJT773X?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/415jjyFL+DL._SL400_.jpg",
+      "preco": 54.11,
+      "precoDe": 66.93,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:07:07.171Z"
+    },
+    {
+      "id": "76107",
+      "loja": "Amazon",
+      "titulo": "Swingline GBC - Espiral/bobinas de encadernação, 1,27 cm de diâmetro, capacidade de 85 folhas, ProClick, preto, pacote com 25 (25156600)",
+      "link": "https://www.amazon.com.br/dp/B00006IAS4?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/310qANE9dmL._SL400_.jpg",
+      "preco": 51.96,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:02:36.987Z"
+    },
+    {
+      "id": "76106",
+      "loja": "Shopee",
+      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
+      "link": "https://s.shopee.com.br/3Vmql6qvng",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38_tn",
+      "preco": 209.9,
+      "precoDe": 308.68,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T11:01:16.739Z"
+    },
     {
       "id": "76085",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 29,
       "cupom": null,
       "enviadoEm": "2026-12-21T11:30:16.864Z"
-    },
-    {
-      "id": "73687",
-      "loja": "Amazon",
-      "titulo": "GIN NACIONAL ROCKS 1L TRADICIONAL",
-      "link": "https://www.amazon.com.br/dp/B07XLD3VVW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31XMwxQ86RL._SL400_.jpg",
-      "preco": 25.62,
-      "precoDe": 43.23,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:29:41.636Z"
-    },
-    {
-      "id": "73694",
-      "loja": "Mercado Livre",
-      "titulo": "Bancada Confeitaria Brinquedo Infantil 3 em 1 Maleta 38 Peças Sorvete Picolé Acessórios Maxi Toys",
-      "link": "https://meli.la/2mcYGfy",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_936982-MLA115586898540_092026-O.webp",
-      "preco": 63.49,
-      "precoDe": 119.9,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:24:38.779Z"
-    },
-    {
-      "id": "73688",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol 400 Fios Cama Solteiro Casal Queen King E Berço Micropercal Ponto Palito",
-      "link": "https://s.shopee.com.br/AKd68SxdZI",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2b8octyvcgm36_tn",
-      "preco": 32.9,
-      "precoDe": 65.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T11:21:44.872Z"
     }
   ]
 }
