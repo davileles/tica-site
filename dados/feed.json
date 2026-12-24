@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-24T19:42:10.860Z",
+  "atualizadoEm": "2026-12-24T19:59:07.021Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76540",
+      "loja": "Amazon",
+      "titulo": "Kit 12 Bolas de Natal Douradas 4cm Lisas Foscas e Glitter | 3 Acabamentos, Decoração de Árvore, Cor Dourada, 4cm de Diâmetro, 12 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0HJ3DGHG6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/61lJMj7sYJL._SL400_.jpg",
+      "preco": 9.9,
+      "precoDe": 32.9,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T19:49:07.017Z"
+    },
+    {
+      "id": "76539",
+      "loja": "Amazon",
+      "titulo": "NexGard SPECTRA Antipulgas e Vermífugo para Cães 7,6 a 15kg - 3 tabletes",
+      "link": "https://www.amazon.com.br/dp/B0CP4FWQW9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41B3+HnjbmL._SL400_.jpg",
+      "preco": 139.9,
+      "precoDe": 379,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T19:46:58.944Z"
+    },
+    {
+      "id": "76537",
+      "loja": "Shopee",
+      "titulo": "Manta Canelada Casal Premium Soft 2,00x1,80",
+      "link": "https://s.shopee.com.br/9KkeHcaeEP",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnlvg1tbda8403_tn",
+      "preco": 33.9,
+      "precoDe": 63.96,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T19:42:21.204Z"
+    },
     {
       "id": "76534",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-21T18:17:31.402Z"
-    },
-    {
-      "id": "74236",
-      "loja": "Mercado Livre",
-      "titulo": "Óculos De Sol Club Masculino Feminino Premium Original Uv400",
-      "link": "https://meli.la/1eAvxUr",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_690393-MLB92195235174_092025-O-oculos-de-sol-club-masculino-feminino-premium-original-uv400.webp",
-      "preco": 79.99,
-      "precoDe": 149.99,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:10:44.835Z"
-    },
-    {
-      "id": "74233",
-      "loja": "Mercado Livre",
-      "titulo": "Bicicleta Mountain Bike KSW XLT100 R29 - todas as opções de cor e tamanho do quadro",
-      "link": "https://meli.la/1A4ViiL",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_963132-MLA109601086256_042026-O.webp",
-      "preco": 929,
-      "precoDe": 1499.9,
-      "desconto": 35,
-      "cupom": "ICMELI",
-      "enviadoEm": "2026-12-21T18:08:05.727Z"
-    },
-    {
-      "id": "74231",
-      "loja": "Shopee",
-      "titulo": "Vestido Infantil Menina Vermelho Pompom MODELO LUXO FESTAS NATAL",
-      "link": "https://s.shopee.com.br/6fjoDIPgbp",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mqgrksjkbym8bb_tn",
-      "preco": 34.9,
-      "precoDe": 99.71,
-      "desconto": 65,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T18:03:10.974Z"
     }
   ]
 }
