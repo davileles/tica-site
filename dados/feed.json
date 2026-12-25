@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-25T14:41:02.936Z",
+  "atualizadoEm": "2026-12-25T15:08:17.695Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76707",
+      "loja": "Amazon",
+      "titulo": "Gin Tanqueray Royale Dark Berry 700ml",
+      "link": "https://www.amazon.com.br/dp/B0B1933NPW?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/417Or1Ziq7L._SL400_.jpg",
+      "preco": 78.9,
+      "precoDe": 136.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T14:58:17.692Z"
+    },
+    {
+      "id": "76706",
+      "loja": "Amazon",
+      "titulo": "Gin Tanqueray London Dry, 750ml",
+      "link": "https://www.amazon.com.br/dp/B006I1M8ZU?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mKO5ZVn0L._SL400_.jpg",
+      "preco": 80.97,
+      "precoDe": 142.9,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T14:57:25.441Z"
+    },
+    {
+      "id": "76705",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.85,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T14:52:10.446Z"
+    },
+    {
+      "id": "76700",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Regal 12 anos Blended Escocês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B001HUBXJO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41j33+YOTPL._SL400_.jpg",
+      "preco": 84.9,
+      "precoDe": 149.9,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T14:47:26.746Z"
+    },
     {
       "id": "76696",
       "loja": "Shopee",
@@ -61,18 +109,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-25T14:07:27.907Z"
-    },
-    {
-      "id": "76685",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.85,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T14:06:09.748Z"
     },
     {
       "id": "76684",
@@ -5965,42 +6001,6 @@
       "desconto": 51,
       "cupom": "15MARVEL",
       "enviadoEm": "2026-12-21T22:39:50.264Z"
-    },
-    {
-      "id": "74414",
-      "loja": "Amazon",
-      "titulo": "Frigobar 45 Litros Inverter Bivolt Branco Midea",
-      "link": "https://www.amazon.com.br/dp/B0GJG36MCZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21BCMeMBB8L._SL400_.jpg",
-      "preco": 549,
-      "precoDe": 690.43,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:35:55.595Z"
-    },
-    {
-      "id": "74413",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Feminino Lightblaze adidas",
-      "link": "https://meli.la/26wwmrL",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_767151-MLB110957935875_042026-O.webp",
-      "preco": 313.79,
-      "precoDe": 649.99,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:31:25.258Z"
-    },
-    {
-      "id": "74412",
-      "loja": "Amazon",
-      "titulo": "Veja Desengordurante Derrete Gordura Limão - 500ml | Spray limão contra gordura",
-      "link": "https://www.amazon.com.br/dp/B07DZ8VXQY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41LqjZeV2bL._SL400_.jpg",
-      "preco": 12.99,
-      "precoDe": 21.79,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:30:02.244Z"
     }
   ]
 }
