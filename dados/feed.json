@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T12:42:11.179Z",
+  "atualizadoEm": "2026-12-25T12:55:48.521Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76649",
+      "loja": "Shopee",
+      "titulo": "Mixer Power Inox 3 Em 1 Elgin 600w Batedor Processador 127v",
+      "link": "https://s.shopee.com.br/3LTSGsfVoN",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9ok5c2tre2qbd_tn",
+      "preco": 155,
+      "precoDe": 182.35,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T12:45:48.508Z"
+    },
     {
       "id": "76645",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "PRESENTEAPP",
       "enviadoEm": "2026-12-21T20:10:58.456Z"
-    },
-    {
-      "id": "74339",
-      "loja": "Amazon",
-      "titulo": "Martelo de Moldura Estwing Ultra Series, Face Suave, 425g | Garra Rip Claw, Aderência com Redução de Choque",
-      "link": "https://www.amazon.com.br/dp/B00FF2TIXS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31SgYN-+sRL._SL400_.jpg",
-      "preco": 331.53000000000003,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRESENTEAPP",
-      "enviadoEm": "2026-12-21T20:10:27.514Z"
     }
   ]
 }
