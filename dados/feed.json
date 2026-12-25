@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-25T16:25:15.417Z",
+  "atualizadoEm": "2026-12-25T16:42:11.182Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76737",
+      "loja": "Mercado Livre",
+      "titulo": "Esmerilhadeira Lixadeira Angular 850w 50/60hz 110/220v 115mm",
+      "link": "https://meli.la/2BqrHiN",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_852039-MLB122297419946_122026-O.webp",
+      "preco": 89,
+      "precoDe": 199.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T16:38:33.974Z"
+    },
+    {
+      "id": "76735",
+      "loja": "Shopee",
+      "titulo": "Torre Aprendizagem Escorregador 4em1 Montessori Brinquedo Cadeirão Verde Chá",
+      "link": "https://s.shopee.com.br/3Vmsj1UtY4",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnvrbbepnpxc3a_tn",
+      "preco": 369.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T16:35:35.424Z"
+    },
+    {
+      "id": "76732",
+      "loja": "Amazon",
+      "titulo": "Kit Lançador de Teia Infantil com Máscara, Luva e Dardos, Brinquedo de Herói Aranha para Fantasia (2)",
+      "link": "https://www.amazon.com.br/dp/B0FM5XSC9N?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41HcQ4TZ8jL._SL400_.jpg",
+      "preco": 28.49,
+      "precoDe": 40.99,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T16:29:49.442Z"
+    },
     {
       "id": "76728",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-22T11:01:48.048Z"
-    },
-    {
-      "id": "74452",
-      "loja": "Shopee",
-      "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
-      "link": "https://s.shopee.com.br/7fcMWzAGrT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo9xlkk1v092b8_tn",
-      "preco": 79.9,
-      "precoDe": 199.75,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T11:01:11.494Z"
-    },
-    {
-      "id": "74426",
-      "loja": "Amazon",
-      "titulo": "Electrolux Geladeira Electrolux Frost Free 320L Duplex Branca (TF38) 127V",
-      "link": "https://www.amazon.com.br/dp/B0FVMH1K2Y?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21qzrKfNTcL._SL400_.jpg",
-      "preco": 1820,
-      "precoDe": 2999,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T23:57:43.319Z"
-    },
-    {
-      "id": "74425",
-      "loja": "Amazon",
-      "titulo": "Geladeira Electrolux Frost Free 400L AutoSense Inverter Duplex Inox Look (IF44S)",
-      "link": "https://www.amazon.com.br/dp/B0GXX6MXLL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21NRMIYQeWL._SL400_.jpg",
-      "preco": 2200,
-      "precoDe": 2817.86,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T23:42:32.897Z"
     }
   ]
 }
