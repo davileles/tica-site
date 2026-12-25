@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T14:29:58.883Z",
+  "atualizadoEm": "2026-12-25T14:41:02.936Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76696",
+      "loja": "Shopee",
+      "titulo": "The Perfect Top Insider",
+      "link": "https://s.shopee.com.br/5Av6ZTpYHx",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j3-mfo1d0tts1l4ea_tn",
+      "preco": 169,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T14:31:02.934Z"
+    },
     {
       "id": "76690",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-21T22:30:02.244Z"
-    },
-    {
-      "id": "74407",
-      "loja": "Mercado Livre",
-      "titulo": "Lavadora de Alta Pressão Kärcher K2 Plus Turbo 1740 PSI 1400W 300L/h - R$ 486,64",
-      "link": "https://meli.la/1b3LAvo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_643947-MLA116996880915_082026-P.webp",
-      "preco": 486.64,
-      "precoDe": 599.9,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:11:29.155Z"
     }
   ]
 }
