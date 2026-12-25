@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-25T13:12:11.179Z",
+  "atualizadoEm": "2026-12-25T13:41:31.281Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76665",
+      "loja": "Mercado Livre",
+      "titulo": "Alicate Universal 8\" Cromo Vanádio 1000V Gedore RED",
+      "link": "https://meli.la/2mv3XfG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_907745-MLA122416635500_122026-O.webp",
+      "preco": 40.18,
+      "precoDe": 59,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T13:31:31.278Z"
+    },
+    {
+      "id": "76662",
+      "loja": "Shopee",
+      "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "link": "https://s.shopee.com.br/6VQU5bQf0E",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7_tn",
+      "preco": 29.9,
+      "precoDe": 90.61,
+      "desconto": 67,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T13:28:00.524Z"
+    },
+    {
+      "id": "76660",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.85,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T13:20:08.896Z"
+    },
     {
       "id": "76654",
       "loja": "Amazon",
@@ -37,18 +73,6 @@
       "desconto": 15,
       "cupom": null,
       "enviadoEm": "2026-12-25T12:45:48.508Z"
-    },
-    {
-      "id": "76645",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.85,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T12:34:07.300Z"
     },
     {
       "id": "76643",
@@ -5977,30 +6001,6 @@
       "desconto": 13,
       "cupom": null,
       "enviadoEm": "2026-12-21T20:32:20.046Z"
-    },
-    {
-      "id": "74355",
-      "loja": "Amazon",
-      "titulo": "Azeite Andorinha Extra Virgem 750ml",
-      "link": "https://www.amazon.com.br/dp/B07Y5PMSXM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Ezqsirj3L._SL400_.jpg",
-      "preco": 38.85,
-      "precoDe": 47,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T20:31:31.122Z"
-    },
-    {
-      "id": "74340",
-      "loja": "Shopee",
-      "titulo": "Tapete de Banheiro Bolinha Macarrão Dedinho Antiderrapante Várias Cores",
-      "link": "https://s.shopee.com.br/60U7YnKOS6",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckrhbrs1nup9b_tn",
-      "preco": 17.59,
-      "precoDe": 36.65,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T20:13:21.609Z"
     }
   ]
 }
