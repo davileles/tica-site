@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T22:12:11.185Z",
+  "atualizadoEm": "2026-12-25T22:42:11.186Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76897",
+      "loja": "Amazon",
+      "titulo": "Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca - 110V",
+      "link": "https://www.amazon.com.br/dp/B0DCLKNY2Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LxpxsqQyL._SL400_.jpg",
+      "preco": 35,
+      "precoDe": 99.9,
+      "desconto": 65,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T22:34:57.644Z"
+    },
     {
       "id": "76892",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-22T16:11:14.233Z"
-    },
-    {
-      "id": "74759",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Cesta Presente Café Gourmet Baggio Com Doce Leite",
-      "link": "https://meli.la/22U4sJD",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_934181-MLA114029424986_072026-O.webp",
-      "preco": 178.48,
-      "precoDe": 299,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:09:28.838Z"
     }
   ]
 }
