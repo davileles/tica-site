@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-24T23:57:04.489Z",
+  "atualizadoEm": "2026-12-25T00:07:20.644Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76603",
+      "loja": "Amazon",
+      "titulo": "Mili Fralda Baby Jumbinho G - 20 Unidades",
+      "link": "https://www.amazon.com.br/dp/B07GB34N8Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/413kTnWbEuL._SL400_.jpg",
+      "preco": 17.66,
+      "precoDe": 33.22,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-24T23:57:20.639Z"
+    },
     {
       "id": "76601",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-21T19:15:12.229Z"
-    },
-    {
-      "id": "74288",
-      "loja": "Amazon",
-      "titulo": "FRAN BY FRANCINY EHLKE Chocochilli Edição Limitada",
-      "link": "https://www.amazon.com.br/dp/B0BZBVBQJX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41yAuppZDdL._SL400_.jpg",
-      "preco": 18.9,
-      "precoDe": 57.9,
-      "desconto": 67,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T19:12:43.594Z"
     }
   ]
 }
