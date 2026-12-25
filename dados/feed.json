@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-25T15:23:34.652Z",
+  "atualizadoEm": "2026-12-25T15:42:11.179Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76719",
+      "loja": "Amazon",
+      "titulo": "LEGO Classic Placa de Construção 11023 Kit de Construção; Jogo Criativo Sem Limites para Construtores LEGO de 4 anos ou mais (1 peça), Modelo: 6384599, Cor: multicolor",
+      "link": "https://www.amazon.com.br/dp/B09JKVKC47?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51eu6sXVh6L._SL400_.jpg",
+      "preco": 46.99,
+      "precoDe": 79.99,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T15:38:13.238Z"
+    },
+    {
+      "id": "76717",
+      "loja": "Shopee",
+      "titulo": "Ventilador de Teto Ventisol Fênix Inverter Controle Remoto Led Integrada - Bivolt",
+      "link": "https://s.shopee.com.br/4B2ZRv0dWW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln0j14xgzke33a_tn",
+      "preco": 329.46,
+      "precoDe": 392.21,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T15:33:17.799Z"
+    },
     {
       "id": "76712",
       "loja": "Mercado Livre",
@@ -4311,18 +4335,6 @@
       "enviadoEm": "2026-12-22T21:54:58.460Z"
     },
     {
-      "id": "75048",
-      "loja": "Amazon",
-      "titulo": "LEGO Classic Placa de Construção 11023 Kit de Construção; Jogo Criativo Sem Limites para Construtores LEGO de 4 anos ou mais (1 peça), Modelo: 6384599, Cor: multicolor",
-      "link": "https://www.amazon.com.br/dp/B09JKVKC47?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51eu6sXVh6L._SL400_.jpg",
-      "preco": 47.99,
-      "precoDe": 79.99,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T21:49:51.134Z"
-    },
-    {
       "id": "75038",
       "loja": "Mercado Livre",
       "titulo": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen - R$ 352,45",
@@ -5989,18 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-21T22:48:00.727Z"
-    },
-    {
-      "id": "74417",
-      "loja": "Mercado Livre",
-      "titulo": "Cadeira Dobrável Porta Copos Pesca Praia Acampamento Bolsa",
-      "link": "https://meli.la/1mkjLfW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_802334-MLB103724709460_012026-O-cadeira-dobravel-porta-copos-pesca-praia-acampamento-bolsa.webp",
-      "preco": 49.99,
-      "precoDe": 77.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:46:42.815Z"
     }
   ]
 }
