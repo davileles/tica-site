@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-25T12:12:11.179Z",
+  "atualizadoEm": "2026-12-25T12:42:11.179Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76645",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.85,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T12:34:07.300Z"
+    },
+    {
+      "id": "76643",
+      "loja": "Shopee",
+      "titulo": "Whisky Johnnie Walker Black Label - 1L",
+      "link": "https://s.shopee.com.br/80FHnztcoE",
+      "imagem": "https://cf.shopee.com.br/file/br-11134275-820lx-mlw9z60nyb5ye3_tn",
+      "preco": 139.9,
+      "precoDe": 164.59,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T12:24:46.010Z"
+    },
+    {
+      "id": "76639",
+      "loja": "Amazon",
+      "titulo": "Mentos Pure Fruit 3 Camadas - Goma de Mascar Sem Açúcar Sabor Frutas Mistas - Display 127,5g | 15x8,5g",
+      "link": "https://www.amazon.com.br/dp/B088MN5BZH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41gwKRD9PyL._SL400_.jpg",
+      "preco": 20.3,
+      "precoDe": 39.78,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T12:18:23.665Z"
+    },
     {
       "id": "76635",
       "loja": "Shopee",
@@ -37,18 +73,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-25T11:51:14.618Z"
-    },
-    {
-      "id": "76632",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.85,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T11:48:06.535Z"
     },
     {
       "id": "76630",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "PRESENTEAPP",
       "enviadoEm": "2026-12-21T20:10:27.514Z"
-    },
-    {
-      "id": "74333",
-      "loja": "Amazon",
-      "titulo": "Klein Tools Chave de porca de 5 mm de 630 a 5 mm com eixo oco de 7 cm e alça de almofada com ponta de 5 mm",
-      "link": "https://www.amazon.com.br/dp/B0009OODG4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/216uJZ4zqzL._SL400_.jpg",
-      "preco": 57.08,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRESENTEAPP",
-      "enviadoEm": "2026-12-21T20:08:42.433Z"
-    },
-    {
-      "id": "74330",
-      "loja": "Amazon",
-      "titulo": "3 Corações Café Torrado e Moído Premium Estrada Real, 500G vácuo",
-      "link": "https://www.amazon.com.br/dp/B07DRNS8G1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41rDbQLU8zL._SL400_.jpg",
-      "preco": 25.98,
-      "precoDe": 61.57,
-      "desconto": 58,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T20:06:39.080Z"
     }
   ]
 }
