@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T16:04:17.962Z",
+  "atualizadoEm": "2026-12-25T17:42:12.783Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "OFERTASAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 40,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 25/12/2026: citado no post e confirmado na pagina do produto B0060ARV7Y (so no app)",
+      "validadeAte": "2026-12-26T17:41:14.820Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "ACHADOSAPP",
       "loja": "Amazon",
