@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T23:12:11.186Z",
+  "atualizadoEm": "2026-12-25T23:40:31.135Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76908",
+      "loja": "Amazon",
+      "titulo": "Mondial Liquidificador Turbo, Vermelho/Inox, 1100W, 220V - L-1100 Ri",
+      "link": "https://www.amazon.com.br/dp/B08FF7PVYD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41d8eZrO4tL._SL400_.jpg",
+      "preco": 122.54,
+      "precoDe": 229.9,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T23:30:31.130Z"
+    },
     {
       "id": "76905",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-22T16:28:16.429Z"
-    },
-    {
-      "id": "74767",
-      "loja": "Amazon",
-      "titulo": "Fralda Infantil Personal Baby Protect e Sec G Mega 9x34pads Leve 34 pague 32 Unidades",
-      "link": "https://www.amazon.com.br/dp/B0BDSYNJS4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41RzLukzVDL._SL400_.jpg",
-      "preco": 27,
-      "precoDe": 37.02,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:25:40.551Z"
     }
   ]
 }
