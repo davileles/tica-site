@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-25T22:42:11.186Z",
+  "atualizadoEm": "2026-12-25T23:12:11.186Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76905",
+      "loja": "Amazon",
+      "titulo": "Amaciante de Roupa Concentrado Comfort Puro Cuidado, 1L",
+      "link": "https://www.amazon.com.br/dp/B07DVM8YHQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41fSRwVX4aL._SL400_.jpg",
+      "preco": 16.99,
+      "precoDe": 25.99,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T23:07:46.445Z"
+    },
+    {
+      "id": "76903",
+      "loja": "Amazon",
+      "titulo": "Bourbon Whiskey Eagle Rare 10 years – 750ml | Eagle Rare Bourbon Whiskey, 750ml, 45% vol, Whiskey Blended Premiado, Envelhecido Por Não Menos De 10 anos",
+      "link": "https://www.amazon.com.br/dp/B005J1G40U?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31J7RJxr9CL._SL400_.jpg",
+      "preco": 199.85,
+      "precoDe": 239.9,
+      "desconto": 17,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T22:58:58.108Z"
+    },
     {
       "id": "76897",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-22T16:25:40.551Z"
-    },
-    {
-      "id": "74763",
-      "loja": "Shopee",
-      "titulo": "Peitoral e Guia para Cachorro Coleira Caes E Gatos Colete Regulavel Confortavel para Pet Pequeno",
-      "link": "https://s.shopee.com.br/60U8tQJBLO",
-      "imagem": "https://cf.shopee.com.br/file/61acc9ceab520f01c88143404e1ea3dd_tn",
-      "preco": 15.89,
-      "precoDe": 39.73,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:14:13.130Z"
-    },
-    {
-      "id": "74760",
-      "loja": "Mercado Livre",
-      "titulo": "Óculos De Sol Nike Zeus Rise Matte Sequoia Green Esportivo",
-      "link": "https://meli.la/2qbLeXo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_625949-MLA101196559279_122025-O.webp",
-      "preco": 585.6,
-      "precoDe": 976,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:11:14.233Z"
     }
   ]
 }
