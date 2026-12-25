@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T00:07:20.644Z",
+  "atualizadoEm": "2026-12-25T00:24:45.010Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76605",
+      "loja": "Amazon",
+      "titulo": "Cervejeira Philco 100L Display Digital Porta de Vidro Iluminação LED Degelo Automático PCV10A 127V",
+      "link": "https://www.amazon.com.br/dp/B0GFBC3ZZ8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31juvx5x2VL._SL400_.jpg",
+      "preco": 1737.53,
+      "precoDe": 2450.5,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T00:14:45.005Z"
+    },
     {
       "id": "76603",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-21T19:16:48.070Z"
-    },
-    {
-      "id": "74292",
-      "loja": "Amazon",
-      "titulo": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Salmão Ao Molho - Com 15 Sachês 85g",
-      "link": "https://www.amazon.com.br/dp/B08T1TYQ71?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41DqKUgiYbL._SL400_.jpg",
-      "preco": 28.49,
-      "precoDe": 57.44,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T19:15:12.229Z"
     }
   ]
 }
