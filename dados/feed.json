@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-25T11:12:11.179Z",
+  "atualizadoEm": "2026-12-25T11:31:50.920Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76625",
+      "loja": "Amazon",
+      "titulo": "SATA Conjunto de ferramentas mecânicas de 63 peças | SAE e métrico | Chave catraca de 72 dentes de 1/4\" | Conjunto de soquete padrão e profundo de 6 pontos com soquetes de broca - ",
+      "link": "https://www.amazon.com.br/dp/B0C2ZSGXQ1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41iBctfg-AL._SL400_.jpg",
+      "preco": 472.39,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-25T11:21:50.916Z"
+    },
+    {
+      "id": "76624",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/2gDlNqvTmW",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mx0whbrdj4t40f_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T11:21:14.573Z"
+    },
+    {
+      "id": "76623",
+      "loja": "Amazon",
+      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
+      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
+      "preco": 11.99,
+      "precoDe": 23.39,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T11:19:11.851Z"
+    },
+    {
+      "id": "76622",
+      "loja": "Amazon",
+      "titulo": "3 Corações Cápsula Café Espresso Gourmet Dark Roast - 10 unid",
+      "link": "https://www.amazon.com.br/dp/B0BXFMNMNX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41u3XXyOzVL._SL400_.jpg",
+      "preco": 16.99,
+      "precoDe": 26.99,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T11:13:12.430Z"
+    },
     {
       "id": "76619",
       "loja": "Amazon",
@@ -3867,18 +3915,6 @@
       "enviadoEm": "2026-12-22T21:49:51.134Z"
     },
     {
-      "id": "75047",
-      "loja": "Amazon",
-      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
-      "preco": 13.99,
-      "precoDe": 23.39,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T21:45:46.168Z"
-    },
-    {
       "id": "75038",
       "loja": "Mercado Livre",
       "titulo": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen - R$ 352,45",
@@ -5965,42 +6001,6 @@
       "desconto": 17,
       "cupom": null,
       "enviadoEm": "2026-12-21T19:28:53.297Z"
-    },
-    {
-      "id": "74303",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Feminino Chloe L'eau De Parfum Intense - Chloe L'eau de Parfum Intense - Perfume Feminino 50ml - todas as opções de volume e recarregável",
-      "link": "https://meli.la/1uhvX6W",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_895952-MLA84850112941_052025-O.webp",
-      "preco": 545.7,
-      "precoDe": 848.85,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T19:27:37.945Z"
-    },
-    {
-      "id": "74302",
-      "loja": "Mercado Livre",
-      "titulo": "Faqueiro 24 Peças Inox Bambu Mesa Elegante Talheres Hold On",
-      "link": "https://meli.la/2jdZE7y",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_710382-MLA114241185556_082026-O.webp",
-      "preco": 35.61,
-      "precoDe": 78.9,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T19:26:21.118Z"
-    },
-    {
-      "id": "74301",
-      "loja": "Amazon",
-      "titulo": "Tênis Olympikus Rush",
-      "link": "https://www.amazon.com.br/dp/B0FP3FMP1Z?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/419GtojFAsL._SL400_.jpg",
-      "preco": 186.19,
-      "precoDe": 329.99,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T19:25:06.167Z"
     }
   ]
 }
