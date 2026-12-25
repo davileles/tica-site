@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-25T15:42:11.179Z",
+  "atualizadoEm": "2026-12-25T16:04:16.278Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76724",
+      "loja": "Shopee",
+      "titulo": "iPhone 17 5G 256GB Tela 6,3\" 120Hz 48MP iOS Original Novo Lacrado com Nota FIscal",
+      "link": "https://s.shopee.com.br/LpquJjH22",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk46pndmbguab3_tn",
+      "preco": 8599.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T15:54:16.275Z"
+    },
+    {
+      "id": "76723",
+      "loja": "Amazon",
+      "titulo": "Klein Tools Chave de impacto 32767, soquete de impacto SAE 3 em 1 e suporte de broca, soquete flip com chaves sextavadas de 1/4 e 5/16 polegadas, comprimento de 12 polegadas",
+      "link": "https://www.amazon.com.br/dp/B09R3CWH91?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31J9n9zdVrL._SL400_.jpg",
+      "preco": 65.84,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ACHADOSAPP",
+      "enviadoEm": "2026-12-25T15:51:30.010Z"
+    },
     {
       "id": "76719",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-21T22:57:35.349Z"
-    },
-    {
-      "id": "74419",
-      "loja": "Mercado Livre",
-      "titulo": "Esmerilhadeira Lixadeira Angular Profissional Bosch Gws700 710w + Jogo De Soquetes 40 Peças Discos E Acessórios",
-      "link": "https://meli.la/2bf39wi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_602774-MLA112200234240_062026-O.webp",
-      "preco": 358,
-      "precoDe": 619.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:51:43.794Z"
-    },
-    {
-      "id": "74418",
-      "loja": "Mercado Livre",
-      "titulo": "Watch Apple Series 11 GPS + Cellular caixa titânio 42 mm Pulseira esportiva cinza-pedra - M/G\n",
-      "link": "https://meli.la/2Q8YD1o",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_920600-MLA99853867947_112025-O.webp",
-      "preco": 2975,
-      "precoDe": 9299,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-21T22:48:00.727Z"
     }
   ]
 }
