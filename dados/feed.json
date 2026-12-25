@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T21:54:56.800Z",
+  "atualizadoEm": "2026-12-25T22:12:11.185Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76892",
+      "loja": "Amazon",
+      "titulo": "kit 4 pçs travesseiro nasa up 3 p/fronhas 50x70 cm - Fibrasca, Branco",
+      "link": "https://www.amazon.com.br/dp/B07C53CYPX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RZ8o3rJVL._SL400_.jpg",
+      "preco": 132.9,
+      "precoDe": 229.99,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T22:03:05.375Z"
+    },
     {
       "id": "76882",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-22T16:09:28.838Z"
-    },
-    {
-      "id": "74758",
-      "loja": "Amazon",
-      "titulo": "Coffee Mais │Café Super Especial em DRIP│ Clássico │100% Arábica │Torra Média | Caixa com 10 Unidades",
-      "link": "https://www.amazon.com.br/dp/B092XHRW6B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MzHfa9Z5L._SL400_.jpg",
-      "preco": 19.9,
-      "precoDe": 27.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:06:40.701Z"
     }
   ]
 }
