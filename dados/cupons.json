@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T13:42:11.437Z",
+  "atualizadoEm": "2026-12-25T16:04:17.962Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "ACHADOSAPP",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 25/12/2026: citado no post e confirmado na pagina do produto B09R3CWH91 (so no app)",
+      "validadeAte": "2026-12-26T15:51:16.787Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "VENTILAR10",
       "loja": "Amazon",
