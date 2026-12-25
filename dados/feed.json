@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-25T18:42:11.181Z",
+  "atualizadoEm": "2026-12-25T19:12:11.182Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76800",
+      "loja": "Amazon",
+      "titulo": "Casa Perini Espumante Brut 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B07XTRQ14Z?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31JyKsVADDL._SL400_.jpg",
+      "preco": 45.9,
+      "precoDe": 76.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T19:08:50.069Z"
+    },
+    {
+      "id": "76798",
+      "loja": "Shopee",
+      "titulo": "Saco Plástico PP Transparente Incolor Brilhante Embalagem Kit 50 Celofane Unidades Diversas Medidas",
+      "link": "https://s.shopee.com.br/AUwdDxGZwn",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg0ecfh7hyiv98_tn",
+      "preco": 9.79,
+      "precoDe": 15.06,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T19:03:08.409Z"
+    },
+    {
+      "id": "76795",
+      "loja": "Mercado Livre",
+      "titulo": "Furadeira Elétrica De Impacto 13mm 650w 220v Wx326 Worx",
+      "link": "https://meli.la/31x36Vo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_776140-MLB119873704547_102026-O.webp",
+      "preco": 222,
+      "precoDe": 279.9,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-25T19:01:49.899Z"
+    },
     {
       "id": "76787",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 62,
       "cupom": null,
       "enviadoEm": "2026-12-22T13:19:50.608Z"
-    },
-    {
-      "id": "74623",
-      "loja": "Amazon",
-      "titulo": "Clear Men Shampoo Anticaspa Ice Cool Menthol 400ml | Anticaspa refrescante mentolado",
-      "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41d2hMECTIL._SL400_.jpg",
-      "preco": 21.5,
-      "precoDe": 27.99,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T13:13:04.603Z"
-    },
-    {
-      "id": "74616",
-      "loja": "Shopee",
-      "titulo": "Organizador de maquiagem Giratório 360º Acrílico Suporte de Cosméticos",
-      "link": "https://s.shopee.com.br/3Vmnhwm0fZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6c-m729rq2ye1aka6_tn",
-      "preco": 39.98,
-      "precoDe": 85.06,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T13:07:17.224Z"
-    },
-    {
-      "id": "74615",
-      "loja": "Amazon",
-      "titulo": "ARNO Cafeteira Nescafé Dolce Gusto, Genio S Basic, Grafite, DGS5, 220V",
-      "link": "https://www.amazon.com.br/dp/B0BMW99TN1?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Qb22teAIL._SL400_.jpg",
-      "preco": 348.42,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T13:05:54.014Z"
     }
   ]
 }
