@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-26T23:05:21.669Z",
+  "atualizadoEm": "2026-12-26T23:42:11.199Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77461",
+      "loja": "Amazon",
+      "titulo": "Lápis de Cor Caran d'Ache Luminance 100 Cores Cx de Madeira | 112 peças: 100 cores, 9 persianas sobressalentes e 3 liquidificadores, ASTM D6901 resistente à luz, chumbo de 3,8 mm",
+      "link": "https://www.amazon.com.br/dp/B0FVLYB9X3?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/517XnDR822L._SL400_.jpg",
+      "preco": 2674.66,
+      "precoDe": 4801.89,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T23:32:46.512Z"
+    },
     {
       "id": "77458",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-23T14:51:17.363Z"
-    },
-    {
-      "id": "75500",
-      "loja": "Amazon",
-      "titulo": "MONDIAL Aparador de Pelos Super Groom 06, Preto/Verde, 6W, Bivolt - BG-04",
-      "link": "https://www.amazon.com.br/dp/B07G56XF47?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31QF7PYSI1L._SL400_.jpg",
-      "preco": 76,
-      "precoDe": 169.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T14:38:12.135Z"
     }
   ]
 }
