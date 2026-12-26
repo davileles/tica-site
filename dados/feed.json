@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-26T22:07:26.528Z",
+  "atualizadoEm": "2026-12-26T22:12:11.198Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77441",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis New Balance Sem Gênero Bb80",
+      "link": "https://meli.la/1f2Nbr4",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_623680-MLB76530904824_052024-O.webp",
+      "preco": 180.88,
+      "precoDe": 399.99,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T22:10:14.330Z"
+    },
+    {
+      "id": "77440",
+      "loja": "Mercado Livre",
+      "titulo": "Sandalias Track Plus Havaianas",
+      "link": "https://meli.la/18NnyAX",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_885307-MLB113296519387_062026-O.webp",
+      "preco": 68.84,
+      "precoDe": 154.99,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T22:09:02.886Z"
+    },
     {
       "id": "77434",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 32,
       "cupom": null,
       "enviadoEm": "2026-12-23T14:34:43.322Z"
-    },
-    {
-      "id": "75490",
-      "loja": "Amazon",
-      "titulo": "Electrolux Kit 16 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
-      "link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41SiEw9EtyL._SL400_.jpg",
-      "preco": 106.57000000000001,
-      "precoDe": 142,
-      "desconto": 6,
-      "cupom": "LIMPEZA20",
-      "enviadoEm": "2026-12-23T14:24:47.119Z"
-    },
-    {
-      "id": "75486",
-      "loja": "Amazon",
-      "titulo": "Protex Baby Glicerina Natural Sabonete Líquido Refil, 800 ml | Cuidado Delicado com Glicerina Natural para Bebês, Hipoalergênico, Refil Econômico",
-      "link": "https://www.amazon.com.br/dp/B0D1DSFV8C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41kQ0LdlTsL._SL400_.jpg",
-      "preco": 20.89,
-      "precoDe": 44.36,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T14:18:57.812Z"
     }
   ]
 }
