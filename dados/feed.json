@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-26T16:12:11.197Z",
+  "atualizadoEm": "2026-12-26T16:29:00.445Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77213",
+      "loja": "Mercado Livre",
+      "titulo": "Sandália Gáspea Grendene Kids Masculino 23464",
+      "link": "https://meli.la/2BPammM",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_665855-MLB111791521978_062026-O.webp",
+      "preco": 44.290000000000006,
+      "precoDe": 89.99,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T16:19:00.442Z"
+    },
     {
       "id": "77204",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-22T22:32:01.595Z"
-    },
-    {
-      "id": "75088",
-      "loja": "Amazon",
-      "titulo": "Tênis Knit Masculino Slip Casual Moderno Elegante e Confortável Café 41",
-      "link": "https://www.amazon.com.br/dp/B0GRJNL1X7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41VrfYjvUCL._SL400_.jpg",
-      "preco": 98.9,
-      "precoDe": 119.9,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T22:14:34.385Z"
     }
   ]
 }
