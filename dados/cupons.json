@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T03:12:11.666Z",
+  "atualizadoEm": "2026-12-26T11:12:12.878Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -907,7 +907,7 @@
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 25,
-      "minimo": null,
+      "minimo": 0,
       "maximo": null,
       "limite": 500,
       "observacao": "Válido em produtos selecionados conforme lista fornecida",
