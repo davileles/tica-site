@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-26T16:42:11.196Z",
+  "atualizadoEm": "2026-12-26T17:12:11.196Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77255",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Chaves Fenda Phillips Isolada Vde 7pç St09303 Sata",
+      "link": "https://meli.la/2sGYpxo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_746143-MLA99493020588_112025-O.webp",
+      "preco": 124.28999999999999,
+      "precoDe": 216.6,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T17:11:33.484Z"
+    },
+    {
+      "id": "77253",
+      "loja": "Mercado Livre",
+      "titulo": "Shorts Linho Masculino Premium Bermuda Mauricinho Praia",
+      "link": "https://meli.la/1bYzNqg",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940156-MLB113896495362_072026-O-shorts-linho-masculino-premium-bermuda-mauricinho-praia.webp",
+      "preco": 23.13,
+      "precoDe": 45.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T17:09:33.157Z"
+    },
+    {
+      "id": "77176",
+      "loja": "Amazon",
+      "titulo": "Milwaukee Packout Caixa Organizadora De Ferramentas Compacta - 48-22-8422",
+      "link": "https://www.amazon.com.br/dp/B084DBGJQB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mUHw8yf4L._SL400_.jpg",
+      "preco": 625,
+      "precoDe": 807.98,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T17:07:25.687Z"
+    },
+    {
+      "id": "77247",
+      "loja": "Shopee",
+      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
+      "link": "https://s.shopee.com.br/2BHWlCsivg",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75_tn",
+      "preco": 27.88,
+      "precoDe": 37.17,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T17:01:43.035Z"
+    },
+    {
+      "id": "77245",
+      "loja": "Amazon",
+      "titulo": "Redken Extreme, Máscara de Tratamento para Cabelos Danificados e Quebradiços, Repara e Fortalece os Fios, Promove Brilho e Maciez Intensa com Strength Complex, 500ml",
+      "link": "https://www.amazon.com.br/dp/B0924ZWDFL?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Jrlh64SdL._SL400_.jpg",
+      "preco": 147.15,
+      "precoDe": 296.89,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T16:59:28.083Z"
+    },
+    {
+      "id": "77243",
+      "loja": "Amazon",
+      "titulo": "Chandon Espumante Réserve Brut 750 Ml",
+      "link": "https://www.amazon.com.br/dp/B01ITQPYXO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21FAykzEAML._SL400_.jpg",
+      "preco": 89.9,
+      "precoDe": 98.94,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T16:54:28.248Z"
+    },
+    {
+      "id": "77240",
+      "loja": "Amazon",
+      "titulo": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 110V - VSP-40-B",
+      "link": "https://www.amazon.com.br/dp/B09B15RDJ6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41UxRhqFWrL._SL400_.jpg",
+      "preco": 116.76,
+      "precoDe": 189.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T16:53:16.328Z"
+    },
+    {
+      "id": "77236",
+      "loja": "Shopee",
+      "titulo": "KIT 10 CADERNOS 1 Matéria Espiral Universitário Capa Dura 80 Folhas Masculino - Flow",
+      "link": "https://s.shopee.com.br/6fjw6bobdl",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvwm5h2fffnkb7_tn",
+      "preco": 79.47,
+      "precoDe": 137.02,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T16:49:12.135Z"
+    },
     {
       "id": "77234",
       "loja": "Amazon",
@@ -5905,102 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-23T11:06:13.980Z"
-    },
-    {
-      "id": "75235",
-      "loja": "Amazon",
-      "titulo": "Ar-Condicionado Split Inverter II 24000 BTUs Elgin Eco com Wi-Fi Integrado High Wall Quente e Frio HJQI24C2WC/HJQE24C2CC 220V",
-      "link": "https://www.amazon.com.br/dp/B0CW3RW688?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Tco9tx3KL._SL400_.jpg",
-      "preco": 3079.66,
-      "precoDe": 4277.25,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T11:03:10.719Z"
-    },
-    {
-      "id": "75229",
-      "loja": "Shopee",
-      "titulo": "Ar Condicionado 9000 BTUs Split Hi Wall Inverter Midea Frio Lite R-32 42EBVCB09M5 220V",
-      "link": "https://s.shopee.com.br/9pgshssr1V",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mtil039vswsne3_tn",
-      "preco": 1909,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T11:01:44.264Z"
-    },
-    {
-      "id": "75228",
-      "loja": "Amazon",
-      "titulo": "Cafeteira Arno Nescafé Dolce Gusto Genio S Basic Grafite DGS5, Multibebidas, 15 Bars, Função XL, Tanque Removível, Função Eco Mode, 110V",
-      "link": "https://www.amazon.com.br/dp/B0BMW95J7F?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Qb22teAIL._SL400_.jpg",
-      "preco": 294.46,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T11:00:14.071Z"
-    },
-    {
-      "id": "75207",
-      "loja": "Amazon",
-      "titulo": "Gel para Pele Seca Bio-Oil, Incolor, 50ml | Suaviza estrias e cicatrizes",
-      "link": "https://www.amazon.com.br/dp/B07VVB5NGC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41dDTsFkRbL._SL400_.jpg",
-      "preco": 14.58,
-      "precoDe": 35.99,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T01:00:34.106Z"
-    },
-    {
-      "id": "75205",
-      "loja": "Amazon",
-      "titulo": "O Chamado de Cthulhu",
-      "link": "https://www.amazon.com.br/dp/6580921943?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41g2NSQ5UwL._SL400_.jpg",
-      "preco": 13.01,
-      "precoDe": 29.9,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T00:00:14.769Z"
-    },
-    {
-      "id": "75204",
-      "loja": "Amazon",
-      "titulo": "Geladeira Panasonic NR-BB65GV7BC Frost Free Inverter 467L Black Glass Bivolt",
-      "link": "https://www.amazon.com.br/dp/B0HCPNDK21?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/216BjfkBrsL._SL400_.jpg",
-      "preco": 4411.22,
-      "precoDe": 6199,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T23:45:32.482Z"
-    },
-    {
-      "id": "75203",
-      "loja": "Amazon",
-      "titulo": "MONDIAL Micro-Ondas, Preto, 1200W, 220V - MO-01-21-B | Elétrico",
-      "link": "https://www.amazon.com.br/dp/B09NHW7BMR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41bSByyQkpL._SL400_.jpg",
-      "preco": 379.9,
-      "precoDe": 647.79,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T23:30:22.657Z"
-    },
-    {
-      "id": "75190",
-      "loja": "Amazon",
-      "titulo": "Monopoly Jogo de tabuleiro para a família, jogos de estratégia, 2 a 6 jogadores, jogos para crianças",
-      "link": "https://www.amazon.com.br/dp/B0DXQ86JZG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51JOiLdg2UL._SL400_.jpg",
-      "preco": 67.49,
-      "precoDe": 149.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T23:15:04.849Z"
     }
   ]
 }
