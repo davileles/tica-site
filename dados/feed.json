@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2026-12-26T11:23:25.535Z",
+  "atualizadoEm": "2026-12-26T11:42:11.194Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76954",
+      "loja": "Amazon",
+      "titulo": "Menina bonita do laço de fita",
+      "link": "https://www.amazon.com.br/dp/8508147597?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51cFb-donRL._SL400_.jpg",
+      "preco": 38.94,
+      "precoDe": 100,
+      "desconto": 61,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:42:07.468Z"
+    },
+    {
+      "id": "76952",
+      "loja": "Shopee",
+      "titulo": "Mop Com Centrifuga Inox e Cabo em Inox Com Refil De Microfibra 8 Litros Mopi",
+      "link": "https://s.shopee.com.br/7VJ2l14J3U",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvqg3fomv2f6ad_tn",
+      "preco": 25.89,
+      "precoDe": 34.52,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:41:32.343Z"
+    },
+    {
+      "id": "76951",
+      "loja": "Mercado Livre",
+      "titulo": "Whisky Chivas Regal 18 Anos Garrafa 750ml",
+      "link": "https://meli.la/1JWWCHA",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_838520-MLB97999654181_112025-O.webp",
+      "preco": 585.97,
+      "precoDe": 870.9,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:38:40.972Z"
+    },
+    {
+      "id": "76950",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Regal XV 15 anos Escocês - 750ml",
+      "link": "https://www.amazon.com.br/dp/B07XQMDMMY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+J3+5wcfL._SL400_.jpg",
+      "preco": 299.25,
+      "precoDe": 387.9,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:35:02.272Z"
+    },
+    {
+      "id": "76947",
+      "loja": "Amazon",
+      "titulo": "Protetor Auricular, Speedo, Moldado - Azul, Silicone moldado anatômico, bloqueia a entrada de água, acompanha estojo",
+      "link": "https://www.amazon.com.br/dp/B07FWLPHXM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31KcsvJ5RvL._SL400_.jpg",
+      "preco": 18.39,
+      "precoDe": 34.9,
+      "desconto": 34,
+      "cupom": "NADAR20",
+      "enviadoEm": "2026-12-26T11:34:27.000Z"
+    },
+    {
+      "id": "76944",
+      "loja": "Amazon",
+      "titulo": "Piracanjuba Leite Em Pó Integral Instantâneo A2 380G -",
+      "link": "https://www.amazon.com.br/dp/B0C91CG5RS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41QobXwPwpL._SL400_.jpg",
+      "preco": 21.51,
+      "precoDe": 34.9,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:29:49.310Z"
+    },
+    {
+      "id": "76937",
+      "loja": "Amazon",
+      "titulo": "Vodka Absolut Tabasco 750ml",
+      "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31NnJstSriL._SL400_.jpg",
+      "preco": 69.9,
+      "precoDe": 117.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:28:26.440Z"
+    },
+    {
+      "id": "76941",
+      "loja": "Mercado Livre",
+      "titulo": "Garrafa Térmica Soprano Safari - todas as opções de Cor",
+      "link": "https://meli.la/2UVZ2Dw",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_640800-MLA120495068465_102026-O.webp",
+      "preco": 21.73,
+      "precoDe": 69.9,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:27:49.507Z"
+    },
+    {
+      "id": "76940",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Blusa Regatinhas Feminina Básica Suplex Forro Duplo",
+      "link": "https://meli.la/1FXchHX",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_870712-MLB116795976886_092026-O.webp",
+      "preco": 33.99,
+      "precoDe": 69.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T11:26:05.923Z"
+    },
     {
       "id": "76932",
       "loja": "Mercado Livre",
@@ -2917,18 +3025,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-23T22:43:46.715Z"
-    },
-    {
-      "id": "76056",
-      "loja": "Amazon",
-      "titulo": "Whisky Chivas Regal XV 15 anos Escocês - 750ml",
-      "link": "https://www.amazon.com.br/dp/B07XQMDMMY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+J3+5wcfL._SL400_.jpg",
-      "preco": 315,
-      "precoDe": 387.9,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T22:22:39.164Z"
     },
     {
       "id": "76050",
@@ -5905,102 +6001,6 @@
       "desconto": null,
       "cupom": "OFERTASAPP",
       "enviadoEm": "2026-12-22T17:32:56.551Z"
-    },
-    {
-      "id": "74837",
-      "loja": "Mercado Livre",
-      "titulo": "Maquininha 3 Em 1 Kemei KM-1910 Aparador Pelo Corpo Água Resistente - todas as opções de Cor e Voltagem",
-      "link": "https://meli.la/1J2imm4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_916108-MLA99449118580_112025-O.webp",
-      "preco": 54,
-      "precoDe": 99.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T17:31:46.305Z"
-    },
-    {
-      "id": "74835",
-      "loja": "Amazon",
-      "titulo": "OFF! Kids Loção Repelente de Insetos e Mosquitos, 200ml",
-      "link": "https://www.amazon.com.br/dp/B07D2FT1G6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/310uDhYGHQL._SL400_.jpg",
-      "preco": 17,
-      "precoDe": 23.16,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T17:30:28.281Z"
-    },
-    {
-      "id": "74834",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Luxo Moderno Resistente Buffet Casual Baixos Transparente VYROX",
-      "link": "https://meli.la/2wMyFHq",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_626574-MLA107247857346_032026-O.webp",
-      "preco": 25.97,
-      "precoDe": 42.99,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T17:30:04.154Z"
-    },
-    {
-      "id": "74833",
-      "loja": "Amazon",
-      "titulo": "Algodão Quadrado Amamente® Baby 50 UN",
-      "link": "https://www.amazon.com.br/dp/B0DMFL21QM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41m2MmXzefL._SL400_.jpg",
-      "preco": 15.43,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T17:28:50.466Z"
-    },
-    {
-      "id": "74829",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Reserva Logan Masculino Básico Lançamento Macio",
-      "link": "https://meli.la/1KRU8sF",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_942593-MLB120675643609_112026-O-tnis-reserva-logan-masculino-basico-lancamento-macio.webp",
-      "preco": 174.14000000000001,
-      "precoDe": 429.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T17:26:43.892Z"
-    },
-    {
-      "id": "74824",
-      "loja": "Amazon",
-      "titulo": "Cortador de Parafusos Compacto KNIPEX CoBolt, 25,4 cm | Lâmina Entalhada",
-      "link": "https://www.amazon.com.br/dp/B0743C6WN2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21MhWi7FU9L._SL400_.jpg",
-      "preco": 567.94,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRESENTEAPP",
-      "enviadoEm": "2026-12-22T17:21:30.607Z"
-    },
-    {
-      "id": "74799",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Sacos de Lixo Perfumados Lavanda  10 Litros 160 Saquinhos Pia e Banheiro Neutraliza Odores",
-      "link": "https://s.shopee.com.br/3B9xZ6RiHG",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muwrdyvbrvnn51_tn",
-      "preco": 48.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:56:43.127Z"
-    },
-    {
-      "id": "74794",
-      "loja": "Amazon",
-      "titulo": "C3Tech Mouse Pad MP-50 Com Apoio Ergonomico e descanso do Pulso",
-      "link": "https://www.amazon.com.br/dp/B0BH53Z32X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31FujJnZBVL._SL400_.jpg",
-      "preco": 17.02,
-      "precoDe": 29.9,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:55:24.491Z"
     }
   ]
 }
