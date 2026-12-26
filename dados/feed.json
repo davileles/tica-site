@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-26T12:01:26.698Z",
+  "atualizadoEm": "2026-12-26T12:12:11.195Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76975",
+      "loja": "Amazon",
+      "titulo": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Capa Foil Limitada)",
+      "link": "https://www.amazon.com.br/dp/B0HJK1HWFR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41MUpWmPLGL._SL400_.jpg",
+      "preco": 404.1,
+      "precoDe": 799.9,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T12:11:41.180Z"
+    },
+    {
+      "id": "76973",
+      "loja": "Shopee",
+      "titulo": "Parafusadeira Furadeira 48V Íon-Lítio Sem Fio, 2 Baterias, Maleta Resistente e Kit Completo de Acessórios",
+      "link": "https://s.shopee.com.br/5VXyOmkMfR",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq4gc0bwb1flde_tn",
+      "preco": 99.99,
+      "precoDe": 108.68,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T12:02:51.307Z"
+    },
+    {
+      "id": "76972",
+      "loja": "Amazon",
+      "titulo": "Klein Tools 32536 Chave de fenda/porca de 10 dobras, Torx",
+      "link": "https://www.amazon.com.br/dp/B0031D252E?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31HkFuilfiL._SL400_.jpg",
+      "preco": 231.74,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-26T12:01:36.814Z"
+    },
     {
       "id": "76964",
       "loja": "Amazon",
@@ -4839,18 +4875,6 @@
       "enviadoEm": "2026-12-23T12:27:02.013Z"
     },
     {
-      "id": "75308",
-      "loja": "Amazon",
-      "titulo": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Capa Foil Limitada)",
-      "link": "https://www.amazon.com.br/dp/B0HJK1HWFR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MUpWmPLGL._SL400_.jpg",
-      "preco": 421.16,
-      "precoDe": 799.9,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T12:26:25.613Z"
-    },
-    {
       "id": "75307",
       "loja": "Amazon",
       "titulo": "Desodorante Corporal Aerossol Rexona All Body, Wild Rose, 150ml",
@@ -5977,30 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-22T18:19:26.734Z"
-    },
-    {
-      "id": "74883",
-      "loja": "Amazon",
-      "titulo": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, controla o brilho e previne o envelhecimento precoce",
-      "link": "https://www.amazon.com.br/dp/B0BD6755LC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31AO7xuBttL._SL400_.jpg",
-      "preco": 24.65,
-      "precoDe": 50.9,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T18:15:50.781Z"
-    },
-    {
-      "id": "74880",
-      "loja": "Amazon",
-      "titulo": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
-      "link": "https://www.amazon.com.br/dp/B0CH45G658?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51OlJyp-5zL._SL400_.jpg",
-      "preco": 116.91000000000001,
-      "precoDe": 148.69,
-      "desconto": 13,
-      "cupom": "VENTILAR10",
-      "enviadoEm": "2026-12-22T18:13:20.884Z"
     }
   ]
 }
