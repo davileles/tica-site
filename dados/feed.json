@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-25T23:40:31.135Z",
+  "atualizadoEm": "2026-12-26T00:36:59.864Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "76915",
+      "loja": "Amazon",
+      "titulo": "TIGREZORD BRANCO, POWER RANGERS, SUNNY",
+      "link": "https://www.amazon.com.br/dp/B0HKNY8BQS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51x14FOM9EL._SL400_.jpg",
+      "preco": 239.4,
+      "precoDe": 349.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-26T00:26:59.857Z"
+    },
     {
       "id": "76908",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-22T16:29:10.748Z"
-    },
-    {
-      "id": "74770",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker Red Label 750ml",
-      "link": "https://www.amazon.com.br/dp/B0086LLUG8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31-Z5K20FDL._SL400_.jpg",
-      "preco": 49.99,
-      "precoDe": 92.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-22T16:28:16.429Z"
     }
   ]
 }
