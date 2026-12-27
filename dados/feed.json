@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2026-12-27T16:19:29.532Z",
+  "atualizadoEm": "2026-12-27T16:49:29.540Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77923",
+      "loja": "Amazon",
+      "titulo": "Panela de Arroz Elétrica Elgin Capacidade 5 Xícaras 1 Litro 400W 220V | Cuba Antiaderente",
+      "link": "https://www.amazon.com.br/dp/B0BV4TKY77?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31bcD53cS+L._SL400_.jpg",
+      "preco": 97.94,
+      "precoDe": 149,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T16:46:08.172Z"
+    },
+    {
+      "id": "77909",
+      "loja": "Shopee",
+      "titulo": "Kit Whey Protein Primal 1kg + Creatina 500g 100% Pura - Soldiers Nutrition",
+      "link": "https://s.shopee.com.br/1W1rXH0YwE",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrgdkfdeckckaa_tn",
+      "preco": 139.9,
+      "precoDe": 170.61,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T16:38:27.891Z"
+    },
+    {
+      "id": "77897",
+      "loja": "Amazon",
+      "titulo": "Basike Caixa de Som Bluetooth Portátil 80W RMS (Pico 120W), TWS Estéreo | Bluetooth 5.3, Modos EQ, Luzes RGB, IPX6 Resistente à Água, Bateria 8000mAh, para Home Theater, Festa e Us",
+      "link": "https://www.amazon.com.br/dp/B0FPXFBDPM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41s-4ZtlnHL._SL400_.jpg",
+      "preco": 277.18,
+      "precoDe": 365.99,
+      "desconto": 11,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-27T16:35:53.940Z"
+    },
+    {
+      "id": "77882",
+      "loja": "Amazon",
+      "titulo": "Cabo Carregador Usb Tipo - C 2 Metros Baseus Cafule (200, centímetros)",
+      "link": "https://www.amazon.com.br/dp/B019RNBLHQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41HmGZXioOL._SL400_.jpg",
+      "preco": 25.32,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-27T16:30:41.400Z"
+    },
+    {
+      "id": "77880",
+      "loja": "Amazon",
+      "titulo": "Chave Catraca Rotatória GearWrench, 6 mm (1/4\"), 72 Dentes, 16 cm | Material Duplo, Comprimento 6-3/4 polegadas",
+      "link": "https://www.amazon.com.br/dp/B001M0O1BQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31UoT4mZ2qL._SL400_.jpg",
+      "preco": 209.49,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "PRESENTEAPP",
+      "enviadoEm": "2026-12-27T16:21:25.594Z"
+    },
+    {
+      "id": "77877",
+      "loja": "Mercado Livre",
+      "titulo": "Biquíni Amarração Cortininha Suplex C/ Bojo Verão Piscina",
+      "link": "https://meli.la/1gEpH1b",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_810253-MLB122216279789_112026-O-biquini-amarraco-cortininha-suplex-c-bojo-vero-piscina.webp",
+      "preco": 25.13,
+      "precoDe": 48.98,
+      "desconto": 27,
+      "cupom": "PRECINHO",
+      "enviadoEm": "2026-12-27T16:20:22.823Z"
+    },
     {
       "id": "77876",
       "loja": "Shopee",
@@ -253,18 +325,6 @@
       "desconto": 53,
       "cupom": null,
       "enviadoEm": "2026-12-27T14:54:35.861Z"
-    },
-    {
-      "id": "77751",
-      "loja": "Amazon",
-      "titulo": "Cabo Carregador Usb Tipo - C 2 Metros Baseus Cafule (200, centímetros)",
-      "link": "https://www.amazon.com.br/dp/B019RNBLHQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HmGZXioOL._SL400_.jpg",
-      "preco": 25.32,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-27T14:43:29.285Z"
     },
     {
       "id": "77750",
@@ -5941,66 +6001,6 @@
       "desconto": 9,
       "cupom": null,
       "enviadoEm": "2026-12-23T20:03:18.245Z"
-    },
-    {
-      "id": "75887",
-      "loja": "Amazon",
-      "titulo": "Cosco Kids, Cadeira de Refeição Convertty 8 em 1, Cinza",
-      "link": "https://www.amazon.com.br/dp/B0BB4Y6ZNL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jm0GIAnCL._SL400_.jpg",
-      "preco": 460.84,
-      "precoDe": 899,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T19:58:08.858Z"
-    },
-    {
-      "id": "75884",
-      "loja": "Shopee",
-      "titulo": "Chaleira Elétrica Inox 2l Com Desligamento Automático Full",
-      "link": "https://s.shopee.com.br/4qIDKuBMw2",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nf-mnfpx6z1slc5e1_tn",
-      "preco": 59.99,
-      "precoDe": 199.97,
-      "desconto": 70,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T19:48:49.544Z"
-    },
-    {
-      "id": "75882",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Bermuda Linho Masculina Praia Social Casual Verão",
-      "link": "https://meli.la/2h8LtCT",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_776719-MLB119264116448_112026-O.webp",
-      "preco": 78,
-      "precoDe": 139.9,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T19:44:14.715Z"
-    },
-    {
-      "id": "75881",
-      "loja": "Amazon",
-      "titulo": "Teclado Gamer Com Fio Logitech G512 X 98 DUAL SWAP Magnético/Mecânico, switches hot swappable TMR, RAPID TRIGGER, RGB LIGHTSYNC, Compatível com PC e Mac, Layout US - Branco",
-      "link": "https://www.amazon.com.br/dp/B0GNZ76PT2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ElidEgfaL._SL400_.jpg",
-      "preco": 881.99,
-      "precoDe": 1499.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T19:42:57.510Z"
-    },
-    {
-      "id": "75879",
-      "loja": "Amazon",
-      "titulo": "Bourbon Whisky 1792 Small Batch - 750ml",
-      "link": "https://www.amazon.com.br/dp/B07DLCP25Y?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31p2nikBpSL._SL400_.jpg",
-      "preco": 199.92,
-      "precoDe": 249.9,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T19:39:42.966Z"
     }
   ]
 }
