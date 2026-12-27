@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T14:49:29.981Z",
+  "atualizadoEm": "2026-12-27T15:19:30.249Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -12,6 +12,18 @@
       "limite": null,
       "observacao": "Cadastrado sozinho em 27/12/2026: citado no post e confirmado na pagina do produto B0HJRYQB2Z",
       "validadeAte": "2026-12-28T13:29:41.712Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
+    {
+      "codigo": "5OFFBRPROMO",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 5,
+      "minimo": null,
+      "maximo": null,
+      "limite": 60,
+      "observacao": "Cupom válido no app Amazon",
+      "validadeAte": "2026-12-28T15:03:02.000Z",
       "url": "https://link.amazon/B0aA3uVrC"
     },
     {
@@ -1707,15 +1719,15 @@
       "url": "https://meli.la/2xystLt"
     },
     {
-      "codigo": "MELIL9",
+      "codigo": "MELIOI",
       "loja": "Mercado Livre",
       "tipo": "pct",
       "valor": 10,
-      "minimo": 129,
+      "minimo": 159,
       "maximo": null,
-      "limite": 60,
-      "observacao": "Válido em Decoração e Eletros",
-      "validadeAte": "2026-12-28T12:00:02.000Z",
+      "limite": 40,
+      "observacao": "Válido em produtos de Moda e Bem-Estar selecionados",
+      "validadeAte": "2026-12-28T15:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
