@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-27T21:19:29.558Z",
+  "atualizadoEm": "2026-12-27T21:31:34.074Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78221",
+      "loja": "Amazon",
+      "titulo": "Aperitivo Aperol - Garrafa Magnum 3L",
+      "link": "https://www.amazon.com.br/dp/B00XUG8TOU?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41q-SKb5tbL._SL400_.jpg",
+      "preco": 562.01,
+      "precoDe": 799,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T21:21:34.070Z"
+    },
     {
       "id": "78220",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-23T22:57:08.417Z"
-    },
-    {
-      "id": "76077",
-      "loja": "Amazon",
-      "titulo": "Basike Power Bank, Carregador Portátil Universal 20000mAh, Rápido 22,5W | 2 Cabos Integrados (USB-C, Lightning) Carregamento Rápido, USB-A(até 22.5W)+USB-C(até PD20W), Led Indicado",
-      "link": "https://www.amazon.com.br/dp/B0DP1VVFLP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41gp47JrcYL._SL400_.jpg",
-      "preco": 118.89999999999999,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-23T22:53:18.728Z"
     }
   ]
 }
