@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-27T17:19:29.554Z",
+  "atualizadoEm": "2026-12-27T17:35:53.579Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77949",
+      "loja": "Amazon",
+      "titulo": "Protetor Solar Corporal em Creme Sundown Praia e Piscina, FPS 30, 200ml | Protege do sol, FPS 30",
+      "link": "https://www.amazon.com.br/dp/B079VPS7NM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+jt5v1qGS._SL400_.jpg",
+      "preco": 32.99,
+      "precoDe": 55.99,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T17:25:53.576Z"
+    },
+    {
+      "id": "77947",
+      "loja": "Mercado Livre",
+      "titulo": "Chave Biela Ou L 14 Mm - Gr01800014 - Gedore Red",
+      "link": "https://meli.la/27eosTo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_919285-MLA100081043087_122025-O.webp",
+      "preco": 39,
+      "precoDe": 59,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T17:21:32.160Z"
+    },
     {
       "id": "77945",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-12-23T20:52:02.359Z"
-    },
-    {
-      "id": "75912",
-      "loja": "Amazon",
-      "titulo": "Chocolate M&M'S Crispy 120g",
-      "link": "https://www.amazon.com.br/dp/B0CFG126HW?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41z9gLvhyfL._SL400_.jpg",
-      "preco": 10.99,
-      "precoDe": 15.99,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T20:50:49.419Z"
-    },
-    {
-      "id": "75911",
-      "loja": "Amazon",
-      "titulo": "Baggio Café Cápsulas De Café Aroma Chocolate Trufado Compatível Com Nespresso Contém 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B07DNHZD15?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+AFNfTKyL._SL400_.jpg",
-      "preco": 21.9,
-      "precoDe": 25.9,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T20:49:30.893Z"
     }
   ]
 }
