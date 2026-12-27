@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-27T20:49:29.558Z",
+  "atualizadoEm": "2026-12-27T21:04:38.998Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78175",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
+      "link": "https://s.shopee.com.br/AKdGL9dm4h",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec_tn",
+      "preco": 22.9,
+      "precoDe": 49.78,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T20:54:38.996Z"
+    },
+    {
+      "id": "78167",
+      "loja": "Amazon",
+      "titulo": "MONDIAL Ventilador de mesa 30cm, 220V, Branco/Azul - V-30-6P",
+      "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41S-TyLxgxL._SL400_.jpg",
+      "preco": 89.91000000000001,
+      "precoDe": 154,
+      "desconto": 35,
+      "cupom": "VENTILAR10",
+      "enviadoEm": "2026-12-27T20:53:36.741Z"
+    },
     {
       "id": "78161",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-23T22:50:39.907Z"
-    },
-    {
-      "id": "76072",
-      "loja": "Amazon",
-      "titulo": "Lenços Umedecidos Johnson's Baby Limpeza e Suavidade, 44 Unidades | Hipoalergênico",
-      "link": "https://www.amazon.com.br/dp/B07LBM4STJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41dXDqS3DzL._SL400_.jpg",
-      "preco": 8.85,
-      "precoDe": 15.49,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T22:43:46.715Z"
-    },
-    {
-      "id": "76050",
-      "loja": "Amazon",
-      "titulo": "Sabonete Líquido Bebê Glicerina 400ml – Baruel Baby | Limpeza suave com glicerina",
-      "link": "https://www.amazon.com.br/dp/B095D664HJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/312Ay9AaqjL._SL400_.jpg",
-      "preco": 16.19,
-      "precoDe": 22.69,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T22:20:35.255Z"
     }
   ]
 }
