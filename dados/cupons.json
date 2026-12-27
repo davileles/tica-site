@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T20:19:32.035Z",
+  "atualizadoEm": "2026-12-27T22:19:31.605Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -277,6 +277,30 @@
       "observacao": null,
       "validadeAte": "2027-01-01T02:59:59.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17780&id=1207116"
+    },
+    {
+      "codigo": "MELIN27",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 120,
+      "minimo": 999,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra diferentes",
+      "validadeAte": "2026-12-28T22:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "VADSJYE",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 45,
+      "minimo": 399,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra diferentes",
+      "validadeAte": "2026-12-28T22:00:00.000Z",
+      "url": "https://meli.la/2xystLt"
     },
     {
       "codigo": "PRECINHO",
@@ -1692,6 +1716,18 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MILIKBS",
+      "loja": "Mercado Livre",
+      "tipo": "reais",
+      "valor": 15,
+      "minimo": 119,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Três cupons de desconto em valor fixo para o Mercado Livre com mínimos de compra diferentes",
+      "validadeAte": "2026-12-28T22:00:00.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
