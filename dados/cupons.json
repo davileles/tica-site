@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-27T12:13:10.259Z",
+  "atualizadoEm": "2026-12-27T13:48:57.504Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "NOTE400",
+      "loja": "Amazon",
+      "tipo": "reais",
+      "valor": 400,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 27/12/2026: citado no post e confirmado na pagina do produto B0HJRYQB2Z",
+      "validadeAte": "2026-12-28T13:29:41.712Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "QUEROBT20",
       "loja": "BELEZA NA WEB",
