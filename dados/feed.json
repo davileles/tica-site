@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-27T22:19:29.559Z",
+  "atualizadoEm": "2026-12-27T22:37:11.471Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78252",
+      "loja": "Mercado Livre",
+      "titulo": "Garrafa Térmica 950ml Com Alça Aço Inox 304 Boca Larga Verde-escuro - R$ 69,99",
+      "link": "https://meli.la/2qNZisu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_989532-MLB108616592523_032026-P.webp",
+      "preco": 69.99,
+      "precoDe": 98,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T22:27:11.468Z"
+    },
+    {
+      "id": "78250",
+      "loja": "Mercado Livre",
+      "titulo": "Lattafa Asad Eau De Parfum Bourbon Masculino - R$ 157",
+      "link": "https://meli.la/1m7tMys",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_678395-MLA91142701836_092025-P.webp",
+      "preco": 142,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "MILIKBS",
+      "enviadoEm": "2026-12-27T22:25:18.007Z"
+    },
+    {
+      "id": "78247",
+      "loja": "Amazon",
+      "titulo": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
+      "link": "https://www.amazon.com.br/dp/B0FNQ2TPDZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/412u1ISvtCL._SL400_.jpg",
+      "preco": 21.62,
+      "precoDe": 34.99,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T22:22:48.846Z"
+    },
     {
       "id": "78238",
       "loja": "Mercado Livre",
@@ -3039,18 +3075,6 @@
       "enviadoEm": "2026-12-26T12:37:36.072Z"
     },
     {
-      "id": "76989",
-      "loja": "Amazon",
-      "titulo": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
-      "link": "https://www.amazon.com.br/dp/B0FNQ2TPDZ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/412u1ISvtCL._SL400_.jpg",
-      "preco": 22.76,
-      "precoDe": 34.99,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T12:32:12.161Z"
-    },
-    {
       "id": "76986",
       "loja": "Shopee",
       "titulo": "Kit Coala Laundry Lava Roupas 5L + 2 Amaciantes 1L - Orquídea Negra",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-24T11:22:49.558Z"
-    },
-    {
-      "id": "76115",
-      "loja": "Mercado Livre",
-      "titulo": "Chave Axial Com Catraca 1/4  Silent Gear Gedore - 036.395",
-      "link": "https://meli.la/1Yo2kG5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_909989-MLB93647323024_102025-O.webp",
-      "preco": 138,
-      "precoDe": 176.34,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:21:21.182Z"
-    },
-    {
-      "id": "76114",
-      "loja": "Amazon",
-      "titulo": "Ar Condicionado Split Elgin Eco Inverter II 18000 BTU/h Quente e Frio Monofásico 45HJQI18C2WC – 220 Volts",
-      "link": "https://www.amazon.com.br/dp/B0DJFTDVX6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31roKujaqAL._SL400_.jpg",
-      "preco": 2699.98,
-      "precoDe": 3199,
-      "desconto": 16,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:19:30.457Z"
     }
   ]
 }
