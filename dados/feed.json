@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-26T23:58:32.225Z",
+  "atualizadoEm": "2026-12-27T01:07:34.627Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77508",
+      "loja": "Amazon",
+      "titulo": "Suporte para notas adesivas Post-it CAT-330, design de gato, branco",
+      "link": "https://www.amazon.com.br/dp/B00I4HV3TS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/317K6TXDxUL._SL400_.jpg",
+      "preco": 67.74,
+      "precoDe": 153.26,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T00:57:34.622Z"
+    },
     {
       "id": "77465",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-23T15:02:34.658Z"
-    },
-    {
-      "id": "75525",
-      "loja": "Amazon",
-      "titulo": "Vinho Frisante Monte Pascoal Rosé 750ml | Vinho Frisante, Garrafa Decorada, Cor Rosada, Estilo Moderno, Importado",
-      "link": "https://www.amazon.com.br/dp/B07YNYPYVV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31-+O1B0iDL._SL400_.jpg",
-      "preco": 32.9,
-      "precoDe": 34.9,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:01:59.636Z"
     }
   ]
 }
