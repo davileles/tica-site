@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-27T01:07:34.627Z",
+  "atualizadoEm": "2026-12-27T11:12:11.208Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77517",
+      "loja": "Amazon",
+      "titulo": "Whisky Bell's, 700ml",
+      "link": "https://www.amazon.com.br/dp/B07FPYWGSR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Rqza7Hl+L._SL400_.jpg",
+      "preco": 43.29,
+      "precoDe": 59.9,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:11:06.881Z"
+    },
+    {
+      "id": "77514",
+      "loja": "Shopee",
+      "titulo": "Caixa de Som Aiwa Boombox Light Plus AWS-BBS-01-LBL Bluetooth Ativa Portátil 200W USB",
+      "link": "https://s.shopee.com.br/70MniFMSHT",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mts1pex5yl1j51_tn",
+      "preco": 1614.05,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:03:32.224Z"
+    },
+    {
+      "id": "77515",
+      "loja": "Shopee",
+      "titulo": "Bateria Makita 18V 6.0Ah para Ferramentas Elétricas Makita LXT Bivolt Íons de Lítio BL1860B",
+      "link": "https://s.shopee.com.br/1W1rAEJ2Ws",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mmq6rq8ki68705_tn",
+      "preco": 799,
+      "precoDe": 1037.66,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:02:13.918Z"
+    },
+    {
+      "id": "77513",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.85,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:01:40.582Z"
+    },
     {
       "id": "77508",
       "loja": "Amazon",
@@ -1297,18 +1345,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-26T14:14:09.867Z"
-    },
-    {
-      "id": "77094",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.87,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:12:26.565Z"
     },
     {
       "id": "77093",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-23T15:12:08.349Z"
-    },
-    {
-      "id": "75534",
-      "loja": "Amazon",
-      "titulo": "Shampoo Eudora Siàge Pro Cronology, 250ml | Cronograma capilar completo e prático",
-      "link": "https://www.amazon.com.br/dp/B0CGML9S24?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31BiSbjsgvL._SL400_.jpg",
-      "preco": 19.99,
-      "precoDe": 45.99,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:10:10.307Z"
-    },
-    {
-      "id": "75528",
-      "loja": "Mercado Livre",
-      "titulo": "Piscina Banheira Inflável Infantil Redonda 180 Litros - Mor",
-      "link": "https://meli.la/12pwBkg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_992342-MLA113094702639_062026-O.webp",
-      "preco": 39.9,
-      "precoDe": 59,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:05:08.981Z"
-    },
-    {
-      "id": "75526",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Escolar Infantil Stitch Angel Mochila Rodinha Lancheira Turquesa Stitch E Angel - R$ 184,20",
-      "link": "https://meli.la/18JfnyS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_909183-MLB120146976440_112026-P.webp",
-      "preco": 184.2,
-      "precoDe": 299.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:02:34.658Z"
     }
   ]
 }
