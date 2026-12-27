@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-27T11:42:11.208Z",
+  "atualizadoEm": "2026-12-27T11:58:27.213Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77534",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.85,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:48:27.208Z"
+    },
+    {
+      "id": "77531",
+      "loja": "Shopee",
+      "titulo": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
+      "link": "https://s.shopee.com.br/1BP0oV0nYD",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d_tn",
+      "preco": 16.49,
+      "precoDe": 31.71,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:46:48.797Z"
+    },
+    {
+      "id": "77532",
+      "loja": "Mercado Livre",
+      "titulo": "Óculos Esportivo De Sol Ciclismo Corrida Beach Tennis Uv400",
+      "link": "https://meli.la/2UgvQ8v",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_972894-MLB89458930736_082025-O-oculos-esportivo-de-sol-ciclismo-corrida-beach-tennis-uv400.webp",
+      "preco": 29.869999999999997,
+      "precoDe": 59.99,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:45:26.301Z"
+    },
+    {
+      "id": "77530",
+      "loja": "Mercado Livre",
+      "titulo": "Torneira Cozinha Preta Fria Tubo Flex Bancada/parede 1/2 Pol - R$ 25,99",
+      "link": "https://meli.la/12ka89m",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_883061-MLB112442981768_062026-P.webp",
+      "preco": 25.99,
+      "precoDe": 47.98,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T11:44:06.862Z"
+    },
     {
       "id": "77528",
       "loja": "Amazon",
@@ -109,18 +157,6 @@
       "desconto": 23,
       "cupom": null,
       "enviadoEm": "2026-12-27T11:02:13.918Z"
-    },
-    {
-      "id": "77513",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.85,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:01:40.582Z"
     },
     {
       "id": "77508",
@@ -5965,42 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-23T15:59:46.024Z"
-    },
-    {
-      "id": "75616",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Cuecas Boxer Masculina Up Underwear Cotton Algodão Masculina Sortido",
-      "link": "https://s.shopee.com.br/6fjrG7mMrl",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mo461oe5ih36d2_tn",
-      "preco": 47.92,
-      "precoDe": 73.05,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:53:34.304Z"
-    },
-    {
-      "id": "75592",
-      "loja": "Shopee",
-      "titulo": "Refil Body Splash Cheiro de Coragem 200ml Spoiler Feminino Fragrância Corporal Marcante Dia a Dia",
-      "link": "https://s.shopee.com.br/9pgt1VXsnk",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mqz4cqh6ypl12d_tn",
-      "preco": 29.919999999999998,
-      "precoDe": 49.87,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:47:14.762Z"
-    },
-    {
-      "id": "75569",
-      "loja": "Shopee",
-      "titulo": "suporte Ergonômico dobravel Portátil Celular/tablet - Ajustável Mesa/SUPORTE",
-      "link": "https://s.shopee.com.br/4VfMf9NvOL",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljpy92ri00p68b_tn",
-      "preco": 10.99,
-      "precoDe": 43.96,
-      "desconto": 75,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T15:39:03.812Z"
     }
   ]
 }
