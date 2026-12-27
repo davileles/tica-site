@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-27T15:19:28.427Z",
+  "atualizadoEm": "2026-12-27T15:49:29.523Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77856",
+      "loja": "Amazon",
+      "titulo": "Babá Eletrônica, TakTark Câmera para Bebês com Tela de 3.2\", Visão Noturna Infravermelha, Áudio Bidirecional, Detecção de Som VOX, Monitoramento Temperatura, Canção de Ninar",
+      "link": "https://www.amazon.com.br/dp/B0975WWR2C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41BwFMyAiRL._SL400_.jpg",
+      "preco": 271.05999999999995,
+      "precoDe": 399.99,
+      "desconto": 20,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-27T15:44:31.567Z"
+    },
+    {
+      "id": "77842",
+      "loja": "Amazon",
+      "titulo": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
+      "link": "https://www.amazon.com.br/dp/B0BT52CP9B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/513jwgJt1ML._SL400_.jpg",
+      "preco": 150.58,
+      "precoDe": 279.9,
+      "desconto": 40,
+      "cupom": "VENTILAR10",
+      "enviadoEm": "2026-12-27T15:37:50.886Z"
+    },
+    {
+      "id": "77840",
+      "loja": "Shopee",
+      "titulo": "Macacão Pelúcia Menina e Menino Dinossauro 6 meses a 3 anos",
+      "link": "https://s.shopee.com.br/6fjxcX3XM2",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mwk649ve6q6973_tn",
+      "preco": 62,
+      "precoDe": 108.77,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T15:35:58.776Z"
+    },
+    {
+      "id": "77835",
+      "loja": "Amazon",
+      "titulo": "CRESCENT - Conjunto de 8 peças de ponta de diamante moldado co- (CDT8PCSET)",
+      "link": "https://www.amazon.com.br/dp/B0BDTVQSBN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41JZAdl-cnL._SL400_.jpg",
+      "preco": 224.22,
+      "precoDe": 244.95,
+      "desconto": 8,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T15:34:40.451Z"
+    },
+    {
+      "id": "77833",
+      "loja": "Amazon",
+      "titulo": "Tenis Tide Osklen, Masculino, Marinho, 40",
+      "link": "https://www.amazon.com.br/dp/B0H37R4241?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21ObO8ZGDwL._SL400_.jpg",
+      "preco": 137.43,
+      "precoDe": 397,
+      "desconto": 57,
+      "cupom": "MODAPRIME20",
+      "enviadoEm": "2026-12-27T15:31:05.463Z"
+    },
+    {
+      "id": "77832",
+      "loja": "Mercado Livre",
+      "titulo": "Coquetel Alcoólico Busca Brisa 1l Drink Refrescante",
+      "link": "https://meli.la/2Dm7oxt",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_949773-MLA116563329778_092026-O.webp",
+      "preco": 36.34,
+      "precoDe": 70,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T15:24:47.746Z"
+    },
+    {
+      "id": "77830",
+      "loja": "Mercado Livre",
+      "titulo": "Jogo De Pratos Sobremesa Biona Cerâmica Folk 19cm 6 Pç Cor Branco E Preto Geométrico",
+      "link": "https://meli.la/2TWBbFk",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_670489-MLA95527360780_102025-O.webp",
+      "preco": 46.06,
+      "precoDe": 98.41,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T15:24:06.783Z"
+    },
     {
       "id": "77808",
       "loja": "Shopee",
@@ -325,18 +409,6 @@
       "desconto": 62,
       "cupom": null,
       "enviadoEm": "2026-12-27T13:55:07.011Z"
-    },
-    {
-      "id": "77614",
-      "loja": "Amazon",
-      "titulo": "Babá Eletrônica, TakTark Câmera para Bebês com Tela de 3.2\", Visão Noturna Infravermelha, Áudio Bidirecional, Detecção de Som VOX, Monitoramento Temperatura, Canção de Ninar",
-      "link": "https://www.amazon.com.br/dp/B0975WWR2C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41BwFMyAiRL._SL400_.jpg",
-      "preco": 271.05999999999995,
-      "precoDe": 399.99,
-      "desconto": 20,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-27T13:38:55.928Z"
     },
     {
       "id": "77610",
@@ -5929,78 +6001,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-23T19:01:32.144Z"
-    },
-    {
-      "id": "75831",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Fila Corrida Preto Feminino Amortecido Leve",
-      "link": "https://meli.la/1fSMw5r",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687786-MLB95118465183_102025-O-tnis-fila-corrida-preto-feminino-amortecido-leve.webp",
-      "preco": 156.5,
-      "precoDe": 299.99,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:56:52.811Z"
-    },
-    {
-      "id": "75823",
-      "loja": "Mercado Livre",
-      "titulo": "Short Jeans Feminino Meia Coxa Cintura Alta Levanta Bumbum",
-      "link": "https://meli.la/18WqCYX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_945892-MLB110123744848_042026-O-short-jeans-feminino-meia-coxa-cintura-alta-levanta-bumbum.webp",
-      "preco": 49.41,
-      "precoDe": 99.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:55:20.929Z"
-    },
-    {
-      "id": "75822",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Rabanne Million Gold Elixir Parfum Intense - todas as opções de volume e recarregável",
-      "link": "https://meli.la/26KmAB8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_926166-MLA90151992333_082025-O.webp",
-      "preco": 653,
-      "precoDe": 1248.85,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:53:59.797Z"
-    },
-    {
-      "id": "75819",
-      "loja": "Amazon",
-      "titulo": "Whisky The Glenlivet Founder's Reserve Single Malt Escocês - 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07FPZQZK4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41VYHHhkcCL._SL400_.jpg",
-      "preco": 242.99,
-      "precoDe": 368.9,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:52:48.026Z"
-    },
-    {
-      "id": "75817",
-      "loja": "Mercado Livre",
-      "titulo": "Ração Dog Chow Extra Life Cães Adultos Médio/Grande 15Kg",
-      "link": "https://meli.la/1QB18QX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_984933-MLA99441374072_112025-O.webp",
-      "preco": 122.32,
-      "precoDe": 226.62,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:52:09.956Z"
-    },
-    {
-      "id": "75816",
-      "loja": "Amazon",
-      "titulo": "Chocolate M&M'S Amendoim 132g",
-      "link": "https://www.amazon.com.br/dp/B0FQW37LSV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41mQfZLvO+L._SL400_.jpg",
-      "preco": 10.99,
-      "precoDe": 15.99,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T18:50:50.092Z"
     }
   ]
 }
