@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-27T12:13:07.680Z",
+  "atualizadoEm": "2026-12-27T12:23:46.401Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "77544",
+      "loja": "Mercado Livre",
+      "titulo": "Mala De Ferramentas Profissional Maleta Organizadora Caixa",
+      "link": "https://meli.la/2sedyU7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_626254-MLB110385969025_042026-O.webp",
+      "preco": 37.75,
+      "precoDe": 89.9,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T12:13:46.399Z"
+    },
     {
       "id": "77541",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "BRINQUEDOS",
       "enviadoEm": "2026-12-23T16:14:23.981Z"
-    },
-    {
-      "id": "75630",
-      "loja": "Amazon",
-      "titulo": "Buba, Lavador Nasal Seringa Dino Verde",
-      "link": "https://www.amazon.com.br/dp/B0CG6NDHPY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KlJKN3nfL._SL400_.jpg",
-      "preco": 13.14,
-      "precoDe": 20.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T16:10:56.409Z"
     }
   ]
 }
