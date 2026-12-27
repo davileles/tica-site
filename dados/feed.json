@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-27T21:49:29.559Z",
+  "atualizadoEm": "2026-12-27T22:19:29.559Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78238",
+      "loja": "Mercado Livre",
+      "titulo": "Ar Condicionado Split Philco Eco Inverter 9000 Btu Frio 220v 220v - R$ 1.839",
+      "link": "https://meli.la/1D6ohnz",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_977933-MLB121506572920_122026-P.webp",
+      "preco": 1839,
+      "precoDe": 3000,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T22:09:50.799Z"
+    },
+    {
+      "id": "78237",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k - R$ 36,79",
+      "link": "https://meli.la/1pCveY8",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_861345-MLB83608621344_042025-P.webp",
+      "preco": 36.79,
+      "precoDe": 66,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T22:08:31.984Z"
+    },
+    {
+      "id": "78236",
+      "loja": "Shopee",
+      "titulo": "Furadeira Parafusadeira Impacto 18V Einhell Solo Mandril 13mm Alvenaria Madeira Metal Sem Bateria",
+      "link": "https://s.shopee.com.br/6VQXqhVyrE",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-muj7jx1zsufac1_tn",
+      "preco": 319.9,
+      "precoDe": 450.56,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2026-12-27T22:02:11.970Z"
+    },
     {
       "id": "78229",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 16,
       "cupom": null,
       "enviadoEm": "2026-12-24T11:19:30.457Z"
-    },
-    {
-      "id": "76110",
-      "loja": "Amazon",
-      "titulo": "Suplemento Pré-Treino Max Titanium Hórus, Citrus, 300g | Cafeína 150mg por porção",
-      "link": "https://www.amazon.com.br/dp/B09SJT773X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/415jjyFL+DL._SL400_.jpg",
-      "preco": 54.11,
-      "precoDe": 66.93,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:07:07.171Z"
-    },
-    {
-      "id": "76106",
-      "loja": "Shopee",
-      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
-      "link": "https://s.shopee.com.br/3Vmql6qvng",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38_tn",
-      "preco": 209.9,
-      "precoDe": 308.68,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:01:16.739Z"
-    },
-    {
-      "id": "76085",
-      "loja": "Amazon",
-      "titulo": "Camiseta Masculina New Balance Athletics Logo, Cinza Claro Mescla, P",
-      "link": "https://www.amazon.com.br/dp/B0DSTG5Q8V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fU6qtJfrL._SL400_.jpg",
-      "preco": 64.86,
-      "precoDe": 189.99,
-      "desconto": 66,
-      "cupom": null,
-      "enviadoEm": "2026-12-23T23:55:36.282Z"
     }
   ]
 }
