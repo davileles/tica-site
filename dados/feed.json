@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-28T14:08:35.075Z",
+  "atualizadoEm": "2026-12-28T14:14:54.948Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78710",
+      "loja": "Amazon",
+      "titulo": "POWERTEC Conjunto de blocos de lixamento a vácuo com extração de poeira OD de 2,5 cm, lixa de gancho e laço livre de poeira (40, 80, 120, 180, 240, 10 cada) para marcenaria, ferram",
+      "link": "https://www.amazon.com.br/dp/B0CKYSKLK6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PtCrTP8kL._SL400_.jpg",
+      "preco": 129.6,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T14:13:09.419Z"
+    },
+    {
+      "id": "78690",
+      "loja": "Amazon",
+      "titulo": "Aperitivo Bitter Campari 748ml",
+      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31blnJEXZ8L._SL400_.jpg",
+      "preco": 44.9,
+      "precoDe": 59.9,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T14:10:22.258Z"
+    },
+    {
+      "id": "78706",
+      "loja": "Shopee",
+      "titulo": "Kit 5 Body de Bebê Manga Curta Liso Suedine 100% Algodão Minimalista Tons Terrosos Unissex Menino Menina.",
+      "link": "https://s.shopee.com.br/1BP2ZNshnR",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mm22mqxlalfo1f_tn",
+      "preco": 64.9,
+      "precoDe": 99.85,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T14:09:37.770Z"
+    },
     {
       "id": "78670",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 55,
       "cupom": "MELI8J",
       "enviadoEm": "2026-12-24T15:15:53.803Z"
-    },
-    {
-      "id": "76353",
-      "loja": "Shopee",
-      "titulo": "OralGos Escova Premium com Cerdas de Carvão,Cerdas de altadensidade+Pega Antiderrapante",
-      "link": "https://s.shopee.com.br/1BOwG72hAx",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454_tn",
-      "preco": 19.9,
-      "precoDe": 52.37,
-      "desconto": 62,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T15:12:50.872Z"
-    },
-    {
-      "id": "76325",
-      "loja": "Mercado Livre",
-      "titulo": "Impressora 3D Bambu Lab A1 - todas as opções de cor e voltagem",
-      "link": "https://meli.la/1VYUYuk",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_971204-MLA99948541879_112025-O.webp",
-      "preco": 2849.97,
-      "precoDe": 5599,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T14:53:18.644Z"
-    },
-    {
-      "id": "76324",
-      "loja": "Shopee",
-      "titulo": "Kit Conjunto 19 Pçs De Utensílios Facas Silicone e Plástico Cozinha Jogo Completo Batedeira Colher Pegador",
-      "link": "https://s.shopee.com.br/115W2MZHmZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renk-m1xc44ie67goa3_tn",
-      "preco": 55.97,
-      "precoDe": 207.3,
-      "desconto": 73,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T14:51:58.260Z"
     }
   ]
 }
