@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-28T14:14:54.948Z",
+  "atualizadoEm": "2026-12-28T14:29:54.292Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78732",
+      "loja": "Amazon",
+      "titulo": "Brinquedo Sensorial Bebe Infantil Montessori. Cubo De Atividades Educativo 8 em 1. Educacional Desenvolvimento Presente Crianças Bebês.",
+      "link": "https://www.amazon.com.br/dp/B0FMZVQZ8R?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41k5CUHWHDL._SL400_.jpg",
+      "preco": 71.91,
+      "precoDe": 79.9,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T14:19:54.290Z"
+    },
+    {
+      "id": "78713",
+      "loja": "Amazon",
+      "titulo": "Colgate Total Original Mint Creme Dental com Flúor, 2x180g",
+      "link": "https://www.amazon.com.br/dp/B0FPN7WWF8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41iCJIrYK6L._SL400_.jpg",
+      "preco": 23.73,
+      "precoDe": 38.45,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T14:16:28.466Z"
+    },
     {
       "id": "78710",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "ACHADOSAPP",
       "enviadoEm": "2026-12-24T15:21:44.792Z"
-    },
-    {
-      "id": "76367",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Feminino Refilável Eau de Parfum Angel Mugler 25ml",
-      "link": "https://meli.la/2MfAMwU",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_726112-MLA117824916913_092026-O.webp",
-      "preco": 401,
-      "precoDe": 789,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T15:21:10.885Z"
-    },
-    {
-      "id": "76356",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis Kappa Kontroll 2.0 Masculino Feminino Corrida Academia",
-      "link": "https://meli.la/2LZ1LnB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_865787-MLB116623176772_092026-O.webp",
-      "preco": 180,
-      "precoDe": 399.99,
-      "desconto": 55,
-      "cupom": "MELI8J",
-      "enviadoEm": "2026-12-24T15:15:53.803Z"
     }
   ]
 }
