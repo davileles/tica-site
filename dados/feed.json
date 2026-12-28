@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-28T11:50:58.995Z",
+  "atualizadoEm": "2026-12-28T12:03:26.724Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78461",
+      "loja": "Amazon",
+      "titulo": "Panela Elétrica de Arroz Oster Bordô, 1L, OPAN310, 220V",
+      "link": "https://www.amazon.com.br/dp/B0H34PP13B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Y2TcEGzzL._SL400_.jpg",
+      "preco": 135.28,
+      "precoDe": 199.9,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T11:53:26.721Z"
+    },
+    {
+      "id": "78453",
+      "loja": "Amazon",
+      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
+      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
+      "preco": 235.87,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T11:52:05.240Z"
+    },
     {
       "id": "78433",
       "loja": "Amazon",
@@ -121,18 +145,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-28T11:21:02.421Z"
-    },
-    {
-      "id": "78355",
-      "loja": "Amazon",
-      "titulo": "Extech DM220 CAT IV Mini multímetro de bolso com detector de tensão sem contato",
-      "link": "https://www.amazon.com.br/dp/B0012W2J2M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51K7T1anWSL._SL400_.jpg",
-      "preco": 235.87,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:05:13.234Z"
     },
     {
       "id": "78353",
@@ -5989,18 +6001,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-24T12:39:43.852Z"
-    },
-    {
-      "id": "76151",
-      "loja": "Mercado Livre",
-      "titulo": "Moletom Feminino Canguru Liso Com Capuz Casaco Blusa De Frio",
-      "link": "https://meli.la/1vdnVJc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662516-MLB120429486159_102026-O.webp",
-      "preco": 4.740000000000002,
-      "precoDe": 79.9,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T12:32:12.499Z"
     }
   ]
 }
