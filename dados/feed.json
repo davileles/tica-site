@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-28T16:06:22.458Z",
+  "atualizadoEm": "2026-12-28T16:14:54.956Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78838",
+      "loja": "Shopee",
+      "titulo": "Etilete Cortador Dewalt DWHT10992 Dobrável Com Armazenamento de Lâminas Drywall Cor Amarelo/Preto",
+      "link": "https://s.shopee.com.br/gSm6BChzr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-moov5uycq2o5cb_tn",
+      "preco": 99,
+      "precoDe": 150,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T16:10:14.639Z"
+    },
+    {
+      "id": "78842",
+      "loja": "Amazon",
+      "titulo": "Chupeta Ultra Air 6-18M Philips Avent Boy Unitária Barcos 081/07 | Barquinhos respiráveis para meninos",
+      "link": "https://www.amazon.com.br/dp/B0C4M7G358?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/315R9TRyHKL._SL400_.jpg",
+      "preco": 19.91,
+      "precoDe": 40.9,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T16:08:10.167Z"
+    },
+    {
+      "id": "78841",
+      "loja": "Amazon",
+      "titulo": "Fralda Babysec Ultrasec Galinha Pintadinha, XG, 20 unidades | Proteção divertida tamanho XG",
+      "link": "https://www.amazon.com.br/dp/B07C3T48W5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51zhobJi34L._SL400_.jpg",
+      "preco": 20.49,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T16:07:38.663Z"
+    },
     {
       "id": "78834",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 29,
       "cupom": null,
       "enviadoEm": "2026-12-24T16:41:26.656Z"
-    },
-    {
-      "id": "76448",
-      "loja": "Shopee",
-      "titulo": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
-      "link": "https://s.shopee.com.br/6L72VLOYBa",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mnxpmvljjwucb8_tn",
-      "preco": 22.99,
-      "precoDe": 47.9,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T16:36:25.530Z"
-    },
-    {
-      "id": "76445",
-      "loja": "Amazon",
-      "titulo": "Klein Tools 6946INS Chave de fenda isolada com ponta fina de 1000 V, haste redonda de 15,2 cm, ponta quadrada #2, alça almofadada",
-      "link": "https://www.amazon.com.br/dp/B088NN95Q5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21pV1qO8qeL._SL400_.jpg",
-      "preco": 116.53,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRESENTEAPP",
-      "enviadoEm": "2026-12-24T16:31:34.306Z"
-    },
-    {
-      "id": "76444",
-      "loja": "Mercado Livre",
-      "titulo": "Aparelho De Jantar Oxford Cerâmica Lírios 30 Pç Cor Estampado",
-      "link": "https://meli.la/1pWDMy9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_998805-MLA95694378074_102025-O.webp",
-      "preco": 293.32,
-      "precoDe": 436.15,
-      "desconto": 21,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T16:31:00.663Z"
     }
   ]
 }
