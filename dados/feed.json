@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-28T20:28:32.072Z",
+  "atualizadoEm": "2026-12-28T20:44:40.293Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79139",
+      "loja": "Amazon",
+      "titulo": "Lancheira Térmica Bolsa Para Marmita Adulto e Infantil Com Alça e Divisória | Com Alça, Com Divisória",
+      "link": "https://www.amazon.com.br/dp/B0FXXML4FN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41WQsXzRfYL._SL400_.jpg",
+      "preco": 35.91,
+      "precoDe": 41.9,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T20:41:04.872Z"
+    },
+    {
+      "id": "79136",
+      "loja": "Shopee",
+      "titulo": "Kit 10 Quebra Cabeça Infantil Mdf 9 Peças c/ Moldura Jogo Pedagógico Lúdico Educativo",
+      "link": "https://s.shopee.com.br/4B2eZGySKM",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mr5krpxobw9107_tn",
+      "preco": 14.99,
+      "precoDe": 40.51,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T20:34:41.021Z"
+    },
+    {
+      "id": "79130",
+      "loja": "Mercado Livre",
+      "titulo": "Suporte Grill De Bancada Churrasqueira Manual Aço Inox",
+      "link": "https://meli.la/29eRZfs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_670263-MLB113025261794_072026-O-suporte-grill-de-bancada-churrasqueira-manual-aco-inox.webp",
+      "preco": 408.49,
+      "precoDe": 799.99,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T20:29:49.112Z"
+    },
     {
       "id": "79125",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-25T12:18:23.665Z"
-    },
-    {
-      "id": "76635",
-      "loja": "Shopee",
-      "titulo": "Organizador de Geladeira Multiuso Plasutil Para Armario Dispensa Cozinha",
-      "link": "https://s.shopee.com.br/AAJmMXMDHy",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuk-mkxr03l1t53609_tn",
-      "preco": 39.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T12:03:28.861Z"
-    },
-    {
-      "id": "76634",
-      "loja": "Amazon",
-      "titulo": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.3\" - Preto",
-      "link": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31jjwNObQEL._SL400_.jpg",
-      "preco": 4077.39,
-      "precoDe": 7499,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T11:55:26.241Z"
-    },
-    {
-      "id": "76633",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Bateria Sata St151012 20v Brushless 2 Bat 60nm Verde 50 Hz / 60 Hz",
-      "link": "https://meli.la/1AwoykJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_678399-MLA115260751272_082026-O.webp",
-      "preco": 1014.99,
-      "precoDe": 1267.9,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T11:51:14.618Z"
     }
   ]
 }
