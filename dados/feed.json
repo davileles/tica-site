@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-27T23:49:29.559Z",
+  "atualizadoEm": "2026-12-28T00:49:29.572Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78336",
+      "loja": "Amazon",
+      "titulo": "Tênis PUMA UP- Unissex",
+      "link": "https://www.amazon.com.br/dp/B0BXTB9P5W?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31hiSu8Q9XL._SL400_.jpg",
+      "preco": 142.41,
+      "precoDe": 299.99,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T00:41:44.872Z"
+    },
+    {
+      "id": "78335",
+      "loja": "Amazon",
+      "titulo": "Roteador Wireless Ac 1200Mbps Wan/Lan Gigabit-Ethernet 802.11Ac com 4 Antenas Externas 5Dbi",
+      "link": "https://www.amazon.com.br/dp/B088HKC32B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31zBw5cWwCL._SL400_.jpg",
+      "preco": 161.9,
+      "precoDe": 329,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T00:33:17.668Z"
+    },
     {
       "id": "78330",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": null,
       "cupom": "PRESENTEAPP",
       "enviadoEm": "2026-12-24T11:41:27.740Z"
-    },
-    {
-      "id": "76121",
-      "loja": "Mercado Livre",
-      "titulo": "Creatina Pura 1kg Sem Sabor + Coqueteleira Shaker 700ml Preto Dark Lab",
-      "link": "https://meli.la/1ipYSQJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_992184-MLB115262312858_082026-O.webp",
-      "preco": 78.9,
-      "precoDe": 137.7,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:37:45.946Z"
-    },
-    {
-      "id": "76120",
-      "loja": "Amazon",
-      "titulo": "Cafeteira Espresso Oster PrimaLatte Touch Red - 127V",
-      "link": "https://www.amazon.com.br/dp/B0C7FBYDFP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41hwTven9yL._SL400_.jpg",
-      "preco": 713.69,
-      "precoDe": 1999,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T11:32:49.237Z"
     }
   ]
 }
