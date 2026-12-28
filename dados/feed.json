@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-28T17:14:54.961Z",
+  "atualizadoEm": "2026-12-28T17:31:09.658Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78942",
+      "loja": "Shopee",
+      "titulo": "Kit 2x Azeite de Oliva Extra Virgem O-live 450ml",
+      "link": "https://s.shopee.com.br/6L78vwT1EB",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtpf9038rt3615_tn",
+      "preco": 79.8,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T17:21:09.656Z"
+    },
+    {
+      "id": "78941",
+      "loja": "Mercado Livre",
+      "titulo": "Comoda Com Trocador Doce Sonho Branco - Qmovi",
+      "link": "https://meli.la/2JxANMP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_668491-MLB75714093653_042024-O.webp",
+      "preco": 320.68,
+      "precoDe": 443.99,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T17:19:11.618Z"
+    },
+    {
+      "id": "78940",
+      "loja": "Mercado Livre",
+      "titulo": "Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica Refil 300g",
+      "link": "https://meli.la/2puHEWZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_634603-MLA116953684200_092026-O.webp",
+      "preco": 31.470000000000002,
+      "precoDe": 71.99,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T17:18:38.571Z"
+    },
     {
       "id": "78937",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-12-24T18:22:15.780Z"
-    },
-    {
-      "id": "76500",
-      "loja": "Shopee",
-      "titulo": "Tapete Infantil Emborrachado Tatame de Atividades Dobrável Térmico Impermeável Confortável para Bebê",
-      "link": "https://s.shopee.com.br/2gDkFiMg0k",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8jmsqjqww1e5_tn",
-      "preco": 69.9,
-      "precoDe": 124.82,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T18:19:09.041Z"
-    },
-    {
-      "id": "76498",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira De Impacto 1/2 - Tc-id 650 Einhell",
-      "link": "https://meli.la/1qDHtS6",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_743948-MLA99950137017_112025-O.webp",
-      "preco": 147.9,
-      "precoDe": 361.25,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T18:11:33.778Z"
-    },
-    {
-      "id": "76486",
-      "loja": "Amazon",
-      "titulo": "SUPER TÉRMICA 32 lts | com Rodinha, com Alça",
-      "link": "https://www.amazon.com.br/dp/B0CWVM9KS8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51jQzdMxm8L._SL400_.jpg",
-      "preco": 117.23,
-      "precoDe": 162.14,
-      "desconto": 24,
-      "cupom": "5OFFBRPROMO",
-      "enviadoEm": "2026-12-24T18:00:05.078Z"
     }
   ]
 }
