@@ -1,7 +1,91 @@
 {
-  "atualizadoEm": "2026-12-28T12:16:44.062Z",
+  "atualizadoEm": "2026-12-28T12:45:44.208Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "78555",
+      "loja": "Amazon",
+      "titulo": "Something Is Working Up Above My Head",
+      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
+      "preco": 107.86,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:39:53.279Z"
+    },
+    {
+      "id": "78554",
+      "loja": "Mercado Livre",
+      "titulo": "Escova Secadora Cadence Linda & Leve 4 em 1 Preto ESC720",
+      "link": "https://meli.la/2sB6RU8",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_653873-MLA99542390182_122025-O.webp",
+      "preco": 75.69,
+      "precoDe": 149,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:38:38.316Z"
+    },
+    {
+      "id": "78553",
+      "loja": "Mercado Livre",
+      "titulo": "Caixa Térmica Cooler Suv 20l Alça Mais Resistente Termolar Preto",
+      "link": "https://meli.la/1qLTxM9",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_775306-MLA98822261106_112025-O.webp",
+      "preco": 69.9,
+      "precoDe": 109.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:37:00.600Z"
+    },
+    {
+      "id": "78551",
+      "loja": "Amazon",
+      "titulo": "Kit 4 Pacotes Café Especial em Grãos Coffee Mais Variedades: Arara, Caparaó, Chapada de Minas e Clássico - 100% Arábica (4x250g)",
+      "link": "https://www.amazon.com.br/dp/B0CQKM2VVC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41PgMRCX4iL._SL400_.jpg",
+      "preco": 90.14,
+      "precoDe": 94.89,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:32:33.802Z"
+    },
+    {
+      "id": "78550",
+      "loja": "Shopee",
+      "titulo": "Roçadeira a Bateria Einhell 18V Aparador de Grama Sem Fio GE-CT 30cm - opção com ou sem bateria",
+      "link": "https://s.shopee.com.br/9ph0mZ1RWl",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i7-mps9is4mu1a8f9_tn",
+      "preco": 505.91,
+      "precoDe": 991.98,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:31:31.574Z"
+    },
+    {
+      "id": "78540",
+      "loja": "Shopee",
+      "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
+      "link": "https://s.shopee.com.br/AUwhZI2DRS",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72_tn",
+      "preco": 99.9,
+      "precoDe": 124.88,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:25:48.703Z"
+    },
+    {
+      "id": "78527",
+      "loja": "Mercado Livre",
+      "titulo": "Edição Shakira Dance Red Midnight 80ml",
+      "link": "https://meli.la/1KSGwyu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_676291-MLB74219030603_012024-O.webp",
+      "preco": 101.52,
+      "precoDe": 219,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-28T12:20:26.787Z"
+    },
     {
       "id": "78512",
       "loja": "Mercado Livre",
@@ -1453,18 +1537,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-12-27T13:31:05.068Z"
-    },
-    {
-      "id": "77603",
-      "loja": "Amazon",
-      "titulo": "Something Is Working Up Above My Head",
-      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
-      "preco": 107.87,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T13:22:33.487Z"
     },
     {
       "id": "77590",
@@ -5929,78 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-24T13:28:23.450Z"
-    },
-    {
-      "id": "76173",
-      "loja": "Amazon",
-      "titulo": "Asmodee, Love Letter - Marvel Manopla do Infinito, 2 a 6 Jogadores, Idade +13.",
-      "link": "https://www.amazon.com.br/dp/B08GSPV36B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51+iEZ-FuxL._SL400_.jpg",
-      "preco": 42.49,
-      "precoDe": 99.99,
-      "desconto": 50,
-      "cupom": "15MARVEL",
-      "enviadoEm": "2026-12-24T13:19:49.356Z"
-    },
-    {
-      "id": "76168",
-      "loja": "Shopee",
-      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
-      "link": "https://s.shopee.com.br/7pvq3j4iHY",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62_tn",
-      "preco": 32.99,
-      "precoDe": 57.88,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T13:07:08.299Z"
-    },
-    {
-      "id": "76167",
-      "loja": "Amazon",
-      "titulo": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "link": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41pFOPThcaL._SL400_.jpg",
-      "preco": 1574,
-      "precoDe": 2299,
-      "desconto": 30,
-      "cupom": "ELO20OFF",
-      "enviadoEm": "2026-12-24T13:06:00.546Z"
-    },
-    {
-      "id": "76163",
-      "loja": "Amazon",
-      "titulo": "Conjunto de Alicates Bomba d'Água KNIPEX Cobra, 3 Peças | Tamanhos 7, 10 e 12, Multicomponentes",
-      "link": "https://www.amazon.com.br/dp/B07GZD3WJD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/414vSNEKqmL._SL400_.jpg",
-      "preco": 987.45,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "ACHADOSAPP",
-      "enviadoEm": "2026-12-24T13:01:36.337Z"
-    },
-    {
-      "id": "76160",
-      "loja": "Mercado Livre",
-      "titulo": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026 Processador α7 Ger9 HDR10 Xbox Bluetooth Wi-Fi AI Search Google Gemini webOS 26 - 85QNED70BSA",
-      "link": "https://meli.la/2ksgzeu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_779651-MLA115054068762_082026-O.webp",
-      "preco": 5776,
-      "precoDe": 8749,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-24T12:55:57.620Z"
-    },
-    {
-      "id": "76159",
-      "loja": "Mercado Livre",
-      "titulo": "Rabanne 1 Million Lucky EDT 100ml para masculino",
-      "link": "https://meli.la/1ADuK3Q",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_800029-MLA74780595521_022024-O.webp",
-      "preco": 477,
-      "precoDe": 769.89,
-      "desconto": 38,
-      "cupom": "MELI8W",
-      "enviadoEm": "2026-12-24T12:54:40.714Z"
     }
   ]
 }
