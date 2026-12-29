@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-29T21:44:42.619Z",
+  "atualizadoEm": "2026-12-29T22:14:42.619Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80096",
+      "loja": "Amazon",
+      "titulo": "Colgate Tripla Ação Menta Original Creme Dental, 6 x 90 g | Proteção Contra Cáries com Flúor, Ação Clareadora, Sabor Refrescante de Menta, Embalagem com 6 Tubos",
+      "link": "https://www.amazon.com.br/dp/B07L63Y3PT?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51H1DROuzUL._SL400_.jpg",
+      "preco": 24.6,
+      "precoDe": 36.77,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:06:05.811Z"
+    },
+    {
+      "id": "80095",
+      "loja": "Mercado Livre",
+      "titulo": "Cesto Organizador De Roupa Bambu Eps-3903 Com Tampa Forro E Alças Dobrável Epsilon Grande Bege Lisa",
+      "link": "https://meli.la/118Nsit",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_944392-MLA120517409448_112026-O.webp",
+      "preco": 44.95,
+      "precoDe": 89.9,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:02:47.207Z"
+    },
+    {
+      "id": "80094",
+      "loja": "Mercado Livre",
+      "titulo": "Smartphone iPhone 17 Pro 1TB - Laranja-cósmico - RAM 12 GB no Brasil",
+      "link": "https://meli.la/11XTAn2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_645436-MLA94698803490_102025-O.webp",
+      "preco": 9699.03,
+      "precoDe": 14499,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:00:27.287Z"
+    },
+    {
+      "id": "80091",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Masculino Impulser Fila",
+      "link": "https://meli.la/2eW8F3o",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_918104-MLB116114129567_082026-O.webp",
+      "preco": 105.19,
+      "precoDe": 299.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T21:58:19.731Z"
+    },
     {
       "id": "80086",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 61,
       "cupom": null,
       "enviadoEm": "2026-12-26T16:34:40.030Z"
-    },
-    {
-      "id": "77222",
-      "loja": "Amazon",
-      "titulo": "GoPro HERO11 Black Mini - Câmera de Ação Compacta à prova d'água 10m, Vídeo Ultra HD 5.3K60, Captura de quadros de 24,7MP, Transmissão ao vivo 1080p, Hypersmooth 5.0, TimeWarp 3.0 ",
-      "link": "https://www.amazon.com.br/dp/B0BKNL3F92?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bFVyTMHVL._SL400_.jpg",
-      "preco": 1329.93,
-      "precoDe": 1899.9,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:30:03.834Z"
-    },
-    {
-      "id": "77213",
-      "loja": "Mercado Livre",
-      "titulo": "Sandália Gáspea Grendene Kids Masculino 23464",
-      "link": "https://meli.la/2BPammM",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_665855-MLB111791521978_062026-O.webp",
-      "preco": 44.290000000000006,
-      "precoDe": 89.99,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:19:00.442Z"
-    },
-    {
-      "id": "77204",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 2 Chinelos Estampados Polo Wear",
-      "link": "https://meli.la/151uxvu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_846502-MLB120228166305_102026-O-kit-2-chinelos-estampados-polo-wear.webp",
-      "preco": 49.99,
-      "precoDe": 99.99,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:05:51.778Z"
-    },
-    {
-      "id": "77202",
-      "loja": "Amazon",
-      "titulo": "Skatenet Max Led Pink",
-      "link": "https://www.amazon.com.br/dp/B0DGNHHYL8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31V+j1GdBRL._SL400_.jpg",
-      "preco": 299.99,
-      "precoDe": 449,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:04:05.157Z"
     }
   ]
 }
