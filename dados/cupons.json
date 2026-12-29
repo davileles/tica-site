@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-29T03:14:40.901Z",
+  "atualizadoEm": "2026-12-29T11:14:42.735Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "FERR4MENTA10",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 10,
+      "minimo": null,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cadastrado sozinho em 29/12/2026: citado no post e confirmado na pagina do produto B004VMWZLU (so no app)",
+      "validadeAte": "2026-12-30T11:09:46.435Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "QUEROBT20",
       "loja": "BELEZA NA WEB",
