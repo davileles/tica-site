@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-29T15:14:41.593Z",
+  "atualizadoEm": "2026-12-29T15:40:12.569Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79715",
+      "loja": "Amazon",
+      "titulo": "Nobreak Legrand Class 1200VA Entrada Bivolt e Saída 115V | 6 Tomadas 10A | Proteção para Computadores, Monitoramento, Redes, PDV e Pequenos Escritórios",
+      "link": "https://www.amazon.com.br/dp/B0HHTVR3D7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31BuRLA8BDL._SL400_.jpg",
+      "preco": 379.05,
+      "precoDe": 579,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T15:30:12.565Z"
+    },
+    {
+      "id": "79710",
+      "loja": "Amazon",
+      "titulo": "Camiseta Calvin Klein Jeans Reissue Peito Masculina, Branco, M",
+      "link": "https://www.amazon.com.br/dp/B08T9W7KSG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31GEdWVSiNL._SL400_.jpg",
+      "preco": 75.99,
+      "precoDe": 199,
+      "desconto": 62,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T15:20:36.045Z"
+    },
+    {
+      "id": "79709",
+      "loja": "Shopee",
+      "titulo": "Kit 48 Carrinhos com Fricção de Lata Metálica Coloridos - Caixa Container que Vira Pista 8758",
+      "link": "https://s.shopee.com.br/7pvyB6GJ4m",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdd8fm7lqywie4_tn",
+      "preco": 65.99,
+      "precoDe": 77.64,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T15:17:07.298Z"
+    },
     {
       "id": "79706",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-25T21:30:57.010Z"
-    },
-    {
-      "id": "76875",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original",
-      "link": "https://meli.la/2JkP7eK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-O-kit-4-cuecas-boxer-mash-poliamida-sem-costura-box-original.webp",
-      "preco": 49.78,
-      "precoDe": 165.05,
-      "desconto": 64,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T21:29:37.336Z"
-    },
-    {
-      "id": "76872",
-      "loja": "Amazon",
-      "titulo": "Kit 4 Pacotes Café Especial Torrado e Moído Coffee Mais Variedades: Cerrado Mineiro, Arara, Chapada de Minas e Clássico - 100% Arábica (4x250g)",
-      "link": "https://www.amazon.com.br/dp/B0CJT5FJ97?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41qmm2nsvqL._SL400_.jpg",
-      "preco": 80.73,
-      "precoDe": 89.46,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T21:25:57.977Z"
-    },
-    {
-      "id": "76868",
-      "loja": "Amazon",
-      "titulo": "Harry Potter Delineador Líquido Branco 7ml Quem Disse, Berenice?",
-      "link": "https://www.amazon.com.br/dp/B0FNY5X5M9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21eYh75NjyL._SL400_.jpg",
-      "preco": 27.53,
-      "precoDe": 33.9,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T21:18:58.394Z"
     }
   ]
 }
