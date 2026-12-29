@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-29T20:29:42.670Z",
+  "atualizadoEm": "2026-12-29T20:44:42.225Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80054",
+      "loja": "Shopee",
+      "titulo": "Termômetro De Testa Infravermelha Digital",
+      "link": "https://s.shopee.com.br/4B2gAMXe61",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571_tn",
+      "preco": 24.89,
+      "precoDe": 118.52,
+      "desconto": 79,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T20:37:30.861Z"
+    },
+    {
+      "id": "80050",
+      "loja": "Amazon",
+      "titulo": "Café Extraforte Melitta Vácuo 500g",
+      "link": "https://www.amazon.com.br/dp/B0182A2A0M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41xoJgyQA5L._SL400_.jpg",
+      "preco": 21.89,
+      "precoDe": 27.65,
+      "desconto": 21,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T20:32:33.045Z"
+    },
     {
       "id": "80047",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 17,
       "cupom": null,
       "enviadoEm": "2026-12-26T15:17:12.146Z"
-    },
-    {
-      "id": "77179",
-      "loja": "Amazon",
-      "titulo": "Notebook Acer Aspire Go 15 Core i7 8GB 256GB SSD Linux AG15-71P-753G | Tela de 15.6\" Full HD, processador Intel Core i7 13ª Geração, memória de 8GB DDR5, 256GB SSD NVMe, sistema Li",
-      "link": "https://www.amazon.com.br/dp/B0GVPBY2HM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41LQbYuxQkL._SL400_.jpg",
-      "preco": 3291.65,
-      "precoDe": 4899,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T15:08:12.449Z"
-    },
-    {
-      "id": "77178",
-      "loja": "Amazon",
-      "titulo": "Hidromassageador Para Pes Foot Spa ACK Dobrável Controle Temperatura Infravermelho Spa para Pés (110)",
-      "link": "https://www.amazon.com.br/dp/B0FTZL6VHY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HvIFJwR0L._SL400_.jpg",
-      "preco": 379.9,
-      "precoDe": 499.9,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T15:05:30.899Z"
     }
   ]
 }
