@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-29T17:14:41.766Z",
+  "atualizadoEm": "2026-12-29T17:44:41.761Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79875",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 5 Cueca Samba Canção Short Masculino Pijama Conforto - R$ 45,49",
+      "link": "https://meli.la/2LKXBqF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_838802-MLB118635829190_102026-P.webp",
+      "preco": 45.49,
+      "precoDe": 69.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:38:34.443Z"
+    },
+    {
+      "id": "79872",
+      "loja": "Amazon",
+      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
+      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
+      "preco": 13.99,
+      "precoDe": 23.39,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:36:36.666Z"
+    },
+    {
+      "id": "79849",
+      "loja": "Mercado Livre",
+      "titulo": "Sapatênis Denim Loop Preto Democrata",
+      "link": "https://meli.la/2N6qvZF",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749581-MLB82632047366_032025-O-sapatnis-denim-loop-preto-democrata.webp",
+      "preco": 174.71,
+      "precoDe": 399.9,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:29:11.211Z"
+    },
+    {
+      "id": "79844",
+      "loja": "Amazon",
+      "titulo": "Pilha Alcalina AA com 8 Unidades, Elgin, Alcalina, 1.5V",
+      "link": "https://www.amazon.com.br/dp/B09MR7XPS9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51zV2+QcGjL._SL400_.jpg",
+      "preco": 12.75,
+      "precoDe": 23.04,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:27:51.883Z"
+    },
+    {
+      "id": "79843",
+      "loja": "Mercado Livre",
+      "titulo": "Camiseta Dri-fit Nike Flex Masculina",
+      "link": "https://meli.la/1tAydXS",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_866336-MLB113721624967_062026-O.webp",
+      "preco": 69.99,
+      "precoDe": 129.99,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:26:29.917Z"
+    },
+    {
+      "id": "79840",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Bermudas Para Menino Moletinho Algodão Sortido 4 Cores",
+      "link": "https://meli.la/2jAGW3b",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_788825-MLB112004191192_062026-O-kit-4-bermudas-para-menino-moletinho-algodo-sortido-4-cores.webp",
+      "preco": 59.9,
+      "precoDe": 129.99,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:25:00.134Z"
+    },
+    {
+      "id": "79821",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Gold Label, 750ml",
+      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/3135lQn9taL._SL400_.jpg",
+      "preco": 198.9,
+      "precoDe": 343.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:18:02.959Z"
+    },
+    {
+      "id": "79820",
+      "loja": "Amazon",
+      "titulo": "ARNO Cafeteira Nescafé Dolce Gusto, Genio S Basic, Grafite, DGS5, 220V",
+      "link": "https://www.amazon.com.br/dp/B0BMW99TN1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Qb22teAIL._SL400_.jpg",
+      "preco": 348.42,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T17:16:20.952Z"
+    },
     {
       "id": "79816",
       "loja": "Amazon",
@@ -1021,18 +1117,6 @@
       "desconto": 43,
       "cupom": null,
       "enviadoEm": "2026-12-29T11:53:29.920Z"
-    },
-    {
-      "id": "79317",
-      "loja": "Amazon",
-      "titulo": "Café em Cápsula Compatível com Nespresso Nescafé Farmers Origins Brazil 10 Cápsulas",
-      "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31fWK44zbiL._SL400_.jpg",
-      "preco": 13.99,
-      "precoDe": 23.39,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T11:51:59.195Z"
     },
     {
       "id": "79309",
@@ -3073,18 +3157,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-27T20:45:24.233Z"
-    },
-    {
-      "id": "78147",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker Gold Label, 750ml",
-      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/3135lQn9taL._SL400_.jpg",
-      "preco": 198.9,
-      "precoDe": 343.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:40:42.062Z"
     },
     {
       "id": "78145",
@@ -5929,78 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-12-26T12:20:22.968Z"
-    },
-    {
-      "id": "76981",
-      "loja": "Amazon",
-      "titulo": "Buba Canudo Repositor Em Silicone",
-      "link": "https://www.amazon.com.br/dp/B08L3ZWD6Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21E1M2zk0fL._SL400_.jpg",
-      "preco": 9.99,
-      "precoDe": 14.9,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T12:18:35.797Z"
-    },
-    {
-      "id": "76980",
-      "loja": "Amazon",
-      "titulo": "Sabão Líquido Refil OMO, Lavanda, 900ml | Edição Especial",
-      "link": "https://www.amazon.com.br/dp/B0959773SL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41eaEGDkhBL._SL400_.jpg",
-      "preco": 12.34,
-      "precoDe": 17.99,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T12:18:08.772Z"
-    },
-    {
-      "id": "76975",
-      "loja": "Amazon",
-      "titulo": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Capa Foil Limitada)",
-      "link": "https://www.amazon.com.br/dp/B0HJK1HWFR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MUpWmPLGL._SL400_.jpg",
-      "preco": 404.1,
-      "precoDe": 799.9,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T12:11:41.180Z"
-    },
-    {
-      "id": "76973",
-      "loja": "Shopee",
-      "titulo": "Parafusadeira Furadeira 48V Íon-Lítio Sem Fio, 2 Baterias, Maleta Resistente e Kit Completo de Acessórios",
-      "link": "https://s.shopee.com.br/5VXyOmkMfR",
-      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq4gc0bwb1flde_tn",
-      "preco": 99.99,
-      "precoDe": 108.68,
-      "desconto": 8,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T12:02:51.307Z"
-    },
-    {
-      "id": "76972",
-      "loja": "Amazon",
-      "titulo": "Klein Tools 32536 Chave de fenda/porca de 10 dobras, Torx",
-      "link": "https://www.amazon.com.br/dp/B0031D252E?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31HkFuilfiL._SL400_.jpg",
-      "preco": 231.74,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRESENTEAPP",
-      "enviadoEm": "2026-12-26T12:01:36.814Z"
-    },
-    {
-      "id": "76966",
-      "loja": "Amazon",
-      "titulo": "Panela Elétrica Multifuncional Vermelho, 110v, Cadence",
-      "link": "https://www.amazon.com.br/dp/B076HRY8HD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51cZ7CKhSML._SL400_.jpg",
-      "preco": 133.85,
-      "precoDe": 209.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T11:50:09.671Z"
     }
   ]
 }
