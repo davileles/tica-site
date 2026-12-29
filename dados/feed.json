@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-29T11:14:41.130Z",
+  "atualizadoEm": "2026-12-29T11:44:41.131Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79307",
+      "loja": "Amazon",
+      "titulo": "Sabonete Líquido de Glicerina Johnson's Baby, Da Cabeça aos Pés, 400ml | Com Glicerina Vegetal, Hipoalergênico, Livre de Parabenos e Corantes, Pele Hidratada",
+      "link": "https://www.amazon.com.br/dp/B077BY84XX?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31QjgyWVbVL._SL400_.jpg",
+      "preco": 20.24,
+      "precoDe": 40.99,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T11:43:27.838Z"
+    },
+    {
+      "id": "79303",
+      "loja": "Mercado Livre",
+      "titulo": "Regata De Linho Feminina Decote V Hering",
+      "link": "https://meli.la/1CyKBqy",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_785473-MLB105982975550_022026-O-regata-de-linho-feminina-decote-v-hering.webp",
+      "preco": 73.59,
+      "precoDe": 159.99,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T11:41:42.624Z"
+    },
+    {
+      "id": "79293",
+      "loja": "Amazon",
+      "titulo": "Freezer e Expositor Horizontal Metalfrio 399 Litros Branco NF40SS 220V",
+      "link": "https://www.amazon.com.br/dp/B08HFRXPY1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31B7-Ywr-cL._SL400_.jpg",
+      "preco": 3368.9,
+      "precoDe": 3703.47,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T11:36:23.537Z"
+    },
     {
       "id": "79274",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-25T16:35:35.424Z"
-    },
-    {
-      "id": "76732",
-      "loja": "Amazon",
-      "titulo": "Kit Lançador de Teia Infantil com Máscara, Luva e Dardos, Brinquedo de Herói Aranha para Fantasia (2)",
-      "link": "https://www.amazon.com.br/dp/B0FM5XSC9N?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41HcQ4TZ8jL._SL400_.jpg",
-      "preco": 28.49,
-      "precoDe": 40.99,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T16:29:49.442Z"
-    },
-    {
-      "id": "76728",
-      "loja": "Shopee",
-      "titulo": "Tapete de Banheiro Antiderrapante Bolinha Macarrão Várias Cores",
-      "link": "https://s.shopee.com.br/6AndsTmiAY",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-yg4ftmeqs8iv0a_tn",
-      "preco": 17.89,
-      "precoDe": 29.82,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T16:15:15.412Z"
-    },
-    {
-      "id": "76724",
-      "loja": "Shopee",
-      "titulo": "iPhone 17 5G 256GB Tela 6,3\" 120Hz 48MP iOS Original Novo Lacrado com Nota FIscal",
-      "link": "https://s.shopee.com.br/LpquJjH22",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk46pndmbguab3_tn",
-      "preco": 8599.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T15:54:16.275Z"
     }
   ]
 }
