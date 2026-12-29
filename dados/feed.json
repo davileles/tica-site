@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-29T19:44:41.863Z",
+  "atualizadoEm": "2026-12-29T20:14:41.864Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80042",
+      "loja": "Amazon",
+      "titulo": "Tênis Olympikus Veloz 3 Unissex, Preto, 41",
+      "link": "https://www.amazon.com.br/dp/B0DDRRD6R7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/314CU6laEoL._SL400_.jpg",
+      "preco": 189.04,
+      "precoDe": 233.45,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T20:11:51.153Z"
+    },
+    {
+      "id": "80041",
+      "loja": "Amazon",
+      "titulo": "Coca-Cola Sem Açúcar Lata 350ml - Pack com 6 Unidades",
+      "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Wu-oFUGgL._SL400_.jpg",
+      "preco": 17.94,
+      "precoDe": 24.24,
+      "desconto": 26,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T20:09:28.670Z"
+    },
+    {
+      "id": "80040",
+      "loja": "Amazon",
+      "titulo": "Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica",
+      "link": "https://www.amazon.com.br/dp/B07DYZ65B5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31HoeSt3EpL._SL400_.jpg",
+      "preco": 6.37,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "LIMPA15",
+      "enviadoEm": "2026-12-29T20:08:45.615Z"
+    },
+    {
+      "id": "80036",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira Impacto 1/2 66n.m 20v Ingco Cidli20668-9",
+      "link": "https://meli.la/13gfHF4",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_830932-MLB124727818053_122026-O.webp",
+      "preco": 949,
+      "precoDe": 1800.99,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T20:01:39.702Z"
+    },
+    {
+      "id": "80032",
+      "loja": "Amazon",
+      "titulo": "Espumante Salton Brut Ouro Salton",
+      "link": "https://www.amazon.com.br/dp/B07XLMJFVK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31qKfjThJ5L._SL400_.jpg",
+      "preco": 39.99,
+      "precoDe": 51.35,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T19:56:06.616Z"
+    },
+    {
+      "id": "80029",
+      "loja": "Shopee",
+      "titulo": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
+      "link": "https://s.shopee.com.br/1D79d346n",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-mcjqjjrew9uu86_tn",
+      "preco": 8.59,
+      "precoDe": 15.34,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T19:55:22.262Z"
+    },
+    {
+      "id": "80031",
+      "loja": "Amazon",
+      "titulo": "OMO Sabão Líquido Puro Cuidado Refil 900Ml",
+      "link": "https://www.amazon.com.br/dp/B07QDT8XHC?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ERfCgkCqL._SL400_.jpg",
+      "preco": 12.99,
+      "precoDe": 13.99,
+      "desconto": 7,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T19:54:01.428Z"
+    },
+    {
+      "id": "80028",
+      "loja": "Mercado Livre",
+      "titulo": "Geladeira Frost Free Inverse 435l Inverter Cor Black Inox Mi Preto Bivolt",
+      "link": "https://meli.la/326h9o5",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687529-MLA115764438224_092026-O.webp",
+      "preco": 3219.08,
+      "precoDe": 3999,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T19:52:35.816Z"
+    },
     {
       "id": "80021",
       "loja": "Mercado Livre",
@@ -601,18 +697,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-29T16:43:57.212Z"
-    },
-    {
-      "id": "79780",
-      "loja": "Amazon",
-      "titulo": "Espumante Salton Brut Ouro Salton",
-      "link": "https://www.amazon.com.br/dp/B07XLMJFVK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31qKfjThJ5L._SL400_.jpg",
-      "preco": 39.99,
-      "precoDe": 51.35,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:42:44.307Z"
     },
     {
       "id": "79773",
@@ -5917,90 +6001,6 @@
       "desconto": 49,
       "cupom": null,
       "enviadoEm": "2026-12-26T14:49:28.330Z"
-    },
-    {
-      "id": "77153",
-      "loja": "Amazon",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Shn7dGPIL._SL400_.jpg",
-      "preco": 178.59,
-      "precoDe": 399.99,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:46:43.334Z"
-    },
-    {
-      "id": "77137",
-      "loja": "Amazon",
-      "titulo": "KNQZE Massageador de Pescoço e Ombros Shiatsu 4D Sem Fio com Aquecimento | Massagem profunda para pescoço, ombros e costas, calor de grafeno, alças para manter as mãos livres e bat",
-      "link": "https://www.amazon.com.br/dp/B0F7LFLY5F?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41YVrKVfImL._SL400_.jpg",
-      "preco": 436.05,
-      "precoDe": 699.99,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:40:39.622Z"
-    },
-    {
-      "id": "77128",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol Infantil 2 Peças Solteiro Estampado Menino Menina Crianças",
-      "link": "https://s.shopee.com.br/9V47KcEt0I",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mp0vp3i1n28322_tn",
-      "preco": 54.9,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:35:09.780Z"
-    },
-    {
-      "id": "77126",
-      "loja": "Amazon",
-      "titulo": "Basike Carregador Sem Fio 3 em 1 Magnético Dobrável Portátil Luz Noturna | Estação de Carregamento 2025, Compatível com MagSafe, iPhone 16/15/14/13/12, Apple Watch e AirPod (Preto)",
-      "link": "https://www.amazon.com.br/dp/B0DZNXQ45X?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/4155R7i8enL._SL400_.jpg",
-      "preco": 119.89000000000001,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-26T14:34:38.520Z"
-    },
-    {
-      "id": "77119",
-      "loja": "Amazon",
-      "titulo": "Ventilador de Coluna Série 1000 Philips Walita, CX1225/21, 110V",
-      "link": "https://www.amazon.com.br/dp/B0GXHF1T51?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/317I0kX1MIL._SL400_.jpg",
-      "preco": 341.9,
-      "precoDe": 499,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:31:15.433Z"
-    },
-    {
-      "id": "77118",
-      "loja": "Amazon",
-      "titulo": "Vinho Italiano Burdizzo Primitivo Puglia Tinto 750ML",
-      "link": "https://www.amazon.com.br/dp/B0DQXLYTZK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31On7ULfUyL._SL400_.jpg",
-      "preco": 61.65,
-      "precoDe": 89.9,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:29:51.024Z"
-    },
-    {
-      "id": "77110",
-      "loja": "Amazon",
-      "titulo": "Dove Shampoo Reconstrução + Aminoácido 600ml Pump",
-      "link": "https://www.amazon.com.br/dp/B0FG1QYL12?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31EYZzQOMDL._SL400_.jpg",
-      "preco": 26.9,
-      "precoDe": 50.91,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T14:27:49.875Z"
     }
   ]
 }
