@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T13:14:42.765Z",
+  "atualizadoEm": "2026-12-29T18:38:21.658Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -1800,6 +1800,54 @@
       "limite": 500,
       "observacao": null,
       "validadeAte": "2027-02-01T02:59:00.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIGARNIER",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 59,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons para categoria Beleza no Mercado Livre",
+      "validadeAte": "2026-12-30T18:22:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELILOREAL",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 79,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons para categoria Beleza no Mercado Livre",
+      "validadeAte": "2026-12-30T18:22:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIMAYBELLINE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 79,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons para categoria Beleza no Mercado Livre",
+      "validadeAte": "2026-12-30T18:22:41.000Z",
+      "url": "https://meli.la/2xystLt"
+    },
+    {
+      "codigo": "MELIELSEVE",
+      "loja": "Mercado Livre",
+      "tipo": "pct",
+      "valor": 15,
+      "minimo": 69,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Cupons para categoria Beleza no Mercado Livre",
+      "validadeAte": "2026-12-30T18:22:41.000Z",
       "url": "https://meli.la/2xystLt"
     },
     {
