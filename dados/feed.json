@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-29T16:31:18.487Z",
+  "atualizadoEm": "2026-12-29T16:44:41.657Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79781",
+      "loja": "Shopee",
+      "titulo": "TOYADENT PRO Escova de Dental Com Cerdas Premium Alemãs da Pedex +Capa Protetora",
+      "link": "https://s.shopee.com.br/8KsErszQUy",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo3mmcjo6bk26f_tn",
+      "preco": 17.9,
+      "precoDe": 29.83,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T16:43:57.212Z"
+    },
+    {
+      "id": "79780",
+      "loja": "Amazon",
+      "titulo": "Espumante Salton Brut Ouro Salton",
+      "link": "https://www.amazon.com.br/dp/B07XLMJFVK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31qKfjThJ5L._SL400_.jpg",
+      "preco": 39.99,
+      "precoDe": 51.35,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T16:42:44.307Z"
+    },
+    {
+      "id": "79773",
+      "loja": "Amazon",
+      "titulo": "Smirnoff Vodka 600Ml",
+      "link": "https://www.amazon.com.br/dp/B07QZB3PDY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41hT1BMKFcL._SL400_.jpg",
+      "preco": 17.9,
+      "precoDe": 27.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T16:37:02.566Z"
+    },
+    {
+      "id": "79770",
+      "loja": "Amazon",
+      "titulo": "3 Corações Cápsula Café Descafeinado TRES - 10 unidades",
+      "link": "https://www.amazon.com.br/dp/B076TFJ17M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/417t2mNHPGL._SL400_.jpg",
+      "preco": 16.99,
+      "precoDe": 24.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T16:35:50.986Z"
+    },
     {
       "id": "79759",
       "loja": "Shopee",
@@ -4215,18 +4263,6 @@
       "enviadoEm": "2026-12-26T23:48:32.218Z"
     },
     {
-      "id": "77463",
-      "loja": "Amazon",
-      "titulo": "3 Corações Cápsula Café Descafeinado TRES - 10 unidades",
-      "link": "https://www.amazon.com.br/dp/B076TFJ17M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417t2mNHPGL._SL400_.jpg",
-      "preco": 16.99,
-      "precoDe": 24.99,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T23:43:19.367Z"
-    },
-    {
       "id": "77462",
       "loja": "Amazon",
       "titulo": "Webcam Full HD 1080p com Microfone Integrado | USB Plug & Play | Câmera para PC e Notebook | Ideal para Home Office, Aulas Online, Streaming e Videoconferência",
@@ -5965,42 +6001,6 @@
       "desconto": 23,
       "cupom": null,
       "enviadoEm": "2026-12-26T11:35:02.272Z"
-    },
-    {
-      "id": "76947",
-      "loja": "Amazon",
-      "titulo": "Protetor Auricular, Speedo, Moldado - Azul, Silicone moldado anatômico, bloqueia a entrada de água, acompanha estojo",
-      "link": "https://www.amazon.com.br/dp/B07FWLPHXM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31KcsvJ5RvL._SL400_.jpg",
-      "preco": 18.39,
-      "precoDe": 34.9,
-      "desconto": 34,
-      "cupom": "NADAR20",
-      "enviadoEm": "2026-12-26T11:34:27.000Z"
-    },
-    {
-      "id": "76944",
-      "loja": "Amazon",
-      "titulo": "Piracanjuba Leite Em Pó Integral Instantâneo A2 380G -",
-      "link": "https://www.amazon.com.br/dp/B0C91CG5RS?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41QobXwPwpL._SL400_.jpg",
-      "preco": 21.51,
-      "precoDe": 34.9,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T11:29:49.310Z"
-    },
-    {
-      "id": "76937",
-      "loja": "Amazon",
-      "titulo": "Vodka Absolut Tabasco 750ml",
-      "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31NnJstSriL._SL400_.jpg",
-      "preco": 69.9,
-      "precoDe": 117.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T11:28:26.440Z"
     }
   ]
 }
