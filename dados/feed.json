@@ -1,7 +1,67 @@
 {
-  "atualizadoEm": "2026-12-29T22:14:42.619Z",
+  "atualizadoEm": "2026-12-29T22:44:42.620Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80107",
+      "loja": "Amazon",
+      "titulo": "Adaptador de corrente USB-C de 20 W",
+      "link": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21CYbc-tskL._SL400_.jpg",
+      "preco": 129.9,
+      "precoDe": 219,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:39:41.433Z"
+    },
+    {
+      "id": "80105",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Blackberry 1L",
+      "link": "https://www.amazon.com.br/dp/B0GWRPB2J9?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41z8X3warkL._SL400_.jpg",
+      "preco": 109.99,
+      "precoDe": 174.9,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:34:06.767Z"
+    },
+    {
+      "id": "80103",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira E Furadeira Impacto The Black Tools Tb-21pw 3/8 Cor Amarelo Frequência 50/60 Hz",
+      "link": "https://meli.la/2y1RaBo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_985649-MLA124729413363_122026-O.webp",
+      "preco": 134.62,
+      "precoDe": 239.9,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:31:25.892Z"
+    },
+    {
+      "id": "80100",
+      "loja": "Mercado Livre",
+      "titulo": "Chave De Impacto 300 Nm Brushless S/bateria 20v Wx272.9 Worx",
+      "link": "https://meli.la/2D2yRVJ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_633626-MLB119862318167_102026-O.webp",
+      "preco": 377.37,
+      "precoDe": 465.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:21:30.743Z"
+    },
+    {
+      "id": "80099",
+      "loja": "Amazon",
+      "titulo": "SMART TV NEO VIZZION 65'' UHD 4K GOOGLE TV | Eyecare, Google TV, Dolby",
+      "link": "https://www.amazon.com.br/dp/B0HK5XGDS2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TJjGASTqL._SL400_.jpg",
+      "preco": 2379,
+      "precoDe": 3599,
+      "desconto": 34,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T22:20:22.474Z"
+    },
     {
       "id": "80096",
       "loja": "Amazon",
@@ -5941,66 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-12-26T16:49:12.135Z"
-    },
-    {
-      "id": "77234",
-      "loja": "Amazon",
-      "titulo": "Lacta Amandita - Wafer Recheado Sabor Chocolate 200g",
-      "link": "https://www.amazon.com.br/dp/B009UAA60U?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ABsSCyHkL._SL400_.jpg",
-      "preco": 11.99,
-      "precoDe": 21.19,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:42:00.762Z"
-    },
-    {
-      "id": "77233",
-      "loja": "Shopee",
-      "titulo": "Conjunto Tal Mãe e Filha Baby Doll Preto Pijama Feminino Lua Cinza",
-      "link": "https://s.shopee.com.br/3BA3vbKs8g",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mso1k48pgqo716_tn",
-      "preco": 52,
-      "precoDe": 65,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:40:41.492Z"
-    },
-    {
-      "id": "77230",
-      "loja": "Mercado Livre",
-      "titulo": "Smartphone Apple iPhone 15 Dual SIM - todas as opções de Cor e memória interna e RAM",
-      "link": "https://meli.la/2vkV3Wi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_972898-MLA95936460027_102025-O.webp",
-      "preco": 4220.85,
-      "precoDe": 8095.5,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:38:45.316Z"
-    },
-    {
-      "id": "77228",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis adidas Runfalcon 6 Corrida Caminhada Amortecimento",
-      "link": "https://meli.la/2Mp21qJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940498-MLB115954632783_082026-O.webp",
-      "preco": 219.8,
-      "precoDe": 449.99,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:37:15.800Z"
-    },
-    {
-      "id": "77226",
-      "loja": "Amazon",
-      "titulo": "Hamlet",
-      "link": "https://www.amazon.com.br/dp/6555522062?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41oMkonRbTL._SL400_.jpg",
-      "preco": 7.68,
-      "precoDe": 19.9,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:34:40.030Z"
     }
   ]
 }
