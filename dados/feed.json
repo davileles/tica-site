@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-29T18:38:19.940Z",
+  "atualizadoEm": "2026-12-29T18:44:41.862Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79969",
+      "loja": "Mercado Livre",
+      "titulo": "Kit Amend Seca Sem Frizz + Acidificante O Queridinho - R$ 61",
+      "link": "https://meli.la/2gid9pR",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_692277-MLA97684426532_112025-P.webp",
+      "preco": 61,
+      "precoDe": 125.27,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T18:44:33.128Z"
+    },
+    {
+      "id": "79967",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Shorts Feminino Basico Cintura Alta Confortável - R$ 42,50",
+      "link": "https://meli.la/11XRejP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_739246-MLB86992204079_062025-P.webp",
+      "preco": 42.5,
+      "precoDe": 64.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T18:43:14.547Z"
+    },
+    {
+      "id": "79966",
+      "loja": "Mercado Livre",
+      "titulo": "Parafusadeira A Bateria 3,6v C/ Estojo E 24 Acessórios Wesco - WS2001 - R$ 165,90",
+      "link": "https://meli.la/1TP6rrB",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_975001-MLA99857897491_112025-P.webp",
+      "preco": 165,
+      "precoDe": 203.52,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T18:41:41.279Z"
+    },
     {
       "id": "79942",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 44,
       "cupom": null,
       "enviadoEm": "2026-12-26T13:40:57.834Z"
-    },
-    {
-      "id": "77076",
-      "loja": "Amazon",
-      "titulo": "Geladeira Refrigerador HQ Frost Free Multidoor 426 Litros Prata HQ-426MDFF (220V)",
-      "link": "https://www.amazon.com.br/dp/B0DTZRBDLQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31gY2YKWAjL._SL400_.jpg",
-      "preco": 3305.37,
-      "precoDe": 4248.75,
-      "desconto": 22,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T13:38:29.469Z"
-    },
-    {
-      "id": "77067",
-      "loja": "Shopee",
-      "titulo": "Kit 3x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-      "link": "https://s.shopee.com.br/1qeg7yUX1a",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mseyvqjvuv4478_tn",
-      "preco": 166.45,
-      "precoDe": 224.93,
-      "desconto": 26,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T13:29:04.841Z"
-    },
-    {
-      "id": "77059",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Tennessee Apple 1L",
-      "link": "https://www.amazon.com.br/dp/B085P94ML6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31iea8JxMdL._SL400_.jpg",
-      "preco": 109.99,
-      "precoDe": 174.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T13:20:15.587Z"
     }
   ]
 }
