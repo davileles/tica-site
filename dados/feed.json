@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-29T12:14:41.130Z",
+  "atualizadoEm": "2026-12-29T12:44:41.131Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "79406",
+      "loja": "Amazon",
+      "titulo": "Something Is Working Up Above My Head",
+      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
+      "preco": 107.86,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T12:35:24.690Z"
+    },
+    {
+      "id": "79375",
+      "loja": "Shopee",
+      "titulo": "Smart TV 40” Philco Roku TV LED Dolby Audio PTV40M9GR2CGB",
+      "link": "https://s.shopee.com.br/9KklmCl3TZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8cavo2t5z4h3b_tn",
+      "preco": 1474.9,
+      "precoDe": 2782.83,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T12:27:32.610Z"
+    },
+    {
+      "id": "79363",
+      "loja": "Mercado Livre",
+      "titulo": "Soprador Térmico Einhell TE-HA 18 Li sem bateria 18v profissional longa duração 550º - R$ 300,02",
+      "link": "https://meli.la/1oJnazs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_993486-MLA100032656617_122025-P.webp",
+      "preco": 300.02,
+      "precoDe": 532,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T12:21:22.292Z"
+    },
+    {
+      "id": "79360",
+      "loja": "Amazon",
+      "titulo": "Jameson - Whiskey Irlandês, 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07FPW95CM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31j37Uzmg+L._SL400_.jpg",
+      "preco": 76.74,
+      "precoDe": 130,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-29T12:19:57.159Z"
+    },
     {
       "id": "79353",
       "loja": "Amazon",
@@ -85,18 +133,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-29T11:51:59.195Z"
-    },
-    {
-      "id": "79316",
-      "loja": "Amazon",
-      "titulo": "Something Is Working Up Above My Head",
-      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
-      "preco": 107.86,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T11:49:23.055Z"
     },
     {
       "id": "79309",
@@ -5965,42 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-25T17:33:35.300Z"
-    },
-    {
-      "id": "76753",
-      "loja": "Amazon",
-      "titulo": "Apple iPhone 17 Pro (256 GB) - Laranja cósmico",
-      "link": "https://www.amazon.com.br/dp/B0FQHFY4RH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31birv75F1L._SL400_.jpg",
-      "preco": 8341.04,
-      "precoDe": 11499,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T17:32:12.366Z"
-    },
-    {
-      "id": "76752",
-      "loja": "Amazon",
-      "titulo": "Australian Gold Protetor Facial Antiox Complex Ultra Fluido FPS 70, 40 mL | Ativação eficiente da coloração",
-      "link": "https://www.amazon.com.br/dp/B0D7QH9GPK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ACAG1CdJL._SL400_.jpg",
-      "preco": 31.9,
-      "precoDe": 85.99,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T17:24:32.600Z"
-    },
-    {
-      "id": "76751",
-      "loja": "Amazon",
-      "titulo": "Hellmann'S Profissional Molho Barbecue Sabor Defumado 1,01Kg",
-      "link": "https://www.amazon.com.br/dp/B0DPB69PT2?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MrcgBiMuL._SL400_.jpg",
-      "preco": 16.49,
-      "precoDe": 18.9,
-      "desconto": 13,
-      "cupom": null,
-      "enviadoEm": "2026-12-25T17:19:16.261Z"
     }
   ]
 }
