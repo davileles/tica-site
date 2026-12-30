@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-30T15:29:32.889Z",
+  "atualizadoEm": "2026-12-30T15:45:12.968Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80529",
+      "loja": "Shopee",
+      "titulo": "suporte Ergonômico dobravel Portátil Celular/tablet - Ajustável Mesa/SUPORTE",
+      "link": "https://s.shopee.com.br/4LM7cjrNW7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljpy92ri00p68b_tn",
+      "preco": 10.49,
+      "precoDe": 41.96,
+      "desconto": 75,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T15:35:12.965Z"
+    },
+    {
+      "id": "80528",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 10 Peças De Roupa Conjunto Infantil Menino Dia A Dia - R$ 65,99",
+      "link": "https://meli.la/1quoM8C",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_830252-MLB86794274205_062025-P.webp",
+      "preco": 65.99,
+      "precoDe": 159.99,
+      "desconto": 59,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T15:33:52.794Z"
+    },
     {
       "id": "80515",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-26T21:08:07.025Z"
-    },
-    {
-      "id": "77420",
-      "loja": "Amazon",
-      "titulo": "Samsung Tablet Galaxy TAB S12 Ultra, 512GB, 12GB RAM, Tela de 14,6\", WiFi 7, S Pen e Capa Inclusas",
-      "link": "https://www.amazon.com.br/dp/B0HKPCPCGV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41YCK7lEu6L._SL400_.jpg",
-      "preco": 7534,
-      "precoDe": 11999,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T21:03:25.677Z"
-    },
-    {
-      "id": "77418",
-      "loja": "Amazon",
-      "titulo": "Armário Multiuso 2 Portas Aramóveis New",
-      "link": "https://www.amazon.com.br/dp/B0CMJ9PYB9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21hrlA-RUmL._SL400_.jpg",
-      "preco": 185.15,
-      "precoDe": 262.86,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T20:58:10.433Z"
     }
   ]
 }
