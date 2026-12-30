@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T18:22:26.634Z",
+  "atualizadoEm": "2026-12-30T18:28:33.044Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80681",
+      "loja": "Shopee",
+      "titulo": "Kit 2 Organizador Multiuso Para Armazenamento Organizador de Mesa Banheiro Cozinha Area",
+      "link": "https://s.shopee.com.br/6VQcOJj4aZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7uu9hpq7ic4bc_tn",
+      "preco": 35.99,
+      "precoDe": 44.99,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T18:23:36.146Z"
+    },
     {
       "id": "80675",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-27T12:07:52.129Z"
-    },
-    {
-      "id": "77531",
-      "loja": "Shopee",
-      "titulo": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
-      "link": "https://s.shopee.com.br/1BP0oV0nYD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d_tn",
-      "preco": 16.49,
-      "precoDe": 31.71,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:46:48.797Z"
     }
   ]
 }
