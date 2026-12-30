@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T15:22:53.158Z",
+  "atualizadoEm": "2026-12-30T15:29:32.889Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80515",
+      "loja": "Amazon",
+      "titulo": "Tênis Asics Gel-nimbus 28 Masculino - Verde/preto - 41",
+      "link": "https://www.amazon.com.br/dp/B0G2MK6DZD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31Tf2dzxDoL._SL400_.jpg",
+      "preco": 474.99,
+      "precoDe": 699.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T15:24:22.133Z"
+    },
     {
       "id": "80508",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-26T20:58:10.433Z"
-    },
-    {
-      "id": "77415",
-      "loja": "Shopee",
-      "titulo": "10 metros Borracha Protetora para Porta de Carro e Bordas Veiculo Universal Carro Preto Fosco",
-      "link": "https://s.shopee.com.br/5VXyzMRgWn",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsxtf5ubcdu512_tn",
-      "preco": 23.49,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T20:55:16.247Z"
     }
   ]
 }
