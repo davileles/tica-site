@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-30T19:28:33.077Z",
+  "atualizadoEm": "2026-12-30T19:47:00.596Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80727",
+      "loja": "Amazon",
+      "titulo": "HD WD Red Plus 12TB NAS, SATA 6Gb/s, 7200RPM, 512MB Cache, 3.5\", Operação 24/7 – Ideal para Servidores e Sistemas de Armazenamento - WD120EFGX",
+      "link": "https://www.amazon.com.br/dp/B0F4R6SNJG?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/318Ynx0dXlL._SL400_.jpg",
+      "preco": 1761.68,
+      "precoDe": 4102.56,
+      "desconto": 57,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T19:37:00.593Z"
+    },
+    {
+      "id": "80726",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Hi Wall Inverter Fujitsu Airstage Essencial 18000 BTU/h Frio ASKA18CPBA – 220 Volts",
+      "link": "https://www.amazon.com.br/dp/B0GG69RS5R?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41g27DJ7imL._SL400_.jpg",
+      "preco": 3239.99,
+      "precoDe": 3428,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T19:33:37.446Z"
+    },
+    {
+      "id": "80723",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Cestos Organizador De Bambu Multiuso Com Forro KONTUZ - todas as opções de Cor e Quantidade de cestos",
+      "link": "https://meli.la/2eyrAGn",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_755893-MLA123987229161_122026-O.webp",
+      "preco": 39.9,
+      "precoDe": 78.99,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T19:30:07.979Z"
+    },
     {
       "id": "80722",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-27T13:56:26.993Z"
-    },
-    {
-      "id": "77639",
-      "loja": "Amazon",
-      "titulo": "O Morro dos Ventos Uivantes",
-      "link": "https://www.amazon.com.br/dp/6580921005?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/518EKRGVwkL._SL400_.jpg",
-      "preco": 11.24,
-      "precoDe": 29.9,
-      "desconto": 62,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T13:55:07.011Z"
-    },
-    {
-      "id": "77610",
-      "loja": "Shopee",
-      "titulo": "Kit Mochila Escolar Rodinha Patrulha Canina Lancheira Estojo volta as aulas",
-      "link": "https://s.shopee.com.br/AUwg301SN7",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reon-m2hakzzs5bnn21_tn",
-      "preco": 179,
-      "precoDe": 319.64,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T13:31:05.068Z"
-    },
-    {
-      "id": "77590",
-      "loja": "Amazon",
-      "titulo": "soundcore Liberty 5 da Anker Fone de Ouvido Bluetooth Sem Fio ANC 3.0, 60H | Dolby Audio, 6 Microfones IA, com Cancelamento de Ruído Adaptativo 3.0, Redução de Voz x2, Carga Rápida",
-      "link": "https://www.amazon.com.br/dp/B0DT4F2NM9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Skz07d4mL._SL400_.jpg",
-      "preco": 424.15,
-      "precoDe": 629,
-      "desconto": 21,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-27T13:17:56.349Z"
     }
   ]
 }
