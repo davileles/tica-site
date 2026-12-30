@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-30T16:28:32.967Z",
+  "atualizadoEm": "2026-12-30T16:53:14.412Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80574",
+      "loja": "Amazon",
+      "titulo": "Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto, Série UJ59",
+      "link": "https://www.amazon.com.br/dp/B0BQ7KJ9NV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51xKoXnirxL._SL400_.jpg",
+      "preco": 1029,
+      "precoDe": 2099,
+      "desconto": 51,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T16:43:14.409Z"
+    },
+    {
+      "id": "80572",
+      "loja": "Amazon",
+      "titulo": "Bettdow Smartwatch GPS FB041, Relogio Smartwatch Feminino e Masculino,Tela HD de 1,85\", Alexa, 100 Esportes,3ATM à rova d'água, Chamada Bluetooth, Compatível com Android iOS(ROSA)",
+      "link": "https://www.amazon.com.br/dp/B0GQZ8PSHH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/419Tr7wj+kL._SL400_.jpg",
+      "preco": 164.9,
+      "precoDe": 239,
+      "desconto": 19,
+      "cupom": "PRIMEELETRO",
+      "enviadoEm": "2026-12-30T16:40:52.528Z"
+    },
+    {
+      "id": "80570",
+      "loja": "Shopee",
+      "titulo": "LINHO - 2 Cadeiras para Sala Madrid Madeira Maciça",
+      "link": "https://s.shopee.com.br/W9P7yQaPT",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mr21rrbu55ac94_tn",
+      "preco": 755.23,
+      "precoDe": 993.72,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T16:37:04.329Z"
+    },
+    {
+      "id": "80567",
+      "loja": "Amazon",
+      "titulo": "Huggies Rápida Absorção Fralda Descartável, Absorção Em Segundos M - 92 UN | Absorção em segundos",
+      "link": "https://www.amazon.com.br/dp/B07FN7VP6M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/411jHSxBiiL._SL400_.jpg",
+      "preco": 74.95,
+      "precoDe": 109.03,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T16:31:19.157Z"
+    },
     {
       "id": "80563",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-26T22:25:00.515Z"
-    },
-    {
-      "id": "77441",
-      "loja": "Mercado Livre",
-      "titulo": "Tênis New Balance Sem Gênero Bb80",
-      "link": "https://meli.la/1f2Nbr4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_623680-MLB76530904824_052024-O.webp",
-      "preco": 180.88,
-      "precoDe": 399.99,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T22:10:14.330Z"
-    },
-    {
-      "id": "77440",
-      "loja": "Mercado Livre",
-      "titulo": "Sandalias Track Plus Havaianas",
-      "link": "https://meli.la/18NnyAX",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_885307-MLB113296519387_062026-O.webp",
-      "preco": 68.84,
-      "precoDe": 154.99,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T22:09:02.886Z"
-    },
-    {
-      "id": "77434",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Bermudas Dry Fit De Alto Padrão Para Academia Premium",
-      "link": "https://meli.la/1jMNBDj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_691145-MLB118976555859_102026-O.webp",
-      "preco": 68.99,
-      "precoDe": 139.99,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T21:57:26.525Z"
-    },
-    {
-      "id": "77433",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Bermuda Mauricinho Masculina Tactel Esportiva Verao",
-      "link": "https://meli.la/2vfsubS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_636862-MLB120105906096_112026-O.webp",
-      "preco": 68.1,
-      "precoDe": 144.9,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T21:56:11.617Z"
     }
   ]
 }
