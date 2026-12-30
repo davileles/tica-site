@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-30T20:42:17.342Z",
+  "atualizadoEm": "2026-12-30T20:58:33.295Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80865",
+      "loja": "Shopee",
+      "titulo": "Prateleira de Metal Adesiva Sem Furo para Banheiro e Cozinha, Organizador de Parede Porta Shampoo e Sabonete",
+      "link": "https://s.shopee.com.br/3LTamhYcAO",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn1uzb42hx4yd8_tn",
+      "preco": 16.99,
+      "precoDe": 32.67,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T20:52:16.906Z"
+    },
+    {
+      "id": "80836",
+      "loja": "Mercado Livre",
+      "titulo": "Compressor de ar XIAOBANG XI - todas as opções de Cor e Voltagem",
+      "link": "https://meli.la/2mdX3Mj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_943711-MLA109790901713_032026-O.webp",
+      "preco": 52.78999999999999,
+      "precoDe": 99.99,
+      "desconto": 34,
+      "cupom": "MELISUPERCLUB",
+      "enviadoEm": "2026-12-30T20:47:55.466Z"
+    },
+    {
+      "id": "80832",
+      "loja": "Mercado Livre",
+      "titulo": "Jaqueta Feminina Courinho Com Zíper Gola Polo",
+      "link": "https://meli.la/2FpDARL",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_784393-MLB82912181098_032025-O-jaqueta-feminina-courinho-com-ziper-gola-polo.webp",
+      "preco": 30.3,
+      "precoDe": 62.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T20:44:42.512Z"
+    },
     {
       "id": "80816",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 22,
       "cupom": null,
       "enviadoEm": "2026-12-27T14:31:50.810Z"
-    },
-    {
-      "id": "77720",
-      "loja": "Amazon",
-      "titulo": "Meu plano perfeito, planner sem data com capa dura, espiral duplo, capa Pastel | Planner 2027",
-      "link": "https://www.amazon.com.br/dp/6556894834?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41svh2tyroL._SL400_.jpg",
-      "preco": 49.91,
-      "precoDe": 84.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T14:29:38.170Z"
-    },
-    {
-      "id": "77717",
-      "loja": "Mercado Livre",
-      "titulo": "Bicicletas de montar Campeões de velocidade LEGO McLaren W1 77257 - todas as opções de peças e versão do personagem",
-      "link": "https://meli.la/22pZuPW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_648544-MLA100243256291_122025-O.webp",
-      "preco": 177.78,
-      "precoDe": 249.99,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T14:25:29.518Z"
-    },
-    {
-      "id": "77716",
-      "loja": "Mercado Livre",
-      "titulo": "Varal de Chão KONTUZ Portátil com 3 Andares Dobrável - todas as opções de Cor e Dimensões",
-      "link": "https://meli.la/33s1iKv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_866569-MLA95637500110_102025-O.webp",
-      "preco": 74.9,
-      "precoDe": 119.9,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T14:24:40.034Z"
     }
   ]
 }
