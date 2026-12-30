@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-29T23:55:01.839Z",
+  "atualizadoEm": "2026-12-30T11:22:52.900Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80155",
+      "loja": "Amazon",
+      "titulo": "Monitor Portátil Acer 15.6\" Full HD IPS USB-C Mini HDMI PM161Q Jbmiuux | Tela de 15.6\" Full HD IPS, peso leve de 680g, conexão USB Type-C de cabo único, suporte HDR10 e proteção oc",
+      "link": "https://www.amazon.com.br/dp/B0FC711B6T?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+HwuCPGVL._SL400_.jpg",
+      "preco": 459.46,
+      "precoDe": 609.16,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:17:59.907Z"
+    },
+    {
+      "id": "80154",
+      "loja": "Amazon",
+      "titulo": "Cafeteira Philco PCF20A 720ml 20 Cafezinhos 650W 127V",
+      "link": "https://www.amazon.com.br/dp/B0CZ4C88VD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31QcVXwL48L._SL400_.jpg",
+      "preco": 93.9,
+      "precoDe": 169,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:16:46.114Z"
+    },
+    {
+      "id": "80149",
+      "loja": "Amazon",
+      "titulo": "Tesoura para Cabos KNIPEX, Bordas de Corte Duplo",
+      "link": "https://www.amazon.com.br/dp/B0056BJX4M?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21VsSAoKvIL._SL400_.jpg",
+      "preco": 412.3399999999999,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "ACHADOSAPP",
+      "enviadoEm": "2026-12-30T11:11:15.419Z"
+    },
+    {
+      "id": "80146",
+      "loja": "Amazon",
+      "titulo": "Protex Baby Delicate Care Sabonete Líquido Infantil, 200ml | Delicadeza infantil tamanho prático",
+      "link": "https://www.amazon.com.br/dp/B08JQNSTJY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41F0TH0d3RL._SL400_.jpg",
+      "preco": 12.59,
+      "precoDe": 22.78,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:09:29.883Z"
+    },
+    {
+      "id": "80145",
+      "loja": "Amazon",
+      "titulo": "Aptanutri Profutura 3 Fórmula Infantil Promopack com 4 unidades de 800g",
+      "link": "https://www.amazon.com.br/dp/B0F9XFKJMF?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41axF2UsfPL._SL400_.jpg",
+      "preco": 254,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:06:23.964Z"
+    },
+    {
+      "id": "80140",
+      "loja": "Amazon",
+      "titulo": "Carrinho de Bebê Tak Metal Rose Burigotto",
+      "link": "https://www.amazon.com.br/dp/B0FYRQ9SGP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+nT9DRgIL._SL400_.jpg",
+      "preco": 539,
+      "precoDe": 1195,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:03:10.508Z"
+    },
+    {
+      "id": "80139",
+      "loja": "Amazon",
+      "titulo": "3 Corações Cápsula Café com Leite TRES - 10 unidades",
+      "link": "https://www.amazon.com.br/dp/B076T92BZM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41ypoaOxRSL._SL400_.jpg",
+      "preco": 16.99,
+      "precoDe": 24.99,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:01:52.138Z"
+    },
+    {
+      "id": "80138",
+      "loja": "Shopee",
+      "titulo": "Ar Condicionado 9000 BTUs Split Hi Wall Inverter Midea Frio Lite R-32 42EBVCB09M5 220V",
+      "link": "https://s.shopee.com.br/2Lb2wKJXTR",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mtil039vswsne3_tn",
+      "preco": 1909,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:01:22.034Z"
+    },
     {
       "id": "80124",
       "loja": "Amazon",
@@ -5905,102 +6001,6 @@
       "desconto": 58,
       "cupom": null,
       "enviadoEm": "2026-12-26T17:28:14.021Z"
-    },
-    {
-      "id": "77263",
-      "loja": "Mercado Livre",
-      "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
-      "link": "https://meli.la/2KxfgDw",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_918725-MLA121779457091_112026-O.webp",
-      "preco": 48.739999999999995,
-      "precoDe": 154.22,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:24:36.336Z"
-    },
-    {
-      "id": "77261",
-      "loja": "Shopee",
-      "titulo": "Tenis Masculino + Relogio + 1 Par de Meia Esportivo Corrida Treino Super leve e Macio",
-      "link": "https://s.shopee.com.br/4B2bAKAkp6",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mnmv3zn9gete60_tn",
-      "preco": 54.95,
-      "precoDe": 99.91,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:22:44.922Z"
-    },
-    {
-      "id": "77256",
-      "loja": "Amazon",
-      "titulo": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
-      "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41RrwwQWFiL._SL400_.jpg",
-      "preco": 170.91,
-      "precoDe": 349.9,
-      "desconto": 46,
-      "cupom": "VENTILAR10",
-      "enviadoEm": "2026-12-26T17:14:22.383Z"
-    },
-    {
-      "id": "77255",
-      "loja": "Mercado Livre",
-      "titulo": "Jogo De Chaves Fenda Phillips Isolada Vde 7pç St09303 Sata",
-      "link": "https://meli.la/2sGYpxo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_746143-MLA99493020588_112025-O.webp",
-      "preco": 124.28999999999999,
-      "precoDe": 216.6,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:11:33.484Z"
-    },
-    {
-      "id": "77253",
-      "loja": "Mercado Livre",
-      "titulo": "Shorts Linho Masculino Premium Bermuda Mauricinho Praia",
-      "link": "https://meli.la/1bYzNqg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940156-MLB113896495362_072026-O-shorts-linho-masculino-premium-bermuda-mauricinho-praia.webp",
-      "preco": 23.13,
-      "precoDe": 45.9,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:09:33.157Z"
-    },
-    {
-      "id": "77176",
-      "loja": "Amazon",
-      "titulo": "Milwaukee Packout Caixa Organizadora De Ferramentas Compacta - 48-22-8422",
-      "link": "https://www.amazon.com.br/dp/B084DBGJQB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31mUHw8yf4L._SL400_.jpg",
-      "preco": 625,
-      "precoDe": 807.98,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:07:25.687Z"
-    },
-    {
-      "id": "77247",
-      "loja": "Shopee",
-      "titulo": "Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio 3 em 1 Recarregável Potente 6000Pa",
-      "link": "https://s.shopee.com.br/2BHWlCsivg",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gg-mgrz45xmvwgd75_tn",
-      "preco": 27.88,
-      "precoDe": 37.17,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:01:43.035Z"
-    },
-    {
-      "id": "77245",
-      "loja": "Amazon",
-      "titulo": "Redken Extreme, Máscara de Tratamento para Cabelos Danificados e Quebradiços, Repara e Fortalece os Fios, Promove Brilho e Maciez Intensa com Strength Complex, 500ml",
-      "link": "https://www.amazon.com.br/dp/B0924ZWDFL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41Jrlh64SdL._SL400_.jpg",
-      "preco": 147.15,
-      "precoDe": 296.89,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T16:59:28.083Z"
     }
   ]
 }
