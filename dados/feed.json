@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T16:15:38.977Z",
+  "atualizadoEm": "2026-12-30T16:28:32.967Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80563",
+      "loja": "Amazon",
+      "titulo": "Protex Baby Delicate Care Sabonete Líquido Infantil Refil, 380 ml | Cuidado para a Pele do Bebê, Testado Dermatologicamente, Refil Prático, Suave Hipoalergênica, Glicerina de Orige",
+      "link": "https://www.amazon.com.br/dp/B08JQND4NB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41FK232u3hL._SL400_.jpg",
+      "preco": 14.99,
+      "precoDe": 25.55,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T16:25:14.063Z"
+    },
     {
       "id": "80549",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 46,
       "cupom": null,
       "enviadoEm": "2026-12-26T21:56:11.617Z"
-    },
-    {
-      "id": "77428",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira De Impacto Einhell Tc-id 1000 E Kit Frequência 60 Hz",
-      "link": "https://meli.la/2vYfvFL",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940499-MLA100186033037_122025-O.webp",
-      "preco": 271,
-      "precoDe": 638,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T21:31:40.751Z"
     }
   ]
 }
