@@ -1,7 +1,67 @@
 {
-  "atualizadoEm": "2026-12-30T11:52:52.900Z",
+  "atualizadoEm": "2026-12-30T12:18:12.949Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80240",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel's Tennessee Honey 1L",
+      "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41aFb+ORHpL._SL400_.jpg",
+      "preco": 122.89,
+      "precoDe": 174.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T12:08:12.946Z"
+    },
+    {
+      "id": "80249",
+      "loja": "Amazon",
+      "titulo": "O corpo de Bóris",
+      "link": "https://www.amazon.com.br/dp/8538034731?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Gt4MSrRmL._SL400_.jpg",
+      "preco": 58.86,
+      "precoDe": 129.9,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T12:05:59.619Z"
+    },
+    {
+      "id": "80244",
+      "loja": "Shopee",
+      "titulo": "Kit 12un Anti Mofo Secar 180g - Desumidificador Original, Guarda Roupas, Armarios",
+      "link": "https://s.shopee.com.br/5LEea6xWQj",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvdg-ljwg19cbopsn4d_tn",
+      "preco": 165.36,
+      "precoDe": 187.91,
+      "desconto": 12,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T12:03:34.960Z"
+    },
+    {
+      "id": "80223",
+      "loja": "Mercado Livre",
+      "titulo": "Siáge Nutri Acid.complex Sh + Cd + Óleo Em Creme 30ml",
+      "link": "https://meli.la/2dVqU7N",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_861029-MLA118748261786_102026-O.webp",
+      "preco": 69.9,
+      "precoDe": 149.9,
+      "desconto": 53,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:56:11.059Z"
+    },
+    {
+      "id": "80218",
+      "loja": "Amazon",
+      "titulo": "Colgate Total Gengiva Saudável Creme Dental Anticárie com Flúor, 3 x 90 g | Prevenção Ativa de Problemas na Gengiva, Proteção Anticárie com Flúor, Pack com 3 Tubos de 90 g",
+      "link": "https://www.amazon.com.br/dp/B095JL2PNK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41-8Fxl519L._SL400_.jpg",
+      "preco": 20.74,
+      "precoDe": 32.08,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:53:08.858Z"
+    },
     {
       "id": "80206",
       "loja": "Amazon",
@@ -5941,66 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-26T18:03:01.061Z"
-    },
-    {
-      "id": "77281",
-      "loja": "Mercado Livre",
-      "titulo": "Colcha Cobre Leito Atelier Nuvem de Pano - todas as opções de Cor e Tamanho do colchão",
-      "link": "https://meli.la/2Gt6gYN",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_982233-MLA123544728265_122026-O.webp",
-      "preco": 65.49,
-      "precoDe": 129.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:57:47.691Z"
-    },
-    {
-      "id": "77280",
-      "loja": "Mercado Livre",
-      "titulo": "Pistola Airsoft 6mm Pt92 V21 Spring Mola Rossi",
-      "link": "https://meli.la/1r65F5V",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_847603-MLB122066944650_122026-O.webp",
-      "preco": 112.96,
-      "precoDe": 159.7,
-      "desconto": 23,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:56:36.299Z"
-    },
-    {
-      "id": "77276",
-      "loja": "Mercado Livre",
-      "titulo": "Protetor Solar em Bastão L'Oréal Paris Solar Expertise Cloud Skin FPS 50 Invisível",
-      "link": "https://meli.la/33ZDgfJ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_907986-MLA122485246747_112026-O.webp",
-      "preco": 67.37,
-      "precoDe": 112.15,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:51:35.800Z"
-    },
-    {
-      "id": "77274",
-      "loja": "Amazon",
-      "titulo": "Jack Daniel's Single Barrel Select Tennessee Whiskey 750 mL",
-      "link": "https://www.amazon.com.br/dp/B000NDYQDG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41g4Fmw9vBL._SL400_.jpg",
-      "preco": 239.91,
-      "precoDe": 329.9,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:48:02.847Z"
-    },
-    {
-      "id": "77272",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "link": "https://meli.la/15P7qF9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_811713-MLB111942331663_052026-O-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "preco": 48.53,
-      "precoDe": 99.99,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:45:04.835Z"
     }
   ]
 }
