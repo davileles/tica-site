@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-30T11:38:24.372Z",
+  "atualizadoEm": "2026-12-30T11:52:52.900Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80206",
+      "loja": "Amazon",
+      "titulo": "Something Is Working Up Above My Head",
+      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
+      "preco": 107.84,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:50:08.816Z"
+    },
+    {
+      "id": "80187",
+      "loja": "Shopee",
+      "titulo": "Cama Caminha Pet Cachorro Gato tamanho p,m,g confortável com zíper lavável + almofadinha",
+      "link": "https://s.shopee.com.br/5AvEMM8WgZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi00v0wrf5du53_tn",
+      "preco": 59.97,
+      "precoDe": 86.91,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:42:30.298Z"
+    },
+    {
+      "id": "80184",
+      "loja": "Amazon",
+      "titulo": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, 200g | 200g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+      "link": "https://www.amazon.com.br/dp/B0GQ52NKY5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/311xySYtryL._SL400_.jpg",
+      "preco": 73.28,
+      "precoDe": 99.9,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:40:28.992Z"
+    },
+    {
+      "id": "80180",
+      "loja": "Amazon",
+      "titulo": "Kit Infantil Dentalclean Disney Stitch Gel 50g com Flúor + Escova Macia + Fio 20m + Estojo",
+      "link": "https://www.amazon.com.br/dp/B0DW56YWBS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41M+lJd1fCL._SL400_.jpg",
+      "preco": 23.07,
+      "precoDe": 28.48,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:40:00.761Z"
+    },
     {
       "id": "80163",
       "loja": "Amazon",
@@ -1873,18 +1921,6 @@
       "desconto": 70,
       "cupom": null,
       "enviadoEm": "2026-12-29T12:48:47.842Z"
-    },
-    {
-      "id": "79406",
-      "loja": "Amazon",
-      "titulo": "Something Is Working Up Above My Head",
-      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
-      "preco": 107.86,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T12:35:24.690Z"
     },
     {
       "id": "79375",
@@ -5965,42 +6001,6 @@
       "desconto": 41,
       "cupom": null,
       "enviadoEm": "2026-12-26T17:45:04.835Z"
-    },
-    {
-      "id": "77271",
-      "loja": "Shopee",
-      "titulo": "Bosch GBH 2-28D Martelete Furadeira de Impacto Rotativo 5kg Rompedor Demolidor Perfurador 1600w Com Acessorios",
-      "link": "https://s.shopee.com.br/5frOyWULSO",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mo9636jk0740b1_tn",
-      "preco": 598.08,
-      "precoDe": 1246,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:43:42.343Z"
-    },
-    {
-      "id": "77268",
-      "loja": "Shopee",
-      "titulo": "Parafusadeira Furadeira Einhell 18V Bateria Carregador Inclusos Casa Montar Moveis TC CD 18 35 Li",
-      "link": "https://s.shopee.com.br/3g6Ka3VM1f",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825az-muj8sp99tiiub6_tn",
-      "preco": 389.9,
-      "precoDe": 672.24,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:31:34.262Z"
-    },
-    {
-      "id": "77266",
-      "loja": "Shopee",
-      "titulo": "Whisky Johnnie Walker Double  Black - 1L",
-      "link": "https://s.shopee.com.br/1qegORvw3J",
-      "imagem": "https://cf.shopee.com.br/file/br-11134275-820ld-mlw9z5q13qx32c_tn",
-      "preco": 182.9,
-      "precoDe": 232.82,
-      "desconto": 15,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:28:51.967Z"
     }
   ]
 }
