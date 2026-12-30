@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T17:58:33.044Z",
+  "atualizadoEm": "2026-12-30T18:11:55.093Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80668",
+      "loja": "Shopee",
+      "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+      "link": "https://s.shopee.com.br/4fyyBS5cZW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684_tn",
+      "preco": 74.9,
+      "precoDe": 110.15,
+      "desconto": 32,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T18:01:55.088Z"
+    },
     {
       "id": "80663",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 34,
       "cupom": null,
       "enviadoEm": "2026-12-27T11:45:26.301Z"
-    },
-    {
-      "id": "77530",
-      "loja": "Mercado Livre",
-      "titulo": "Torneira Cozinha Preta Fria Tubo Flex Bancada/parede 1/2 Pol - R$ 25,99",
-      "link": "https://meli.la/12ka89m",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_883061-MLB112442981768_062026-P.webp",
-      "preco": 25.99,
-      "precoDe": 47.98,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:44:06.862Z"
     }
   ]
 }
