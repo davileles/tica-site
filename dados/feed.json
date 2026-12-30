@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T11:22:52.900Z",
+  "atualizadoEm": "2026-12-30T11:38:24.372Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80163",
+      "loja": "Amazon",
+      "titulo": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07YNYMP5B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31R07Elzk5L._SL400_.jpg",
+      "preco": 54.34,
+      "precoDe": 84.9,
+      "desconto": 36,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T11:28:24.370Z"
+    },
     {
       "id": "80155",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 15,
       "cupom": null,
       "enviadoEm": "2026-12-26T17:28:51.967Z"
-    },
-    {
-      "id": "77265",
-      "loja": "Mercado Livre",
-      "titulo": "Brae Kit Divine Shampoo 250ml + Condicionador 250ml",
-      "link": "https://meli.la/19txxJc",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_643849-MLA99934079455_112025-O.webp",
-      "preco": 79.9,
-      "precoDe": 212.55,
-      "desconto": 58,
-      "cupom": null,
-      "enviadoEm": "2026-12-26T17:28:14.021Z"
     }
   ]
 }
