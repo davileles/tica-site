@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-30T21:58:33.534Z",
+  "atualizadoEm": "2026-12-30T22:12:44.638Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80932",
+      "loja": "Amazon",
+      "titulo": "Cadeira de Escritório Presidente Giratória Dean Preta",
+      "link": "https://www.amazon.com.br/dp/B09D9ZCXXY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Ssc6dSLIL._SL400_.jpg",
+      "preco": 522.49,
+      "precoDe": 1399.99,
+      "desconto": 63,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T22:02:44.635Z"
+    },
+    {
+      "id": "80931",
+      "loja": "Amazon",
+      "titulo": "Licor Ballena morango 750ml",
+      "link": "https://www.amazon.com.br/dp/B09SGPQ2J7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31SJzIHS6dL._SL400_.jpg",
+      "preco": 89.99,
+      "precoDe": 129.99,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T22:00:52.674Z"
+    },
     {
       "id": "80928",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-27T15:15:49.237Z"
-    },
-    {
-      "id": "77790",
-      "loja": "Amazon",
-      "titulo": "Vix Ar Condicionado Split Inverter Vix Neo 24000 BTU/h Frio 24CO71-220 Volts",
-      "link": "https://www.amazon.com.br/dp/B0HRJBMJML?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31rG1IdR7CL._SL400_.jpg",
-      "preco": 2889.89,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T15:06:03.877Z"
-    },
-    {
-      "id": "77786",
-      "loja": "Amazon",
-      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS | 45H, com Cancelamento de Ruído Adaptativo, Graves Poderosos, Estojo 2-em-1 com Suporte para Celular, IP54, ",
-      "link": "https://www.amazon.com.br/dp/B0CRTF579W?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21oZduPM0eL._SL400_.jpg",
-      "preco": 168.77,
-      "precoDe": 369,
-      "desconto": 46,
-      "cupom": "PRIMEELETRO",
-      "enviadoEm": "2026-12-27T15:04:40.523Z"
     }
   ]
 }
