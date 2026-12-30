@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T13:22:54.782Z",
+  "atualizadoEm": "2026-12-30T13:52:54.943Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
+    {
+      "codigo": "20OFFBRPROMO",
+      "loja": "Amazon",
+      "tipo": "pct",
+      "valor": 20,
+      "minimo": null,
+      "maximo": null,
+      "limite": 60,
+      "observacao": "Cupom válido no app Amazon",
+      "validadeAte": "2026-12-31T13:32:52.000Z",
+      "url": "https://link.amazon/B0aA3uVrC"
+    },
     {
       "codigo": "QUEROBT20",
       "loja": "BELEZA NA WEB",
