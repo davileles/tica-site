@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-30T17:28:33.043Z",
+  "atualizadoEm": "2026-12-30T17:54:23.491Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80648",
+      "loja": "Mercado Livre",
+      "titulo": "Tênis Reserva Go Horizon Social Elegante Escritório Trabalho",
+      "link": "https://meli.la/2gSebbP",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_883346-MLB113997692696_072026-O.webp",
+      "preco": 188,
+      "precoDe": 299.99,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T17:44:23.488Z"
+    },
+    {
+      "id": "80641",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 3 Calças Jeans Masculina Com Elastano Super Confortável",
+      "link": "https://meli.la/1oC3UfY",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_723695-MLB91226456692_092025-O-kit-3-calcas-jeans-masculina-com-elastano-super-confortavel.webp",
+      "preco": 111.85,
+      "precoDe": 189.99,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T17:38:47.541Z"
+    },
+    {
+      "id": "80638",
+      "loja": "Amazon",
+      "titulo": "Bosch Brocas Metal Aço Rápido Hss-Pointteq 1/4'",
+      "link": "https://www.amazon.com.br/dp/B07DYCPNL5?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31O3F-lWr1L._SL400_.jpg",
+      "preco": 53.9,
+      "precoDe": 97.53,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T17:31:23.546Z"
+    },
+    {
+      "id": "80633",
+      "loja": "Amazon",
+      "titulo": "Stanley Garrafa Térmica Aerolight Fast Flow Polar 710ml",
+      "link": "https://www.amazon.com.br/dp/B0CT5X3YM1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/318F1yyDcaL._SL400_.jpg",
+      "preco": 195.69,
+      "precoDe": 309,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T17:29:34.828Z"
+    },
     {
       "id": "80620",
       "loja": "Shopee",
@@ -5953,54 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-27T11:39:42.266Z"
-    },
-    {
-      "id": "77526",
-      "loja": "Amazon",
-      "titulo": "American Tourister Mala de Viagem Curio Preta Pequena",
-      "link": "https://www.amazon.com.br/dp/B077D9P1C9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31puLePTb-L._SL400_.jpg",
-      "preco": 426.45,
-      "precoDe": 699,
-      "desconto": 36,
-      "cupom": "5OFFBRPROMO",
-      "enviadoEm": "2026-12-27T11:30:08.127Z"
-    },
-    {
-      "id": "77525",
-      "loja": "Shopee",
-      "titulo": "Pista Tubarão Lançador de Carrinhos Estacionamento Infantil com Mini Carros Brinquedo Educativo",
-      "link": "https://s.shopee.com.br/907s7VJFcT",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mqcfr7x0nfupb9_tn",
-      "preco": 96.2,
-      "precoDe": 111.86,
-      "desconto": 14,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:23:54.590Z"
-    },
-    {
-      "id": "77523",
-      "loja": "Amazon",
-      "titulo": "Mateus Rose Vinho 750Ml",
-      "link": "https://www.amazon.com.br/dp/B001TP8O4E?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31b8B+ow-GL._SL400_.jpg",
-      "preco": 46.9,
-      "precoDe": 65.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:21:54.147Z"
-    },
-    {
-      "id": "77522",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
-      "link": "https://meli.la/2ihgJK7",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_750390-MLB87894346877_072025-O-calca-alfaiataria-feminina-wide-leg-social-cintura-alta.webp",
-      "preco": 31.57,
-      "precoDe": 73.9,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T11:21:15.729Z"
     }
   ]
 }
