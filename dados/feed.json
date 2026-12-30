@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T22:58:34.158Z",
+  "atualizadoEm": "2026-12-30T23:26:50.345Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "80970",
+      "loja": "Amazon",
+      "titulo": "Perfume Lancôme La Vie Est Belle Elixir",
+      "link": "https://www.amazon.com.br/dp/B0DBW2Y9VH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31mP4lLbaNL._SL400_.jpg",
+      "preco": 322.49,
+      "precoDe": 599,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-30T23:16:50.341Z"
+    },
     {
       "id": "80968",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-27T15:53:38.330Z"
-    },
-    {
-      "id": "77860",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Masculina Impermeável Faculdade Alça Reforçada Preto",
-      "link": "https://meli.la/2B1hQCH",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_842582-MLB98404405672_112025-O.webp",
-      "preco": 37.48,
-      "precoDe": 78.89,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T15:51:31.542Z"
     }
   ]
 }
