@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T13:58:34.172Z",
+  "atualizadoEm": "2026-12-31T14:13:48.723Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81130",
+      "loja": "Shopee",
+      "titulo": "Caixa De Ferramentas Stanley STST18631 Com Rodas 62,3 Cm X 28 Cm",
+      "link": "https://s.shopee.com.br/Lq0KZt0iN",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqhldt3fki692b_tn",
+      "preco": 429,
+      "precoDe": 587.67,
+      "desconto": 27,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T14:03:48.719Z"
+    },
+    {
+      "id": "81141",
+      "loja": "Mercado Livre",
+      "titulo": "Creatina Soldiers Nutrition em pó Sem sabor x 300g - R$ 39,90",
+      "link": "https://meli.la/16TF1Gb",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_733685-MLB119868971261_102026-P.webp",
+      "preco": 39.9,
+      "precoDe": 94.9,
+      "desconto": 58,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T14:02:23.238Z"
+    },
     {
       "id": "81139",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 26,
       "cupom": "METHOD25OFF",
       "enviadoEm": "2026-12-27T18:02:28.254Z"
-    },
-    {
-      "id": "77990",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Masculino Eau de Toilette Azzaro Pour Homme - todas as opções de volume e recarregável",
-      "link": "https://meli.la/26wPoCv",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_768179-MLA106199807199_012026-O.webp",
-      "preco": 128.29,
-      "precoDe": 309,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T18:01:05.008Z"
-    },
-    {
-      "id": "77981",
-      "loja": "Amazon",
-      "titulo": "GameSir X4 Aileron Controle Bluetooth Gamer para Android com Hall Effect – Gamepad Sem Drift, Design Dividido Portátil com Estojo, Baixa Latência, Compatível com Fortnite, Minecraf",
-      "link": "https://www.amazon.com.br/dp/B0CY1ZTS76?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41KP1In8e0L._SL400_.jpg",
-      "preco": 350.64,
-      "precoDe": 549,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:45:52.626Z"
     }
   ]
 }
