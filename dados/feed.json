@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-31T12:58:34.171Z",
+  "atualizadoEm": "2026-12-31T13:28:34.171Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81109",
+      "loja": "Amazon",
+      "titulo": "Jim Beam Whisky Honey Bourbon 1L",
+      "link": "https://www.amazon.com.br/dp/B00C80O8AS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41eQZh+GMBL._SL400_.jpg",
+      "preco": 76,
+      "precoDe": 86.59,
+      "desconto": 12,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T13:19:18.363Z"
+    },
+    {
+      "id": "81106",
+      "loja": "Shopee",
+      "titulo": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
+      "link": "https://s.shopee.com.br/30qlTNMVbN",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62_tn",
+      "preco": 32.99,
+      "precoDe": 57.88,
+      "desconto": 43,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T13:11:55.903Z"
+    },
+    {
+      "id": "81099",
+      "loja": "Amazon",
+      "titulo": "Fralda Pampers Confort Sec Tamanho XXG, 82 Unidades",
+      "link": "https://www.amazon.com.br/dp/B0GW3YY6FY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51jHuq1UQeL._SL400_.jpg",
+      "preco": 104.49,
+      "precoDe": 189.9,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T13:02:50.085Z"
+    },
+    {
+      "id": "81097",
+      "loja": "Amazon",
+      "titulo": "Gente Pobre - Edição de Luxo Almofadada",
+      "link": "https://www.amazon.com.br/dp/6553100152?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41qL6NQtZeL._SL400_.jpg",
+      "preco": 21.82,
+      "precoDe": 69.9,
+      "desconto": 69,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T13:01:37.653Z"
+    },
     {
       "id": "81095",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 34,
       "cupom": null,
       "enviadoEm": "2026-12-27T17:40:16.233Z"
-    },
-    {
-      "id": "77963",
-      "loja": "Amazon",
-      "titulo": "Aquecedor elétrico Kian AQ-100 1800W 2 níveis branco 220V",
-      "link": "https://www.amazon.com.br/dp/B0H46JNJPR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41x4taIlGmL._SL400_.jpg",
-      "preco": 37.05,
-      "precoDe": 117.46,
-      "desconto": 68,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:38:47.425Z"
-    },
-    {
-      "id": "77949",
-      "loja": "Amazon",
-      "titulo": "Protetor Solar Corporal em Creme Sundown Praia e Piscina, FPS 30, 200ml | Protege do sol, FPS 30",
-      "link": "https://www.amazon.com.br/dp/B079VPS7NM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+jt5v1qGS._SL400_.jpg",
-      "preco": 32.99,
-      "precoDe": 55.99,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:25:53.576Z"
-    },
-    {
-      "id": "77947",
-      "loja": "Mercado Livre",
-      "titulo": "Chave Biela Ou L 14 Mm - Gr01800014 - Gedore Red",
-      "link": "https://meli.la/27eosTo",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_919285-MLA100081043087_122025-O.webp",
-      "preco": 39,
-      "precoDe": 59,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:21:32.160Z"
-    },
-    {
-      "id": "77945",
-      "loja": "Amazon",
-      "titulo": "Tenis Tide Osklen, Masculino, Marinho, 40",
-      "link": "https://www.amazon.com.br/dp/B0H37R4241?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21ObO8ZGDwL._SL400_.jpg",
-      "preco": 171.79,
-      "precoDe": 397,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:16:42.593Z"
     }
   ]
 }
