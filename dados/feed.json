@@ -1,7 +1,103 @@
 {
-  "atualizadoEm": "2026-12-31T16:56:19.162Z",
+  "atualizadoEm": "2026-12-31T17:28:34.174Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81203",
+      "loja": "Shopee",
+      "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+      "link": "https://s.shopee.com.br/3Vn2Lsp8ji",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397_tn",
+      "preco": 39.9,
+      "precoDe": 147.78,
+      "desconto": 73,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:28:01.241Z"
+    },
+    {
+      "id": "81200",
+      "loja": "Amazon",
+      "titulo": "Cetaphil Pro Ureia 10% Creme Restaurador para os Pés 50g",
+      "link": "https://www.amazon.com.br/dp/B09X5V3SL1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41b1KYR5pVL._SL400_.jpg",
+      "preco": 40.06,
+      "precoDe": 49.9,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:23:45.404Z"
+    },
+    {
+      "id": "81197",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Hi Wall Inverter Fujitsu Airstage Essencial 18000 BTU/h Frio ASKA18CPBA – 220 Volts",
+      "link": "https://www.amazon.com.br/dp/B0GG69RS5R?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41g27DJ7imL._SL400_.jpg",
+      "preco": 3077.99,
+      "precoDe": 3428,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:20:10.842Z"
+    },
+    {
+      "id": "81150",
+      "loja": "Shopee",
+      "titulo": "Martelo Demolidor Rompedor Einhell 1600W 43 Joules SDS HEX 30mm Profissional 127V ou 220V",
+      "link": "https://s.shopee.com.br/1BP7NXwBtF",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mu9quvxxhsle11_tn",
+      "preco": 1973.1,
+      "precoDe": 3182.42,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:13:48.297Z"
+    },
+    {
+      "id": "81194",
+      "loja": "Amazon",
+      "titulo": "Frigideira Antiaderente Cerâmica Granito 24cm | Cabo de Madeira Indução Cooktop e Fogão a Gás Não Gruda Sem Óleo",
+      "link": "https://www.amazon.com.br/dp/B0HBJBGRZM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51Q1GFpicSL._SL400_.jpg",
+      "preco": 46.94,
+      "precoDe": 54.9,
+      "desconto": 14,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:08:31.984Z"
+    },
+    {
+      "id": "81193",
+      "loja": "Shopee",
+      "titulo": "Máquina de Ruído Branco para Bebê com Luz Noturna USB Recarregável para Sono e Relaxamento",
+      "link": "https://s.shopee.com.br/BWaMMo6TV",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdcklrxq3msy1d_tn",
+      "preco": 67.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:06:33.804Z"
+    },
+    {
+      "id": "81083",
+      "loja": "Shopee",
+      "titulo": "Motosserra Podador Tesoura Portátil Elétrica 1000w Extensor 3m 2 Makita 21V Baterias Motor Brushless",
+      "link": "https://s.shopee.com.br/80FROYEIis",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mt9c2f3n4i6ac1_tn",
+      "preco": 379.66,
+      "precoDe": 622.75,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:04:35.650Z"
+    },
+    {
+      "id": "81161",
+      "loja": "Shopee",
+      "titulo": "Tupia para Laminados STANLEY ST55 Potência de 550W 220V",
+      "link": "https://s.shopee.com.br/1W1xpb1H7c",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd71-m6r7be37e4jt33_tn",
+      "preco": 368,
+      "precoDe": 404.4,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:04:00.430Z"
+    },
     {
       "id": "81186",
       "loja": "Shopee",
@@ -1057,18 +1153,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-30T19:37:00.593Z"
-    },
-    {
-      "id": "80726",
-      "loja": "Amazon",
-      "titulo": "Ar Condicionado Split Hi Wall Inverter Fujitsu Airstage Essencial 18000 BTU/h Frio ASKA18CPBA – 220 Volts",
-      "link": "https://www.amazon.com.br/dp/B0GG69RS5R?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41g27DJ7imL._SL400_.jpg",
-      "preco": 3239.99,
-      "precoDe": 3428,
-      "desconto": 5,
-      "cupom": null,
-      "enviadoEm": "2026-12-30T19:33:37.446Z"
     },
     {
       "id": "80723",
@@ -5917,90 +6001,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-27T21:21:34.070Z"
-    },
-    {
-      "id": "78220",
-      "loja": "Shopee",
-      "titulo": "kit 2 Escova Dental Elétrica Sonic X-3 USB Carregando IPX7 Vibração Ultra-Sônica À Prova D'água Adulta 6 Modos",
-      "link": "https://s.shopee.com.br/20y8RERtsC",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mnnbdi1v4x6qac_tn",
-      "preco": 20.7,
-      "precoDe": 20.91,
-      "desconto": 1,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T21:15:50.837Z"
-    },
-    {
-      "id": "78215",
-      "loja": "Amazon",
-      "titulo": "Woodford Reserve Kentucky Straight Bourbon Whiskey – 43,2% vol., 750 ml | Triplamente destilado em alambiques de cobre, perfil complexo e equilibrado, mais de 200 notas de sabor",
-      "link": "https://www.amazon.com.br/dp/B0029ZCQYM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41TTGrGfRuL._SL400_.jpg",
-      "preco": 179.9,
-      "precoDe": 239.9,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T21:04:55.582Z"
-    },
-    {
-      "id": "78175",
-      "loja": "Shopee",
-      "titulo": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
-      "link": "https://s.shopee.com.br/AKdGL9dm4h",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec_tn",
-      "preco": 22.9,
-      "precoDe": 49.78,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:54:38.996Z"
-    },
-    {
-      "id": "78167",
-      "loja": "Amazon",
-      "titulo": "MONDIAL Ventilador de mesa 30cm, 220V, Branco/Azul - V-30-6P",
-      "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41S-TyLxgxL._SL400_.jpg",
-      "preco": 89.91000000000001,
-      "precoDe": 154,
-      "desconto": 35,
-      "cupom": "VENTILAR10",
-      "enviadoEm": "2026-12-27T20:53:36.741Z"
-    },
-    {
-      "id": "78161",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 3 Short Mauricinho Linho Masculino Bermuda Verão Praia - R$ 78,87",
-      "link": "https://meli.la/1SxwcFa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_778160-MLB118676728918_102026-P.webp",
-      "preco": 78.87,
-      "precoDe": 129.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:45:24.233Z"
-    },
-    {
-      "id": "78145",
-      "loja": "Amazon",
-      "titulo": "Veja Power Fusion Limpador Multiuso Laranja 500ml | Limpeza poderosa com laranja",
-      "link": "https://www.amazon.com.br/dp/B07P5S4B6D?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zyTN5EScL._SL400_.jpg",
-      "preco": 4.74,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "LIMPA15",
-      "enviadoEm": "2026-12-27T20:39:58.434Z"
-    },
-    {
-      "id": "78137",
-      "loja": "Amazon",
-      "titulo": "MALLORY Ventilador de Mesa Turbo Compact 30 cm, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruído - 220V",
-      "link": "https://www.amazon.com.br/dp/B0C7YJXYT5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417FcY1cFML._SL400_.jpg",
-      "preco": 103.4,
-      "precoDe": 149.99,
-      "desconto": 23,
-      "cupom": "VENTILAR10",
-      "enviadoEm": "2026-12-27T20:35:47.704Z"
     }
   ]
 }
