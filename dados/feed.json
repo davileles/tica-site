@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T19:45:30.787Z",
+  "atualizadoEm": "2026-12-31T19:58:34.177Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81259",
+      "loja": "Shopee",
+      "titulo": "Manta Canelada Casal Premium Soft 2,00x1,80",
+      "link": "https://s.shopee.com.br/6Anngtpcwr",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnlvg1tbda8403_tn",
+      "preco": 33.9,
+      "precoDe": 63.96,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:55:04.046Z"
+    },
+    {
+      "id": "81258",
+      "loja": "Mercado Livre",
+      "titulo": "Torquês Armador 12 Alta Multiplicação Brilhante Knipex - Ge - R$ 397,20",
+      "link": "https://meli.la/1fs6YcT",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_815158-MLU78471860280_082024-P.webp",
+      "preco": 396,
+      "precoDe": 529.61,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:51:48.554Z"
+    },
+    {
+      "id": "81256",
+      "loja": "Amazon",
+      "titulo": "Tênis Osklen Light Laces Masculino Casual Vulcanizado com Detalhes em Couro, Marinho, 39",
+      "link": "https://www.amazon.com.br/dp/B0H37QB3R7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/211E6A3kZ4L._SL400_.jpg",
+      "preco": 146.6,
+      "precoDe": 182.68,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:49:47.531Z"
+    },
     {
       "id": "81251",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 45,
       "cupom": null,
       "enviadoEm": "2026-12-28T11:41:14.933Z"
-    },
-    {
-      "id": "78414",
-      "loja": "Amazon",
-      "titulo": "Blusa Regata Feminina de Alcinha Lisa (BR, Alfa, M, Regular, Azul Royal)",
-      "link": "https://www.amazon.com.br/dp/B0FVW94PDY?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31zB0rDvcSL._SL400_.jpg",
-      "preco": 13.49,
-      "precoDe": 34.57,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:38:22.917Z"
-    },
-    {
-      "id": "78410",
-      "loja": "Amazon",
-      "titulo": "Ar Condicionado Split Samsung Windfree AI Pro Ar60H09D1 9000 BTUs Inverter",
-      "link": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41XJJG49NsL._SL400_.jpg",
-      "preco": 2035.75,
-      "precoDe": 3819,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:37:04.200Z"
-    },
-    {
-      "id": "78392",
-      "loja": "Amazon",
-      "titulo": "Anker soundcore Sleep A30 Fone de Ouvido Bluetooth para Dormir com ANC 45h | 3g Ultraconforto para Quem Dorme de Lado, Sistema de Mascaramento de Ronco Adaptativo, Design Ergonômic",
-      "link": "https://www.amazon.com.br/dp/B0FCLRG225?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21El322WOLL._SL400_.jpg",
-      "preco": 900.6,
-      "precoDe": 1199,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:29:25.849Z"
     }
   ]
 }
