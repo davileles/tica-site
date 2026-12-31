@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T21:58:34.179Z",
+  "atualizadoEm": "2026-12-31T22:18:42.782Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81316",
+      "loja": "Amazon",
+      "titulo": "Jf Lux Vol Shampoo Touchably Full 250Ml, John Frieda",
+      "link": "https://www.amazon.com.br/dp/B001BAFQOS?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31m-RoMAg2L._SL400_.jpg",
+      "preco": 21.55,
+      "precoDe": 70.95,
+      "desconto": 70,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T22:08:42.779Z"
+    },
+    {
+      "id": "81314",
+      "loja": "Mercado Livre",
+      "titulo": "Saída De Praia Saia Em Tricô Com Cordão Lateral - R$ 24,90",
+      "link": "https://meli.la/2FrhkQK",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_773491-MLB116488973545_082026-P.webp",
+      "preco": 24.9,
+      "precoDe": 39.8,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T22:01:24.410Z"
+    },
     {
       "id": "81312",
       "loja": "Amazon",
@@ -5977,30 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-28T13:25:18.727Z"
-    },
-    {
-      "id": "78628",
-      "loja": "Mercado Livre",
-      "titulo": "Mochila Tática Grande Masculina Resistente Viagem Reforçada Preto Liso - todas as opções de Cor e Desenho do tecido",
-      "link": "https://meli.la/1fF9KUj",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_978527-MLA117067220586_102026-O.webp",
-      "preco": 62.99,
-      "precoDe": 99.99,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:23:32.095Z"
-    },
-    {
-      "id": "78587",
-      "loja": "Amazon",
-      "titulo": "Refrigerante Zero Pepsi, Black, Lata 350ml, Pack com 12 unidades",
-      "link": "https://www.amazon.com.br/dp/B0954R6FNH?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/61xHGkdDlLL._SL400_.jpg",
-      "preco": 29.88,
-      "precoDe": 47.88,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:06:22.957Z"
     }
   ]
 }
