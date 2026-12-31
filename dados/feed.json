@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T18:22:19.664Z",
+  "atualizadoEm": "2026-12-31T18:47:43.825Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81226",
+      "loja": "Mercado Livre",
+      "titulo": "Bandeja Para Servir Café Manhã Cama Suporte Sofá Petiscos Suco Cerveja 30x20x6 Madeira Pinus Organizadora Resistente Multiuso Bege - R$ 34,15",
+      "link": "https://meli.la/1tdQc3P",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_987465-MLA115850658598_092026-P.webp",
+      "preco": 34.15,
+      "precoDe": 57.9,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T18:37:43.821Z"
+    },
+    {
+      "id": "81225",
+      "loja": "Amazon",
+      "titulo": "Licor 43 Chocolate 700ml",
+      "link": "https://www.amazon.com.br/dp/B09HHDLM2T?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/313a7gwkFYL._SL400_.jpg",
+      "preco": 158.91,
+      "precoDe": 189.9,
+      "desconto": 16,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T18:31:32.477Z"
+    },
+    {
+      "id": "81224",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil Emborrachado Tatame de Atividades Dobrável Térmico Impermeável Confortável para Bebê",
+      "link": "https://s.shopee.com.br/2qXLd2ROly",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8jmsqjqww1e5_tn",
+      "preco": 69.9,
+      "precoDe": 124.82,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T18:30:33.026Z"
+    },
     {
       "id": "81217",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 51,
       "cupom": null,
       "enviadoEm": "2026-12-28T00:33:17.668Z"
-    },
-    {
-      "id": "78330",
-      "loja": "Amazon",
-      "titulo": "Fluido Condicionante, Rosa Quartzo, Cadiveu Essentials, 200 ml | Brilho intenso e maciez",
-      "link": "https://www.amazon.com.br/dp/B09L6X1KGC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21KhUiv-WZL._SL400_.jpg",
-      "preco": 29.99,
-      "precoDe": 42.82,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T23:46:09.646Z"
-    },
-    {
-      "id": "78315",
-      "loja": "Amazon",
-      "titulo": "Robô Aspirador WAP W200, 3 em 1, Bivolt | 3 em 1, base carregadora",
-      "link": "https://www.amazon.com.br/dp/B0H8ZYFMPT?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31iPwuFmXdL._SL400_.jpg",
-      "preco": 384.93,
-      "precoDe": 699.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T23:31:07.420Z"
-    },
-    {
-      "id": "78252",
-      "loja": "Mercado Livre",
-      "titulo": "Garrafa Térmica 950ml Com Alça Aço Inox 304 Boca Larga Verde-escuro - R$ 69,99",
-      "link": "https://meli.la/2qNZisu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_989532-MLB108616592523_032026-P.webp",
-      "preco": 69.99,
-      "precoDe": 98,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T22:27:11.468Z"
     }
   ]
 }
