@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T20:28:34.177Z",
+  "atualizadoEm": "2026-12-31T20:51:50.253Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81273",
+      "loja": "Amazon",
+      "titulo": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Câmera Tripla de até 50MP, Selfie de 12MP, Tela Super AMOLED 6.7\", NFC, Recursos AI, IP68, Até 6 Atualizações de Android e Segurança (",
+      "link": "https://www.amazon.com.br/dp/B0GVTB7BGQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41FYgZZD1ZL._SL400_.jpg",
+      "preco": 2093.16,
+      "precoDe": 3999,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T20:41:50.249Z"
+    },
+    {
+      "id": "81272",
+      "loja": "Amazon",
+      "titulo": "Concha y Toro Reservado Sweet White 750ml",
+      "link": "https://www.amazon.com.br/dp/B0D81JQVVD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gca9+0NVL._SL400_.jpg",
+      "preco": 24.24,
+      "precoDe": 39.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T20:38:08.731Z"
+    },
+    {
+      "id": "81271",
+      "loja": "Shopee",
+      "titulo": "Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem",
+      "link": "https://s.shopee.com.br/W9QzKs5Ls",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2_tn",
+      "preco": 119.96,
+      "precoDe": 299.9,
+      "desconto": 60,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T20:36:28.018Z"
+    },
     {
       "id": "81267",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 20,
       "cupom": null,
       "enviadoEm": "2026-12-28T12:25:48.703Z"
-    },
-    {
-      "id": "78527",
-      "loja": "Mercado Livre",
-      "titulo": "Edição Shakira Dance Red Midnight 80ml",
-      "link": "https://meli.la/1KSGwyu",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_676291-MLB74219030603_012024-O.webp",
-      "preco": 101.52,
-      "precoDe": 219,
-      "desconto": 54,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:20:26.787Z"
-    },
-    {
-      "id": "78512",
-      "loja": "Mercado Livre",
-      "titulo": "Kit 2 Copos Térmicos Inox Display Digital Temperatura Água",
-      "link": "https://meli.la/1J7ekMa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_711211-MLB122995417449_122026-O.webp",
-      "preco": 68.99,
-      "precoDe": 120,
-      "desconto": 43,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:13:20.299Z"
-    },
-    {
-      "id": "78506",
-      "loja": "Shopee",
-      "titulo": "Refrigerador Geladeira Duplex Sistema Cycle Defrost Compressor Inverter Esmaltec A++ RCD34 PRO Cor Branca 276L",
-      "link": "https://s.shopee.com.br/6q3PBYSQrh",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-msfmndqx5og6e1_tn",
-      "preco": 1599.99,
-      "precoDe": 3199.98,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:10:23.183Z"
     }
   ]
 }
