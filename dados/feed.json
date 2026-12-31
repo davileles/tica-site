@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-31T17:28:34.174Z",
+  "atualizadoEm": "2026-12-31T17:39:38.087Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81204",
+      "loja": "Amazon",
+      "titulo": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+      "link": "https://www.amazon.com.br/dp/B0BT4X3MJR?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41RrwwQWFiL._SL400_.jpg",
+      "preco": 189.9,
+      "precoDe": 349.9,
+      "desconto": 46,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T17:29:38.084Z"
+    },
     {
       "id": "81203",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 7,
       "cupom": null,
       "enviadoEm": "2026-12-27T21:41:26.970Z"
-    },
-    {
-      "id": "78221",
-      "loja": "Amazon",
-      "titulo": "Aperitivo Aperol - Garrafa Magnum 3L",
-      "link": "https://www.amazon.com.br/dp/B00XUG8TOU?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41q-SKb5tbL._SL400_.jpg",
-      "preco": 562.01,
-      "precoDe": 799,
-      "desconto": 30,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T21:21:34.070Z"
     }
   ]
 }
