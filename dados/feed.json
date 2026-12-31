@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-31T12:40:16.506Z",
+  "atualizadoEm": "2026-12-31T12:58:34.171Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81095",
+      "loja": "Amazon",
+      "titulo": "Vinho Frisante Monte Pascoal Rosé 750ml | Vinho Frisante, Garrafa Decorada, Cor Rosada, Estilo Moderno, Importado",
+      "link": "https://www.amazon.com.br/dp/B07YNYPYVV?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31-+O1B0iDL._SL400_.jpg",
+      "preco": 32.9,
+      "precoDe": 34.9,
+      "desconto": 6,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T12:56:54.302Z"
+    },
+    {
+      "id": "81086",
+      "loja": "Amazon",
+      "titulo": "Whisky Johnnie Walker Gold Label, 750ml",
+      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/3135lQn9taL._SL400_.jpg",
+      "preco": 198.9,
+      "precoDe": 343.9,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T12:47:42.211Z"
+    },
+    {
+      "id": "81084",
+      "loja": "Amazon",
+      "titulo": "Licor Ballena coco 750 ml",
+      "link": "https://www.amazon.com.br/dp/B0BMZR8CTN?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/313zoR3h2UL._SL400_.jpg",
+      "preco": 89.99,
+      "precoDe": 134.9,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T12:42:26.093Z"
+    },
+    {
+      "id": "81078",
+      "loja": "Amazon",
+      "titulo": "Carrinho de Bebê Tak Metal Rose Burigotto",
+      "link": "https://www.amazon.com.br/dp/B0FYRQ9SGP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+nT9DRgIL._SL400_.jpg",
+      "preco": 539,
+      "precoDe": 1195,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T12:41:42.040Z"
+    },
     {
       "id": "81071",
       "loja": "Shopee",
@@ -229,18 +277,6 @@
       "desconto": 14,
       "cupom": null,
       "enviadoEm": "2026-12-31T11:08:23.598Z"
-    },
-    {
-      "id": "80996",
-      "loja": "Amazon",
-      "titulo": "Carrinho de Bebê Tak Metal Rose Burigotto",
-      "link": "https://www.amazon.com.br/dp/B0FYRQ9SGP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+nT9DRgIL._SL400_.jpg",
-      "preco": 539,
-      "precoDe": 1195,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T11:07:37.194Z"
     },
     {
       "id": "80994",
@@ -2665,18 +2701,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-29T17:25:00.134Z"
-    },
-    {
-      "id": "79821",
-      "loja": "Amazon",
-      "titulo": "Whisky Johnnie Walker Gold Label, 750ml",
-      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/3135lQn9taL._SL400_.jpg",
-      "preco": 198.9,
-      "precoDe": 343.9,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T17:18:02.959Z"
     },
     {
       "id": "79820",
@@ -5977,30 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-27T17:16:42.593Z"
-    },
-    {
-      "id": "77943",
-      "loja": "Mercado Livre",
-      "titulo": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
-      "link": "https://meli.la/2A9LxTa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_720305-MLB121817818572_122026-O.webp",
-      "preco": 198.95,
-      "precoDe": 397.9,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:14:13.927Z"
-    },
-    {
-      "id": "77942",
-      "loja": "Mercado Livre",
-      "titulo": "Perfume Banderas The Golden Secret Masculino EDT 200ml - todas as opções de volume e refil NãoPerfume Banderas The Golden Secret Masculino EDT 200ml - todas as opções de volume e r",
-      "link": "https://meli.la/1kvc5uS",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_621375-MLU77613278048_072024-O.webp",
-      "preco": 119.12,
-      "precoDe": 249,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:12:52.245Z"
     }
   ]
 }
