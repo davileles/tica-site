@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2026-12-31T19:28:34.177Z",
+  "atualizadoEm": "2026-12-31T19:45:30.787Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81251",
+      "loja": "Amazon",
+      "titulo": "Chave para Tubos de Alumínio 10 Polegadas",
+      "link": "https://www.amazon.com.br/dp/B0B7RR2XVH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fIeQYO1gL._SL400_.jpg",
+      "preco": 67.14,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:35:30.783Z"
+    },
+    {
+      "id": "81253",
+      "loja": "Mercado Livre",
+      "titulo": "Slip On Knit Masculino Palmilha Em Gel Casual Respirável - R$ 149,90",
+      "link": "https://meli.la/1APsMX2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_972355-MLB122149509658_122026-P.webp",
+      "preco": 149.9,
+      "precoDe": 249.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:33:47.907Z"
+    },
+    {
+      "id": "81250",
+      "loja": "Amazon",
+      "titulo": "Jack Daniel’s Bonded Tennessee Whiskey 700ml",
+      "link": "https://www.amazon.com.br/dp/B09ZLS2VYH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/316fkZtNPQL._SL400_.jpg",
+      "preco": 189.99,
+      "precoDe": 249.9,
+      "desconto": 24,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:31:56.075Z"
+    },
+    {
+      "id": "81249",
+      "loja": "Amazon",
+      "titulo": "JBL Xtreme 5 Caixa de Som Bluetooth Portátil com IA Preta | Bluetooth, USB-C, Auracast, Powerbank Integrado, Até 28h de Bateria, App JBL Portable",
+      "link": "https://www.amazon.com.br/dp/B0H7T6Z3G2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31YuvMZ3C-L._SL400_.jpg",
+      "preco": 1349.91,
+      "precoDe": 2245.63,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T19:31:03.643Z"
+    },
     {
       "id": "81248",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-12-28T11:29:25.849Z"
-    },
-    {
-      "id": "78371",
-      "loja": "Shopee",
-      "titulo": "Jogo de Lençol 400 Fios Cama Solteiro Casal Queen King E Berço Micropercal Ponto Palito",
-      "link": "https://s.shopee.com.br/5qArwUOcdB",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2b8octyvcgm36_tn",
-      "preco": 25.9,
-      "precoDe": 55.11,
-      "desconto": 53,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:22:42.684Z"
-    },
-    {
-      "id": "78369",
-      "loja": "Mercado Livre",
-      "titulo": "Bolsa Portátil Puma Phase Portable Puma",
-      "link": "https://meli.la/2Fnj3E4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_958648-MLB118923366821_102026-O.webp",
-      "preco": 69.99,
-      "precoDe": 129.99,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:22:15.719Z"
-    },
-    {
-      "id": "78368",
-      "loja": "Amazon",
-      "titulo": "Roller Derby Patins Quad Cruze Xr Hightop, Preto, 41",
-      "link": "https://www.amazon.com.br/dp/B07DYMJHL4?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51p-mtBlnJL._SL400_.jpg",
-      "preco": 445.99,
-      "precoDe": 621.23,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:21:02.421Z"
-    },
-    {
-      "id": "78353",
-      "loja": "Shopee",
-      "titulo": "Geladeira Frost Free Duplex 333 Litros Branca Consul - CRM40MB",
-      "link": "https://s.shopee.com.br/8poTUTKmJd",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a9-mv0s6sitcnpj23_tn",
-      "preco": 2399,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T11:02:16.942Z"
     }
   ]
 }
