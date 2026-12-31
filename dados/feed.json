@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T16:28:34.172Z",
+  "atualizadoEm": "2026-12-31T16:56:19.162Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81186",
+      "loja": "Shopee",
+      "titulo": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
+      "link": "https://s.shopee.com.br/80FRfHmiNV",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mnxpmvljjwucb8_tn",
+      "preco": 22.99,
+      "precoDe": 47.9,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T16:46:19.159Z"
+    },
+    {
+      "id": "81184",
+      "loja": "Mercado Livre",
+      "titulo": "Lavadora Semiautomática Lcs 20kg Branca Colormaq 110v Branco - R$ 515,85",
+      "link": "https://meli.la/1fFCZKD",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_667312-MLA112155758253_052026-P.webp",
+      "preco": 515.85,
+      "precoDe": 789,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T16:44:26.561Z"
+    },
+    {
+      "id": "81181",
+      "loja": "Amazon",
+      "titulo": "Buddemeyer Jogo de Toalhas Vanilla Extra Soft Banho Verde 5 peças",
+      "link": "https://www.amazon.com.br/dp/B0H9YNG8WD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41XLfBnxewL._SL400_.jpg",
+      "preco": 201.83,
+      "precoDe": 259.9,
+      "desconto": 22,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T16:36:49.168Z"
+    },
     {
       "id": "81177",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 23,
       "cupom": "VENTILAR10",
       "enviadoEm": "2026-12-27T20:35:47.704Z"
-    },
-    {
-      "id": "78134",
-      "loja": "Shopee",
-      "titulo": "HEROI Banco Dobrável Para Exercícios Em Casa, Multifuncional com Banco Pastor Removível + Até 150kg",
-      "link": "https://s.shopee.com.br/40jCm4cimX",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgq65zdx3i84f2_tn",
-      "preco": 499,
-      "precoDe": 998,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:34:23.907Z"
-    },
-    {
-      "id": "78128",
-      "loja": "Amazon",
-      "titulo": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruído – PR-GF- 127V",
-      "link": "https://www.amazon.com.br/dp/B0BTQR3WGX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31AIy5bP9FL._SL400_.jpg",
-      "preco": 143.62,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:25:53.168Z"
-    },
-    {
-      "id": "78127",
-      "loja": "Mercado Livre",
-      "titulo": "Relógio Feminino Orinet Premium Aço Inoxidável Dourado Resistente à Água - R$ 51,59",
-      "link": "https://meli.la/2dUeLoi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_626559-MLA116664518755_082026-P.webp",
-      "preco": 51.59,
-      "precoDe": 117.88,
-      "desconto": 56,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:24:39.992Z"
     }
   ]
 }
