@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2026-12-31T12:28:34.170Z",
+  "atualizadoEm": "2026-12-31T12:40:16.506Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81071",
+      "loja": "Shopee",
+      "titulo": "CeraVe, Creme Hidratante Corporal Pele Seca a Extra Seca 454g",
+      "link": "https://s.shopee.com.br/115h2qmp8K",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mti5ca6mf1mo23_tn",
+      "preco": 130.99,
+      "precoDe": 133.66,
+      "desconto": 2,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T12:30:16.504Z"
+    },
     {
       "id": "81067",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-27T17:12:52.245Z"
-    },
-    {
-      "id": "77936",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira De Impacto Eletrica Hanabi 500w Mandril 13mm",
-      "link": "https://meli.la/1fMZCVg",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_640650-MLB93478705516_102025-O-furadeira-de-impacto-eletrica-hanabi-500w-mandril-13mm.webp",
-      "preco": 125.20999999999998,
-      "precoDe": 222.46,
-      "desconto": 25,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T17:11:29.646Z"
     }
   ]
 }
