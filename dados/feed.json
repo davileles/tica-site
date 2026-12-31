@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T16:22:37.964Z",
+  "atualizadoEm": "2026-12-31T16:28:34.172Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81177",
+      "loja": "Shopee",
+      "titulo": "Tênis infantil Sapatos infantis casuais para meninos Tênis de moda para meninas Leve e macio",
+      "link": "https://s.shopee.com.br/40jIsVgIHN",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvj4cd0s29dz59_tn",
+      "preco": 61.18,
+      "precoDe": 127.46,
+      "desconto": 52,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T16:24:46.089Z"
+    },
+    {
+      "id": "81176",
+      "loja": "Amazon",
+      "titulo": "Escrivaninha 1 Gaveta 1 Porta Demóbile Office Morada",
+      "link": "https://www.amazon.com.br/dp/B091TVRWF2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21LkzNb+HKL._SL400_.jpg",
+      "preco": 205.11,
+      "precoDe": 354.38,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T16:24:17.003Z"
+    },
     {
       "id": "81173",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 56,
       "cupom": null,
       "enviadoEm": "2026-12-27T20:24:39.992Z"
-    },
-    {
-      "id": "78122",
-      "loja": "Shopee",
-      "titulo": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
-      "link": "https://s.shopee.com.br/BWQhBVF9V",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39_tn",
-      "preco": 26.99,
-      "precoDe": 69.21,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:13:18.231Z"
-    },
-    {
-      "id": "78121",
-      "loja": "Shopee",
-      "titulo": "05  Disco Corte Madeira 30 Dentes 110x22,23mm Serra Circular 4\" Esmerilhadeira Makita Profissional",
-      "link": "https://s.shopee.com.br/AKdGIB07aI",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mv8a5l6nfnk1fc_tn",
-      "preco": 24.98,
-      "precoDe": 48.98,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-27T20:11:24.174Z"
     }
   ]
 }
