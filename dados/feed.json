@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T21:26:29.921Z",
+  "atualizadoEm": "2026-12-31T21:48:29.655Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81298",
+      "loja": "Mercado Livre",
+      "titulo": "Kit6 Saco Organizador Guarda Roupa Dobrável Edredom Cobertor - R$ 68,40",
+      "link": "https://meli.la/2g6WWEZ",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_912254-MLB105837851348_022026-P.webp",
+      "preco": 51.300000000000004,
+      "precoDe": 120,
+      "desconto": 43,
+      "cupom": "PEGUEISEU",
+      "enviadoEm": "2026-12-31T21:38:29.652Z"
+    },
+    {
+      "id": "81295",
+      "loja": "Amazon",
+      "titulo": "Aparelho de Jantar 12 pçs Harmony Alleanza",
+      "link": "https://www.amazon.com.br/dp/B0861ZN2LB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41qg0TSCRVL._SL400_.jpg",
+      "preco": 250.27,
+      "precoDe": 349.9,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:29:41.716Z"
+    },
     {
       "id": "81292",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-28T13:00:06.307Z"
-    },
-    {
-      "id": "78569",
-      "loja": "Amazon",
-      "titulo": "Sabão em Pó Omo Lavagem Perfeita, 2,4kg | Biodegradável, Sem Fosfato",
-      "link": "https://www.amazon.com.br/dp/B07Q4FWKYK?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41bpwg3fHxL._SL400_.jpg",
-      "preco": 30.39,
-      "precoDe": 45.98,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:50:52.199Z"
-    },
-    {
-      "id": "78566",
-      "loja": "Amazon",
-      "titulo": "Celular Samsung Galaxy S26 FE 128GB, 8GB RAM Tela 6,7\" - Grafite | 128GB Armazenamento, 8GB RAM, Tela 6,7 Polegadas, Galaxy S26 FE",
-      "link": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31H8+6TeYvL._SL400_.jpg",
-      "preco": 3554,
-      "precoDe": 5499,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:48:52.669Z"
     }
   ]
 }
