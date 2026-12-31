@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T21:48:29.655Z",
+  "atualizadoEm": "2026-12-31T21:58:34.179Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81312",
+      "loja": "Amazon",
+      "titulo": "Garrafa Térmica Inox 1L com Alça Canudo Tampa Copo e 3 Modos de Beber | Capacidade de 1 Litro, Estrutura Resistente, Sistema de Abertura Prático, Transporte Confortável, Design Mod",
+      "link": "https://www.amazon.com.br/dp/B0HNBW257H?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31QQdSBR04L._SL400_.jpg",
+      "preco": 68.31,
+      "precoDe": 79.9,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:53:06.149Z"
+    },
+    {
+      "id": "81311",
+      "loja": "Mercado Livre",
+      "titulo": "Calça Pantalona Wide Leg Feminina Com Bolso Cargo - R$ 39,45",
+      "link": "https://meli.la/1CxRyXj",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_953980-MLB97796191746_112025-P.webp",
+      "preco": 29.590000000000003,
+      "precoDe": 78.99,
+      "desconto": 50,
+      "cupom": "DESCONTOJUSTO",
+      "enviadoEm": "2026-12-31T21:52:31.725Z"
+    },
+    {
+      "id": "81309",
+      "loja": "Mercado Livre",
+      "titulo": "Esteira Elétrica JoyRun Dobrável com 2.0 HP, 12 Km/h e Inclinação para até 120 Kg - R$ 612,87",
+      "link": "https://meli.la/227riQs",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_651205-MLA114644487305_072026-P.webp",
+      "preco": 612.87,
+      "precoDe": 1395,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:48:39.432Z"
+    },
     {
       "id": "81298",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-28T13:06:22.957Z"
-    },
-    {
-      "id": "78579",
-      "loja": "Amazon",
-      "titulo": "Carregador de Baterias 20V 2,0A Bivolt Tramontina by Total",
-      "link": "https://www.amazon.com.br/dp/B0H6GV3KV6?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41l8h7tc8yL._SL400_.jpg",
-      "preco": 92.9,
-      "precoDe": 135,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:01:56.557Z"
-    },
-    {
-      "id": "78570",
-      "loja": "Shopee",
-      "titulo": "Parafusadeira e Furadeira Impacto STANLEY SCD712D2K Com 2 Baterias, Carregador e Maleta",
-      "link": "https://s.shopee.com.br/LpvUTteqq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mr61b5w49q125e_tn",
-      "preco": 810,
-      "precoDe": 890.11,
-      "desconto": 9,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:00:59.216Z"
-    },
-    {
-      "id": "78578",
-      "loja": "Mercado Livre",
-      "titulo": "Barra de proteína Nutrata Whey Grego 40 g - todas as opções de Sabor e Conteúdo",
-      "link": "https://meli.la/1bhpRCi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_681703-MLA122237024783_112026-O.webp",
-      "preco": 58.34,
-      "precoDe": 95.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:00:06.307Z"
     }
   ]
 }
