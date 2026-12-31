@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T14:13:48.723Z",
+  "atualizadoEm": "2026-12-31T14:26:08.127Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81146",
+      "loja": "Shopee",
+      "titulo": "Vestido Infantil Rodado Fresco para o calor do Verão Brandili 1 a 10  anos Malha Confortável Original 37114",
+      "link": "https://s.shopee.com.br/3qPsXM92XW",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-ms68p5ojtog788_tn",
+      "preco": 99.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T14:16:08.122Z"
+    },
+    {
+      "id": "81145",
+      "loja": "Amazon",
+      "titulo": "Lenox 894645 Conjunto De Talheres Chestnut Ridge Com 65 Peças",
+      "link": "https://www.amazon.com.br/dp/B0BSXXGH6Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zhIQgT9RL._SL400_.jpg",
+      "preco": 768.31,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T14:15:37.047Z"
+    },
     {
       "id": "81130",
       "loja": "Shopee",
@@ -73,18 +97,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-31T13:31:35.077Z"
-    },
-    {
-      "id": "81114",
-      "loja": "Amazon",
-      "titulo": "Lenox 894645 Conjunto De Talheres Chestnut Ridge Com 65 Peças",
-      "link": "https://www.amazon.com.br/dp/B0BSXXGH6Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zhIQgT9RL._SL400_.jpg",
-      "preco": 768.31,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T13:28:41.067Z"
     },
     {
       "id": "81109",
@@ -5989,18 +6001,6 @@
       "desconto": 50,
       "cupom": null,
       "enviadoEm": "2026-12-27T18:03:02.893Z"
-    },
-    {
-      "id": "77991",
-      "loja": "Amazon",
-      "titulo": "Method Sabonete Líquido Corporal Jasmine Glow, Pele Macia e Fresca, 350ml | Sabonete corporal com aloe vera, espuma fácil, banho perfumado, jasmim e sândalo, pele macia, sem parabe",
-      "link": "https://www.amazon.com.br/dp/B0HFYVN2XC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/311oqOPsFGL._SL400_.jpg",
-      "preco": 23.169999999999998,
-      "precoDe": 41.9,
-      "desconto": 26,
-      "cupom": "METHOD25OFF",
-      "enviadoEm": "2026-12-27T18:02:28.254Z"
     }
   ]
 }
