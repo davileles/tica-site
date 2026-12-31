@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-31T20:58:34.179Z",
+  "atualizadoEm": "2026-12-31T21:26:29.921Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81292",
+      "loja": "Mercado Livre",
+      "titulo": "Chinelo De Dedo Feminino Casual Verão Estampa Praia Tropical - R$ 26",
+      "link": "https://meli.la/2L2ddY2",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_982691-MLB112327106398_062026-P.webp",
+      "preco": 26,
+      "precoDe": 39.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:16:29.919Z"
+    },
+    {
+      "id": "81290",
+      "loja": "Amazon",
+      "titulo": "Tequila 1800 Milenio 700ml",
+      "link": "https://www.amazon.com.br/dp/B07GW5KBT8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31CEu-tAUIL._SL400_.jpg",
+      "preco": 1251,
+      "precoDe": 1390,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:12:51.080Z"
+    },
+    {
+      "id": "81285",
+      "loja": "Amazon",
+      "titulo": "Licor Orange Peters 700 ml | Importado, Argentina",
+      "link": "https://www.amazon.com.br/dp/B08G7B6SYY?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31idsUqpwKL._SL400_.jpg",
+      "preco": 64.23,
+      "precoDe": 104.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2026-12-31T21:05:49.786Z"
+    },
     {
       "id": "81282",
       "loja": "Amazon",
@@ -5965,42 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-28T12:48:52.669Z"
-    },
-    {
-      "id": "78565",
-      "loja": "Shopee",
-      "titulo": "Cadeira Gamer Fox Racer Nordic Preta",
-      "link": "https://s.shopee.com.br/9V4AOy3jMD",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu9-mmrnindmz0nad0_tn",
-      "preco": 410.43,
-      "precoDe": 1109.27,
-      "desconto": 63,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:47:16.650Z"
-    },
-    {
-      "id": "78554",
-      "loja": "Mercado Livre",
-      "titulo": "Escova Secadora Cadence Linda & Leve 4 em 1 Preto ESC720",
-      "link": "https://meli.la/2sB6RU8",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_653873-MLA99542390182_122025-O.webp",
-      "preco": 75.69,
-      "precoDe": 149,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:38:38.316Z"
-    },
-    {
-      "id": "78553",
-      "loja": "Mercado Livre",
-      "titulo": "Caixa Térmica Cooler Suv 20l Alça Mais Resistente Termolar Preto",
-      "link": "https://meli.la/1qLTxM9",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_775306-MLA98822261106_112025-O.webp",
-      "preco": 69.9,
-      "precoDe": 109.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T12:37:00.600Z"
     }
   ]
 }
