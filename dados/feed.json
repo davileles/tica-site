@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T16:50:58.250Z",
+  "atualizadoEm": "2027-01-01T16:58:34.194Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81460",
+      "loja": "Mercado Livre",
+      "titulo": "Bermuda Masculina Jeans Short Tradicional Com Elastano - R$ 42,99",
+      "link": "https://meli.la/1UvZxp7",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_918062-MLB117369542818_102026-P.webp",
+      "preco": 42.99,
+      "precoDe": 71.9,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T16:53:43.359Z"
+    },
     {
       "id": "81457",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-28T17:21:09.656Z"
-    },
-    {
-      "id": "78941",
-      "loja": "Mercado Livre",
-      "titulo": "Comoda Com Trocador Doce Sonho Branco - Qmovi",
-      "link": "https://meli.la/2JxANMP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_668491-MLB75714093653_042024-O.webp",
-      "preco": 320.68,
-      "precoDe": 443.99,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T17:19:11.618Z"
     }
   ]
 }
