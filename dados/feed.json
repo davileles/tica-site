@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-01T12:58:25.104Z",
+  "atualizadoEm": "2027-01-01T13:19:41.503Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81389",
+      "loja": "Shopee",
+      "titulo": "Cápsula Nespresso Chocolate Cappuccino Cacau Café Italle 30 Capsulas",
+      "link": "https://s.shopee.com.br/40jKFxvyMq",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m18gyik2bp7k43_tn",
+      "preco": 55.93,
+      "precoDe": 79.9,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T13:09:41.500Z"
+    },
+    {
+      "id": "81384",
+      "loja": "Amazon",
+      "titulo": "ToughBuilt Bolsa De 6 Bolsos Técnico - Grande",
+      "link": "https://www.amazon.com.br/dp/B088PX66PZ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41hCrdfW5xL._SL400_.jpg",
+      "preco": 198.46,
+      "precoDe": 209.1,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T13:01:16.971Z"
+    },
     {
       "id": "81380",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-28T15:13:54.043Z"
-    },
-    {
-      "id": "78813",
-      "loja": "Amazon",
-      "titulo": "Tênis Osklen Drift Masculino, Preto, 41",
-      "link": "https://www.amazon.com.br/dp/B0GFFCXXMR?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31wq-I1mAmL._SL400_.jpg",
-      "preco": 180.39,
-      "precoDe": 347,
-      "desconto": 48,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T15:09:24.888Z"
-    },
-    {
-      "id": "78812",
-      "loja": "Shopee",
-      "titulo": "Aperitivo Aperol 750ml",
-      "link": "https://s.shopee.com.br/8AYmy5FeL0",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0goknyl28iob0_tn",
-      "preco": 52.9,
-      "precoDe": 69.61,
-      "desconto": 24,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T15:05:42.149Z"
     }
   ]
 }
