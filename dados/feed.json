@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2027-01-01T21:58:34.241Z",
+  "atualizadoEm": "2027-01-01T22:14:56.878Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81599",
+      "loja": "Amazon",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto à Bateria 12V Lítio 3/8",
+      "link": "https://www.amazon.com.br/dp/B07G2MJJYQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41pUmly2aGL._SL400_.jpg",
+      "preco": 233.88,
+      "precoDe": 504.18,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T22:04:56.874Z"
+    },
+    {
+      "id": "81604",
+      "loja": "Amazon",
+      "titulo": "Kit Café em Grãos Coffee Mais Variedades (ARARA + CERRADO MINEIRO)",
+      "link": "https://www.amazon.com.br/dp/B0C3T5LQ28?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/4102hneXZBL._SL400_.jpg",
+      "preco": 45.6,
+      "precoDe": 69.9,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T22:04:20.017Z"
+    },
+    {
+      "id": "81600",
+      "loja": "Amazon",
+      "titulo": "Protetor Solar Corporal L'Oréal Paris Solar Expertise FPS 70 200ml - Previne o Envelhecimento Solar, Textura Ultra-leve, Hidrata e Protege a pele",
+      "link": "https://www.amazon.com.br/dp/B077C3SY25?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/312DKgA7d4L._SL400_.jpg",
+      "preco": 49.99,
+      "precoDe": 99.69,
+      "desconto": 50,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T22:00:29.443Z"
+    },
     {
       "id": "81598",
       "loja": "Amazon",
@@ -2605,18 +2641,6 @@
       "desconto": 21,
       "cupom": null,
       "enviadoEm": "2026-12-30T22:47:35.797Z"
-    },
-    {
-      "id": "80964",
-      "loja": "Amazon",
-      "titulo": "Protetor Solar Corporal L'Oréal Paris Solar Expertise FPS 70 200ml - Previne o Envelhecimento Solar, Textura Ultra-leve, Hidrata e Protege a pele",
-      "link": "https://www.amazon.com.br/dp/B077C3SY25?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/312DKgA7d4L._SL400_.jpg",
-      "preco": 49.99,
-      "precoDe": 99.69,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-30T22:42:50.018Z"
     },
     {
       "id": "80962",
@@ -5977,30 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-28T22:11:10.130Z"
-    },
-    {
-      "id": "79188",
-      "loja": "Amazon",
-      "titulo": "Oikos - Jogo 5 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara | Tampa de vidro, alumínio, fogão a gás, elétrico, vitrocerâmico, halogênio, livre de PFOA, aquecimento unifor",
-      "link": "https://www.amazon.com.br/dp/B0DLY6NT8K?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31Dlzqy3klL._SL400_.jpg",
-      "preco": 252.19,
-      "precoDe": 429.9,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T22:10:29.005Z"
-    },
-    {
-      "id": "79186",
-      "loja": "Amazon",
-      "titulo": "Whisky Ballantine's 17 anos Blended Escocês - 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07P26CY2G?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31nAE1qxgjL._SL400_.jpg",
-      "preco": 499,
-      "precoDe": 574.9,
-      "desconto": 13,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T22:02:13.820Z"
     }
   ]
 }
