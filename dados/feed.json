@@ -1,7 +1,79 @@
 {
-  "atualizadoEm": "2027-01-01T19:58:34.196Z",
+  "atualizadoEm": "2027-01-01T20:28:34.196Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81555",
+      "loja": "Amazon",
+      "titulo": "Vo2 Protein Bar Chocolate - 12un",
+      "link": "https://www.amazon.com.br/dp/B07L5VF41Y?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51PlKr5ri5L._SL400_.jpg",
+      "preco": 39.78,
+      "precoDe": 70.68,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:27:20.555Z"
+    },
+    {
+      "id": "81553",
+      "loja": "Mercado Livre",
+      "titulo": "Esmerilhadeira Lixadeira Angular 850w 50/60hz 110/220v 115mm - R$ 89,99",
+      "link": "https://meli.la/2BqrHiN",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_852039-MLB122297419946_122026-P.webp",
+      "preco": 89.99,
+      "precoDe": 199.99,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:18:52.285Z"
+    },
+    {
+      "id": "81552",
+      "loja": "Shopee",
+      "titulo": "Kit 10 Panos De Limpeza Microfibra alta absorção Multiuso",
+      "link": "https://s.shopee.com.br/3BADjWemNO",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mv7t7mbr17nl1d_tn",
+      "preco": 15.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:13:07.239Z"
+    },
+    {
+      "id": "81524",
+      "loja": "Amazon",
+      "titulo": "Whisky Chivas Regal 12 anos Blended Escocês - 1 litro",
+      "link": "https://www.amazon.com.br/dp/B075QHV5LD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41T3fFQmT6L._SL400_.jpg",
+      "preco": 99.9,
+      "precoDe": 178.9,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:04:24.989Z"
+    },
+    {
+      "id": "81518",
+      "loja": "Amazon",
+      "titulo": "Jameson - Whiskey Irlandês, 750 ml",
+      "link": "https://www.amazon.com.br/dp/B07FPW95CM?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31j37Uzmg+L._SL400_.jpg",
+      "preco": 76.71,
+      "precoDe": 130,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:03:51.772Z"
+    },
+    {
+      "id": "81549",
+      "loja": "Mercado Livre",
+      "titulo": "Macaquinho Short Saia Curto Vestido Verão Soltinho Duna Moda - R$ 47,57",
+      "link": "https://meli.la/2t286Sq",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_754821-MLB111800028897_052026-P.webp",
+      "preco": 47.57,
+      "precoDe": 78.97,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:02:30.011Z"
+    },
     {
       "id": "81548",
       "loja": "Shopee",
@@ -2653,18 +2725,6 @@
       "desconto": 30,
       "cupom": null,
       "enviadoEm": "2026-12-30T20:04:48.025Z"
-    },
-    {
-      "id": "80671",
-      "loja": "Amazon",
-      "titulo": "Whisky Chivas Regal 12 anos Blended Escocês - 1 litro",
-      "link": "https://www.amazon.com.br/dp/B075QHV5LD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41T3fFQmT6L._SL400_.jpg",
-      "preco": 98.89,
-      "precoDe": 178.9,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-30T20:04:13.937Z"
     },
     {
       "id": "80735",
@@ -5451,18 +5511,6 @@
       "enviadoEm": "2026-12-29T12:21:22.292Z"
     },
     {
-      "id": "79360",
-      "loja": "Amazon",
-      "titulo": "Jameson - Whiskey Irlandês, 750 ml",
-      "link": "https://www.amazon.com.br/dp/B07FPW95CM?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31j37Uzmg+L._SL400_.jpg",
-      "preco": 76.74,
-      "precoDe": 130,
-      "desconto": 41,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T12:19:57.159Z"
-    },
-    {
       "id": "79353",
       "loja": "Amazon",
       "titulo": "Repelente de Insetos em Loção OFF! Family, 200ml",
@@ -5953,54 +6001,6 @@
       "desconto": 63,
       "cupom": null,
       "enviadoEm": "2026-12-28T20:34:41.021Z"
-    },
-    {
-      "id": "79130",
-      "loja": "Mercado Livre",
-      "titulo": "Suporte Grill De Bancada Churrasqueira Manual Aço Inox",
-      "link": "https://meli.la/29eRZfs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_670263-MLB113025261794_072026-O-suporte-grill-de-bancada-churrasqueira-manual-aco-inox.webp",
-      "preco": 408.49,
-      "precoDe": 799.99,
-      "desconto": 49,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:29:49.112Z"
-    },
-    {
-      "id": "79125",
-      "loja": "Amazon",
-      "titulo": "Lâmpada Inteligente Alta Potência 20W Elgin Color RGB Wifi Compatível com Alexa e Google Home",
-      "link": "https://www.amazon.com.br/dp/B0B59X7JQB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31ysRHW885L._SL400_.jpg",
-      "preco": 29,
-      "precoDe": 43.32,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:18:32.068Z"
-    },
-    {
-      "id": "79124",
-      "loja": "Amazon",
-      "titulo": "Vinho Branco Gato Negro, Chardonnay, 750ml",
-      "link": "https://www.amazon.com.br/dp/B07G75Q9TL?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31rPIE0xo5L._SL400_.jpg",
-      "preco": 28.75,
-      "precoDe": 47.67,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:15:58.070Z"
-    },
-    {
-      "id": "79122",
-      "loja": "Mercado Livre",
-      "titulo": "Macaquinho Curto Short Fitness Feminino Estampado Forrado",
-      "link": "https://meli.la/1NQGkUW",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_703657-MLB107833904760_032026-O-macaquinho-curto-short-fitness-feminino-estampado-forrado.webp",
-      "preco": 29.9,
-      "precoDe": 59.9,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:15:06.856Z"
     }
   ]
 }
