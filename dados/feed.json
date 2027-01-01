@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T22:28:34.241Z",
+  "atualizadoEm": "2027-01-01T22:41:29.575Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81649",
+      "loja": "Mercado Livre",
+      "titulo": "Chave De Impacto 1/2'' Gdx 18v 285 Com Bolsa Mini Bosch",
+      "link": "https://meli.la/2Xw3jcb",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_893301-MLB83994114812_052025-O.webp",
+      "preco": 508.69,
+      "precoDe": 869,
+      "desconto": 41,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T22:31:29.570Z"
+    },
     {
       "id": "81635",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": 57,
       "cupom": null,
       "enviadoEm": "2026-12-28T22:47:57.443Z"
-    },
-    {
-      "id": "79194",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Furadeira a Bateria Bosch Gsr 1000 Smart Maleta Kit Brocas e Soquetes 340 Peças",
-      "link": "https://meli.la/2e7AV33",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_970187-MLA117553407195_092026-O.webp",
-      "preco": 446.19,
-      "precoDe": 719.9,
-      "desconto": 38,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T22:21:34.781Z"
     }
   ]
 }
