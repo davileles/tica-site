@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T17:28:34.194Z",
+  "atualizadoEm": "2027-01-01T17:53:44.637Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81484",
+      "loja": "Shopee",
+      "titulo": "Kit 5 Body de Bebê Manga Curta Liso Suedine 100% Algodão Minimalista Tons Terrosos Unissex Menino Menina.",
+      "link": "https://s.shopee.com.br/50brkh2hU7",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mm22mqxlalfo1f_tn",
+      "preco": 64.9,
+      "precoDe": 99.85,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T17:43:44.634Z"
+    },
     {
       "id": "81475",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 9,
       "cupom": null,
       "enviadoEm": "2026-12-28T18:19:46.985Z"
-    },
-    {
-      "id": "78972",
-      "loja": "Amazon",
-      "titulo": "Sofá 2 Lugares Retrátil Lubeck Plush Suede Bege 140 cm",
-      "link": "https://www.amazon.com.br/dp/B0B4YTX3M3?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51Eo29ApGIL._SL400_.jpg",
-      "preco": 649.99,
-      "precoDe": 899,
-      "desconto": 28,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T18:11:13.007Z"
     }
   ]
 }
