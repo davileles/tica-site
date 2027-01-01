@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-01T16:28:34.194Z",
+  "atualizadoEm": "2027-01-01T16:50:58.250Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81457",
+      "loja": "Shopee",
+      "titulo": "Marmiteira Elétrica Thermiva Bivolt Portátil Térmica para Trabalho e Faculdade Preta",
+      "link": "https://s.shopee.com.br/20yG6nnCQh",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtbl47skuznl11_tn",
+      "preco": 120.79,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T16:40:58.244Z"
+    },
+    {
+      "id": "81453",
+      "loja": "Amazon",
+      "titulo": "Concha y Toro Reservado Sweet White 750ml",
+      "link": "https://www.amazon.com.br/dp/B0D81JQVVD?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31gca9+0NVL._SL400_.jpg",
+      "preco": 24.24,
+      "precoDe": 39.9,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T16:31:34.410Z"
+    },
     {
       "id": "81450",
       "loja": "Shopee",
@@ -685,18 +709,6 @@
       "desconto": 48,
       "cupom": null,
       "enviadoEm": "2026-12-31T20:41:50.249Z"
-    },
-    {
-      "id": "81272",
-      "loja": "Amazon",
-      "titulo": "Concha y Toro Reservado Sweet White 750ml",
-      "link": "https://www.amazon.com.br/dp/B0D81JQVVD?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31gca9+0NVL._SL400_.jpg",
-      "preco": 24.24,
-      "precoDe": 39.9,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T20:38:08.731Z"
     },
     {
       "id": "81271",
@@ -5989,18 +6001,6 @@
       "desconto": 28,
       "cupom": null,
       "enviadoEm": "2026-12-28T17:19:11.618Z"
-    },
-    {
-      "id": "78940",
-      "loja": "Mercado Livre",
-      "titulo": "Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica Refil 300g",
-      "link": "https://meli.la/2puHEWZ",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_634603-MLA116953684200_092026-O.webp",
-      "preco": 31.470000000000002,
-      "precoDe": 71.99,
-      "desconto": 45,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T17:18:38.571Z"
     }
   ]
 }
