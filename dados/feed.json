@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T22:58:34.178Z",
+  "atualizadoEm": "2027-01-01T11:12:53.616Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81352",
+      "loja": "Shopee",
+      "titulo": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
+      "link": "https://s.shopee.com.br/gSs93mQRH",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38_tn",
+      "preco": 208.9,
+      "precoDe": 311.79,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:02:53.614Z"
+    },
+    {
+      "id": "81351",
+      "loja": "Amazon",
+      "titulo": "Botina Com Solado Em Poliuretano Monodensidade, Com Elástico, Com Biqueira, Nº 45, Ben 0045",
+      "link": "https://www.amazon.com.br/dp/B07GFJYB15?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/5114V49FL2L._SL400_.jpg",
+      "preco": 61.55,
+      "precoDe": 94.19,
+      "desconto": 35,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:01:27.547Z"
+    },
     {
       "id": "81325",
       "loja": "Mercado Livre",
@@ -5977,30 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-12-28T13:49:25.692Z"
-    },
-    {
-      "id": "78661",
-      "loja": "Mercado Livre",
-      "titulo": "Máquina de lavar Intuitive+ Panasonic 19kg SmartSense Sistema Ciclone Dial Ciclo Pet Branca NA-F190A1W 127V",
-      "link": "https://meli.la/2XuzrSB",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_653094-MLA107533543186_032026-O.webp",
-      "preco": 2060.51,
-      "precoDe": 3389,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:47:57.600Z"
-    },
-    {
-      "id": "78658",
-      "loja": "Mercado Livre",
-      "titulo": "Polidor 850w 5pol Elétrico Automotiva 600-4500rpm Nakasaki",
-      "link": "https://meli.la/1Nuk9fP",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_862951-MLB118061915235_092026-O.webp",
-      "preco": 106.69,
-      "precoDe": 199,
-      "desconto": 46,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:46:37.889Z"
     }
   ]
 }
