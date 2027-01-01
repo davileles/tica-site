@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T15:41:17.584Z",
+  "atualizadoEm": "2027-01-01T15:54:39.217Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81444",
+      "loja": "Amazon",
+      "titulo": "Conjunto de Chaves de Fenda Mayhew Select, 10 Peças",
+      "link": "https://www.amazon.com.br/dp/B000K1LXAK?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41yGNdfWoPL._SL400_.jpg",
+      "preco": 489,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T15:44:39.214Z"
+    },
     {
       "id": "81443",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 27,
       "cupom": null,
       "enviadoEm": "2026-12-28T17:10:24.408Z"
-    },
-    {
-      "id": "78929",
-      "loja": "Amazon",
-      "titulo": "Chocolate ChocoTrio PRESTÍGIO Garoto 90g",
-      "link": "https://www.amazon.com.br/dp/B0F4KRFFK9?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/414gCZil84L._SL400_.jpg",
-      "preco": 7.99,
-      "precoDe": 9.69,
-      "desconto": 18,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T17:05:01.439Z"
     }
   ]
 }
