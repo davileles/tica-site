@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T13:19:41.503Z",
+  "atualizadoEm": "2027-01-01T13:28:34.192Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81392",
+      "loja": "Amazon",
+      "titulo": "Lenox 894645 Conjunto De Talheres Chestnut Ridge Com 65 Peças",
+      "link": "https://www.amazon.com.br/dp/B0BSXXGH6Q?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41zhIQgT9RL._SL400_.jpg",
+      "preco": 767.84,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T13:22:27.431Z"
+    },
     {
       "id": "81389",
       "loja": "Shopee",
@@ -1093,18 +1105,6 @@
       "desconto": null,
       "cupom": null,
       "enviadoEm": "2026-12-31T14:16:08.122Z"
-    },
-    {
-      "id": "81145",
-      "loja": "Amazon",
-      "titulo": "Lenox 894645 Conjunto De Talheres Chestnut Ridge Com 65 Peças",
-      "link": "https://www.amazon.com.br/dp/B0BSXXGH6Q?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zhIQgT9RL._SL400_.jpg",
-      "preco": 768.31,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T14:15:37.047Z"
     },
     {
       "id": "81130",
