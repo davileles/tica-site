@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T13:28:35.759Z",
+  "atualizadoEm": "2027-01-01T14:58:35.969Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2028,6 +2028,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-01-02T03:04:15.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "GIFTTY0912MFCPQZK",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 100,
+      "minimo": 0,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Uso único",
+      "validadeAte": "2027-01-02T14:51:10.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
