@@ -1,7 +1,115 @@
 {
-  "atualizadoEm": "2027-01-01T14:28:34.193Z",
+  "atualizadoEm": "2027-01-01T14:58:34.193Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81424",
+      "loja": "Amazon",
+      "titulo": "Tênis Osklen Light Laces Masculino Casual Vulcanizado com Detalhes em Couro, Marinho, 39",
+      "link": "https://www.amazon.com.br/dp/B0H37QB3R7?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/211E6A3kZ4L._SL400_.jpg",
+      "preco": 146.6,
+      "precoDe": 182.68,
+      "desconto": 20,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:57:37.282Z"
+    },
+    {
+      "id": "81423",
+      "loja": "Shopee",
+      "titulo": "Ventilador de Teto Ventisol Fênix Branco / Silver 3 Pás CV3 Premium - 127v",
+      "link": "https://s.shopee.com.br/4Vfay9NY5Z",
+      "imagem": "https://cf.shopee.com.br/file/581557b11de9b61bd3968356e79fae60_tn",
+      "preco": 279.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:56:14.629Z"
+    },
+    {
+      "id": "81421",
+      "loja": "Shopee",
+      "titulo": "Jogo De Panelas Antiaderente Tramontina 12 Peças Turim Com Utensílios",
+      "link": "https://s.shopee.com.br/8poa85YBoo",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrfsvziylatg86_tn",
+      "preco": 264.99,
+      "precoDe": 499.98,
+      "desconto": 40,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:54:53.860Z"
+    },
+    {
+      "id": "81418",
+      "loja": "Amazon",
+      "titulo": "Vinho Frisante Casal Garcia Fruitzy, Morango, 750ml",
+      "link": "https://www.amazon.com.br/dp/B0FG56NGSQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31fP13PtHPL._SL400_.jpg",
+      "preco": 56.7,
+      "precoDe": 69.9,
+      "desconto": 19,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:46:49.429Z"
+    },
+    {
+      "id": "81417",
+      "loja": "Amazon",
+      "titulo": "Whisky Scotch Bowmore 12 anos, 750ml",
+      "link": "https://www.amazon.com.br/dp/B005HQPARA?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31ojYRo1h6L._SL400_.jpg",
+      "preco": 378,
+      "precoDe": 420,
+      "desconto": 10,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:39:51.386Z"
+    },
+    {
+      "id": "81416",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 7 Calcinhas Feminina Fio Sem Costura Não Marca - R$ 39,90",
+      "link": "https://meli.la/2kwRzSu",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_829407-MLB85002533560_052025-P.webp",
+      "preco": 39.9,
+      "precoDe": 63.87,
+      "desconto": 38,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:38:09.437Z"
+    },
+    {
+      "id": "81415",
+      "loja": "Amazon",
+      "titulo": "Aperitivo Bitter Campari 748ml",
+      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31blnJEXZ8L._SL400_.jpg",
+      "preco": 39.9,
+      "precoDe": 59.9,
+      "desconto": 33,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:36:45.904Z"
+    },
+    {
+      "id": "81414",
+      "loja": "Shopee",
+      "titulo": "Smartband Samsung Galaxy Fit3",
+      "link": "https://s.shopee.com.br/4Vfawpcw8W",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mtr109kdg4jof5_tn",
+      "preco": 154.05,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": "3N0N0V0AFF",
+      "enviadoEm": "2027-01-01T14:36:07.847Z"
+    },
+    {
+      "id": "81413",
+      "loja": "Shopee",
+      "titulo": "iPhone 17 Pro / 17 Pro Max 256GB • Novo Original NF Lacrado",
+      "link": "https://s.shopee.com.br/3BADMEpheH",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcaeeg33imda2_tn",
+      "preco": 14999.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T14:34:06.959Z"
+    },
     {
       "id": "81408",
       "loja": "Shopee",
@@ -613,18 +721,6 @@
       "desconto": 25,
       "cupom": null,
       "enviadoEm": "2026-12-31T19:51:48.554Z"
-    },
-    {
-      "id": "81256",
-      "loja": "Amazon",
-      "titulo": "Tênis Osklen Light Laces Masculino Casual Vulcanizado com Detalhes em Couro, Marinho, 39",
-      "link": "https://www.amazon.com.br/dp/B0H37QB3R7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/211E6A3kZ4L._SL400_.jpg",
-      "preco": 146.6,
-      "precoDe": 182.68,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T19:49:47.531Z"
     },
     {
       "id": "81251",
@@ -1561,18 +1657,6 @@
       "desconto": 14,
       "cupom": null,
       "enviadoEm": "2026-12-31T11:08:23.598Z"
-    },
-    {
-      "id": "80994",
-      "loja": "Amazon",
-      "titulo": "Aperitivo Bitter Campari 748ml",
-      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31blnJEXZ8L._SL400_.jpg",
-      "preco": 39.9,
-      "precoDe": 59.9,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T11:05:45.948Z"
     },
     {
       "id": "80993",
@@ -5917,90 +6001,6 @@
       "desconto": 67,
       "cupom": null,
       "enviadoEm": "2026-12-28T16:38:36.863Z"
-    },
-    {
-      "id": "78887",
-      "loja": "Amazon",
-      "titulo": "Extratora Portátil sem fio Philco PEX01A Bivolt Automático",
-      "link": "https://www.amazon.com.br/dp/B0H7XG2F65?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bBRRKRzdL._SL400_.jpg",
-      "preco": 249,
-      "precoDe": 389.9,
-      "desconto": 36,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:33:14.749Z"
-    },
-    {
-      "id": "78886",
-      "loja": "Amazon",
-      "titulo": "Wera Chave Torx Tools 05028074001 367/4 HF 300 mm com função de suporte, tamanho único, multi",
-      "link": "https://www.amazon.com.br/dp/B004XMDEDQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31BnZjsZ2+L._SL400_.jpg",
-      "preco": 338.89000000000004,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "OFERTASAPP",
-      "enviadoEm": "2026-12-28T16:31:39.671Z"
-    },
-    {
-      "id": "78882",
-      "loja": "Shopee",
-      "titulo": "Serra Mármore 4.3/8 POL 1.300W + 2 Discos 4100NH3ZX2 MAKITA",
-      "link": "https://s.shopee.com.br/907u2pR3WZ",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-lxh42mq49rv028_tn",
-      "preco": 389.9,
-      "precoDe": 419.25,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:30:09.799Z"
-    },
-    {
-      "id": "78861",
-      "loja": "Shopee",
-      "titulo": "Kit 2 Óleo Reparador de Pontas Amend Gold Black Nutritivo 30ml",
-      "link": "https://s.shopee.com.br/907u2V3zcE",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b8-muex0k9sya6b37_tn",
-      "preco": 24.5,
-      "precoDe": 40.16,
-      "desconto": 39,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:17:31.481Z"
-    },
-    {
-      "id": "78838",
-      "loja": "Shopee",
-      "titulo": "Etilete Cortador Dewalt DWHT10992 Dobrável Com Armazenamento de Lâminas Drywall Cor Amarelo/Preto",
-      "link": "https://s.shopee.com.br/gSm6BChzr",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-moov5uycq2o5cb_tn",
-      "preco": 99,
-      "precoDe": 150,
-      "desconto": 34,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:10:14.639Z"
-    },
-    {
-      "id": "78842",
-      "loja": "Amazon",
-      "titulo": "Chupeta Ultra Air 6-18M Philips Avent Boy Unitária Barcos 081/07 | Barquinhos respiráveis para meninos",
-      "link": "https://www.amazon.com.br/dp/B0C4M7G358?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/315R9TRyHKL._SL400_.jpg",
-      "preco": 19.91,
-      "precoDe": 40.9,
-      "desconto": 51,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:08:10.167Z"
-    },
-    {
-      "id": "78841",
-      "loja": "Amazon",
-      "titulo": "Fralda Babysec Ultrasec Galinha Pintadinha, XG, 20 unidades | Proteção divertida tamanho XG",
-      "link": "https://www.amazon.com.br/dp/B07C3T48W5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51zhobJi34L._SL400_.jpg",
-      "preco": 20.49,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:07:38.663Z"
     }
   ]
 }
