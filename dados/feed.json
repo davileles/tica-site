@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2027-01-01T12:28:34.189Z",
+  "atualizadoEm": "2027-01-01T12:58:25.104Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81380",
+      "loja": "Shopee",
+      "titulo": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
+      "link": "https://s.shopee.com.br/6VQfD6IP0k",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d_tn",
+      "preco": 16.49,
+      "precoDe": 31.71,
+      "desconto": 48,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T12:48:25.102Z"
+    },
+    {
+      "id": "81379",
+      "loja": "Shopee",
+      "titulo": "Esmerilhadeira Angular Einhell TE-AG 125 CE 5 Pol 1100W Corte Desbaste Metal Oficina Serralheria",
+      "link": "https://s.shopee.com.br/2Lb6F11Fdn",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-msyhzs7b8l50e2_tn",
+      "preco": 420.07,
+      "precoDe": 600.1,
+      "desconto": 30,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T12:43:52.515Z"
+    },
+    {
+      "id": "81378",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Philco Hi Wall Eco Inverter 30.000 BTU/h Frio Monofásico Branco PAC30FC 220V",
+      "link": "https://www.amazon.com.br/dp/B0F8JB3YC2?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/319PyEuKxAL._SL400_.jpg",
+      "preco": 3844.62,
+      "precoDe": 6149,
+      "desconto": 37,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T12:39:19.100Z"
+    },
+    {
+      "id": "81377",
+      "loja": "Amazon",
+      "titulo": "Carrinho de Bebê Tak Metal Rose Burigotto",
+      "link": "https://www.amazon.com.br/dp/B0FYRQ9SGP?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41+nT9DRgIL._SL400_.jpg",
+      "preco": 539,
+      "precoDe": 1195,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T12:35:35.327Z"
+    },
     {
       "id": "81375",
       "loja": "Shopee",
@@ -1189,18 +1237,6 @@
       "desconto": 33,
       "cupom": null,
       "enviadoEm": "2026-12-31T12:42:26.093Z"
-    },
-    {
-      "id": "81078",
-      "loja": "Amazon",
-      "titulo": "Carrinho de Bebê Tak Metal Rose Burigotto",
-      "link": "https://www.amazon.com.br/dp/B0FYRQ9SGP?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41+nT9DRgIL._SL400_.jpg",
-      "preco": 539,
-      "precoDe": 1195,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T12:41:42.040Z"
     },
     {
       "id": "81071",
@@ -5965,42 +6001,6 @@
       "desconto": 24,
       "cupom": null,
       "enviadoEm": "2026-12-28T15:05:42.149Z"
-    },
-    {
-      "id": "78807",
-      "loja": "Amazon",
-      "titulo": "Lizz Professional Máquina De Corte Ultra Pro Preto 220 V",
-      "link": "https://www.amazon.com.br/dp/B07CDMGB89?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/21QLPyHYtnL._SL400_.jpg",
-      "preco": 69,
-      "precoDe": 153.9,
-      "desconto": 55,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T14:59:15.464Z"
-    },
-    {
-      "id": "78800",
-      "loja": "Shopee",
-      "titulo": "iPhone 17 Pro / 17 Pro Max 256GB • Novo Original NF Lacrado",
-      "link": "https://s.shopee.com.br/8fV3Y3omKh",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcaeeg33imda2_tn",
-      "preco": 14999.99,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T14:52:52.985Z"
-    },
-    {
-      "id": "78794",
-      "loja": "Amazon",
-      "titulo": "MAM Baby Kit com 2 Bicos de Mamadeira de Silicone SkinSoft Número 2, Fluxo Médio para Crianças 2+ Meses, Transparente",
-      "link": "https://www.amazon.com.br/dp/B07LH7GQXV?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31mf4frwS2L._SL400_.jpg",
-      "preco": 39.91,
-      "precoDe": 54.92,
-      "desconto": 27,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T14:45:27.576Z"
     }
   ]
 }
