@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-01T11:12:53.616Z",
+  "atualizadoEm": "2027-01-01T11:28:34.188Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81355",
+      "loja": "Shopee",
+      "titulo": "LICOR BALLENA GARRAFA 750ML",
+      "link": "https://s.shopee.com.br/8AYt6N7thh",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfd5580ipz491_tn",
+      "preco": 168.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:24:10.556Z"
+    },
+    {
+      "id": "81354",
+      "loja": "Shopee",
+      "titulo": "Caixa De Ferramentas Stanley Stst33027 De Plástico Com Rodas 375mm X 613mm X 419mm Preta.",
+      "link": "https://s.shopee.com.br/9ph75In7GG",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820le-mqxcvqwrfocm37_tn",
+      "preco": 339.15,
+      "precoDe": 399,
+      "desconto": 15,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:21:22.747Z"
+    },
     {
       "id": "81352",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 35,
       "cupom": null,
       "enviadoEm": "2026-12-28T14:09:37.770Z"
-    },
-    {
-      "id": "78670",
-      "loja": "Amazon",
-      "titulo": "Oster Moedor de Café Elétrico Inox, 150W, OMDR110, 220V",
-      "link": "https://www.amazon.com.br/dp/B0FLZ7DD3K?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41TVzY9quHL._SL400_.jpg",
-      "preco": 125,
-      "precoDe": 259.9,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:58:35.070Z"
-    },
-    {
-      "id": "78662",
-      "loja": "Shopee",
-      "titulo": "Kit Jogo Tapete de Banheiro Antiderrapante Absorvente 58x38cm Bolinha Macarrão Tecido Microfibra Macio Versátil",
-      "link": "https://s.shopee.com.br/7KzftH1FoQ",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mut6mnlpyz9e00_tn",
-      "preco": 26.97,
-      "precoDe": 46.5,
-      "desconto": 42,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T13:49:25.692Z"
     }
   ]
 }
