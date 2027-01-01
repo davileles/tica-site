@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-01T11:28:34.188Z",
+  "atualizadoEm": "2027-01-01T11:58:23.034Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81361",
+      "loja": "Amazon",
+      "titulo": "Something Is Working Up Above My Head",
+      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
+      "preco": 107.81,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:48:23.029Z"
+    },
+    {
+      "id": "81360",
+      "loja": "Shopee",
+      "titulo": "Tábua De Corte 304 Aço Inoxidável Antibacteriana À Prova De Mofo 46 cm tábua de cozinha",
+      "link": "https://s.shopee.com.br/BWbb863vD",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mx0whbrdj4t40f_tn",
+      "preco": 38.99,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T11:45:12.948Z"
+    },
     {
       "id": "81355",
       "loja": "Shopee",
@@ -1225,18 +1249,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-12-31T12:01:12.826Z"
-    },
-    {
-      "id": "81040",
-      "loja": "Amazon",
-      "titulo": "Something Is Working Up Above My Head",
-      "link": "https://www.amazon.com.br/dp/B0D63KR51V?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41EXIeUYU9L._SL400_.jpg",
-      "preco": 107.81,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-31T11:54:36.645Z"
     },
     {
       "id": "81036",
@@ -5989,18 +6001,6 @@
       "desconto": 38,
       "cupom": null,
       "enviadoEm": "2026-12-28T14:16:28.466Z"
-    },
-    {
-      "id": "78706",
-      "loja": "Shopee",
-      "titulo": "Kit 5 Body de Bebê Manga Curta Liso Suedine 100% Algodão Minimalista Tons Terrosos Unissex Menino Menina.",
-      "link": "https://s.shopee.com.br/1BP2ZNshnR",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mm22mqxlalfo1f_tn",
-      "preco": 64.9,
-      "precoDe": 99.85,
-      "desconto": 35,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T14:09:37.770Z"
     }
   ]
 }
