@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2027-01-01T14:58:34.193Z",
+  "atualizadoEm": "2027-01-01T15:28:34.195Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81439",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Camisetas Canelada Americana Masculina Ribana Premium - R$ 76,53",
+      "link": "https://meli.la/17wud6Z",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685472-MLB108815895721_032026-P.webp",
+      "preco": 76.53,
+      "precoDe": 131.5,
+      "desconto": 42,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T15:23:40.372Z"
+    },
+    {
+      "id": "81436",
+      "loja": "Amazon",
+      "titulo": "Ar Condicionado Split Elgin Eco Inverter II 18000 BTU/h Quente e Frio Monofásico 45HJQI18C2WC – 220 Volts",
+      "link": "https://www.amazon.com.br/dp/B0DJFTDVX6?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31roKujaqAL._SL400_.jpg",
+      "preco": 2849.98,
+      "precoDe": 3199,
+      "desconto": 11,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T15:18:38.717Z"
+    },
+    {
+      "id": "81435",
+      "loja": "Shopee",
+      "titulo": "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAX",
+      "link": "https://s.shopee.com.br/8fV9xJnJZL",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-lxrzfhio6fhl9d_tn",
+      "preco": 47.99,
+      "precoDe": 154.81,
+      "desconto": 69,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T15:17:19.146Z"
+    },
+    {
+      "id": "81428",
+      "loja": "Amazon",
+      "titulo": "Armação para Óculos Ray-Ban RX7256 Unissex, Marrom Claro, Tamanho 53",
+      "link": "https://www.amazon.com.br/dp/B0DRWC4V1P?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31MTkIsg8aL._SL400_.jpg",
+      "preco": 379.9,
+      "precoDe": 870,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T15:09:44.017Z"
+    },
     {
       "id": "81424",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 36,
       "cupom": null,
       "enviadoEm": "2026-12-28T17:03:56.281Z"
-    },
-    {
-      "id": "78923",
-      "loja": "Amazon",
-      "titulo": "Huggies Rápida Absorção Fralda Descartável, Absorção Em Segundos XG - 66 UN | Proteção e conforto o dia todo – Descartável Huggies Unidades",
-      "link": "https://www.amazon.com.br/dp/B07FQ186DJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41zghLHRp3L._SL400_.jpg",
-      "preco": 90,
-      "precoDe": 109.03,
-      "desconto": 17,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T17:00:11.133Z"
-    },
-    {
-      "id": "78922",
-      "loja": "Shopee",
-      "titulo": "Shampoo Antiparasitário World Veterinária Dug's para Cães - 500ml",
-      "link": "https://s.shopee.com.br/4fyuvQs7UN",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mqddeln57gg1a1_tn",
-      "preco": 11.65,
-      "precoDe": 18.49,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:59:39.440Z"
-    },
-    {
-      "id": "78914",
-      "loja": "Mercado Livre",
-      "titulo": "Fone Bluetooth Para Capacete de Moto V10 a Prova d'água",
-      "link": "https://meli.la/2wKUZXa",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_989805-MLA121040800979_112026-O.webp",
-      "preco": 36.09,
-      "precoDe": 75,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:50:49.142Z"
-    },
-    {
-      "id": "78890",
-      "loja": "Shopee",
-      "titulo": "Casaco Masculino Impermeável Jaqueta Corta Vento Sarja",
-      "link": "https://s.shopee.com.br/qmCKwL8dq",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9u9g2m7zoci98_tn",
-      "preco": 107.9,
-      "precoDe": 326.97,
-      "desconto": 67,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T16:38:36.863Z"
     }
   ]
 }
