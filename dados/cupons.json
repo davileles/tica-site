@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T11:58:24.699Z",
+  "atualizadoEm": "2027-01-01T13:19:42.943Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -2127,15 +2127,27 @@
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
-      "codigo": "4N0N0V0N4SH0",
+      "codigo": "3N0N0V0AFF",
       "loja": "Shopee",
       "tipo": "reais",
-      "valor": 15,
-      "minimo": 75,
+      "valor": 35,
+      "minimo": 170,
       "maximo": null,
       "limite": null,
       "observacao": null,
-      "validadeAte": "2027-01-01T13:15:44.000Z",
+      "validadeAte": "2027-01-02T13:01:26.000Z",
+      "url": "https://s.shopee.com.br/30kdYeLY0W"
+    },
+    {
+      "codigo": "V3M2027N4SH20",
+      "loja": "Shopee",
+      "tipo": "reais",
+      "valor": 20,
+      "minimo": 99,
+      "maximo": null,
+      "limite": null,
+      "observacao": null,
+      "validadeAte": "2027-01-02T13:15:49.000Z",
       "url": "https://s.shopee.com.br/30kdYeLY0W"
     },
     {
