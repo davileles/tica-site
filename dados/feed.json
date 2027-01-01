@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-01T20:50:58.711Z",
+  "atualizadoEm": "2027-01-01T20:58:34.196Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81563",
+      "loja": "Shopee",
+      "titulo": "Tapete Infantil Emborrachado Tatame de Atividades Dobrável Térmico Impermeável Confortável para Bebê",
+      "link": "https://s.shopee.com.br/4qIRlTNnAh",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8jmsqjqww1e5_tn",
+      "preco": 69.9,
+      "precoDe": 124.82,
+      "desconto": 44,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:54:16.184Z"
+    },
+    {
+      "id": "81562",
+      "loja": "Amazon",
+      "titulo": "Ortobom Colchão Iso 150 D45 Solteiro 88x188x18cm | Espuma D45, Pró Aditivada, Alta Performance",
+      "link": "https://www.amazon.com.br/dp/B0BL8FDY9B?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41TtIvOrl3L._SL400_.jpg",
+      "preco": 427.48,
+      "precoDe": 599.99,
+      "desconto": 29,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T20:52:33.127Z"
+    },
     {
       "id": "81559",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 31,
       "cupom": null,
       "enviadoEm": "2026-12-28T21:16:55.409Z"
-    },
-    {
-      "id": "79149",
-      "loja": "Amazon",
-      "titulo": "NIVEA Kit Loção Hidratante Milk Pele Seca a Extrasseca 400ml (2 unidades)",
-      "link": "https://www.amazon.com.br/dp/B0DK4975DJ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41rcELx93CL._SL400_.jpg",
-      "preco": 18.95,
-      "precoDe": 43.9,
-      "desconto": 57,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:59:18.677Z"
-    },
-    {
-      "id": "79145",
-      "loja": "Amazon",
-      "titulo": "Comfort Amaciante Concentrado Frescor Intenso 1 L",
-      "link": "https://www.amazon.com.br/dp/B07DTLS9M7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41xl21s8GzL._SL400_.jpg",
-      "preco": 16.99,
-      "precoDe": 23.99,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T20:57:29.315Z"
     }
   ]
 }
