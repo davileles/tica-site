@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2027-01-02T20:28:34.334Z",
+  "atualizadoEm": "2027-01-02T20:48:52.842Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82589",
+      "loja": "Amazon",
+      "titulo": "Cem anos de solidão",
+      "link": "https://www.amazon.com.br/dp/8501012076?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/515cVYLIP9L._SL400_.jpg",
+      "preco": 35.14,
+      "precoDe": 79.9,
+      "desconto": 56,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T20:38:52.838Z"
+    },
+    {
+      "id": "82587",
+      "loja": "Shopee",
+      "titulo": "Karaokê Bluetooth com 2 Microfones Sem Fio Caixa de Som Portátil 5W Recarregável",
+      "link": "https://s.shopee.com.br/4LMCjttyc7",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824jl-mpido8umydqje7_tn",
+      "preco": 36.99,
+      "precoDe": 80.41,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T20:33:53.954Z"
+    },
+    {
+      "id": "82585",
+      "loja": "Amazon",
+      "titulo": "Peppa Pig Maletinha Divertida",
+      "link": "https://www.amazon.com.br/dp/6561264126?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/412IdM5aI9L._SL400_.jpg",
+      "preco": 18.01,
+      "precoDe": 49.9,
+      "desconto": 64,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T20:32:25.887Z"
+    },
     {
       "id": "82572",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 22,
       "cupom": null,
       "enviadoEm": "2026-12-29T19:56:06.616Z"
-    },
-    {
-      "id": "80029",
-      "loja": "Shopee",
-      "titulo": "Kit Limpador Pastilha de máquina de lavar roupa, comprimido efervescente sólido para remover manchas【】",
-      "link": "https://s.shopee.com.br/1D79d346n",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-mcjqjjrew9uu86_tn",
-      "preco": 8.59,
-      "precoDe": 15.34,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T19:55:22.262Z"
-    },
-    {
-      "id": "80031",
-      "loja": "Amazon",
-      "titulo": "OMO Sabão Líquido Puro Cuidado Refil 900Ml",
-      "link": "https://www.amazon.com.br/dp/B07QDT8XHC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41ERfCgkCqL._SL400_.jpg",
-      "preco": 12.99,
-      "precoDe": 13.99,
-      "desconto": 7,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T19:54:01.428Z"
-    },
-    {
-      "id": "80028",
-      "loja": "Mercado Livre",
-      "titulo": "Geladeira Frost Free Inverse 435l Inverter Cor Black Inox Mi Preto Bivolt",
-      "link": "https://meli.la/326h9o5",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_687529-MLA115764438224_092026-O.webp",
-      "preco": 3219.08,
-      "precoDe": 3999,
-      "desconto": 20,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T19:52:35.816Z"
     }
   ]
 }
