@@ -1,7 +1,31 @@
 {
-  "atualizadoEm": "2027-01-02T20:58:34.334Z",
+  "atualizadoEm": "2027-01-02T21:25:17.912Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82599",
+      "loja": "Shopee",
+      "titulo": "Brinquedo Caminhão Dinossauro Engolidor 2026 Porta-Carrinhos com 4 Carrinhos de Metal – Kit Infantil🦖🚚",
+      "link": "https://s.shopee.com.br/5fraNL2AKp",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mnz5ipg57t3539_tn",
+      "preco": 73.9,
+      "precoDe": 263.93,
+      "desconto": 72,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T21:15:17.907Z"
+    },
+    {
+      "id": "82597",
+      "loja": "Amazon",
+      "titulo": "OSTER - Ferro De Passar Oster GCSTAC7002-017 127v",
+      "link": "https://www.amazon.com.br/dp/B0H3PMQYD8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31lWdJipyfL._SL400_.jpg",
+      "preco": 99.18,
+      "precoDe": 195.4,
+      "desconto": 49,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T21:14:31.124Z"
+    },
     {
       "id": "82594",
       "loja": "Shopee",
@@ -5977,30 +6001,6 @@
       "desconto": 26,
       "cupom": null,
       "enviadoEm": "2026-12-29T20:09:28.670Z"
-    },
-    {
-      "id": "80040",
-      "loja": "Amazon",
-      "titulo": "Limpador Multiuso Veja Gold Original 750ml Embalagem Econômica",
-      "link": "https://www.amazon.com.br/dp/B07DYZ65B5?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31HoeSt3EpL._SL400_.jpg",
-      "preco": 6.37,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": "LIMPA15",
-      "enviadoEm": "2026-12-29T20:08:45.615Z"
-    },
-    {
-      "id": "80036",
-      "loja": "Mercado Livre",
-      "titulo": "Parafusadeira Impacto 1/2 66n.m 20v Ingco Cidli20668-9",
-      "link": "https://meli.la/13gfHF4",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_830932-MLB124727818053_122026-O.webp",
-      "preco": 949,
-      "precoDe": 1800.99,
-      "desconto": 47,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T20:01:39.702Z"
     }
   ]
 }
