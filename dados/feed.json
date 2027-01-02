@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2027-01-02T13:41:23.387Z",
+  "atualizadoEm": "2027-01-02T13:58:34.333Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81971",
+      "loja": "Amazon",
+      "titulo": "Sabonete Líquido Johnson's Baby, Glicerina e Camomila, 400ml | Livre de Parabenos e Sulfatos, Dermatologicamente Testado, Fórmula Suave",
+      "link": "https://www.amazon.com.br/dp/B0D6BXNRZQ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31E1I0-vX4L._SL400_.jpg",
+      "preco": 20.89,
+      "precoDe": 44.99,
+      "desconto": 54,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T13:55:02.621Z"
+    },
+    {
+      "id": "81969",
+      "loja": "Shopee",
+      "titulo": "Smart TV 40” Philco Roku TV LED Dolby Audio PTV40M9GR2CGB",
+      "link": "https://s.shopee.com.br/5frZsrdoFd",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8cavo2t5z4h3b_tn",
+      "preco": 1474.9,
+      "precoDe": 2782.83,
+      "desconto": 47,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T13:52:20.675Z"
+    },
+    {
+      "id": "81968",
+      "loja": "Amazon",
+      "titulo": "Invictus Masculino Eau de Toilette 200ml",
+      "link": "https://www.amazon.com.br/dp/B08XQNCXMH?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31QyIt9SdtL._SL400_.jpg",
+      "preco": 490.19,
+      "precoDe": 515.99,
+      "desconto": 5,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T13:46:38.464Z"
+    },
     {
       "id": "81963",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 39,
       "cupom": null,
       "enviadoEm": "2026-12-29T13:52:57.538Z"
-    },
-    {
-      "id": "79547",
-      "loja": "Shopee",
-      "titulo": "Marmiteira Elétrica Thermiva Bivolt Portátil Térmica para Trabalho e Faculdade Preta",
-      "link": "https://s.shopee.com.br/4fywJPyatD",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtbl47skuznl11_tn",
-      "preco": 120.79,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T13:51:40.568Z"
-    },
-    {
-      "id": "79542",
-      "loja": "Amazon",
-      "titulo": "Protex Baby Lavanda Sabonete Líquido Infantil, 400ml | Banho infantil lavanda tamanho maior",
-      "link": "https://www.amazon.com.br/dp/B0CLHGKHV8?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31H+87+c77L._SL400_.jpg",
-      "preco": 18.99,
-      "precoDe": 34.17,
-      "desconto": 44,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T13:48:56.447Z"
-    },
-    {
-      "id": "79539",
-      "loja": "Amazon",
-      "titulo": "Aperitivo Aperol 750ml",
-      "link": "https://www.amazon.com.br/dp/B07HM62BR7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31bGslTlTYL._SL400_.jpg",
-      "preco": 42.99,
-      "precoDe": 71.39,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T13:46:50.369Z"
     }
   ]
 }
