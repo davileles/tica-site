@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-02T18:28:34.334Z",
+  "atualizadoEm": "2027-01-02T18:43:31.619Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82444",
+      "loja": "Amazon",
+      "titulo": "Toalhas Umedecidas Meu Bebê Ultra, 100 Folhas | Limpeza Eficiente e Uso Diário",
+      "link": "https://www.amazon.com.br/dp/B084GXC855?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41m0sKXPrYL._SL400_.jpg",
+      "preco": 10.4,
+      "precoDe": 13.47,
+      "desconto": 23,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T18:33:31.615Z"
+    },
     {
       "id": "82442",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 54,
       "cupom": null,
       "enviadoEm": "2026-12-29T18:06:14.225Z"
-    },
-    {
-      "id": "79915",
-      "loja": "Mercado Livre",
-      "titulo": "Calça Legging Lupo Max Feminino Academia Cintura Alta Treino - R$ 145,40",
-      "link": "https://meli.la/1dfxkst",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_661799-MLB111944434367_052026-P.webp",
-      "preco": 116.32000000000001,
-      "precoDe": 189.9,
-      "desconto": 23,
-      "cupom": "QUEROPROMOS20",
-      "enviadoEm": "2026-12-29T18:03:44.117Z"
     }
   ]
 }
