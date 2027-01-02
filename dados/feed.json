@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-01T22:57:27.732Z",
+  "atualizadoEm": "2027-01-02T00:08:40.796Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81777",
+      "loja": "Amazon",
+      "titulo": "Vonder, Fita Adesiva Reforçada, 50 Mm X 25 M Prata.",
+      "link": "https://www.amazon.com.br/dp/B078YWL62V?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/410zbBtxsJL._SL400_.jpg",
+      "preco": 18.59,
+      "precoDe": 30.4,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2027-01-01T23:58:40.792Z"
+    },
     {
       "id": "81681",
       "loja": "Shopee",
@@ -5989,18 +6001,6 @@
       "desconto": 42,
       "cupom": null,
       "enviadoEm": "2026-12-28T22:49:42.174Z"
-    },
-    {
-      "id": "79201",
-      "loja": "Mercado Livre",
-      "titulo": "Picape Carro Brinquedo De Controle Remoto Com Duas Baterias",
-      "link": "https://meli.la/2Mnh1bs",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_753930-MLB123671255615_122026-O.webp",
-      "preco": 56.58,
-      "precoDe": 138,
-      "desconto": 59,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T22:48:23.878Z"
     }
   ]
 }
