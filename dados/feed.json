@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2027-01-02T16:58:34.333Z",
+  "atualizadoEm": "2027-01-02T17:12:26.476Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82383",
+      "loja": "Shopee",
+      "titulo": "Vestido Infantil Rodado Fresco para o calor do Verão Brandili 1 a 10  anos Malha Confortável Original 37114",
+      "link": "https://s.shopee.com.br/1gLRKZI9VN",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-ms68p5ojtog788_tn",
+      "preco": 99.9,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T17:02:26.471Z"
+    },
+    {
+      "id": "82380",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 4 Conjuntos Femininos Baby Doll Pijama Short E Blusa",
+      "link": "https://meli.la/1UDhL2d",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_917486-MLB92613795815_092025-O-kit-4-conjuntos-femininos-baby-doll-pijama-short-e-blusa.webp",
+      "preco": 38.39,
+      "precoDe": 97.33,
+      "desconto": 51,
+      "cupom": "MELISUPERCLUB",
+      "enviadoEm": "2027-01-02T17:01:53.149Z"
+    },
+    {
+      "id": "82379",
+      "loja": "Mercado Livre",
+      "titulo": "Notebook ASUS Vivobook Go 15, AMD Athlon Silver 10, 4GB RAM, 128GB SSD, Windows 11 Home, Tela 15,6\" LCD LED FHD nível IPS, Rose Pink - E1504FA-BQ5313WS",
+      "link": "https://meli.la/1oFH4ft",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662172-MLA111321258724_052026-O.webp",
+      "preco": 1398.1,
+      "precoDe": 3199,
+      "desconto": 41,
+      "cupom": "PRECINHO",
+      "enviadoEm": "2027-01-02T17:00:20.459Z"
+    },
     {
       "id": "82353",
       "loja": "Mercado Livre",
@@ -5965,42 +6001,6 @@
       "desconto": 52,
       "cupom": null,
       "enviadoEm": "2026-12-29T16:53:45.278Z"
-    },
-    {
-      "id": "79787",
-      "loja": "Amazon",
-      "titulo": "Whiskey Wild Turkey Single Barrel 750ml",
-      "link": "https://www.amazon.com.br/dp/B00CC7K4RI?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31EHK5rwF6L._SL400_.jpg",
-      "preco": 323.91,
-      "precoDe": 359.9,
-      "desconto": 10,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:47:12.044Z"
-    },
-    {
-      "id": "79781",
-      "loja": "Shopee",
-      "titulo": "TOYADENT PRO Escova de Dental Com Cerdas Premium Alemãs da Pedex +Capa Protetora",
-      "link": "https://s.shopee.com.br/8KsErszQUy",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo3mmcjo6bk26f_tn",
-      "preco": 17.9,
-      "precoDe": 29.83,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:43:57.212Z"
-    },
-    {
-      "id": "79770",
-      "loja": "Amazon",
-      "titulo": "3 Corações Cápsula Café Descafeinado TRES - 10 unidades",
-      "link": "https://www.amazon.com.br/dp/B076TFJ17M?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/417t2mNHPGL._SL400_.jpg",
-      "preco": 16.99,
-      "precoDe": 24.99,
-      "desconto": 32,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:35:50.986Z"
     }
   ]
 }
