@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2027-01-02T17:12:26.476Z",
+  "atualizadoEm": "2027-01-02T17:28:34.334Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82394",
+      "loja": "Shopee",
+      "titulo": "Lancheira selada 1100ml com compartimentos e talheres adequados para forno de micro-ondas",
+      "link": "https://s.shopee.com.br/20yHkctnPS",
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mprl9oaxbd36b6_tn",
+      "preco": 29.9,
+      "precoDe": 106.79,
+      "desconto": 72,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T17:23:36.085Z"
+    },
+    {
+      "id": "82390",
+      "loja": "Amazon",
+      "titulo": "Rum Imperial Havana Sel De Maestros 700ml",
+      "link": "https://www.amazon.com.br/dp/B01B8F63WO?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/412qRk0P0OL._SL400_.jpg",
+      "preco": 390.06,
+      "precoDe": 569,
+      "desconto": 31,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T17:15:57.070Z"
+    },
+    {
+      "id": "82388",
+      "loja": "Shopee",
+      "titulo": "Caixa Organizadora de Ferramentas STANLEY FMST1-75794 Capacidade 10Kg",
+      "link": "https://s.shopee.com.br/AUwprTXtEZ",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mpscyb4ebvuo35_tn",
+      "preco": 266,
+      "precoDe": 292.31,
+      "desconto": 9,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T17:13:50.443Z"
+    },
     {
       "id": "82383",
       "loja": "Shopee",
@@ -5965,42 +6001,6 @@
       "desconto": 47,
       "cupom": null,
       "enviadoEm": "2026-12-29T17:05:01.266Z"
-    },
-    {
-      "id": "79801",
-      "loja": "Amazon",
-      "titulo": "Licor de whisky com canela Fireball – 750ml | Fireball Cinnamon Whisky Licor, whisky canadense com canela real, 33% vol, 750ml, marca de shot nº 1 da América! Sirva gelado",
-      "link": "https://www.amazon.com.br/dp/B004CYZ7ZI?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/31IIJ-CGV2L._SL400_.jpg",
-      "preco": 74.04,
-      "precoDe": 78.9,
-      "desconto": 6,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:57:08.960Z"
-    },
-    {
-      "id": "79800",
-      "loja": "Amazon",
-      "titulo": "3 Corações Cápsula Café Espresso Gourmet Dark Roast - 10 unid",
-      "link": "https://www.amazon.com.br/dp/B0BXFMNMNX?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41u3XXyOzVL._SL400_.jpg",
-      "preco": 16.99,
-      "precoDe": 26.99,
-      "desconto": 37,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:56:05.809Z"
-    },
-    {
-      "id": "79797",
-      "loja": "Mercado Livre",
-      "titulo": "Cabo Flexível 4mm Rolo 100 Metros 750v Unipolar",
-      "link": "https://meli.la/2KPPnjK",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_951757-MLB117888556719_092026-O-cabo-flexivel-4mm-rolo-100-metros-750v-unipolar.webp",
-      "preco": 62.93,
-      "precoDe": 159.9,
-      "desconto": 52,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T16:53:45.278Z"
     }
   ]
 }
