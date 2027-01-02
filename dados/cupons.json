@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T18:04:56.616Z",
+  "atualizadoEm": "2027-01-02T20:28:36.028Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "cupons": [
     {
@@ -84,6 +84,18 @@
       "limite": null,
       "observacao": null,
       "validadeAte": "2027-01-12T15:00:00.000Z",
+      "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
+    },
+    {
+      "codigo": "1DO1",
+      "loja": "C&A",
+      "tipo": "pct",
+      "valor": 30,
+      "minimo": 0,
+      "maximo": null,
+      "limite": null,
+      "observacao": "Válido em produtos selecionados",
+      "validadeAte": "2027-01-03T20:11:44.000Z",
       "url": "https://www.awin1.com/awclick.php?mid=17648&id=1207116"
     },
     {
