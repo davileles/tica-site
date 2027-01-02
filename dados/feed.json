@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2027-01-02T11:12:48.472Z",
+  "atualizadoEm": "2027-01-02T11:28:34.332Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81863",
+      "loja": "Amazon",
+      "titulo": "Huggies Fralda Proteção Dia Tam. M - 58 fraldas | Proteção diária em pacote maior",
+      "link": "https://www.amazon.com.br/dp/B0CJCMNP9W?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51+xyghOyrL._SL400_.jpg",
+      "preco": 52.31,
+      "precoDe": 72.65,
+      "desconto": 28,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T11:27:03.048Z"
+    },
+    {
+      "id": "81861",
+      "loja": "Amazon",
+      "titulo": "Escorredor Porta Talheres Aço Inox 4 Divisórias Drenagem Organizador de Pia | aço inox",
+      "link": "https://www.amazon.com.br/dp/B0H9SMPBM8?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/51qLOjSc2ML._SL400_.jpg",
+      "preco": 22.12,
+      "precoDe": 40.5,
+      "desconto": 45,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T11:26:03.411Z"
+    },
+    {
+      "id": "81859",
+      "loja": "Shopee",
+      "titulo": "Caixa de Som Aiwa Boombox Light Plus AWS-BBS-01-LBL Bluetooth Ativa Portátil 200W USB",
+      "link": "https://s.shopee.com.br/5frZiZgCsZ",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mts1pex5yl1j51_tn",
+      "preco": 1614.05,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T11:22:41.370Z"
+    },
+    {
+      "id": "81858",
+      "loja": "Amazon",
+      "titulo": "Achocolatado ALPINO® 1Kg",
+      "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/21oh3YdI9jL._SL400_.jpg",
+      "preco": 22.76,
+      "precoDe": null,
+      "desconto": null,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T11:20:48.282Z"
+    },
     {
       "id": "81849",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 40,
       "cupom": null,
       "enviadoEm": "2026-12-29T11:10:16.243Z"
-    },
-    {
-      "id": "79261",
-      "loja": "Amazon",
-      "titulo": "Nanlac Fórmula Infantil Supreme 800G",
-      "link": "https://www.amazon.com.br/dp/B09K2Y4BFC?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41aZVjSCT+L._SL400_.jpg",
-      "preco": 76,
-      "precoDe": null,
-      "desconto": null,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T11:09:15.514Z"
-    },
-    {
-      "id": "79260",
-      "loja": "Shopee",
-      "titulo": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
-      "link": "https://s.shopee.com.br/3LTYXHSd8E",
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo9xlkk1v092b8_tn",
-      "preco": 79.9,
-      "precoDe": 199.75,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T11:04:46.643Z"
-    },
-    {
-      "id": "79206",
-      "loja": "Amazon",
-      "titulo": "Boneca Barbie Party Unboxed Mattel. Com escorregador, balões e surpresas de Festa para brincar e Celebrar com Estilo. para crianças a partir dos 3 anos.",
-      "link": "https://www.amazon.com.br/dp/B0FDH36SY7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41JWvbj4piL._SL400_.jpg",
-      "preco": 129.99,
-      "precoDe": 329.99,
-      "desconto": 61,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T23:13:27.111Z"
-    },
-    {
-      "id": "79205",
-      "loja": "Amazon",
-      "titulo": "Miniatura Bburago 1:43 F1 Ferrari SF-25 2025 Leclerc 16",
-      "link": "https://www.amazon.com.br/dp/B0FYGH6358?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/51s7093G9iL._SL400_.jpg",
-      "preco": 52.9,
-      "precoDe": 76.12,
-      "desconto": 31,
-      "cupom": null,
-      "enviadoEm": "2026-12-28T22:56:09.187Z"
     }
   ]
 }
