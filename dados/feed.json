@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-02T11:28:34.332Z",
+  "atualizadoEm": "2027-01-02T11:39:17.978Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "81865",
+      "loja": "Amazon",
+      "titulo": "Kit com 3 Camiseta Masculina Básica Algodão Premium (Preto, GG)",
+      "link": "https://www.amazon.com.br/dp/B08BNC4YHJ?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/41Cow729S8L._SL400_.jpg",
+      "preco": 52.72,
+      "precoDe": 149.9,
+      "desconto": 65,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T11:29:17.974Z"
+    },
     {
       "id": "81863",
       "loja": "Amazon",
@@ -5989,18 +6001,6 @@
       "desconto": null,
       "cupom": "FERR4MENTA10",
       "enviadoEm": "2026-12-29T11:11:03.427Z"
-    },
-    {
-      "id": "79264",
-      "loja": "Amazon",
-      "titulo": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Sem fragrâncias, corantes e conservantes",
-      "link": "https://www.amazon.com.br/dp/B096KDKNNQ?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41UQFKEIjZL._SL400_.jpg",
-      "preco": 33.74,
-      "precoDe": 55.97,
-      "desconto": 40,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T11:10:16.243Z"
     }
   ]
 }
