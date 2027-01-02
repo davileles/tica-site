@@ -1,7 +1,55 @@
 {
-  "atualizadoEm": "2027-01-02T16:09:59.951Z",
+  "atualizadoEm": "2027-01-02T16:28:34.333Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82336",
+      "loja": "Mercado Livre",
+      "titulo": "Kit 5 Cuecas Masculinas Dry Fit Lisas Variadas Microfibra",
+      "link": "https://meli.la/2hF49ej",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_935161-MLB109195889583_032026-O-kit-5-cuecas-masculinas-dry-fit-lisas-variadas-microfibra.webp",
+      "preco": 36.45,
+      "precoDe": 91.5,
+      "desconto": 39,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T16:22:49.494Z"
+    },
+    {
+      "id": "82334",
+      "loja": "Amazon",
+      "titulo": "MONDIAL Prancha Alisadora, Golden Rose/Preto, Bivolt - P-20",
+      "link": "https://www.amazon.com.br/dp/B07DXQLB67?tag=davileles-20",
+      "imagem": "https://m.media-amazon.com/images/I/31LtHfQDjSL._SL400_.jpg",
+      "preco": 77,
+      "precoDe": 169.9,
+      "desconto": 55,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T16:21:34.796Z"
+    },
+    {
+      "id": "82333",
+      "loja": "Shopee",
+      "titulo": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha Forma de Airfryer Silicone 6 Tamanhos",
+      "link": "https://s.shopee.com.br/3Vn5T299o6",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx3-mdl9srqwsudw3e_tn",
+      "preco": 14.9,
+      "precoDe": 19.87,
+      "desconto": 25,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T16:20:09.510Z"
+    },
+    {
+      "id": "82331",
+      "loja": "Shopee",
+      "titulo": "Caixa de Ferramentas FATMAX PRO-STACK STANLEY FMST1-80103 3 Modulos",
+      "link": "https://s.shopee.com.br/Lq3gfHD5H",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-ml6yoja36dc44d_tn",
+      "preco": 899,
+      "precoDe": 1096.34,
+      "desconto": 18,
+      "cupom": null,
+      "enviadoEm": "2027-01-02T16:11:25.793Z"
+    },
     {
       "id": "82280",
       "loja": "Amazon",
@@ -5953,54 +6001,6 @@
       "desconto": 53,
       "cupom": "OFERTACOMDESCONTO25",
       "enviadoEm": "2026-12-29T15:59:33.650Z"
-    },
-    {
-      "id": "79739",
-      "loja": "Shopee",
-      "titulo": "Adaptador de Tomada Ultra Resistente de Porcelana para Secador Air Fryer Benjamin Bivolt 10A e 20A",
-      "link": "https://s.shopee.com.br/60UK2Y5K68",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rep2-m8i16u5pyp4wcf_tn",
-      "preco": 12.73,
-      "precoDe": 31.83,
-      "desconto": 60,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T15:58:07.267Z"
-    },
-    {
-      "id": "79737",
-      "loja": "Amazon",
-      "titulo": "Coffee Mais │Café Super Especial em DRIP│ Clássico │100% Arábica │Torra Média | Caixa com 10 Unidades",
-      "link": "https://www.amazon.com.br/dp/B092XHRW6B?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/41MzHfa9Z5L._SL400_.jpg",
-      "preco": 19.9,
-      "precoDe": 27.9,
-      "desconto": 29,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T15:55:26.150Z"
-    },
-    {
-      "id": "79734",
-      "loja": "Shopee",
-      "titulo": "Kit Mochila Rodinha Escolar Infantil Grande Menino com Alça Top Personagens Lancheira Estojo",
-      "link": "https://s.shopee.com.br/1W1ug5rhSW",
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mxam38hzw3czb6_tn",
-      "preco": 178.9,
-      "precoDe": 357.8,
-      "desconto": 50,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T15:54:33.679Z"
-    },
-    {
-      "id": "79727",
-      "loja": "Mercado Livre",
-      "titulo": "Furadeira Portátil Hanabi 16.8v 2 Baterias 2.0ah Impacto",
-      "link": "https://meli.la/2V1RGpi",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_622561-MLB117017078606_102026-O.webp",
-      "preco": 200.45,
-      "precoDe": 299,
-      "desconto": 33,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T15:51:34.382Z"
     }
   ]
 }
