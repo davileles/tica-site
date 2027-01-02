@@ -1,7 +1,19 @@
 {
-  "atualizadoEm": "2027-01-02T21:28:34.334Z",
+  "atualizadoEm": "2027-01-02T21:55:03.753Z",
   "grupoUrl": "https://ir.ticapromos.com.br/geral",
   "ofertas": [
+    {
+      "id": "82608",
+      "loja": "Mercado Livre",
+      "titulo": "BODY SPLASH MASCULINO ENIGMA 200ML - PRIMACIAL PERFUME AMADEIRADO",
+      "link": "https://meli.la/2M6T6bd",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_681656-MLA119855671133_102026-O.webp",
+      "preco": 31.490000000000002,
+      "precoDe": 69.9,
+      "desconto": 36,
+      "cupom": "PRECINHO",
+      "enviadoEm": "2027-01-02T21:45:03.745Z"
+    },
     {
       "id": "82602",
       "loja": "Mercado Livre",
@@ -5989,18 +6001,6 @@
       "desconto": 63,
       "cupom": null,
       "enviadoEm": "2026-12-29T20:16:23.964Z"
-    },
-    {
-      "id": "80042",
-      "loja": "Amazon",
-      "titulo": "Tênis Olympikus Veloz 3 Unissex, Preto, 41",
-      "link": "https://www.amazon.com.br/dp/B0DDRRD6R7?tag=davileles-20",
-      "imagem": "https://m.media-amazon.com/images/I/314CU6laEoL._SL400_.jpg",
-      "preco": 189.04,
-      "precoDe": 233.45,
-      "desconto": 19,
-      "cupom": null,
-      "enviadoEm": "2026-12-29T20:11:51.153Z"
     }
   ]
 }
